@@ -1,0 +1,33 @@
+DOOMSDAY INTEL - feed automatico (passo 1 di 3)
+
+Cosa fa: ogni ~20 minuti GitHub avvia scripts/update.mjs, che legge le fonti, tiene solo le notizie su
+Avengers: Doomsday, le classifica (CONFERMATO / LEAK / RUMOR / FAKE), assegna un'attendibilita' 0-99, unisce i
+duplicati e scrive data/intel.json. Le app (Android e web) scarichero' solo quel file. Tutto gratuito, nessuna chiave.
+
+COME ATTIVARLO (una volta sola)
+1. Su github.com crea un repository PUBBLICO (es. "doomsday-intel"). Non serve la password a nessun altro.
+2. Carica tutto il contenuto di questa cartella (Add file > Upload files).
+   Attenzione: la cartella ".github" e' nascosta. Su Mac premi Cmd+Maiusc+. nel Finder per vederla.
+   In alternativa: Add file > Create new file, scrivi il nome ".github/workflows/intel.yml" e incolla il contenuto.
+3. Scheda Actions > abilita i workflow > "intel" > Run workflow (primo avvio manuale).
+4. Dopo un minuto apri data/intel.json: in fondo, "status" dice per ogni fonte se ha funzionato (ok true/false).
+5. L'indirizzo del feed per le app sara':
+   https://raw.githubusercontent.com/IL-TUO-UTENTE/NOME-REPO/main/data/intel.json
+
+SAPERE
+- GitHub puo' ritardare o saltare qualche esecuzione (e' un servizio "best effort"). Se il repository resta senza
+  attivita' per 60 giorni i programmati si spengono: lo script riscrive il file almeno una volta a settimana
+  per evitarlo.
+- Alcuni indirizzi RSS potrebbero essere sbagliati o bloccare GitHub (Reddit spesso lo fa): lo vedi in "status".
+  Per correggere o aggiungere fonti modifica config/sources.json. Un canale YouTube si aggiunge con il suo
+  channel_id (voce di esempio disattivata, metti "enabled": true).
+- X (Twitter): non incluso, perche' la lettura e' a pagamento. Le sue indiscrezioni arrivano indirettamente
+  dai siti e dai post Bluesky che le citano. Nomi degli insider e pesi sono in config/sources.json (valori
+  neutri iniziali: da tarare a mano).
+- Le etichette sono euristiche, non verifiche dei fatti. FAKE solo se una fonte affidabile smentisce.
+  Per correggere una notizia scrivi il suo id (o parte del link) in config/overrides.json, es.:
+  {"marvel.com/esempio": {"label": "RUMOR", "score": 30}}  oppure  {"id123": {"hide": true}}
+- Le fonti restano nella lingua originale. Google News (EN e IT) fa da rete di raccolta; per altre lingue
+  aggiungi un feed Google News con hl/gl/ceid diversi.
+
+TEST (facoltativo, serve Node 20+): node scripts/test.mjs

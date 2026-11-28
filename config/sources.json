@@ -1,0 +1,31 @@
+{
+  "maxItems": 150,
+  "keepDays": 30,
+  "similarity": 0.55,
+  "feeds": [
+    {"name":"Google News EN","type":"rss","kind":"google","tier":50,"url":"https://news.google.com/rss/search?q=%22Avengers+Doomsday%22+when:7d&hl=en-US&gl=US&ceid=US:en"},
+    {"name":"Google News EN leak","type":"rss","kind":"google","tier":50,"url":"https://news.google.com/rss/search?q=%22Avengers+Doomsday%22+(leak+OR+rumor+OR+rumour+OR+%22set+photos%22)+when:7d&hl=en-US&gl=US&ceid=US:en"},
+    {"name":"Google News IT","type":"rss","kind":"google","tier":50,"url":"https://news.google.com/rss/search?q=%22Avengers+Doomsday%22+when:7d&hl=it&gl=IT&ceid=IT:it"},
+    {"name":"Variety","type":"rss","kind":"news","url":"https://variety.com/feed/"},
+    {"name":"Deadline","type":"rss","kind":"news","url":"https://deadline.com/feed/"},
+    {"name":"The Hollywood Reporter","type":"rss","kind":"news","url":"https://www.hollywoodreporter.com/feed/"},
+    {"name":"Collider","type":"rss","kind":"news","url":"https://collider.com/feed/"},
+    {"name":"ScreenRant","type":"rss","kind":"news","url":"https://screenrant.com/feed/"},
+    {"name":"r/marvelstudios","type":"rss","kind":"reddit","url":"https://www.reddit.com/r/marvelstudios/search.rss?q=Doomsday&restrict_sr=1&sort=new"},
+    {"name":"r/MarvelStudiosSpoilers","type":"rss","kind":"reddit","url":"https://www.reddit.com/r/MarvelStudiosSpoilers/search.rss?q=Doomsday&restrict_sr=1&sort=new"},
+    {"name":"Bluesky","type":"bluesky","kind":"social","url":"https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=Avengers%20Doomsday&sort=latest&limit=25"},
+    {"name":"YouTube (esempio, da attivare)","enabled":false,"type":"rss","kind":"youtube","tier":60,"url":"https://www.youtube.com/feeds/videos.xml?channel_id=INSERISCI_ID_CANALE"}
+  ],
+  "tiers": {
+    "marvel.com":{"tier":95,"kind":"official"},"disney.com":{"tier":95,"kind":"official"},"thewaltdisneycompany.com":{"tier":95,"kind":"official"},
+    "variety.com":{"tier":80},"deadline.com":{"tier":80},"hollywoodreporter.com":{"tier":80},"thewrap.com":{"tier":75},
+    "ign.com":{"tier":70},"empireonline.com":{"tier":70},"collider.com":{"tier":65},"gamesradar.com":{"tier":65},
+    "screenrant.com":{"tier":60},"comicbook.com":{"tier":60},"cbr.com":{"tier":55},
+    "everyeye.it":{"tier":55},"movieplayer.it":{"tier":55},"badtaste.it":{"tier":50},"reddit.com":{"tier":30}
+  },
+  "insiders": [
+    {"name":"Daniel Richtman","weight":50},
+    {"name":"Jeff Sneider","weight":50},
+    {"name":"Umberto Gonzalez","weight":50}
+  ]
+}
