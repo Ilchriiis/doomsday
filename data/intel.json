@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T10:40:39.678Z",
+ "generatedAt": "2026-11-29T11:38:48.431Z",
  "items": [
   {
    "id": "2422eece5fb6",
@@ -75,6 +75,45 @@
      "name": "Everyeye Cinema",
      "domain": "cinema.everyeye.it",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR3VkTWRlT3RwdGNCMTl1bzVEQlRLTXFBdFMxbWRUcHNmUmhXalpGeXFSdmNhQjI4SmVQbzNiZmdDbV9WUU1OS0NtRUQ2RFdGNVlxSXR4WHMtb3pIamFzZUtpUndDeEpLbUIyNzdVeUFjZzZ0SWFnWFNrVS0weG9ERGdfU05BdkNVdlVIOW9IREhrREJnRGZMTGo4ckIwMzg?oc=5",
+     "tier": 55
+    }
+   ]
+  },
+  {
+   "id": "991d595e7d29",
+   "title": "Avengers: Doomsday, i Russo svelano il legame di Dottor Destino con le streghe: 'Viene dal mondo di Latveria...'",
+   "summary": "",
+   "published": "2026-11-29T08:00:00.000Z",
+   "updated": "2026-11-29T08:00:00.000Z",
+   "firstSeen": "2026-11-29T11:38:48.431Z",
+   "source": "Everyeye Cinema",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT2FXckVsVldjSG03cUtGUnoyazgzeWtqV08zMl9wX3RZamk1Zk45c3NaWlFvM2F3UGRlWUxjUi1lcjByd1VLM2N3ZUNYenJGS01CZjBfT0xlN1UwTFltcWlOMDhCMXZmSUo2bEJfNmx4ZTIxQmJaMTZlZ3JtdnBuXzBIMU1TNGstd3c5Nk9Ndmp4akd0U3JaWlkxaEJVc2NGdjRPNUNiU0w0R19kY3VOVG11b1h1elpIdTdDTElsdWtaem9PdC1NVw?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Everyeye Cinema",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT2FXckVsVldjSG03cUtGUnoyazgzeWtqV08zMl9wX3RZamk1Zk45c3NaWlFvM2F3UGRlWUxjUi1lcjByd1VLM2N3ZUNYenJGS01CZjBfT0xlN1UwTFltcWlOMDhCMXZmSUo2bEJfNmx4ZTIxQmJaMTZlZ3JtdnBuXzBIMU1TNGstd3c5Nk9Ndmp4akd0U3JaWlkxaEJVc2NGdjRPNUNiU0w0R19kY3VOVG11b1h1elpIdTdDTElsdWtaem9PdC1NVw?oc=5"
+    }
+   ],
+   "_k": [
+    "991d595e7d29"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Everyeye Cinema",
+     "domain": "cinema.everyeye.it",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT2FXckVsVldjSG03cUtGUnoyazgzeWtqV08zMl9wX3RZamk1Zk45c3NaWlFvM2F3UGRlWUxjUi1lcjByd1VLM2N3ZUNYenJGS01CZjBfT0xlN1UwTFltcWlOMDhCMXZmSUo2bEJfNmx4ZTIxQmJaMTZlZ3JtdnBuXzBIMU1TNGstd3c5Nk9Ndmp4akd0U3JaWlkxaEJVc2NGdjRPNUNiU0w0R19kY3VOVG11b1h1elpIdTdDTElsdWtaem9PdC1NVw?oc=5",
      "tier": 55
     }
    ]
@@ -1121,6 +1160,45 @@
      "name": "BGR",
      "domain": "bgr.com",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xa2hLRFkxa1U0c0lTSHc1VngwYUc3SWl3b0o1aV9Bb0U5c1Joa01CUzBIbkgzS0xMLUFpUmI1VUZ3N0E0bUZiZ0gwRmNjTE5hOXk1T1JUSEtkbVdiZnlaNURWdHloYzVVXzVZQTJxdDNjdzBHTWJQMGNBNTNCdw?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "a61d777c0f26",
+   "title": "Avengers Doomsday Doom Magneto e la magia della maschera",
+   "summary": "",
+   "published": "2026-11-28T14:40:10.000Z",
+   "updated": "2026-11-28T14:40:10.000Z",
+   "firstSeen": "2026-11-29T11:38:48.431Z",
+   "source": "Top Games Italia",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yQkVpYWZDbDhaek50aDd4ZzR5Ml9JSU54SjE4MHlyZzduLS1UdUtsaUpBS1pYcDB5NEd0VWFEU0xfYmo2MnRXRG9DTFdWZlcxbGxoZ2hLSzhBNkg5djN0RW44WDhoWjVsRi10anQ2U0tDUklOdU5IRVFBOUFlQQ?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Top Games Italia",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yQkVpYWZDbDhaek50aDd4ZzR5Ml9JSU54SjE4MHlyZzduLS1UdUtsaUpBS1pYcDB5NEd0VWFEU0xfYmo2MnRXRG9DTFdWZlcxbGxoZ2hLSzhBNkg5djN0RW44WDhoWjVsRi10anQ2U0tDUklOdU5IRVFBOUFlQQ?oc=5"
+    }
+   ],
+   "_k": [
+    "a61d777c0f26"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Top Games Italia",
+     "domain": "topgamesitalia.com",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yQkVpYWZDbDhaek50aDd4ZzR5Ml9JSU54SjE4MHlyZzduLS1UdUtsaUpBS1pYcDB5NEd0VWFEU0xfYmo2MnRXRG9DTFdWZlcxbGxoZ2hLSzhBNkg5djN0RW44WDhoWjVsRi10anQ2U0tDUklOdU5IRVFBOUFlQQ?oc=5",
      "tier": 50
     }
    ]
@@ -5217,6 +5295,45 @@
    ]
   },
   {
+   "id": "15a30d87268f",
+   "title": "New Avengers: Doomsday clip reveals why Magneto can't defeat Robert Downey Jr.'s Doctor Doom",
+   "summary": "",
+   "published": "2026-11-26T09:57:29.000Z",
+   "updated": "2026-11-26T09:57:29.000Z",
+   "firstSeen": "2026-11-29T11:38:48.431Z",
+   "source": "Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNzRJV3JMX0V2MjNqLXZxN1EyMnlYVl9iR2RvUEx4dDd5Q0gzQjhVZkxkVDF2SWNZWUdEa1ZIUHByZFE3NzFNRU15cjNkdFNkTUZRZDdfSDI0N0hudklFaXJTZi1GTXlUNHFieEJwQ2ZDeF9VTU93c3p2OGdCQngtN2dvWENlZXFOeUZYRUJaX25UTjVBUWM3YzMtV084Ulh4WjJ3WHBzNHJ5Q042TXZz?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNzRJV3JMX0V2MjNqLXZxN1EyMnlYVl9iR2RvUEx4dDd5Q0gzQjhVZkxkVDF2SWNZWUdEa1ZIUHByZFE3NzFNRU15cjNkdFNkTUZRZDdfSDI0N0hudklFaXJTZi1GTXlUNHFieEJwQ2ZDeF9VTU93c3p2OGdCQngtN2dvWENlZXFOeUZYRUJaX25UTjVBUWM3YzMtV084Ulh4WjJ3WHBzNHJ5Q042TXZz?oc=5"
+    }
+   ],
+   "_k": [
+    "15a30d87268f"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Yahoo",
+     "domain": "yahoo.com",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNzRJV3JMX0V2MjNqLXZxN1EyMnlYVl9iR2RvUEx4dDd5Q0gzQjhVZkxkVDF2SWNZWUdEa1ZIUHByZFE3NzFNRU15cjNkdFNkTUZRZDdfSDI0N0hudklFaXJTZi1GTXlUNHFieEJwQ2ZDeF9VTU93c3p2OGdCQngtN2dvWENlZXFOeUZYRUJaX25UTjVBUWM3YzMtV084Ulh4WjJ3WHBzNHJ5Q042TXZz?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "53967e8853dd",
    "title": "Per Avengers: Doomsday previsto un debutto da 270 milioni di dollari",
    "summary": "",
@@ -5839,123 +5956,6 @@
      "tier": 80
     }
    ]
-  },
-  {
-   "id": "f9699974713d",
-   "title": "Avengers: Doomsday, svelato il legame tra Dottor Destino e Reed Richards: i fan dei Fantastici 4 impazziranno!",
-   "summary": "",
-   "published": "2026-11-25T19:00:00.000Z",
-   "updated": "2026-11-25T19:00:00.000Z",
-   "firstSeen": "2026-11-28T21:50:40.061Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVFNXMXduMDFna1Z6VFhhN0JtUmFaeUpEVmtmYVo3RHRsOVk2NTAwYWVDRlljdmt3M2xqVWN3UWNIcGgxMVV6QU83R3Ata214bEpMbm1iTWJzdnQwRllyT1dyeVg2ZHZmaUJuWFN6NmFITktMOFlMTVNhZ2l3dGswWWk5Rk1YZkxFMVZrVUFVaG9MNERVY1NjZzVEZkJQbVE0ZW1HeEhTbF83T3pnejVOQ2tpajhPMWE4TDhuaFZUX2ctanFWSW16Z2Z1VV9uZ0NHejRiaw?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVFNXMXduMDFna1Z6VFhhN0JtUmFaeUpEVmtmYVo3RHRsOVk2NTAwYWVDRlljdmt3M2xqVWN3UWNIcGgxMVV6QU83R3Ata214bEpMbm1iTWJzdnQwRllyT1dyeVg2ZHZmaUJuWFN6NmFITktMOFlMTVNhZ2l3dGswWWk5Rk1YZkxFMVZrVUFVaG9MNERVY1NjZzVEZkJQbVE0ZW1HeEhTbF83T3pnejVOQ2tpajhPMWE4TDhuaFZUX2ctanFWSW16Z2Z1VV9uZ0NHejRiaw?oc=5"
-    }
-   ],
-   "_k": [
-    "f9699974713d"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVFNXMXduMDFna1Z6VFhhN0JtUmFaeUpEVmtmYVo3RHRsOVk2NTAwYWVDRlljdmt3M2xqVWN3UWNIcGgxMVV6QU83R3Ata214bEpMbm1iTWJzdnQwRllyT1dyeVg2ZHZmaUJuWFN6NmFITktMOFlMTVNhZ2l3dGswWWk5Rk1YZkxFMVZrVUFVaG9MNERVY1NjZzVEZkJQbVE0ZW1HeEhTbF83T3pnejVOQ2tpajhPMWE4TDhuaFZUX2ctanFWSW16Z2Z1VV9uZ0NHejRiaw?oc=5",
-     "tier": 55
-    }
-   ]
-  },
-  {
-   "id": "051484695745",
-   "title": "Box Office USA – Nuove stime per debutto Avengers: Doomsday",
-   "summary": "",
-   "published": "2026-11-25T18:39:23.000Z",
-   "updated": "2026-11-25T18:39:23.000Z",
-   "firstSeen": "2026-11-28T20:53:37.804Z",
-   "source": "Lo Spazio Bianco",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNFRxSXZ4UEZMU1lNeTRvRzMtT2I4TE1jY2ZuVVM3T0hrYWVVd0tfdTBJQzRER24wQjQ4cTJmRmJXLW8zODJCZ1c4MGY5N0RJS0hBYkFIR0ZpcXExc0lFZkFseGxMLTZqQ0VMdkkyTHRzcEhfb2ZPM3EwdGNKdUNNTEE4a3lQcmNSSHFUSGJrS08?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Lo Spazio Bianco",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNFRxSXZ4UEZMU1lNeTRvRzMtT2I4TE1jY2ZuVVM3T0hrYWVVd0tfdTBJQzRER24wQjQ4cTJmRmJXLW8zODJCZ1c4MGY5N0RJS0hBYkFIR0ZpcXExc0lFZkFseGxMLTZqQ0VMdkkyTHRzcEhfb2ZPM3EwdGNKdUNNTEE4a3lQcmNSSHFUSGJrS08?oc=5"
-    }
-   ],
-   "_k": [
-    "051484695745"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Lo Spazio Bianco",
-     "domain": "lospaziobianco.it",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNFRxSXZ4UEZMU1lNeTRvRzMtT2I4TE1jY2ZuVVM3T0hrYWVVd0tfdTBJQzRER24wQjQ4cTJmRmJXLW8zODJCZ1c4MGY5N0RJS0hBYkFIR0ZpcXExc0lFZkFseGxMLTZqQ0VMdkkyTHRzcEhfb2ZPM3EwdGNKdUNNTEE4a3lQcmNSSHFUSGJrS08?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "276df7e50d05",
-   "title": "KFC incontra Avengers Doomsday con menu e cinque gadget Marvel",
-   "summary": "",
-   "published": "2026-11-25T18:16:39.000Z",
-   "updated": "2026-11-25T18:16:39.000Z",
-   "firstSeen": "2026-11-28T20:53:37.804Z",
-   "source": "Top Games Italia",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sOEFmQ01aWkQ4cUx5dVI1TEZpZWc5N3RDaTRkb1RITDJzYjRLQ3BWVmczT0h3a2QyanIwTTNyRzRfSGk1RkU0OUxxQQ?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Top Games Italia",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sOEFmQ01aWkQ4cUx5dVI1TEZpZWc5N3RDaTRkb1RITDJzYjRLQ3BWVmczT0h3a2QyanIwTTNyRzRfSGk1RkU0OUxxQQ?oc=5"
-    }
-   ],
-   "_k": [
-    "276df7e50d05"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Top Games Italia",
-     "domain": "topgamesitalia.com",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sOEFmQ01aWkQ4cUx5dVI1TEZpZWc5N3RDaTRkb1RITDJzYjRLQ3BWVmczT0h3a2QyanIwTTNyRzRfSGk1RkU0OUxxQQ?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -5985,14 +5985,14 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 29,
-   "kept": 25
+   "read": 52,
+   "kept": 43
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 98
+   "kept": 97
   },
   {
    "name": "r/marvelstudios",
