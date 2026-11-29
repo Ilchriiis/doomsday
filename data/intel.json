@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-11-29T19:58:43.079Z",
+ "generatedAt": "2026-11-29T20:54:16.431Z",
  "items": [
+  {
+   "id": "04f7c3d98c2f",
+   "title": "Avengers: Doomsday affronterà un problema che ha fatto arrabbiare molti fan",
+   "summary": "",
+   "published": "2026-11-29T10:22:00.000Z",
+   "updated": "2026-11-29T20:22:42.000Z",
+   "firstSeen": "2026-11-29T10:40:39.678Z",
+   "source": "Everyeye Cinema",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR3VkTWRlT3RwdGNCMTl1bzVEQlRLTXFBdFMxbWRUcHNmUmhXalpGeXFSdmNhQjI4SmVQbzNiZmdDbV9WUU1OS0NtRUQ2RFdGNVlxSXR4WHMtb3pIamFzZUtpUndDeEpLbUIyNzdVeUFjZzZ0SWFnWFNrVS0weG9ERGdfU05BdkNVdlVIOW9IREhrREJnRGZMTGo4ckIwMzg?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Everyeye Cinema",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR3VkTWRlT3RwdGNCMTl1bzVEQlRLTXFBdFMxbWRUcHNmUmhXalpGeXFSdmNhQjI4SmVQbzNiZmdDbV9WUU1OS0NtRUQ2RFdGNVlxSXR4WHMtb3pIamFzZUtpUndDeEpLbUIyNzdVeUFjZzZ0SWFnWFNrVS0weG9ERGdfU05BdkNVdlVIOW9IREhrREJnRGZMTGo4ckIwMzg?oc=5"
+    }
+   ],
+   "_k": [
+    "04f7c3d98c2f"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Everyeye Cinema",
+     "domain": "cinema.everyeye.it",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR3VkTWRlT3RwdGNCMTl1bzVEQlRLTXFBdFMxbWRUcHNmUmhXalpGeXFSdmNhQjI4SmVQbzNiZmdDbV9WUU1OS0NtRUQ2RFdGNVlxSXR4WHMtb3pIamFzZUtpUndDeEpLbUIyNzdVeUFjZzZ0SWFnWFNrVS0weG9ERGdfU05BdkNVdlVIOW9IREhrREJnRGZMTGo4ckIwMzg?oc=5",
+     "tier": 55
+    }
+   ]
+  },
+  {
+   "id": "70038947eaba",
+   "title": "Patrick Stewart's Final Professor X Appearance In Avengers Doomsday Will \"Resonate\" Amid Death, Confirms Marvel Boss",
+   "summary": "Avengers: Doomsday will honor Patrick Stewart's 25-year legacy as Professor X following his recent passing, Kevin Feige and the Russos confirmed.",
+   "published": "2026-11-29T19:59:10.000Z",
+   "updated": "2026-11-29T19:59:10.000Z",
+   "firstSeen": "2026-11-29T20:54:16.431Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-patrick-stewart-last-professor-x-role-kevin-feige/",
+   "label": "RUMOR",
+   "score": 52,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-patrick-stewart-last-professor-x-role-kevin-feige/"
+    }
+   ],
+   "_k": [
+    "70038947eaba"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": true,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-patrick-stewart-last-professor-x-role-kevin-feige/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "255907f7f8d9",
    "title": "Avengers: Doomsday Is Hiding The MCU’s Most Important Reunion",
@@ -622,45 +700,6 @@
      "domain": "houstonchronicle.com",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbmlLUmVoSVpFckJmOGlKbHNYR3M2MHFuU3N2SnR4WVN6eFRIemVjM2dGSnBFZTN5REJPb2RmRXVhZXBWeVNsa0FwUXMyVkx6VnIwQnBFdFZaT0ZsbVJQbFZIak9jTndocFdoYUlJa0hQZFE4WkIxbXVFUUNKNGl2TFByeE40Nlh0V2FpTVFSNkpENGRRV3N0cGtHU0lLdVBvRHBhdm13UQ?oc=5",
      "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "04f7c3d98c2f",
-   "title": "Avengers: Doomsday affronterà un problema che ha fatto arrabbiare molti fan",
-   "summary": "",
-   "published": "2026-11-29T10:22:00.000Z",
-   "updated": "2026-11-29T10:22:00.000Z",
-   "firstSeen": "2026-11-29T10:40:39.678Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR3VkTWRlT3RwdGNCMTl1bzVEQlRLTXFBdFMxbWRUcHNmUmhXalpGeXFSdmNhQjI4SmVQbzNiZmdDbV9WUU1OS0NtRUQ2RFdGNVlxSXR4WHMtb3pIamFzZUtpUndDeEpLbUIyNzdVeUFjZzZ0SWFnWFNrVS0weG9ERGdfU05BdkNVdlVIOW9IREhrREJnRGZMTGo4ckIwMzg?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR3VkTWRlT3RwdGNCMTl1bzVEQlRLTXFBdFMxbWRUcHNmUmhXalpGeXFSdmNhQjI4SmVQbzNiZmdDbV9WUU1OS0NtRUQ2RFdGNVlxSXR4WHMtb3pIamFzZUtpUndDeEpLbUIyNzdVeUFjZzZ0SWFnWFNrVS0weG9ERGdfU05BdkNVdlVIOW9IREhrREJnRGZMTGo4ckIwMzg?oc=5"
-    }
-   ],
-   "_k": [
-    "04f7c3d98c2f"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR3VkTWRlT3RwdGNCMTl1bzVEQlRLTXFBdFMxbWRUcHNmUmhXalpGeXFSdmNhQjI4SmVQbzNiZmdDbV9WUU1OS0NtRUQ2RFdGNVlxSXR4WHMtb3pIamFzZUtpUndDeEpLbUIyNzdVeUFjZzZ0SWFnWFNrVS0weG9ERGdfU05BdkNVdlVIOW9IREhrREJnRGZMTGo4ckIwMzg?oc=5",
-     "tier": 55
     }
    ]
   },
@@ -5646,6 +5685,45 @@
    ]
   },
   {
+   "id": "37fba34e2a04",
+   "title": "Avengers Doomsday, Magneto sfida Doctor Doom nel nuovo teaser: neppure il signore del magnetismo riesce a fermarlo",
+   "summary": "",
+   "published": "2026-11-26T15:04:27.000Z",
+   "updated": "2026-11-26T15:04:27.000Z",
+   "firstSeen": "2026-11-29T20:54:16.431Z",
+   "source": "Vgmag.it",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMl9yWjgtSHJkalFqX3BCTnJud0FvS2RGNmJyS25JajA5THlZUTU1TENLNFNKRGZMbkdsMzgyTGpPRGxsa2Nhc2ZnMVpacE9kQnFzRFpXYTNxbXZvb2h1YlRMbWlJbzk4Y1RTaHNwZHRyWVJ6Q0lYc2piSWluSDhTSG5rejVnbDlrTEhOZ3ZKV2hIZzdKR09mcUxHajJ6bkViVl9McUQyNWdMaXVyajROc2F0QUZrdlByeHd0RUFmY1pzOXVYTkdxOGhVcTN3ZkFCY0lhekJnb1M?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Vgmag.it",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMl9yWjgtSHJkalFqX3BCTnJud0FvS2RGNmJyS25JajA5THlZUTU1TENLNFNKRGZMbkdsMzgyTGpPRGxsa2Nhc2ZnMVpacE9kQnFzRFpXYTNxbXZvb2h1YlRMbWlJbzk4Y1RTaHNwZHRyWVJ6Q0lYc2piSWluSDhTSG5rejVnbDlrTEhOZ3ZKV2hIZzdKR09mcUxHajJ6bkViVl9McUQyNWdMaXVyajROc2F0QUZrdlByeHd0RUFmY1pzOXVYTkdxOGhVcTN3ZkFCY0lhekJnb1M?oc=5"
+    }
+   ],
+   "_k": [
+    "37fba34e2a04"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Vgmag.it",
+     "domain": "vgmag.it",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMl9yWjgtSHJkalFqX3BCTnJud0FvS2RGNmJyS25JajA5THlZUTU1TENLNFNKRGZMbkdsMzgyTGpPRGxsa2Nhc2ZnMVpacE9kQnFzRFpXYTNxbXZvb2h1YlRMbWlJbzk4Y1RTaHNwZHRyWVJ6Q0lYc2piSWluSDhTSG5rejVnbDlrTEhOZ3ZKV2hIZzdKR09mcUxHajJ6bkViVl9McUQyNWdMaXVyajROc2F0QUZrdlByeHd0RUFmY1pzOXVYTkdxOGhVcTN3ZkFCY0lhekJnb1M?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "adabefe518ae",
    "title": "Magneto’s Powers Defeated By Doctor Doom In New Avengers: Doomsday Footage",
    "summary": "",
@@ -5889,84 +5967,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "afeb31da7fb7",
-   "title": "New Avengers: Doomsday poster obliterated by fans",
-   "summary": "",
-   "published": "2026-11-26T12:00:00.000Z",
-   "updated": "2026-11-26T12:00:00.000Z",
-   "firstSeen": "2026-11-28T20:53:37.804Z",
-   "source": "Creative Bloq",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbmxqSTJfMVRFbEd3U1ZVcEQtdC1ydDBpSDBVU3h3TmNyajZSMkRrNDhOSENSVVhDM1FEUktRaFMteGp3RnhJc1Fncm5wdVlidGY5U3AyNWFsUkFLWWFzSHl6OTZMbFZGRV9teEFLeVhLbXF2d00xOW5fYlBmaVFlS1lBUDUwbXpSMWo1Sk8xVFVEcVlSakRRX2ZDbXMzX1hvcmc?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Creative Bloq",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbmxqSTJfMVRFbEd3U1ZVcEQtdC1ydDBpSDBVU3h3TmNyajZSMkRrNDhOSENSVVhDM1FEUktRaFMteGp3RnhJc1Fncm5wdVlidGY5U3AyNWFsUkFLWWFzSHl6OTZMbFZGRV9teEFLeVhLbXF2d00xOW5fYlBmaVFlS1lBUDUwbXpSMWo1Sk8xVFVEcVlSakRRX2ZDbXMzX1hvcmc?oc=5"
-    }
-   ],
-   "_k": [
-    "afeb31da7fb7"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Creative Bloq",
-     "domain": "creativebloq.com",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbmxqSTJfMVRFbEd3U1ZVcEQtdC1ydDBpSDBVU3h3TmNyajZSMkRrNDhOSENSVVhDM1FEUktRaFMteGp3RnhJc1Fncm5wdVlidGY5U3AyNWFsUkFLWWFzSHl6OTZMbFZGRV9teEFLeVhLbXF2d00xOW5fYlBmaVFlS1lBUDUwbXpSMWo1Sk8xVFVEcVlSakRRX2ZDbXMzX1hvcmc?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "15b306f32fec",
-   "title": "Avengers: Doomsday, il trailer ha già risposto a un'importante domanda su Magneto",
-   "summary": "",
-   "published": "2026-11-26T11:40:00.000Z",
-   "updated": "2026-11-26T11:40:00.000Z",
-   "firstSeen": "2026-11-28T20:53:37.804Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdlRhdDFwTUdzbUt1VFpEZ1hrUlNXZHdzNk84ZG5sM0szWFIzZ1pZNm50Q082bElKenBRTGtIeW9MUHoxWEpkc3lRdDZRME9scEQtTXdVdUxhdlRlT0pUQlFYbDJNNUx0OUphVm5LVm9wMFhUbE5lVC1kYkktNXlDTUFJdXJuVWVKblNvSWRsNEItdHEwOFdoc2h4S3Q4b2gxY2V4eGtHeUlGQzRp?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdlRhdDFwTUdzbUt1VFpEZ1hrUlNXZHdzNk84ZG5sM0szWFIzZ1pZNm50Q082bElKenBRTGtIeW9MUHoxWEpkc3lRdDZRME9scEQtTXdVdUxhdlRlT0pUQlFYbDJNNUx0OUphVm5LVm9wMFhUbE5lVC1kYkktNXlDTUFJdXJuVWVKblNvSWRsNEItdHEwOFdoc2h4S3Q4b2gxY2V4eGtHeUlGQzRp?oc=5"
-    }
-   ],
-   "_k": [
-    "15b306f32fec"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdlRhdDFwTUdzbUt1VFpEZ1hrUlNXZHdzNk84ZG5sM0szWFIzZ1pZNm50Q082bElKenBRTGtIeW9MUHoxWEpkc3lRdDZRME9scEQtTXdVdUxhdlRlT0pUQlFYbDJNNUx0OUphVm5LVm9wMFhUbE5lVC1kYkktNXlDTUFJdXJuVWVKblNvSWRsNEItdHEwOFdoc2h4S3Q4b2gxY2V4eGtHeUlGQzRp?oc=5",
-     "tier": 55
-    }
-   ]
   }
  ],
  "status": [
@@ -5996,8 +5996,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 26,
-   "kept": 23
+   "read": 51,
+   "kept": 41
   },
   {
    "name": "Google News IT",
@@ -6008,12 +6008,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
