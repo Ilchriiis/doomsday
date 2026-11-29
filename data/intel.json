@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-11-29T22:52:14.126Z",
+ "generatedAt": "2026-11-29T23:50:32.709Z",
  "items": [
   {
    "id": "04f7c3d98c2f",
    "title": "Avengers: Doomsday affronterà un problema che ha fatto arrabbiare molti fan",
    "summary": "",
    "published": "2026-11-29T10:22:00.000Z",
-   "updated": "2026-11-29T22:23:16.000Z",
+   "updated": "2026-11-29T23:31:07.000Z",
    "firstSeen": "2026-11-29T10:40:39.678Z",
    "source": "Everyeye Cinema",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR3VkTWRlT3RwdGNCMTl1bzVEQlRLTXFBdFMxbWRUcHNmUmhXalpGeXFSdmNhQjI4SmVQbzNiZmdDbV9WUU1OS0NtRUQ2RFdGNVlxSXR4WHMtb3pIamFzZUtpUndDeEpLbUIyNzdVeUFjZzZ0SWFnWFNrVS0weG9ERGdfU05BdkNVdlVIOW9IREhrREJnRGZMTGo4ckIwMzg?oc=5",
@@ -37,6 +37,45 @@
      "domain": "cinema.everyeye.it",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR3VkTWRlT3RwdGNCMTl1bzVEQlRLTXFBdFMxbWRUcHNmUmhXalpGeXFSdmNhQjI4SmVQbzNiZmdDbV9WUU1OS0NtRUQ2RFdGNVlxSXR4WHMtb3pIamFzZUtpUndDeEpLbUIyNzdVeUFjZzZ0SWFnWFNrVS0weG9ERGdfU05BdkNVdlVIOW9IREhrREJnRGZMTGo4ckIwMzg?oc=5",
      "tier": 55
+    }
+   ]
+  },
+  {
+   "id": "81d310e64853",
+   "title": "Spider-Man: Brand New Day torna al cinema (con una scena di Avengers: Doomsday)",
+   "summary": "",
+   "published": "2026-11-29T21:17:58.000Z",
+   "updated": "2026-11-29T21:17:58.000Z",
+   "firstSeen": "2026-11-29T23:50:32.709Z",
+   "source": "MegaNerd",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93bW5mVmNZLURLc1V1RHpHSTVSODVXb0JMc1dHMzFhNkhYRXdReEt5djNhVnlOb2JlbGhRRHMzT25kTE95M0ZncW5weVVXa3FIMXppeG9qVGc1LXFlU2ZLTW82UVZmZGgyRndNZTE4R2VwN1RORjROdjJUVWpCUQ?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "MegaNerd",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93bW5mVmNZLURLc1V1RHpHSTVSODVXb0JMc1dHMzFhNkhYRXdReEt5djNhVnlOb2JlbGhRRHMzT25kTE95M0ZncW5weVVXa3FIMXppeG9qVGc1LXFlU2ZLTW82UVZmZGgyRndNZTE4R2VwN1RORjROdjJUVWpCUQ?oc=5"
+    }
+   ],
+   "_k": [
+    "81d310e64853"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "MegaNerd",
+     "domain": "meganerd.it",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93bW5mVmNZLURLc1V1RHpHSTVSODVXb0JMc1dHMzFhNkhYRXdReEt5djNhVnlOb2JlbGhRRHMzT25kTE95M0ZncW5weVVXa3FIMXppeG9qVGc1LXFlU2ZLTW82UVZmZGgyRndNZTE4R2VwN1RORjROdjJUVWpCUQ?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -5541,6 +5580,45 @@
    ]
   },
   {
+   "id": "c4d111011475",
+   "title": "'Avengers: Doomsday' Will Officially Correct a 26-Year-Old Marvel Mistake",
+   "summary": "",
+   "published": "2026-11-26T21:55:55.000Z",
+   "updated": "2026-11-26T21:55:55.000Z",
+   "firstSeen": "2026-11-29T23:50:32.709Z",
+   "source": "MovieWeb",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0NHVFbTlqOVBucmtMd0lJdDBXTmQ2T3M5QnZBMFRhWGtjaWJHSXZhVkJPV1VpeHhmNGF6UzlEb190dFVGNWM1WVRtU0FWdUhVOTZvajBWd25jMndrY21SMDRnYzhNLWlneGpfRmI1SU84LXZyVGVJ?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "MovieWeb",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0NHVFbTlqOVBucmtMd0lJdDBXTmQ2T3M5QnZBMFRhWGtjaWJHSXZhVkJPV1VpeHhmNGF6UzlEb190dFVGNWM1WVRtU0FWdUhVOTZvajBWd25jMndrY21SMDRnYzhNLWlneGpfRmI1SU84LXZyVGVJ?oc=5"
+    }
+   ],
+   "_k": [
+    "c4d111011475"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "MovieWeb",
+     "domain": "movieweb.com",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0NHVFbTlqOVBucmtMd0lJdDBXTmQ2T3M5QnZBMFRhWGtjaWJHSXZhVkJPV1VpeHhmNGF6UzlEb190dFVGNWM1WVRtU0FWdUhVOTZvajBWd25jMndrY21SMDRnYzhNLWlneGpfRmI1SU84LXZyVGVJ?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "f15ca83ec407",
    "title": "Avengers: Doomsday Art Revisits Tobey Maguire’s Spider-Man Movies in an Unexpected Way",
    "summary": "",
@@ -5910,95 +5988,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "33983cdafa03",
-   "title": "Spider-Man: Brand New Day re-release has a \"bonus\" scene that was removed from Avengers: Doomsday",
-   "summary": "",
-   "published": "2026-11-26T15:56:50.000Z",
-   "updated": "2026-11-26T15:56:50.000Z",
-   "firstSeen": "2026-11-28T20:53:37.804Z",
-   "source": "GamesRadar+",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQR002RllIY19yZmU3dzFZd0hTUHI1X2xqaG5EQlRQVWwteXd2MEhMaHpsblNDSzJEbk1Eb3VncU5MZllUcG91WlZ4a1RqWTRiWWxTR2IzQllBQVBQUFdQc0VRZ1lkRGNOUEJ2aW1DdnVUSTBIUWdjd2JOWmVTVmdXSGpZaHV3NGtqUVVacGwtUzVYTHdTTlZaOU9mLU5BZXVlOWdyTjhQQXBicFlDcExCN3ZUelptdzJvSV9nN1ctQlh5czZqQklWdThkZUVsWjZIaWx4OWRGVUltU2p5RUpLRlVnZw?oc=5",
-   "label": "RUMOR",
-   "score": 48,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZmxyQWdPZnNSVWt5X1ZUS2R3elBxNlJ5VTFFRnRnVkVqWGpWelJBZkZZQjNKLWYwZk1qUXQtMFVsOWR1emVCNTdmMXNLSGlobFEyNmQxSGFpWkdvTjYySmNQTnpvNmlIS0p5aFB0U19FaFpBOTV4dXNpbmNBZy1kZVR4ZXRMVkFoR0pvdnFnQTlZM1U?oc=5"
-    },
-    {
-     "name": "GamesRadar+",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQR002RllIY19yZmU3dzFZd0hTUHI1X2xqaG5EQlRQVWwteXd2MEhMaHpsblNDSzJEbk1Eb3VncU5MZllUcG91WlZ4a1RqWTRiWWxTR2IzQllBQVBQUFdQc0VRZ1lkRGNOUEJ2aW1DdnVUSTBIUWdjd2JOWmVTVmdXSGpZaHV3NGtqUVVacGwtUzVYTHdTTlZaOU9mLU5BZXVlOWdyTjhQQXBicFlDcExCN3ZUelptdzJvSV9nN1ctQlh5czZqQklWdThkZUVsWjZIaWx4OWRGVUltU2p5RUpLRlVnZw?oc=5"
-    }
-   ],
-   "_k": [
-    "33983cdafa03",
-    "8ecd82e5b65f"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": true,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZmxyQWdPZnNSVWt5X1ZUS2R3elBxNlJ5VTFFRnRnVkVqWGpWelJBZkZZQjNKLWYwZk1qUXQtMFVsOWR1emVCNTdmMXNLSGlobFEyNmQxSGFpWkdvTjYySmNQTnpvNmlIS0p5aFB0U19FaFpBOTV4dXNpbmNBZy1kZVR4ZXRMVkFoR0pvdnFnQTlZM1U?oc=5",
-     "tier": 60
-    },
-    {
-     "name": "GamesRadar+",
-     "domain": "gamesradar.com",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQR002RllIY19yZmU3dzFZd0hTUHI1X2xqaG5EQlRQVWwteXd2MEhMaHpsblNDSzJEbk1Eb3VncU5MZllUcG91WlZ4a1RqWTRiWWxTR2IzQllBQVBQUFdQc0VRZ1lkRGNOUEJ2aW1DdnVUSTBIUWdjd2JOWmVTVmdXSGpZaHV3NGtqUVVacGwtUzVYTHdTTlZaOU9mLU5BZXVlOWdyTjhQQXBicFlDcExCN3ZUelptdzJvSV9nN1ctQlh5czZqQklWdThkZUVsWjZIaWx4OWRGVUltU2p5RUpLRlVnZw?oc=5",
-     "tier": 65
-    }
-   ]
-  },
-  {
-   "id": "8a55ec6cc473",
-   "title": "UPDATE: Avengers: Doomsday Just Revealed Doctor Doom's Scarred Face — And It May Confirm A Major Plot Spoiler",
-   "summary": "",
-   "published": "2026-11-26T15:13:00.000Z",
-   "updated": "2026-11-26T15:13:00.000Z",
-   "firstSeen": "2026-11-28T20:53:37.804Z",
-   "source": "ComicBookMovie.com",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPOE41a2JDNUJmQTAwdi0zSi02ZGZISHBLY0FfWGYwQVlIRm0wNC1BUi12Xy1tX21WS1J4MlFzYk0tWVpnOEVsUjI2dnZKWGRnVXgzdHRTeVgwMjk2bXJyRDdmZkZ3MDNZTkV3TUJ6dUxVbFZXNjNyd3I1cVYtNjhERV9lLW00RDNsa214T19QamczcElMNFF2Yk5EemU2R3NoS0ZDOHUzU25IUFlEbWdidnU4eHg0TjBNaXBhbnFwT25PUFJBN190S3A2UllVbUxRMV9VajVyWVlWcHVha3FFc2R3TVhES1VCSUFBMEpGeXNfaS1KM1RCX0l3?oc=5",
-   "label": "LEAK",
-   "score": 31,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ComicBookMovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPOE41a2JDNUJmQTAwdi0zSi02ZGZISHBLY0FfWGYwQVlIRm0wNC1BUi12Xy1tX21WS1J4MlFzYk0tWVpnOEVsUjI2dnZKWGRnVXgzdHRTeVgwMjk2bXJyRDdmZkZ3MDNZTkV3TUJ6dUxVbFZXNjNyd3I1cVYtNjhERV9lLW00RDNsa214T19QamczcElMNFF2Yk5EemU2R3NoS0ZDOHUzU25IUFlEbWdidnU4eHg0TjBNaXBhbnFwT25PUFJBN190S3A2UllVbUxRMV9VajVyWVlWcHVha3FFc2R3TVhES1VCSUFBMEpGeXNfaS1KM1RCX0l3?oc=5"
-    }
-   ],
-   "_k": [
-    "8a55ec6cc473"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ComicBookMovie.com",
-     "domain": "comicbookmovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPOE41a2JDNUJmQTAwdi0zSi02ZGZISHBLY0FfWGYwQVlIRm0wNC1BUi12Xy1tX21WS1J4MlFzYk0tWVpnOEVsUjI2dnZKWGRnVXgzdHRTeVgwMjk2bXJyRDdmZkZ3MDNZTkV3TUJ6dUxVbFZXNjNyd3I1cVYtNjhERV9lLW00RDNsa214T19QamczcElMNFF2Yk5EemU2R3NoS0ZDOHUzU25IUFlEbWdidnU4eHg0TjBNaXBhbnFwT25PUFJBN190S3A2UllVbUxRMV9VajVyWVlWcHVha3FFc2R3TVhES1VCSUFBMEpGeXNfaS1KM1RCX0l3?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6028,8 +6017,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 52,
-   "kept": 43
+   "read": 24,
+   "kept": 23
   },
   {
    "name": "Google News IT",
@@ -6040,12 +6029,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
