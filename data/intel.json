@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-11-30T14:09:07.794Z",
+ "generatedAt": "2026-11-30T15:37:29.608Z",
  "items": [
+  {
+   "id": "fa185d6edd4d",
+   "title": "A quanto pare, la battaglia tra Dune e Avengers: Doomsday si combatte anche a colpi di pollo fritto",
+   "summary": "",
+   "published": "2026-11-30T14:30:00.000Z",
+   "updated": "2026-11-30T14:30:00.000Z",
+   "firstSeen": "2026-11-30T15:37:29.608Z",
+   "source": "GQ Italia",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lbjI1eW9pTkI1VjBsYWhTa3lPZm1KMW9McWdzNFFwRTFKSnFpcGc3aWhYeWpZQnFwaHlha3c3WXpjSjIzYUROT2dVdkRaNHF1c0NSbHdBSjA2UHFNcmFlWW9ScjRVeHEzdDJVV0h5aUdFRGI2MUE?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "GQ Italia",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lbjI1eW9pTkI1VjBsYWhTa3lPZm1KMW9McWdzNFFwRTFKSnFpcGc3aWhYeWpZQnFwaHlha3c3WXpjSjIzYUROT2dVdkRaNHF1c0NSbHdBSjA2UHFNcmFlWW9ScjRVeHEzdDJVV0h5aUdFRGI2MUE?oc=5"
+    }
+   ],
+   "_k": [
+    "fa185d6edd4d"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "GQ Italia",
+     "domain": "gqitalia.it",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lbjI1eW9pTkI1VjBsYWhTa3lPZm1KMW9McWdzNFFwRTFKSnFpcGc3aWhYeWpZQnFwaHlha3c3WXpjSjIzYUROT2dVdkRaNHF1c0NSbHdBSjA2UHFNcmFlWW9ScjRVeHEzdDJVV0h5aUdFRGI2MUE?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "04f7c3d98c2f",
+   "title": "Avengers: Doomsday affronterà un problema che ha fatto arrabbiare molti fan",
+   "summary": "",
+   "published": "2026-11-29T10:22:00.000Z",
+   "updated": "2026-11-30T14:25:25.000Z",
+   "firstSeen": "2026-11-29T10:40:39.678Z",
+   "source": "Everyeye Cinema",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR3VkTWRlT3RwdGNCMTl1bzVEQlRLTXFBdFMxbWRUcHNmUmhXalpGeXFSdmNhQjI4SmVQbzNiZmdDbV9WUU1OS0NtRUQ2RFdGNVlxSXR4WHMtb3pIamFzZUtpUndDeEpLbUIyNzdVeUFjZzZ0SWFnWFNrVS0weG9ERGdfU05BdkNVdlVIOW9IREhrREJnRGZMTGo4ckIwMzg?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Everyeye Cinema",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR3VkTWRlT3RwdGNCMTl1bzVEQlRLTXFBdFMxbWRUcHNmUmhXalpGeXFSdmNhQjI4SmVQbzNiZmdDbV9WUU1OS0NtRUQ2RFdGNVlxSXR4WHMtb3pIamFzZUtpUndDeEpLbUIyNzdVeUFjZzZ0SWFnWFNrVS0weG9ERGdfU05BdkNVdlVIOW9IREhrREJnRGZMTGo4ckIwMzg?oc=5"
+    }
+   ],
+   "_k": [
+    "04f7c3d98c2f"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Everyeye Cinema",
+     "domain": "cinema.everyeye.it",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR3VkTWRlT3RwdGNCMTl1bzVEQlRLTXFBdFMxbWRUcHNmUmhXalpGeXFSdmNhQjI4SmVQbzNiZmdDbV9WUU1OS0NtRUQ2RFdGNVlxSXR4WHMtb3pIamFzZUtpUndDeEpLbUIyNzdVeUFjZzZ0SWFnWFNrVS0weG9ERGdfU05BdkNVdlVIOW9IREhrREJnRGZMTGo4ckIwMzg?oc=5",
+     "tier": 55
+    }
+   ]
+  },
   {
    "id": "478581fcd20a",
    "title": "Avengers: Doomsday, cosa lega le Streghe di Latveria a Destino",
@@ -36,45 +114,6 @@
      "name": "Movieplayer",
      "domain": "movieplayer.it",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTmpLU2ZMU09YcmxPNUQwSE1FUlFoZHJVdUZnSVR1ZVRGNFZDWTliRmtGLXl5TTNaX3RHWHNxSmpBVmN2dTFleWZYR09IUUpmTG1fb1ZZOFhRazNvX0plS3A0aTd3VXNqLVU4a25wQWV1UGhNYkVCRE51UTRJUWxaMjlrVFpjU2V1dzdIZVR1WldJbHVYYkxhcQ?oc=5",
-     "tier": 55
-    }
-   ]
-  },
-  {
-   "id": "04f7c3d98c2f",
-   "title": "Avengers: Doomsday affronterà un problema che ha fatto arrabbiare molti fan",
-   "summary": "",
-   "published": "2026-11-29T10:22:00.000Z",
-   "updated": "2026-11-30T13:27:12.000Z",
-   "firstSeen": "2026-11-29T10:40:39.678Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR3VkTWRlT3RwdGNCMTl1bzVEQlRLTXFBdFMxbWRUcHNmUmhXalpGeXFSdmNhQjI4SmVQbzNiZmdDbV9WUU1OS0NtRUQ2RFdGNVlxSXR4WHMtb3pIamFzZUtpUndDeEpLbUIyNzdVeUFjZzZ0SWFnWFNrVS0weG9ERGdfU05BdkNVdlVIOW9IREhrREJnRGZMTGo4ckIwMzg?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR3VkTWRlT3RwdGNCMTl1bzVEQlRLTXFBdFMxbWRUcHNmUmhXalpGeXFSdmNhQjI4SmVQbzNiZmdDbV9WUU1OS0NtRUQ2RFdGNVlxSXR4WHMtb3pIamFzZUtpUndDeEpLbUIyNzdVeUFjZzZ0SWFnWFNrVS0weG9ERGdfU05BdkNVdlVIOW9IREhrREJnRGZMTGo4ckIwMzg?oc=5"
-    }
-   ],
-   "_k": [
-    "04f7c3d98c2f"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR3VkTWRlT3RwdGNCMTl1bzVEQlRLTXFBdFMxbWRUcHNmUmhXalpGeXFSdmNhQjI4SmVQbzNiZmdDbV9WUU1OS0NtRUQ2RFdGNVlxSXR4WHMtb3pIamFzZUtpUndDeEpLbUIyNzdVeUFjZzZ0SWFnWFNrVS0weG9ERGdfU05BdkNVdlVIOW9IREhrREJnRGZMTGo4ckIwMzg?oc=5",
      "tier": 55
     }
    ]
@@ -6004,45 +6043,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "1585a94c48fe",
-   "title": "Simu Liu Teases His Wild Fight Scene with Channing Tatum in Avengers: Doomsday: ‘I’m No Magic Mike’",
-   "summary": "",
-   "published": "2026-11-27T14:39:12.000Z",
-   "updated": "2026-11-27T14:39:12.000Z",
-   "firstSeen": "2026-11-28T20:53:37.804Z",
-   "source": "People.com",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeWszaGdnSnVyRVA1TTNkYmFWUHNCVEQtbV9iTnlmbW1RRTVyaVl2UTBHSy1ydkdxckpTdXVRSmt1V05PVGxfaDVHV24wdUhQT21RMmFoNVBxMlNwRzEzSzJDWU4wR1NBd2pmR19mZVU0R0RqMjJxc19jVUFEMlBCb1N5X3ZnWHduTkJZXzZMaERxR0ZvdFlmVEdVNjM?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "People.com",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeWszaGdnSnVyRVA1TTNkYmFWUHNCVEQtbV9iTnlmbW1RRTVyaVl2UTBHSy1ydkdxckpTdXVRSmt1V05PVGxfaDVHV24wdUhQT21RMmFoNVBxMlNwRzEzSzJDWU4wR1NBd2pmR19mZVU0R0RqMjJxc19jVUFEMlBCb1N5X3ZnWHduTkJZXzZMaERxR0ZvdFlmVEdVNjM?oc=5"
-    }
-   ],
-   "_k": [
-    "1585a94c48fe"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "People.com",
-     "domain": "people.com",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeWszaGdnSnVyRVA1TTNkYmFWUHNCVEQtbV9iTnlmbW1RRTVyaVl2UTBHSy1ydkdxckpTdXVRSmt1V05PVGxfaDVHV24wdUhQT21RMmFoNVBxMlNwRzEzSzJDWU4wR1NBd2pmR19mZVU0R0RqMjJxc19jVUFEMlBCb1N5X3ZnWHduTkJZXzZMaERxR0ZvdFlmVEdVNjM?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6067,13 +6067,13 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 95
+   "kept": 91
   },
   {
    "name": "Google News EN leak",
    "ok": true,
    "read": 55,
-   "kept": 43
+   "kept": 44
   },
   {
    "name": "Google News IT",
