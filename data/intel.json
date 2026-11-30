@@ -1,65 +1,31 @@
 {
- "generatedAt": "2026-11-30T02:35:44.126Z",
+ "generatedAt": "2026-11-30T03:48:46.737Z",
  "items": [
-  {
-   "id": "4c53e7f31bbc",
-   "title": "‘Avengers: Doomsday’ Just Made This 10/10 Disney+ Sci-Fi Essential Viewing",
-   "summary": "VisionQuest is being hailed as one of the best Marvel series, and it’s become a key step in the road to Avengers: Doomsday.",
-   "published": "2026-11-30T02:23:12.000Z",
-   "updated": "2026-11-30T02:23:12.000Z",
-   "firstSeen": "2026-11-30T02:35:44.126Z",
-   "source": "Collider",
-   "link": "https://collider.com/avengers-doomsday-essential-viewing-sci-fi-disney-plus-series-visionquest/",
-   "label": "RUMOR",
-   "score": 46,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/avengers-doomsday-essential-viewing-sci-fi-disney-plus-series-visionquest/"
-    }
-   ],
-   "_k": [
-    "4c53e7f31bbc"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/avengers-doomsday-essential-viewing-sci-fi-disney-plus-series-visionquest/",
-     "tier": 65
-    }
-   ]
-  },
   {
    "id": "270603d628de",
    "title": "Avengers: Doomsday Faces A Major International Setback",
    "summary": "Avengers: Doomsday faces a massive international setback as Marvel Studios prepares to release the highly anticipated superhero crossover film.",
    "published": "2026-11-30T02:21:33.000Z",
-   "updated": "2026-11-30T02:21:33.000Z",
+   "updated": "2026-11-30T03:36:55.000Z",
    "firstSeen": "2026-11-30T02:35:44.126Z",
    "source": "ScreenRant",
    "link": "https://screenrant.com/avengers-doomsday-loses-imax-theaters-korea/",
    "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
+   "score": 52,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "ScreenRant",
      "link": "https://screenrant.com/avengers-doomsday-loses-imax-theaters-korea/"
+    },
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1WUwwVGhxSlN5WXBWT2VwbWduUC1pTm9faGg3WERSOC1mekc5YVdmOFIySXBnVGhtcXRQVUpJRnpZMGVrWHNyOF9sTmsyQUJkdTlRWXhJNTVENnRFeDlnR0dn?oc=5"
     }
    ],
    "_k": [
-    "270603d628de"
+    "270603d628de",
+    "0f843a167292"
    ],
    "_t": 60,
    "_f": {
@@ -76,6 +42,12 @@
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-doomsday-loses-imax-theaters-korea/",
      "tier": 60
+    },
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1WUwwVGhxSlN5WXBWT2VwbWduUC1pTm9faGg3WERSOC1mekc5YVdmOFIySXBnVGhtcXRQVUpJRnpZMGVrWHNyOF9sTmsyQUJkdTlRWXhJNTVENnRFeDlnR0dn?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -84,7 +56,7 @@
    "title": "Avengers: Doomsday: i crediti WGA rivelano due possibili ritorni nell'MCU",
    "summary": "",
    "published": "2026-11-28T20:48:10.000Z",
-   "updated": "2026-11-30T00:07:12.000Z",
+   "updated": "2026-11-30T03:01:47.000Z",
    "firstSeen": "2026-11-28T20:53:37.804Z",
    "source": "Everyeye Cinema",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUEhEVEYwZWlsbWNIeUNyTjJWUXVYaVVYOG9fVHhldjJQak10M2Z1VzJSSnJYdHlpcTZ2bldhMmFlTzVaVDJnUjJfTzRLZXh3M3NOTlJtMDJ5aGdzZWdINmI2UTJZUDBxOW5ZaVNvTE1iVWwtZC15M2VJWTg3N2xqU3ZTS1NzSmFieXFTc1FFYjRKRmFrVkVacGpuSjNSQTRHVXFobjZtd1g3V0FBM3Racg?oc=5",
@@ -115,6 +87,56 @@
      "domain": "cinema.everyeye.it",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUEhEVEYwZWlsbWNIeUNyTjJWUXVYaVVYOG9fVHhldjJQak10M2Z1VzJSSnJYdHlpcTZ2bldhMmFlTzVaVDJnUjJfTzRLZXh3M3NOTlJtMDJ5aGdzZWdINmI2UTJZUDBxOW5ZaVNvTE1iVWwtZC15M2VJWTg3N2xqU3ZTS1NzSmFieXFTc1FFYjRKRmFrVkVacGpuSjNSQTRHVXFobjZtd1g3V0FBM3Racg?oc=5",
      "tier": 55
+    }
+   ]
+  },
+  {
+   "id": "4c53e7f31bbc",
+   "title": "‘Avengers: Doomsday’ Just Made This 10/10 Disney+ Sci-Fi Essential Viewing",
+   "summary": "",
+   "published": "2026-11-30T02:23:00.000Z",
+   "updated": "2026-11-30T02:23:12.000Z",
+   "firstSeen": "2026-11-30T02:35:44.126Z",
+   "source": "Collider",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUGV2UFhBdDhCR0h2SEtyZHVNb3pEellLZmkwSFBqb0w4enBJTTJtazNHWlc1ZE9pQVdzWDZERnE3dkNzRVhiZ0lFczE1dFNYNkF5di1LTXRYU2libkNnZHNKb2NHd3hwTmVFOGEyek5oX2ZQS01veDBXaTZ6YUdrbnRoUmRYWkVuOXRaOHptNVpKVW1uU19NSmgybw?oc=5",
+   "label": "RUMOR",
+   "score": 46,
+   "sourcesCount": 2,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/avengers-doomsday-essential-viewing-sci-fi-disney-plus-series-visionquest/"
+    },
+    {
+     "name": "Collider",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUGV2UFhBdDhCR0h2SEtyZHVNb3pEellLZmkwSFBqb0w4enBJTTJtazNHWlc1ZE9pQVdzWDZERnE3dkNzRVhiZ0lFczE1dFNYNkF5di1LTXRYU2libkNnZHNKb2NHd3hwTmVFOGEyek5oX2ZQS01veDBXaTZ6YUdrbnRoUmRYWkVuOXRaOHptNVpKVW1uU19NSmgybw?oc=5"
+    }
+   ],
+   "_k": [
+    "4c53e7f31bbc",
+    "284030fa3550"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/avengers-doomsday-essential-viewing-sci-fi-disney-plus-series-visionquest/",
+     "tier": 65
+    },
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUGV2UFhBdDhCR0h2SEtyZHVNb3pEellLZmkwSFBqb0w4enBJTTJtazNHWlc1ZE9pQVdzWDZERnE3dkNzRVhiZ0lFczE1dFNYNkF5di1LTXRYU2libkNnZHNKb2NHd3hwTmVFOGEyek5oX2ZQS01veDBXaTZ6YUdrbnRoUmRYWkVuOXRaOHptNVpKVW1uU19NSmgybw?oc=5",
+     "tier": 65
     }
    ]
   },
@@ -158,6 +180,55 @@
    ]
   },
   {
+   "id": "c4d111011475",
+   "title": "'Avengers: Doomsday' Will Officially Correct a 26-Year-Old Marvel Mistake",
+   "summary": "",
+   "published": "2026-11-26T21:55:55.000Z",
+   "updated": "2026-11-29T23:04:39.000Z",
+   "firstSeen": "2026-11-29T23:50:32.709Z",
+   "source": "MovieWeb",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0NHVFbTlqOVBucmtMd0lJdDBXTmQ2T3M5QnZBMFRhWGtjaWJHSXZhVkJPV1VpeHhmNGF6UzlEb190dFVGNWM1WVRtU0FWdUhVOTZvajBWd25jMndrY21SMDRnYzhNLWlneGpfRmI1SU84LXZyVGVJ?oc=5",
+   "label": "RUMOR",
+   "score": 45,
+   "sourcesCount": 2,
+   "sources": [
+    {
+     "name": "MovieWeb",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0NHVFbTlqOVBucmtMd0lJdDBXTmQ2T3M5QnZBMFRhWGtjaWJHSXZhVkJPV1VpeHhmNGF6UzlEb190dFVGNWM1WVRtU0FWdUhVOTZvajBWd25jMndrY21SMDRnYzhNLWlneGpfRmI1SU84LXZyVGVJ?oc=5"
+    },
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FZzQwckwzdm44WUVTS1JXVElmZlBXTDd6ZzVqWjBGYkR4ekxOenVNdmw5anNYcnczaW9kNjBSaXVQekppRElFN1hvQXJ3YnJhRTFkM215NmYwRzMxRXBXVWtBQk5DUEE?oc=5"
+    }
+   ],
+   "_k": [
+    "c4d111011475"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "MovieWeb",
+     "domain": "movieweb.com",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0NHVFbTlqOVBucmtMd0lJdDBXTmQ2T3M5QnZBMFRhWGtjaWJHSXZhVkJPV1VpeHhmNGF6UzlEb190dFVGNWM1WVRtU0FWdUhVOTZvajBWd25jMndrY21SMDRnYzhNLWlneGpfRmI1SU84LXZyVGVJ?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FZzQwckwzdm44WUVTS1JXVElmZlBXTDd6ZzVqWjBGYkR4ekxOenVNdmw5anNYcnczaW9kNjBSaXVQekppRElFN1hvQXJ3YnJhRTFkM215NmYwRzMxRXBXVWtBQk5DUEE?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "81d310e64853",
    "title": "Spider-Man: Brand New Day torna al cinema (con una scena di Avengers: Doomsday)",
    "summary": "",
@@ -192,6 +263,45 @@
      "name": "MegaNerd",
      "domain": "meganerd.it",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93bW5mVmNZLURLc1V1RHpHSTVSODVXb0JMc1dHMzFhNkhYRXdReEt5djNhVnlOb2JlbGhRRHMzT25kTE95M0ZncW5weVVXa3FIMXppeG9qVGc1LXFlU2ZLTW82UVZmZGgyRndNZTE4R2VwN1RORjROdjJUVWpCUQ?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "c59810fd18ea",
+   "title": "Marvel Takes Over Phoenix Mall of Asia in Bengaluru for “Avengers: Doomsday” Experience",
+   "summary": "",
+   "published": "2026-11-29T21:13:31.000Z",
+   "updated": "2026-11-29T21:13:31.000Z",
+   "firstSeen": "2026-11-30T03:48:46.737Z",
+   "source": "LaughingPlace.com",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQemtyUzNwTWIwQWdpbzB2S0ZPWWJDX2w0dGZ3N3hYMU56em5SODJHR1ZPSndJaklmZGJnRjNueG41MFZKaWhsSHBIZ2FIbWktS1lWd1RnNWxYWlNnV2RXVDExb0tWQjJLOHdoQW1iVmxqeDI2R1l2eTRTWWsxQ0VMU0Y0bWFZRDQ?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "LaughingPlace.com",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQemtyUzNwTWIwQWdpbzB2S0ZPWWJDX2w0dGZ3N3hYMU56em5SODJHR1ZPSndJaklmZGJnRjNueG41MFZKaWhsSHBIZ2FIbWktS1lWd1RnNWxYWlNnV2RXVDExb0tWQjJLOHdoQW1iVmxqeDI2R1l2eTRTWWsxQ0VMU0Y0bWFZRDQ?oc=5"
+    }
+   ],
+   "_k": [
+    "c59810fd18ea"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "LaughingPlace.com",
+     "domain": "laughingplace.com",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQemtyUzNwTWIwQWdpbzB2S0ZPWWJDX2w0dGZ3N3hYMU56em5SODJHR1ZPSndJaklmZGJnRjNueG41MFZKaWhsSHBIZ2FIbWktS1lWd1RnNWxYWlNnV2RXVDExb0tWQjJLOHdoQW1iVmxqeDI2R1l2eTRTWWsxQ0VMU0Y0bWFZRDQ?oc=5",
      "tier": 50
     }
    ]
@@ -463,6 +573,45 @@
    ]
   },
   {
+   "id": "5fe86a98b1d6",
+   "title": "‘Avengers: Doomsday’ Is Just $25 Million Away From Beating ‘Endgame’s’ Entire Presale Run",
+   "summary": "",
+   "published": "2026-11-29T18:59:46.000Z",
+   "updated": "2026-11-29T18:59:46.000Z",
+   "firstSeen": "2026-11-30T03:48:46.737Z",
+   "source": "IMDb",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fTmtpLWctdFFMU1NwNlhJanNWUEUyQXdTWFFSckR0YU96NGgzX1RHRlpkWVJpcFdJM0dOMW15N1QtN3d0cF9UUEh5ckxDejV1cTVfSVVGN3h1RXFjV19kYUxR?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fTmtpLWctdFFMU1NwNlhJanNWUEUyQXdTWFFSckR0YU96NGgzX1RHRlpkWVJpcFdJM0dOMW15N1QtN3d0cF9UUEh5ckxDejV1cTVfSVVGN3h1RXFjV19kYUxR?oc=5"
+    }
+   ],
+   "_k": [
+    "5fe86a98b1d6"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fTmtpLWctdFFMU1NwNlhJanNWUEUyQXdTWFFSckR0YU96NGgzX1RHRlpkWVJpcFdJM0dOMW15N1QtN3d0cF9UUEh5ckxDejV1cTVfSVVGN3h1RXFjV19kYUxR?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "b1abea881ab1",
    "title": "WWE launches Avengers: Doomsday replica title belts - Wrestling-Online.com",
    "summary": "",
@@ -678,6 +827,45 @@
    ],
    "_k": [
     "0b8442844275"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Space",
+     "domain": "space.com",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQamdWVFgzOEV6Y3RvQXc4Zm5oVG5MQnZqNVJlcjI3ZkQ1ME0tamNSbTAwSllJdF9JSDYzZXM2ZmRWRjJGU2ZrSF9pZ0pYYXpkaGFBUmh2NzV1aks5cDhiV3BfeEdBLVV1Ym5KVlBzbHlzM2hmU0laNjA5R3dGeHVhUmFKQmJNMzFudmhyWEZGM29SVElQVkZPVTc4X203ajFZZ1QwOUgxblVLc3BNWTFtYVAyMk0wSjlEbnFDY2tIRjQ3QS1YNnNjM2JXSEF6RUg3eWozNEhsR3UzT21xY1BtNWNUemJQT3ZGUGhBUTd4YWZvNkJm?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "bdcc4b222428",
+   "title": "This Disney+ deal is your chance to catch up on the MCU's wildest movies and shows ahead of Avengers: Doomsday",
+   "summary": "",
+   "published": "2026-11-29T17:00:00.000Z",
+   "updated": "2026-11-29T17:00:00.000Z",
+   "firstSeen": "2026-11-30T03:48:46.737Z",
+   "source": "Space",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQamdWVFgzOEV6Y3RvQXc4Zm5oVG5MQnZqNVJlcjI3ZkQ1ME0tamNSbTAwSllJdF9JSDYzZXM2ZmRWRjJGU2ZrSF9pZ0pYYXpkaGFBUmh2NzV1aks5cDhiV3BfeEdBLVV1Ym5KVlBzbHlzM2hmU0laNjA5R3dGeHVhUmFKQmJNMzFudmhyWEZGM29SVElQVkZPVTc4X203ajFZZ1QwOUgxblVLc3BNWTFtYVAyMk0wSjlEbnFDY2tIRjQ3QS1YNnNjM2JXSEF6RUg3eWozNEhsR3UzT21xY1BtNWNUemJQT3ZGUGhBUTd4YWZvNkJm?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Space",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQamdWVFgzOEV6Y3RvQXc4Zm5oVG5MQnZqNVJlcjI3ZkQ1ME0tamNSbTAwSllJdF9JSDYzZXM2ZmRWRjJGU2ZrSF9pZ0pYYXpkaGFBUmh2NzV1aks5cDhiV3BfeEdBLVV1Ym5KVlBzbHlzM2hmU0laNjA5R3dGeHVhUmFKQmJNMzFudmhyWEZGM29SVElQVkZPVTc4X203ajFZZ1QwOUgxblVLc3BNWTFtYVAyMk0wSjlEbnFDY2tIRjQ3QS1YNnNjM2JXSEF6RUg3eWozNEhsR3UzT21xY1BtNWNUemJQT3ZGUGhBUTd4YWZvNkJm?oc=5"
+    }
+   ],
+   "_k": [
+    "bdcc4b222428"
    ],
    "_t": 50,
    "_f": {
@@ -1084,6 +1272,45 @@
      "domain": "screenrant.com",
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMGl0SXpHcU9maThfR2JpYllhMXRUaUlOaVJmVXJ6VzJHQ2l1bm1hY0czcWJ5cTFRa2NaRzFuSzYwWGJEd2lUX0JlSi1tak1xYkFpdktQbUd0c2FsYnF3WC11UUQ3RElGbUc0bkZsRGxKRDUtbk5hcTFFd0k4TlhnMUxyQQ?oc=5",
      "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "bcdf56637dd8",
+   "title": "Avengers: Doomsday: Doctor Doom Made His WWE Debut During Bizarre Survivor Series: WarGames Segment",
+   "summary": "",
+   "published": "2026-11-29T12:35:21.000Z",
+   "updated": "2026-11-29T12:35:21.000Z",
+   "firstSeen": "2026-11-30T03:48:46.737Z",
+   "source": "IMDb",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaSnp4Nk16ZWZ5VG40UHVuVkVRdnJXaG9WVkdObHgyWlhZeG5ZVVY1dGlTLWZvRkVaajVJb0F3T19PZm16THV4UnQ5bVZ0UTdmZTJzTHEwSVQ3cG1YWlQxU2ExZlFYRFk?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaSnp4Nk16ZWZ5VG40UHVuVkVRdnJXaG9WVkdObHgyWlhZeG5ZVVY1dGlTLWZvRkVaajVJb0F3T19PZm16THV4UnQ5bVZ0UTdmZTJzTHEwSVQ3cG1YWlQxU2ExZlFYRFk?oc=5"
+    }
+   ],
+   "_k": [
+    "bcdf56637dd8"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaSnp4Nk16ZWZ5VG40UHVuVkVRdnJXaG9WVkdObHgyWlhZeG5ZVVY1dGlTLWZvRkVaajVJb0F3T19PZm16THV4UnQ5bVZ0UTdmZTJzTHEwSVQ3cG1YWlQxU2ExZlFYRFk?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -2327,12 +2554,16 @@
    "source": "Yahoo",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3E3NmVXTENZNlRqM3Qta3dPZUxpblNnOFAta1BWRHU4ckJHOGU5QWlvVFhmdUlfaGdrZ0ROd2dvX25FTlJzWExZREtKWVQyZmFxSFFtd0tDLVFOVzBSMmM4MkVwR3NSZnoxVGJCa0c0cldLcjBvRElYc3pfbEttUXplMUI1QklYdVAtNDJIa0ZfbVZaQ3g0UEk4REpLdjlkdFpnZERKTFlQTUhKQjV1b1dXdw?oc=5",
    "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
+   "score": 45,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "Yahoo",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3E3NmVXTENZNlRqM3Qta3dPZUxpblNnOFAta1BWRHU4ckJHOGU5QWlvVFhmdUlfaGdrZ0ROd2dvX25FTlJzWExZREtKWVQyZmFxSFFtd0tDLVFOVzBSMmM4MkVwR3NSZnoxVGJCa0c0cldLcjBvRElYc3pfbEttUXplMUI1QklYdVAtNDJIa0ZfbVZaQ3g0UEk4REpLdjlkdFpnZERKTFlQTUhKQjV1b1dXdw?oc=5"
+    },
+    {
+     "name": "Men's Journal",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRXZneGljOGQ1SE1vQ29wbTYzZl9tOWQ0ZUY5TnR0UDBCUEt3b1FaOXdqdmFBMDJjOEJkcmE5MklaQlgtSzRnd3FmcS1UQWhCUjFpTmt6N1d6ZVUxXzcxd0x4bDZZaGRsdGNjcWhCZVVIZDkwTTdjUWVDVFJXLTNaN25DSzVDSm9USDR6MWN2YU5WMkN5aVcySXRMR0tGeXVOamd0dkVEVmM0SnNEd3N6Q1ZwcVNyNzZUM0E?oc=5"
     }
    ],
    "_k": [
@@ -2352,6 +2583,12 @@
      "name": "Yahoo",
      "domain": "yahoo.com",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3E3NmVXTENZNlRqM3Qta3dPZUxpblNnOFAta1BWRHU4ckJHOGU5QWlvVFhmdUlfaGdrZ0ROd2dvX25FTlJzWExZREtKWVQyZmFxSFFtd0tDLVFOVzBSMmM4MkVwR3NSZnoxVGJCa0c0cldLcjBvRElYc3pfbEttUXplMUI1QklYdVAtNDJIa0ZfbVZaQ3g0UEk4REpLdjlkdFpnZERKTFlQTUhKQjV1b1dXdw?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Men's Journal",
+     "domain": "mensjournal.com",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRXZneGljOGQ1SE1vQ29wbTYzZl9tOWQ0ZUY5TnR0UDBCUEt3b1FaOXdqdmFBMDJjOEJkcmE5MklaQlgtSzRnd3FmcS1UQWhCUjFpTmt6N1d6ZVUxXzcxd0x4bDZZaGRsdGNjcWhCZVVIZDkwTTdjUWVDVFJXLTNaN25DSzVDSm9USDR6MWN2YU5WMkN5aVcySXRMR0tGeXVOamd0dkVEVmM0SnNEd3N6Q1ZwcVNyNzZUM0E?oc=5",
      "tier": 50
     }
    ]
@@ -5580,6 +5817,45 @@
    ]
   },
   {
+   "id": "f38c30f9f150",
+   "title": "Marvel’s Early Avengers: Doomsday Screening Comes With an Exclusive Catch for Fans",
+   "summary": "",
+   "published": "2026-11-26T23:19:06.000Z",
+   "updated": "2026-11-26T23:19:06.000Z",
+   "firstSeen": "2026-11-30T03:48:46.737Z",
+   "source": "Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZWU3RWU1cVNCY0ZuTnBoU2NhYTR2YUcwcTc4Uk1CVlhlcjQtRzBMczVJNGU2WlMwcFlmTk5IemtaaENkRFRlbUtNWU9xcDhJam1RbHNNZ3RfeEk5TkdMUDJMd0Q1Nm41SG90NkdKZlMtdXJtWXNpT3pRYU5HRWhoUklINE1fWElvUk5TWmt2eEFuR0xCMTB0YWV4VEI3eEZuOUVXRUNFYWx4dU0?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZWU3RWU1cVNCY0ZuTnBoU2NhYTR2YUcwcTc4Uk1CVlhlcjQtRzBMczVJNGU2WlMwcFlmTk5IemtaaENkRFRlbUtNWU9xcDhJam1RbHNNZ3RfeEk5TkdMUDJMd0Q1Nm41SG90NkdKZlMtdXJtWXNpT3pRYU5HRWhoUklINE1fWElvUk5TWmt2eEFuR0xCMTB0YWV4VEI3eEZuOUVXRUNFYWx4dU0?oc=5"
+    }
+   ],
+   "_k": [
+    "f38c30f9f150"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Yahoo",
+     "domain": "yahoo.com",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZWU3RWU1cVNCY0ZuTnBoU2NhYTR2YUcwcTc4Uk1CVlhlcjQtRzBMczVJNGU2WlMwcFlmTk5IemtaaENkRFRlbUtNWU9xcDhJam1RbHNNZ3RfeEk5TkdMUDJMd0Q1Nm41SG90NkdKZlMtdXJtWXNpT3pRYU5HRWhoUklINE1fWElvUk5TWmt2eEFuR0xCMTB0YWV4VEI3eEZuOUVXRUNFYWx4dU0?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "9450809dc363",
    "title": "Avengers: Doomsday TV Spot Confirms RDJ's Doctor Doom Has A Scarred Face",
    "summary": "",
@@ -5653,45 +5929,6 @@
      "name": "SuperHeroHype",
      "domain": "superherohype.com",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbzZvd0dITmtCVWlPaDRqYmVESENzSDBESmlyem0wLTdlVmI1aVEwTmxEWEc4VzJZaXdkTHI4UmdBWExLTm1vcXZZOXowbXlhX3hCZUR0NUJnWENHTWd1ZFNPSC1wOFFPNkZIN1g2UVFKZlBHSHg4UGpZR3lXZ0xITUJTblZPX2ZyM1BqYlRWMnM3QUIteEoxYjVSNUpZZlpHTFN0M2ppVVBsaE90czJqS9IBsAFBVV95cUxQbzZvd0dITmtCVWlPaDRqYmVESENzSDBESmlyem0wLTdlVmI1aVEwTmxEWEc4VzJZaXdkTHI4UmdBWExLTm1vcXZZOXowbXlhX3hCZUR0NUJnWENHTWd1ZFNPSC1wOFFPNkZIN1g2UVFKZlBHSHg4UGpZR3lXZ0xITUJTblZPX2ZyM1BqYlRWMnM3QUIteEoxYjVSNUpZZlpHTFN0M2ppVVBsaE90czJqSw?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "c4d111011475",
-   "title": "'Avengers: Doomsday' Will Officially Correct a 26-Year-Old Marvel Mistake",
-   "summary": "",
-   "published": "2026-11-26T21:55:55.000Z",
-   "updated": "2026-11-26T21:55:55.000Z",
-   "firstSeen": "2026-11-29T23:50:32.709Z",
-   "source": "MovieWeb",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0NHVFbTlqOVBucmtMd0lJdDBXTmQ2T3M5QnZBMFRhWGtjaWJHSXZhVkJPV1VpeHhmNGF6UzlEb190dFVGNWM1WVRtU0FWdUhVOTZvajBWd25jMndrY21SMDRnYzhNLWlneGpfRmI1SU84LXZyVGVJ?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "MovieWeb",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0NHVFbTlqOVBucmtMd0lJdDBXTmQ2T3M5QnZBMFRhWGtjaWJHSXZhVkJPV1VpeHhmNGF6UzlEb190dFVGNWM1WVRtU0FWdUhVOTZvajBWd25jMndrY21SMDRnYzhNLWlneGpfRmI1SU84LXZyVGVJ?oc=5"
-    }
-   ],
-   "_k": [
-    "c4d111011475"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "MovieWeb",
-     "domain": "movieweb.com",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0NHVFbTlqOVBucmtMd0lJdDBXTmQ2T3M5QnZBMFRhWGtjaWJHSXZhVkJPV1VpeHhmNGF6UzlEb190dFVGNWM1WVRtU0FWdUhVOTZvajBWd25jMndrY21SMDRnYzhNLWlneGpfRmI1SU84LXZyVGVJ?oc=5",
      "tier": 50
     }
    ]
@@ -5773,201 +6010,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "fc6bcb5b86be",
-   "title": "Avengers: Doomsday Rumor Teases Two Unexpected Heroes Coming to Earth’s Rescue",
-   "summary": "",
-   "published": "2026-11-26T19:31:27.000Z",
-   "updated": "2026-11-26T19:31:27.000Z",
-   "firstSeen": "2026-11-28T20:53:37.804Z",
-   "source": "Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc2RIN1MxNDk3MUlxZVF1dlVCSnRjb016VkRvVzNLS2h6a0FMeUR3MjY0dlloWjgtdE9rNnRjcXg4RkNjWE52eTJzMlFlXzdvSlBTNXd5cUFYMUNJNnR3QTE0QzZvN29CUEEwLVFMNHhLbUZ3Y3JOLUJhT3Y2cUFfdE9ONWw4cGp0ZU1tMXVwcnRHOXM2MU50SEFHcnZJSDFUaVdN?oc=5",
-   "label": "RUMOR",
-   "score": 27,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Yahoo",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc2RIN1MxNDk3MUlxZVF1dlVCSnRjb016VkRvVzNLS2h6a0FMeUR3MjY0dlloWjgtdE9rNnRjcXg4RkNjWE52eTJzMlFlXzdvSlBTNXd5cUFYMUNJNnR3QTE0QzZvN29CUEEwLVFMNHhLbUZ3Y3JOLUJhT3Y2cUFfdE9ONWw4cGp0ZU1tMXVwcnRHOXM2MU50SEFHcnZJSDFUaVdN?oc=5"
-    }
-   ],
-   "_k": [
-    "fc6bcb5b86be"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": true,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Yahoo",
-     "domain": "yahoo.com",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc2RIN1MxNDk3MUlxZVF1dlVCSnRjb016VkRvVzNLS2h6a0FMeUR3MjY0dlloWjgtdE9rNnRjcXg4RkNjWE52eTJzMlFlXzdvSlBTNXd5cUFYMUNJNnR3QTE0QzZvN29CUEEwLVFMNHhLbUZ3Y3JOLUJhT3Y2cUFfdE9ONWw4cGp0ZU1tMXVwcnRHOXM2MU50SEFHcnZJSDFUaVdN?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "df05392df59a",
-   "title": "Simu Liu’s Endgame Memory Makes His Avengers: Doomsday Return a Full-Circle Moment",
-   "summary": "",
-   "published": "2026-11-26T19:23:39.000Z",
-   "updated": "2026-11-26T19:23:39.000Z",
-   "firstSeen": "2026-11-29T05:10:07.063Z",
-   "source": "SuperHeroHype",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNFpRdVJKTmlNX2pZWkdqWUowNG9Od3R5cm11bTdjaXJFMTUtQkRhajB1WHlscFpnTFNDRkxIYkhmbzJqVXNPSE4yeFZvZzY5NDhhSk1GNHp2T2d1RVEtRzA0bFJNZDhLRDZ1TG5teFlDOEFLV2Vic3hkUTRmM2lxUjVHVFRwUjlCTFJ6d2NPdHhvU055WGVDN3dfUTbSAZwBQVVfeXFMUDRaUXVSSk5pTV9qWVpHallKMDRvTnd0eXJtdW03Y2lyRTE1LUJEYWowdVh5bHBaZ0xTQ0ZMSGJIZm8yalVzT0hOMnhWb2c2OTQ4YUpNRjR6dk9ndUVRLUcwNGxSTWQ4S0Q2dUxubXhZQzhBS1dlYnN4ZFE0ZjNpcVI1R1RUcFI5QkxSendjT3R4b1NOeVhlQzd3X1E2?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "SuperHeroHype",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNFpRdVJKTmlNX2pZWkdqWUowNG9Od3R5cm11bTdjaXJFMTUtQkRhajB1WHlscFpnTFNDRkxIYkhmbzJqVXNPSE4yeFZvZzY5NDhhSk1GNHp2T2d1RVEtRzA0bFJNZDhLRDZ1TG5teFlDOEFLV2Vic3hkUTRmM2lxUjVHVFRwUjlCTFJ6d2NPdHhvU055WGVDN3dfUTbSAZwBQVVfeXFMUDRaUXVSSk5pTV9qWVpHallKMDRvTnd0eXJtdW03Y2lyRTE1LUJEYWowdVh5bHBaZ0xTQ0ZMSGJIZm8yalVzT0hOMnhWb2c2OTQ4YUpNRjR6dk9ndUVRLUcwNGxSTWQ4S0Q2dUxubXhZQzhBS1dlYnN4ZFE0ZjNpcVI1R1RUcFI5QkxSendjT3R4b1NOeVhlQzd3X1E2?oc=5"
-    }
-   ],
-   "_k": [
-    "df05392df59a"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "SuperHeroHype",
-     "domain": "superherohype.com",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNFpRdVJKTmlNX2pZWkdqWUowNG9Od3R5cm11bTdjaXJFMTUtQkRhajB1WHlscFpnTFNDRkxIYkhmbzJqVXNPSE4yeFZvZzY5NDhhSk1GNHp2T2d1RVEtRzA0bFJNZDhLRDZ1TG5teFlDOEFLV2Vic3hkUTRmM2lxUjVHVFRwUjlCTFJ6d2NPdHhvU055WGVDN3dfUTbSAZwBQVVfeXFMUDRaUXVSSk5pTV9qWVpHallKMDRvTnd0eXJtdW03Y2lyRTE1LUJEYWowdVh5bHBaZ0xTQ0ZMSGJIZm8yalVzT0hOMnhWb2c2OTQ4YUpNRjR6dk9ndUVRLUcwNGxSTWQ4S0Q2dUxubXhZQzhBS1dlYnN4ZFE0ZjNpcVI1R1RUcFI5QkxSendjT3R4b1NOeVhlQzd3X1E2?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "cfa683d4035a",
-   "title": "Avengers: Doomsday, trailer e cosa vedere per capirci qualcosa",
-   "summary": "",
-   "published": "2026-11-26T19:04:02.000Z",
-   "updated": "2026-11-26T19:04:02.000Z",
-   "firstSeen": "2026-11-28T20:53:37.804Z",
-   "source": "Donna Moderna",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYk9qTGFYSmxfWktadjRpdzcwclc3NjZqb1BMY0R3Q2N1Ym9iSGhwNk1oLVpoZ192Nl82MFVsa0M1OXlvNEtrakJiMjQ2RjdXYWZlUE42LWJqTGZYbnBaNjRGR0lJSHNKM0dPbmlFT3A0VnRMalhjZjZrV01HdUxoMU0zTkpjVjdxWlFhMFVNSFZUUVFBNVItLXZiNkRmVElZdmlXcA?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Donna Moderna",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYk9qTGFYSmxfWktadjRpdzcwclc3NjZqb1BMY0R3Q2N1Ym9iSGhwNk1oLVpoZ192Nl82MFVsa0M1OXlvNEtrakJiMjQ2RjdXYWZlUE42LWJqTGZYbnBaNjRGR0lJSHNKM0dPbmlFT3A0VnRMalhjZjZrV01HdUxoMU0zTkpjVjdxWlFhMFVNSFZUUVFBNVItLXZiNkRmVElZdmlXcA?oc=5"
-    }
-   ],
-   "_k": [
-    "cfa683d4035a"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Donna Moderna",
-     "domain": "donnamoderna.com",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYk9qTGFYSmxfWktadjRpdzcwclc3NjZqb1BMY0R3Q2N1Ym9iSGhwNk1oLVpoZ192Nl82MFVsa0M1OXlvNEtrakJiMjQ2RjdXYWZlUE42LWJqTGZYbnBaNjRGR0lJSHNKM0dPbmlFT3A0VnRMalhjZjZrV01HdUxoMU0zTkpjVjdxWlFhMFVNSFZUUVFBNVItLXZiNkRmVElZdmlXcA?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "4c170a79e2e1",
-   "title": "Avengers: Doomsday, Magneto contro Doctor Doom: il nuovo teaser è EPICO!",
-   "summary": "",
-   "published": "2026-11-26T17:45:18.000Z",
-   "updated": "2026-11-26T17:45:18.000Z",
-   "firstSeen": "2026-11-28T21:50:40.061Z",
-   "source": "Italia Top Games",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMjBSdk85bzJ2aDNrNjhuM2xlemU0WTlaWlU5bTlTeUdfMkEzdTZNZjVoWUxRUkJwX0xRaVJ1S1RzTXVrcFdCaW5uTU4tVTRQcHM0eEthRlVIeDZZWkctejE2Tmk0Y0ZlYVJWSExQa3FxWk9PSHhBSXRTVGdqR0syLU5wSzY5dHZMQ201QzZud0k1RWtHSzhDNEJqamw2Qno0RkJ1a216OEd1d21Selo0bVRfZ2d2SnJRU20zUA?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Italia Top Games",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMjBSdk85bzJ2aDNrNjhuM2xlemU0WTlaWlU5bTlTeUdfMkEzdTZNZjVoWUxRUkJwX0xRaVJ1S1RzTXVrcFdCaW5uTU4tVTRQcHM0eEthRlVIeDZZWkctejE2Tmk0Y0ZlYVJWSExQa3FxWk9PSHhBSXRTVGdqR0syLU5wSzY5dHZMQ201QzZud0k1RWtHSzhDNEJqamw2Qno0RkJ1a216OEd1d21Selo0bVRfZ2d2SnJRU20zUA?oc=5"
-    }
-   ],
-   "_k": [
-    "4c170a79e2e1"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Italia Top Games",
-     "domain": "italiatopgames.it",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMjBSdk85bzJ2aDNrNjhuM2xlemU0WTlaWlU5bTlTeUdfMkEzdTZNZjVoWUxRUkJwX0xRaVJ1S1RzTXVrcFdCaW5uTU4tVTRQcHM0eEthRlVIeDZZWkctejE2Tmk0Y0ZlYVJWSExQa3FxWk9PSHhBSXRTVGdqR0syLU5wSzY5dHZMQ201QzZud0k1RWtHSzhDNEJqamw2Qno0RkJ1a216OEd1d21Selo0bVRfZ2d2SnJRU20zUA?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "5be89afc174b",
-   "title": "Avengers: Doomsday, i Russo hanno spiegato perché due X-Men amatissime non ci saranno",
-   "summary": "",
-   "published": "2026-11-26T17:34:00.000Z",
-   "updated": "2026-11-26T17:34:00.000Z",
-   "firstSeen": "2026-11-28T20:53:37.804Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX2ZiWFNycDdxS25NRjRnSElvNmh5Y3ZpNXRSMGswZWdmb2d4STB2ZGNDdDJIMnZWTVZlN1hkbHdwYnZXdEd6dHJJSWxmLVdfS0t1ZC01SkZZdFItWm9jc3Z1S2x2dzNRdWg0ZnlNdk1QVXhGV3l3RTZRQXROdTE2MWJzbVpSa0o4YzYzS212RVI0WkJEQlBVTy15czZHak96bHBxRU5iMWZBVjlrX0oxc0NjUS11Tzlhbk9J?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX2ZiWFNycDdxS25NRjRnSElvNmh5Y3ZpNXRSMGswZWdmb2d4STB2ZGNDdDJIMnZWTVZlN1hkbHdwYnZXdEd6dHJJSWxmLVdfS0t1ZC01SkZZdFItWm9jc3Z1S2x2dzNRdWg0ZnlNdk1QVXhGV3l3RTZRQXROdTE2MWJzbVpSa0o4YzYzS212RVI0WkJEQlBVTy15czZHak96bHBxRU5iMWZBVjlrX0oxc0NjUS11Tzlhbk9J?oc=5"
-    }
-   ],
-   "_k": [
-    "5be89afc174b"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX2ZiWFNycDdxS25NRjRnSElvNmh5Y3ZpNXRSMGswZWdmb2d4STB2ZGNDdDJIMnZWTVZlN1hkbHdwYnZXdEd6dHJJSWxmLVdfS0t1ZC01SkZZdFItWm9jc3Z1S2x2dzNRdWg0ZnlNdk1QVXhGV3l3RTZRQXROdTE2MWJzbVpSa0o4YzYzS212RVI0WkJEQlBVTy15czZHak96bHBxRU5iMWZBVjlrX0oxc0NjUS11Tzlhbk9J?oc=5",
-     "tier": 55
-    }
-   ]
   }
  ],
  "status": [
@@ -5992,19 +6034,19 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 95
+   "kept": 94
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 23,
-   "kept": 22
+   "read": 51,
+   "kept": 43
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 97
+   "kept": 98
   },
   {
    "name": "r/marvelstudios",
@@ -6020,7 +6062,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
