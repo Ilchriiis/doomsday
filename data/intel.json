@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-11-30T20:17:14.619Z",
+ "generatedAt": "2026-11-30T21:18:17.510Z",
  "items": [
+  {
+   "id": "1672773b39ce",
+   "title": "Steve Rogers Steals Another Thor Power in Official New Official Avengers: Doomsday Trailer",
+   "summary": "",
+   "published": "2026-11-30T20:46:27.000Z",
+   "updated": "2026-11-30T20:46:27.000Z",
+   "firstSeen": "2026-11-30T21:18:17.510Z",
+   "source": "IMDb",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16ejJiTHk1TlNsSi03bUw3S3VOdGw4Y2tOcENpV0N5bDIxbHhGRnpaWUVfZjFMTUF0MWNueTJQWTNzelF4b20xSm9mMk4ybTJSNlpzMEtpUkdCZ0piWHZ4ejY2d3R5MWs?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16ejJiTHk1TlNsSi03bUw3S3VOdGw4Y2tOcENpV0N5bDIxbHhGRnpaWUVfZjFMTUF0MWNueTJQWTNzelF4b20xSm9mMk4ybTJSNlpzMEtpUkdCZ0piWHZ4ejY2d3R5MWs?oc=5"
+    }
+   ],
+   "_k": [
+    "1672773b39ce"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16ejJiTHk1TlNsSi03bUw3S3VOdGw4Y2tOcENpV0N5bDIxbHhGRnpaWUVfZjFMTUF0MWNueTJQWTNzelF4b20xSm9mMk4ybTJSNlpzMEtpUkdCZ0piWHZ4ejY2d3R5MWs?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "c079e25928b5",
    "title": "Joe Russo Teases the ‘Avengers: Doomsday’ Opening Scene: ‘The Highest Stakes You Could Possibly Imagine’",
@@ -124,6 +163,45 @@
      "name": "IMDb",
      "domain": "imdb.com",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iTEgzYTM4Z3U5VVdRMk43UDRBdkVSUGttMXhqWDQ3SnpiUlRKam95elVMNGdMV2xiQnJiNk9tRDZlRmhhcUp3andZMzhNcHBQV0dIUDNNLVZYZE5UdTVrbVRsZWpqOGc?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "09a549598700",
+   "title": "Is Cillian Murphy Playing Doctor Doom In Avengers: Doomsday? Marvel Rumors Explained",
+   "summary": "",
+   "published": "2026-11-30T19:40:11.000Z",
+   "updated": "2026-11-30T19:40:11.000Z",
+   "firstSeen": "2026-11-30T21:18:17.510Z",
+   "source": "SlashFilm",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSEpqY0lIOVJRTGJJSjZDcjNVZi1Kbmh6Z041N084UUdLMS1BZS1zeUE2ZUpjX0FyM1Mybm5Mb0ZRNS1lOWdEV1VtZWw1QlV3OTJrb3lYbG1qZTNiLXhtVUc1YVRTZW5NejUwRERDN0p5NXZBeWVHRm9yZVVqR1NSd3hveE9IbG5pQm1KdGhxQk1yLTlUd2JqMlp3NUtLVExvNUlGYjRR?oc=5",
+   "label": "RUMOR",
+   "score": 27,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "SlashFilm",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSEpqY0lIOVJRTGJJSjZDcjNVZi1Kbmh6Z041N084UUdLMS1BZS1zeUE2ZUpjX0FyM1Mybm5Mb0ZRNS1lOWdEV1VtZWw1QlV3OTJrb3lYbG1qZTNiLXhtVUc1YVRTZW5NejUwRERDN0p5NXZBeWVHRm9yZVVqR1NSd3hveE9IbG5pQm1KdGhxQk1yLTlUd2JqMlp3NUtLVExvNUlGYjRR?oc=5"
+    }
+   ],
+   "_k": [
+    "09a549598700"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": true,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "SlashFilm",
+     "domain": "slashfilm.com",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSEpqY0lIOVJRTGJJSjZDcjNVZi1Kbmh6Z041N084UUdLMS1BZS1zeUE2ZUpjX0FyM1Mybm5Mb0ZRNS1lOWdEV1VtZWw1QlV3OTJrb3lYbG1qZTNiLXhtVUc1YVRTZW5NejUwRERDN0p5NXZBeWVHRm9yZVVqR1NSd3hveE9IbG5pQm1KdGhxQk1yLTlUd2JqMlp3NUtLVExvNUlGYjRR?oc=5",
      "tier": 50
     }
    ]
@@ -2616,6 +2694,56 @@
    ]
   },
   {
+   "id": "bcdf56637dd8",
+   "title": "Avengers: Doomsday: Doctor Doom Made His WWE Debut During Bizarre Survivor Series: WarGames Segment",
+   "summary": "",
+   "published": "2026-11-29T12:35:21.000Z",
+   "updated": "2026-11-29T19:42:28.000Z",
+   "firstSeen": "2026-11-30T03:48:46.737Z",
+   "source": "IMDb",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaSnp4Nk16ZWZ5VG40UHVuVkVRdnJXaG9WVkdObHgyWlhZeG5ZVVY1dGlTLWZvRkVaajVJb0F3T19PZm16THV4UnQ5bVZ0UTdmZTJzTHEwSVQ3cG1YWlQxU2ExZlFYRFk?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 2,
+   "sources": [
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaSnp4Nk16ZWZ5VG40UHVuVkVRdnJXaG9WVkdObHgyWlhZeG5ZVVY1dGlTLWZvRkVaajVJb0F3T19PZm16THV4UnQ5bVZ0UTdmZTJzTHEwSVQ3cG1YWlQxU2ExZlFYRFk?oc=5"
+    },
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5eUpmNkhONG1LRUkzNGdaX1hrcVZuRThDc084WnpuZEpOOTBzb3FKamRWclI3SmU1elNkblh2WmE5Y0dBX1FyczhVN0E3Wm84Q3RYOUMzVmFKRldKVFJ2SjdB?oc=5"
+    }
+   ],
+   "_k": [
+    "bcdf56637dd8",
+    "a90f908fe877"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaSnp4Nk16ZWZ5VG40UHVuVkVRdnJXaG9WVkdObHgyWlhZeG5ZVVY1dGlTLWZvRkVaajVJb0F3T19PZm16THV4UnQ5bVZ0UTdmZTJzTHEwSVQ3cG1YWlQxU2ExZlFYRFk?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5eUpmNkhONG1LRUkzNGdaX1hrcVZuRThDc084WnpuZEpOOTBzb3FKamRWclI3SmU1elNkblh2WmE5Y0dBX1FyczhVN0E3Wm84Q3RYOUMzVmFKRldKVFJ2SjdB?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "1020e6e8338e",
    "title": "Your First Look at Avengers: Doomsday Might Come in the Spider-Man: Brand New Day Extended Cut",
    "summary": "",
@@ -3542,45 +3670,6 @@
      "domain": "screenrant.com",
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMGl0SXpHcU9maThfR2JpYllhMXRUaUlOaVJmVXJ6VzJHQ2l1bm1hY0czcWJ5cTFRa2NaRzFuSzYwWGJEd2lUX0JlSi1tak1xYkFpdktQbUd0c2FsYnF3WC11UUQ3RElGbUc0bkZsRGxKRDUtbk5hcTFFd0k4TlhnMUxyQQ?oc=5",
      "tier": 60
-    }
-   ]
-  },
-  {
-   "id": "bcdf56637dd8",
-   "title": "Avengers: Doomsday: Doctor Doom Made His WWE Debut During Bizarre Survivor Series: WarGames Segment",
-   "summary": "",
-   "published": "2026-11-29T12:35:21.000Z",
-   "updated": "2026-11-29T12:35:21.000Z",
-   "firstSeen": "2026-11-30T03:48:46.737Z",
-   "source": "IMDb",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaSnp4Nk16ZWZ5VG40UHVuVkVRdnJXaG9WVkdObHgyWlhZeG5ZVVY1dGlTLWZvRkVaajVJb0F3T19PZm16THV4UnQ5bVZ0UTdmZTJzTHEwSVQ3cG1YWlQxU2ExZlFYRFk?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaSnp4Nk16ZWZ5VG40UHVuVkVRdnJXaG9WVkdObHgyWlhZeG5ZVVY1dGlTLWZvRkVaajVJb0F3T19PZm16THV4UnQ5bVZ0UTdmZTJzTHEwSVQ3cG1YWlQxU2ExZlFYRFk?oc=5"
-    }
-   ],
-   "_k": [
-    "bcdf56637dd8"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaSnp4Nk16ZWZ5VG40UHVuVkVRdnJXaG9WVkdObHgyWlhZeG5ZVVY1dGlTLWZvRkVaajVJb0F3T19PZm16THV4UnQ5bVZ0UTdmZTJzTHEwSVQ3cG1YWlQxU2ExZlFYRFk?oc=5",
-     "tier": 50
     }
    ]
   },
@@ -6015,84 +6104,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "72be4718e3f8",
-   "title": "Avengers: Doomsday Fans Hate New Trailer’s Steve Rogers Flying Scene, Here’s Why",
-   "summary": "",
-   "published": "2026-11-28T00:41:09.000Z",
-   "updated": "2026-11-28T00:41:09.000Z",
-   "firstSeen": "2026-11-30T17:48:17.437Z",
-   "source": "NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZ3pBU2thUWtuUXRIbmhXU3gxQzRHWnctVVdUNWVoNHNaWmZBYl96R2ctRFdGbXhQQUNJYV9KcTZvdjJXNFVBb3dGcE9Ld09UN0dRTENzQU1nUWNGQTJZZ3FDMXZSRUlnVklhOGtUd2JMbXJqTTFwdFI4dG9DWm9zdlJ0M2NaZmU3dHVOTXA4ZWFqSjY2cXI1SWNPUTRVT1M4WjV0d3ZVbnB0eUI2RG1YM1d0TTBUZlBqR0s4Q1VrSTFMa2dRaWdMUEd6dTRUQlVqTUE3Sng1Yw?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "NewsBreak: Local News & Alerts",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZ3pBU2thUWtuUXRIbmhXU3gxQzRHWnctVVdUNWVoNHNaWmZBYl96R2ctRFdGbXhQQUNJYV9KcTZvdjJXNFVBb3dGcE9Ld09UN0dRTENzQU1nUWNGQTJZZ3FDMXZSRUlnVklhOGtUd2JMbXJqTTFwdFI4dG9DWm9zdlJ0M2NaZmU3dHVOTXA4ZWFqSjY2cXI1SWNPUTRVT1M4WjV0d3ZVbnB0eUI2RG1YM1d0TTBUZlBqR0s4Q1VrSTFMa2dRaWdMUEd6dTRUQlVqTUE3Sng1Yw?oc=5"
-    }
-   ],
-   "_k": [
-    "72be4718e3f8"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "NewsBreak: Local News & Alerts",
-     "domain": "newsbreak.com",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZ3pBU2thUWtuUXRIbmhXU3gxQzRHWnctVVdUNWVoNHNaWmZBYl96R2ctRFdGbXhQQUNJYV9KcTZvdjJXNFVBb3dGcE9Ld09UN0dRTENzQU1nUWNGQTJZZ3FDMXZSRUlnVklhOGtUd2JMbXJqTTFwdFI4dG9DWm9zdlJ0M2NaZmU3dHVOTXA4ZWFqSjY2cXI1SWNPUTRVT1M4WjV0d3ZVbnB0eUI2RG1YM1d0TTBUZlBqR0s4Q1VrSTFMa2dRaWdMUEd6dTRUQlVqTUE3Sng1Yw?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "fb3c69d3accf",
-   "title": "Disney+ Is Officially Introducing a Major New Feature for 'Avengers: Doomsday'",
-   "summary": "",
-   "published": "2026-11-28T00:30:45.000Z",
-   "updated": "2026-11-28T00:30:45.000Z",
-   "firstSeen": "2026-11-28T20:53:37.804Z",
-   "source": "IMDb",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zRGQ1eGpCNnBIdnIxQThyNHRxNndUN09menYwX1ozTkZYc0RBUnNWc0Q4STRNZVVQQWF4clF6eFlpVDFhcy1BSFdmTzlXRmZqeEJWdmFaRjJDd0hsbWtzN3RoUjdwUjQ?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zRGQ1eGpCNnBIdnIxQThyNHRxNndUN09menYwX1ozTkZYc0RBUnNWc0Q4STRNZVVQQWF4clF6eFlpVDFhcy1BSFdmTzlXRmZqeEJWdmFaRjJDd0hsbWtzN3RoUjdwUjQ?oc=5"
-    }
-   ],
-   "_k": [
-    "fb3c69d3accf"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zRGQ1eGpCNnBIdnIxQThyNHRxNndUN09menYwX1ozTkZYc0RBUnNWc0Q4STRNZVVQQWF4clF6eFlpVDFhcy1BSFdmTzlXRmZqeEJWdmFaRjJDd0hsbWtzN3RoUjdwUjQ?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6122,8 +6133,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 52,
-   "kept": 36
+   "read": 53,
+   "kept": 38
   },
   {
    "name": "Google News IT",
@@ -6134,18 +6145,18 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
