@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-12-01T10:41:45.359Z",
+ "generatedAt": "2026-12-01T12:58:12.228Z",
  "items": [
+  {
+   "id": "79fc5c5508cc",
+   "title": "Steve Rogers & Thor Strike RDJ’s Doctor Doom In Avengers: Doomsday Battle",
+   "summary": "New Avengers: Doomsday footage brings a closer look at Thor and Steve Rogers' big battle with Robert Downey Jr.'s Doctor Doom in the Phase 6 film.",
+   "published": "2026-12-01T12:01:19.000Z",
+   "updated": "2026-12-01T12:01:19.000Z",
+   "firstSeen": "2026-12-01T12:58:12.228Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-teaser-steve-rogers-thor-doom-battle/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-teaser-steve-rogers-thor-doom-battle/"
+    }
+   ],
+   "_k": [
+    "79fc5c5508cc"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-teaser-steve-rogers-thor-doom-battle/",
+     "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "0ddd0aaa9f1e",
+   "title": "Joe and Anthony Russo are teasing Avengers: Doomsday ahead of its premiere and hinting at what audiences can expect from the Marvel Studios film. Read more below.",
+   "summary": "",
+   "published": "2026-12-01T11:50:17.000Z",
+   "updated": "2026-12-01T11:50:17.000Z",
+   "firstSeen": "2026-12-01T12:58:12.228Z",
+   "source": "Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcWJHRFRVelhnVWxfX1RMZllWQlIxSXRndnRVYUxBVVRTRHp2QnVPc2xzYktjRDZhcE1zOFVBRlNqNlk2NjAwdFdjQzdvRDZYMnVhMHoxR3kyZ25zZ0NPdXFxeXExZy11aWJEN0dXLUk4a3hWMjZhNTlhSlB1ZmpXaWF1ZmlTSHg1Tkhjdnh4V1NrcWlXUkhwUU5NSHJTSTJzTEMwdDBfc2xpbFVTQnBpWnBnYmtJYjdrOHlYS3hvaFJuWUY3NmFUSFhQLWRTbzZrWUlwcg?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Facebook",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcWJHRFRVelhnVWxfX1RMZllWQlIxSXRndnRVYUxBVVRTRHp2QnVPc2xzYktjRDZhcE1zOFVBRlNqNlk2NjAwdFdjQzdvRDZYMnVhMHoxR3kyZ25zZ0NPdXFxeXExZy11aWJEN0dXLUk4a3hWMjZhNTlhSlB1ZmpXaWF1ZmlTSHg1Tkhjdnh4V1NrcWlXUkhwUU5NSHJTSTJzTEMwdDBfc2xpbFVTQnBpWnBnYmtJYjdrOHlYS3hvaFJuWUY3NmFUSFhQLWRTbzZrWUlwcg?oc=5"
+    }
+   ],
+   "_k": [
+    "0ddd0aaa9f1e"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Facebook",
+     "domain": "facebook.com",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcWJHRFRVelhnVWxfX1RMZllWQlIxSXRndnRVYUxBVVRTRHp2QnVPc2xzYktjRDZhcE1zOFVBRlNqNlk2NjAwdFdjQzdvRDZYMnVhMHoxR3kyZ25zZ0NPdXFxeXExZy11aWJEN0dXLUk4a3hWMjZhNTlhSlB1ZmpXaWF1ZmlTSHg1Tkhjdnh4V1NrcWlXUkhwUU5NSHJTSTJzTEMwdDBfc2xpbFVTQnBpWnBnYmtJYjdrOHlYS3hvaFJuWUY3NmFUSFhQLWRTbzZrWUlwcg?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "176153fe7cde",
    "title": "Avengers: Doomsday, i registi sul ritorno di Steve Rogers: ‘Anche le buone azioni degli eroi hanno cattive conseguenze’",
@@ -596,6 +674,45 @@
      "name": "CouchSoup",
      "domain": "couchsoup.com",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYUozX2JUZDRLVkxqeENjdE1pNWJ4dTl2TjZhYTdscE53ZFM4QlFDTjUtN3ItVmE2MkFGdy1yMDJtNElsR3lNWF83RWVSSmJKVk9wV3VBN3NXQlZoSVROVUlHbTVsRjZ5c3o4ZDZGNHp2R0t0SnFjaW80WGV3Qjh5SU1CemlKX3FZZ250blRweFZCckFOa3g1WHdhOFU2cVpx?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "6949eb726731",
+   "title": "I registi di «Avengers: Doomsday» anticipano la scena iniziale e spiegano l’attesa di un anno prima di «Secret Wars»",
+   "summary": "",
+   "published": "2026-12-01T02:34:00.000Z",
+   "updated": "2026-12-01T02:34:00.000Z",
+   "firstSeen": "2026-12-01T12:58:12.228Z",
+   "source": "Mezha.net",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcjRTMXI0b2pRd1NjOG11Z2FMdXBhZ3d6b0xWZERXWGdLZVBqQ2JvVm5EZ2QweE1KeWdyMmFhcmJFNWVuYXJ3THVCY3V0ekhtZGkwV3VZaGRQVmRhSHZvZGZoRVZHUWQtSEpreENXZktQazBkN2dIZXMwMTMyTTk2Tk9ZMHJIb2tkZnpRUEFuMlFVS3pkRXdHQkN1M1pLVV9L?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Mezha.net",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcjRTMXI0b2pRd1NjOG11Z2FMdXBhZ3d6b0xWZERXWGdLZVBqQ2JvVm5EZ2QweE1KeWdyMmFhcmJFNWVuYXJ3THVCY3V0ekhtZGkwV3VZaGRQVmRhSHZvZGZoRVZHUWQtSEpreENXZktQazBkN2dIZXMwMTMyTTk2Tk9ZMHJIb2tkZnpRUEFuMlFVS3pkRXdHQkN1M1pLVV9L?oc=5"
+    }
+   ],
+   "_k": [
+    "6949eb726731"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Mezha.net",
+     "domain": "mezha.net",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcjRTMXI0b2pRd1NjOG11Z2FMdXBhZ3d6b0xWZERXWGdLZVBqQ2JvVm5EZ2QweE1KeWdyMmFhcmJFNWVuYXJ3THVCY3V0ekhtZGkwV3VZaGRQVmRhSHZvZGZoRVZHUWQtSEpreENXZktQazBkN2dIZXMwMTMyTTk2Tk9ZMHJIb2tkZnpRUEFuMlFVS3pkRXdHQkN1M1pLVV9L?oc=5",
      "tier": 50
     }
    ]
@@ -2636,6 +2753,45 @@
      "name": "Next Gen Magazine",
      "domain": "nextgenmagazine.it",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1OLV96RGJhS1VyZ0FOcEVnSzhHQWVIZzJSM3cxY1lNMHJHLXN0a0xTY2hvakFvcGpsd3Rvc1NiY2NxbWVydWpuc0I5YUliT0laOFFiMkNrdEkwVkpPOWlKQnZJNWJPcEp6WTNfUDk3d3p4WGl0Y1Q0UWxzU0xMUQ?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "6d9b4c43670e",
+   "title": "Has Avengers: Doomsday Star Letitia Wright Dropped A Huge Black Panther Spoiler Heading Into Secret Wars",
+   "summary": "",
+   "published": "2026-11-30T15:03:00.000Z",
+   "updated": "2026-11-30T15:03:00.000Z",
+   "firstSeen": "2026-12-01T12:58:12.228Z",
+   "source": "ComicBookMovie.com",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNNmNNbGRCQmw4d2dKQUJsWS14cV9aQjB4UzMzY1VWb1dVYy1QajlaeEoxVGRrbVQ1UUFmTWlQMTVPZnpOYlpVS1IwdEttRmRYcUdvVFpQYk8wcGVuOFJ4cmVmc1FZTFQwQnpyRlVGMkZvamRoRnJvckh2NmRDcGkxb19jaWcxcHV5THp2Ui1Hd2xNSVFnZnJTSkt6RXFqUGhINV81VUxzLUxBc2dDN1pveEMxbGZETHhBZmxoOUc5d0x4NWp2N3pXQUtuSXJiSXlLaHpUN2N6VFc1ajlVclZTaDVwSmNuM21EMEVaZlpWTG5YUGJra3BRY0NiVWp1VW1fN0diSWNLVmFNSGJF?oc=5",
+   "label": "LEAK",
+   "score": 31,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ComicBookMovie.com",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNNmNNbGRCQmw4d2dKQUJsWS14cV9aQjB4UzMzY1VWb1dVYy1QajlaeEoxVGRrbVQ1UUFmTWlQMTVPZnpOYlpVS1IwdEttRmRYcUdvVFpQYk8wcGVuOFJ4cmVmc1FZTFQwQnpyRlVGMkZvamRoRnJvckh2NmRDcGkxb19jaWcxcHV5THp2Ui1Hd2xNSVFnZnJTSkt6RXFqUGhINV81VUxzLUxBc2dDN1pveEMxbGZETHhBZmxoOUc5d0x4NWp2N3pXQUtuSXJiSXlLaHpUN2N6VFc1ajlVclZTaDVwSmNuM21EMEVaZlpWTG5YUGJra3BRY0NiVWp1VW1fN0diSWNLVmFNSGJF?oc=5"
+    }
+   ],
+   "_k": [
+    "6d9b4c43670e"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": true,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ComicBookMovie.com",
+     "domain": "comicbookmovie.com",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNNmNNbGRCQmw4d2dKQUJsWS14cV9aQjB4UzMzY1VWb1dVYy1QajlaeEoxVGRrbVQ1UUFmTWlQMTVPZnpOYlpVS1IwdEttRmRYcUdvVFpQYk8wcGVuOFJ4cmVmc1FZTFQwQnpyRlVGMkZvamRoRnJvckh2NmRDcGkxb19jaWcxcHV5THp2Ui1Hd2xNSVFnZnJTSkt6RXFqUGhINV81VUxzLUxBc2dDN1pveEMxbGZETHhBZmxoOUc5d0x4NWp2N3pXQUtuSXJiSXlLaHpUN2N6VFc1ajlVclZTaDVwSmNuM21EMEVaZlpWTG5YUGJra3BRY0NiVWp1VW1fN0diSWNLVmFNSGJF?oc=5",
      "tier": 50
     }
    ]
@@ -6086,172 +6242,6 @@
      "tier": 60
     }
    ]
-  },
-  {
-   "id": "d1956e65223b",
-   "title": "Marvel Studios Just Made History With James Marsden’s Cyclops",
-   "summary": "Avengers: Doomsday and Marvel Studios officially gives James Marsden's Cyclops the attention that he deserves over two decades after his debut.",
-   "published": "2026-11-28T22:38:42.000Z",
-   "updated": "2026-11-28T22:38:42.000Z",
-   "firstSeen": "2026-11-28T22:48:20.254Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-marvel-studios-james-marsden-cyclops-first-character-poster/",
-   "label": "RUMOR",
-   "score": 52,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-marvel-studios-james-marsden-cyclops-first-character-poster/"
-    }
-   ],
-   "_k": [
-    "d1956e65223b"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": true,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-marvel-studios-james-marsden-cyclops-first-character-poster/",
-     "tier": 60
-    }
-   ]
-  },
-  {
-   "id": "eb6f8809ecd6",
-   "title": "Marvel Officially Teases Avengers: Doomsday Fight Scene That’ll Break the Internet",
-   "summary": "",
-   "published": "2026-11-28T22:21:42.000Z",
-   "updated": "2026-11-28T22:21:42.000Z",
-   "firstSeen": "2026-11-28T22:48:20.254Z",
-   "source": "IMDb",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QT2hqYkVCWnpzeVRrNDFoMXFqVDRseEFtaGgtOEx6ejJNUFJWX1JpU0ltaDczcTZXNGtGVVViWEhSRVJZenNiVUg5SGYwVjNCeHFaekpxMGdHUkNGbEpuNkdR?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QT2hqYkVCWnpzeVRrNDFoMXFqVDRseEFtaGgtOEx6ejJNUFJWX1JpU0ltaDczcTZXNGtGVVViWEhSRVJZenNiVUg5SGYwVjNCeHFaekpxMGdHUkNGbEpuNkdR?oc=5"
-    }
-   ],
-   "_k": [
-    "eb6f8809ecd6"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QT2hqYkVCWnpzeVRrNDFoMXFqVDRseEFtaGgtOEx6ejJNUFJWX1JpU0ltaDczcTZXNGtGVVViWEhSRVJZenNiVUg5SGYwVjNCeHFaekpxMGdHUkNGbEpuNkdR?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "b3c95513809c",
-   "title": "Film Critic Says Marvel Fans Defending ‘Avengers: Doomsday’ Have a ‘Persecution Complex’",
-   "summary": "",
-   "published": "2026-11-28T21:43:39.000Z",
-   "updated": "2026-11-28T21:43:39.000Z",
-   "firstSeen": "2026-11-29T09:40:03.254Z",
-   "source": "Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOODlWOHJFV01HNF81N3VvN0cyX0ctcUhBYkw0YXJ6NHdVaUJaVk5nRzB5a3U5ZFZFMkw5a0JTZjRGcWI5amV2LVktQmpESTI3UTQxS0xNOWlUOFhKSndGclAyZ0pYbEhtbFVzbVhKTFYxTEZGaDZpRVlhbnFGWHRRTnhKXzRuRlhlVGRBaXBDTllKZnRib1ZDbU1YWQ?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Yahoo",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOODlWOHJFV01HNF81N3VvN0cyX0ctcUhBYkw0YXJ6NHdVaUJaVk5nRzB5a3U5ZFZFMkw5a0JTZjRGcWI5amV2LVktQmpESTI3UTQxS0xNOWlUOFhKSndGclAyZ0pYbEhtbFVzbVhKTFYxTEZGaDZpRVlhbnFGWHRRTnhKXzRuRlhlVGRBaXBDTllKZnRib1ZDbU1YWQ?oc=5"
-    }
-   ],
-   "_k": [
-    "b3c95513809c"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Yahoo",
-     "domain": "yahoo.com",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOODlWOHJFV01HNF81N3VvN0cyX0ctcUhBYkw0YXJ6NHdVaUJaVk5nRzB5a3U5ZFZFMkw5a0JTZjRGcWI5amV2LVktQmpESTI3UTQxS0xNOWlUOFhKSndGclAyZ0pYbEhtbFVzbVhKTFYxTEZGaDZpRVlhbnFGWHRRTnhKXzRuRlhlVGRBaXBDTllKZnRib1ZDbU1YWQ?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "42f25f6f0622",
-   "title": "Everything We Know About ‘Avengers: Doomsday’",
-   "summary": "",
-   "published": "2026-11-23T17:39:00.000Z",
-   "updated": "2026-11-28T21:37:00.000Z",
-   "firstSeen": "2026-11-28T22:48:20.254Z",
-   "source": "People.com",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZNzdYS3ZsVWg5X093Mzh4VmUxY0VnbkhsMEdxekEzbFNGZURyX2lYZmZtaHFpZ0ZKck9nR0lqN0lyRlhfM1RXVG10d3hkVE5Xck9TNXdYcW5GbUx2WTNmcXN4N0tLVmVaQkNvaTl1cDBxdw?oc=5",
-   "label": "RUMOR",
-   "score": 45,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "People.com",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZNzdYS3ZsVWg5X093Mzh4VmUxY0VnbkhsMEdxekEzbFNGZURyX2lYZmZtaHFpZ0ZKck9nR0lqN0lyRlhfM1RXVG10d3hkVE5Xck9TNXdYcW5GbUx2WTNmcXN4N0tLVmVaQkNvaTl1cDBxdw?oc=5"
-    },
-    {
-     "name": "Lady Geeks Media",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYkxBMXR0NVVoRGgzVU5ORG1CS1lpS2dhMHFXOVF2LWlxOU8tOUUwN0pOQlBTX1NQZXFSaURRN2VuUDZwaWRyUXJvcVJqQV9hSmxHR0NXbmpRLWFhVmxqemM3YUlmNU1mYldHbEZIRWlMNy1lQ1A5ODBXeGVxWTByNmdONHVZa2oz?oc=5"
-    }
-   ],
-   "_k": [
-    "42f25f6f0622"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "People.com",
-     "domain": "people.com",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZNzdYS3ZsVWg5X093Mzh4VmUxY0VnbkhsMEdxekEzbFNGZURyX2lYZmZtaHFpZ0ZKck9nR0lqN0lyRlhfM1RXVG10d3hkVE5Xck9TNXdYcW5GbUx2WTNmcXN4N0tLVmVaQkNvaTl1cDBxdw?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Lady Geeks Media",
-     "domain": "ladygeeksmedia.com",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYkxBMXR0NVVoRGgzVU5ORG1CS1lpS2dhMHFXOVF2LWlxOU8tOUUwN0pOQlBTX1NQZXFSaURRN2VuUDZwaWRyUXJvcVJqQV9hSmxHR0NXbmpRLWFhVmxqemM3YUlmNU1mYldHbEZIRWlMNy1lQ1A5ODBXeGVxWTByNmdONHVZa2oz?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6276,13 +6266,13 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 96
+   "kept": 91
   },
   {
    "name": "Google News EN leak",
    "ok": true,
    "read": 54,
-   "kept": 38
+   "kept": 39
   },
   {
    "name": "Google News IT",
@@ -6304,7 +6294,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
