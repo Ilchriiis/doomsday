@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-11-30T23:43:28.641Z",
+ "generatedAt": "2026-12-01T00:50:42.754Z",
  "items": [
+  {
+   "id": "6e12e3e917b6",
+   "title": "Avengers: Doomsday to Hit Theaters December 18",
+   "summary": "",
+   "published": "2026-12-01T00:34:33.000Z",
+   "updated": "2026-12-01T00:34:33.000Z",
+   "firstSeen": "2026-12-01T00:50:42.754Z",
+   "source": "Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWGhzMzh3YmlYMTR2ZUVxV3BSd2NjM2xkTFdKMmtzM05XeVV4b3ROYkJxWGlodmZTZDFKMUhjOGs4Y2oyY2hCVm11UEEtdlNXZ0NxUmlFMzNnZ25BWEJYUjluUndaQ0x5b09ONkVPaE5sR3lqOTBBQV9ncUNCc0ZjYktQaw?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Wisevoter",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWGhzMzh3YmlYMTR2ZUVxV3BSd2NjM2xkTFdKMmtzM05XeVV4b3ROYkJxWGlodmZTZDFKMUhjOGs4Y2oyY2hCVm11UEEtdlNXZ0NxUmlFMzNnZ25BWEJYUjluUndaQ0x5b09ONkVPaE5sR3lqOTBBQV9ncUNCc0ZjYktQaw?oc=5"
+    }
+   ],
+   "_k": [
+    "6e12e3e917b6"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Wisevoter",
+     "domain": "wisevoter.com",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWGhzMzh3YmlYMTR2ZUVxV3BSd2NjM2xkTFdKMmtzM05XeVV4b3ROYkJxWGlodmZTZDFKMUhjOGs4Y2oyY2hCVm11UEEtdlNXZ0NxUmlFMzNnZ25BWEJYUjluUndaQ0x5b09ONkVPaE5sR3lqOTBBQV9ncUNCc0ZjYktQaw?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "54600cb039ac",
    "title": "What the Heck Is ‘Avengers: Doomsday’ About?",
@@ -347,24 +386,29 @@
   },
   {
    "id": "1672773b39ce",
-   "title": "Steve Rogers Steals Another Thor Power in Official New Official Avengers: Doomsday Trailer",
+   "title": "Steve Rogers steals another Thor power in new official Avengers: Doomsday trailer",
    "summary": "",
-   "published": "2026-11-30T20:46:27.000Z",
+   "published": "2026-11-27T20:04:19.000Z",
    "updated": "2026-11-30T20:46:27.000Z",
    "firstSeen": "2026-11-30T21:18:17.510Z",
-   "source": "IMDb",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16ejJiTHk1TlNsSi03bUw3S3VOdGw4Y2tOcENpV0N5bDIxbHhGRnpaWUVfZjFMTUF0MWNueTJQWTNzelF4b20xSm9mMk4ybTJSNlpzMEtpUkdCZ0piWHZ4ejY2d3R5MWs?oc=5",
+   "source": "Polygon.com",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kaEl0NWpxQnRhd1Nha2lHdU5ZX2xMUDZoWFBxLXBwaTMxVEw0RVNnd0N6c1Z5SU9sMkIwOFpwNElXbDJiNzV0TDEtZ1ZIUjRqVldfME1tSVRjb0ZXY0pHUUUwWk5SbmlnNzBFSVBSb0RIVHBXN1Q4NjJNT0k?oc=5",
    "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
+   "score": 45,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "IMDb",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16ejJiTHk1TlNsSi03bUw3S3VOdGw4Y2tOcENpV0N5bDIxbHhGRnpaWUVfZjFMTUF0MWNueTJQWTNzelF4b20xSm9mMk4ybTJSNlpzMEtpUkdCZ0piWHZ4ejY2d3R5MWs?oc=5"
+    },
+    {
+     "name": "Polygon.com",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kaEl0NWpxQnRhd1Nha2lHdU5ZX2xMUDZoWFBxLXBwaTMxVEw0RVNnd0N6c1Z5SU9sMkIwOFpwNElXbDJiNzV0TDEtZ1ZIUjRqVldfME1tSVRjb0ZXY0pHUUUwWk5SbmlnNzBFSVBSb0RIVHBXN1Q4NjJNT0k?oc=5"
     }
    ],
    "_k": [
-    "1672773b39ce"
+    "1672773b39ce",
+    "f124268924b0"
    ],
    "_t": 50,
    "_f": {
@@ -380,6 +424,12 @@
      "name": "IMDb",
      "domain": "imdb.com",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16ejJiTHk1TlNsSi03bUw3S3VOdGw4Y2tOcENpV0N5bDIxbHhGRnpaWUVfZjFMTUF0MWNueTJQWTNzelF4b20xSm9mMk4ybTJSNlpzMEtpUkdCZ0piWHZ4ejY2d3R5MWs?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Polygon.com",
+     "domain": "polygon.com",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kaEl0NWpxQnRhd1Nha2lHdU5ZX2xMUDZoWFBxLXBwaTMxVEw0RVNnd0N6c1Z5SU9sMkIwOFpwNElXbDJiNzV0TDEtZ1ZIUjRqVldfME1tSVRjb0ZXY0pHUUUwWk5SbmlnNzBFSVBSb0RIVHBXN1Q4NjJNT0k?oc=5",
      "tier": 50
     }
    ]
@@ -1776,7 +1826,7 @@
    "id": "2276dae459d2",
    "title": "New Avengers: Doomsday TV Spot Shows Thor, Cyclops, and Gambit Co-Op Versus Sentinels",
    "summary": "",
-   "published": "2026-11-30T11:03:52.000Z",
+   "published": "2026-11-30T06:57:49.000Z",
    "updated": "2026-11-30T11:03:52.000Z",
    "firstSeen": "2026-11-30T14:09:07.794Z",
    "source": "IGN",
@@ -5223,24 +5273,28 @@
    "id": "67b93c58205d",
    "title": "Avengers: Doomsday & Dune 3 Projections Reveal Clear Dunesday Winner and It's Not Close",
    "summary": "",
-   "published": "2026-11-28T18:27:40.000Z",
+   "published": "2026-11-25T23:11:18.000Z",
    "updated": "2026-11-28T18:27:40.000Z",
    "firstSeen": "2026-11-28T20:53:37.804Z",
-   "source": "IMDb",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rS1NtdFRlN01ZVEhzTDhwWTJOSXo3Y0hocG5PbHVQV3c3OFROcXJEVl8zY01sYzIzczlMXzUxSC1KM1FTb05YdmRPb3F5THY4S0xnQlFReWZaUmM5TjBKdnFpTG5KUjg?oc=5",
+   "source": "Comic Book Resources",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYUlZjT3NSUU41NVo5Mnk2Z2x6UUotaFM3eGlNLVczNkRUREtUa1ZzWmZiUUFHVHYtRms1TkdlbXlRbVpuREpndDlOd05XbEZIR3FQdG9lSmFLUXBMRWV1UXVxV0p4U09ZNWxQR3pVOExNSzlNbUd3?oc=5",
    "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
+   "score": 49,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "IMDb",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rS1NtdFRlN01ZVEhzTDhwWTJOSXo3Y0hocG5PbHVQV3c3OFROcXJEVl8zY01sYzIzczlMXzUxSC1KM1FTb05YdmRPb3F5THY4S0xnQlFReWZaUmM5TjBKdnFpTG5KUjg?oc=5"
+    },
+    {
+     "name": "Comic Book Resources",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYUlZjT3NSUU41NVo5Mnk2Z2x6UUotaFM3eGlNLVczNkRUREtUa1ZzWmZiUUFHVHYtRms1TkdlbXlRbVpuREpndDlOd05XbEZIR3FQdG9lSmFLUXBMRWV1UXVxV0p4U09ZNWxQR3pVOExNSzlNbUd3?oc=5"
     }
    ],
    "_k": [
     "67b93c58205d"
    ],
-   "_t": 50,
+   "_t": 55,
    "_f": {
     "confirm": false,
     "officialConfirm": false,
@@ -5255,6 +5309,12 @@
      "domain": "imdb.com",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rS1NtdFRlN01ZVEhzTDhwWTJOSXo3Y0hocG5PbHVQV3c3OFROcXJEVl8zY01sYzIzczlMXzUxSC1KM1FTb05YdmRPb3F5THY4S0xnQlFReWZaUmM5TjBKdnFpTG5KUjg?oc=5",
      "tier": 50
+    },
+    {
+     "name": "Comic Book Resources",
+     "domain": "cbr.com",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYUlZjT3NSUU41NVo5Mnk2Z2x6UUotaFM3eGlNLVczNkRUREtUa1ZzWmZiUUFHVHYtRms1TkdlbXlRbVpuREpndDlOd05XbEZIR3FQdG9lSmFLUXBMRWV1UXVxV0p4U09ZNWxQR3pVOExNSzlNbUd3?oc=5",
+     "tier": 55
     }
    ]
   },
@@ -5837,6 +5897,45 @@
    ]
   },
   {
+   "id": "5baaad1fb82e",
+   "title": "Denis Villeneuve non si trattiene, la stoccata sull'uscita di Avengers Doomsday la stessa settimana di Dune 3",
+   "summary": "",
+   "published": "2026-11-28T11:33:32.000Z",
+   "updated": "2026-11-28T11:33:32.000Z",
+   "firstSeen": "2026-12-01T00:50:42.754Z",
+   "source": "BadTaste",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUEtIQkJRd2hBNFBjRTktdTQzNUU4QmdqUlBzMXUwWWRzQ1pRUUZsd3BNbklmbTg0NXhnTEdnZkhxQ0ZfQm1JLTcxUG1nS0dzYldQU0ZKSmk1cHVITkVrRGo1V3NzdTJyTk1famNGSFMyWW5DYVdYS19oVkRiRkVqalg4SFMzWWpWS081UExEZ1pEeHpkY3ZlYkw1WWo0N0plMU9XNXNKend2cE4wOVJyUzAtenNMV29USTdRNXVCUzdZMFZFeEdIV2hNQnFENU9DTnpnYWVobw?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "BadTaste",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUEtIQkJRd2hBNFBjRTktdTQzNUU4QmdqUlBzMXUwWWRzQ1pRUUZsd3BNbklmbTg0NXhnTEdnZkhxQ0ZfQm1JLTcxUG1nS0dzYldQU0ZKSmk1cHVITkVrRGo1V3NzdTJyTk1famNGSFMyWW5DYVdYS19oVkRiRkVqalg4SFMzWWpWS081UExEZ1pEeHpkY3ZlYkw1WWo0N0plMU9XNXNKend2cE4wOVJyUzAtenNMV29USTdRNXVCUzdZMFZFeEdIV2hNQnFENU9DTnpnYWVobw?oc=5"
+    }
+   ],
+   "_k": [
+    "5baaad1fb82e"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "BadTaste",
+     "domain": "badtaste.it",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUEtIQkJRd2hBNFBjRTktdTQzNUU4QmdqUlBzMXUwWWRzQ1pRUUZsd3BNbklmbTg0NXhnTEdnZkhxQ0ZfQm1JLTcxUG1nS0dzYldQU0ZKSmk1cHVITkVrRGo1V3NzdTJyTk1famNGSFMyWW5DYVdYS19oVkRiRkVqalg4SFMzWWpWS081UExEZ1pEeHpkY3ZlYkw1WWo0N0plMU9XNXNKend2cE4wOVJyUzAtenNMV29USTdRNXVCUzdZMFZFeEdIV2hNQnFENU9DTnpnYWVobw?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "915159443848",
    "title": "Marvel Studios’ Avengers: Doomsday Arrives Exclusively In Theaters December 18",
    "summary": "",
@@ -6069,84 +6168,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "ab4a0403dbd8",
-   "title": "What the hell is Infinity Vision, and why does Avengers: Doomsday need it?",
-   "summary": "",
-   "published": "2026-11-28T06:59:46.000Z",
-   "updated": "2026-11-28T06:59:46.000Z",
-   "firstSeen": "2026-11-28T20:53:37.804Z",
-   "source": "Red Shark News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObUszMWZsR3lPSWtMUEpPOUxMRWpxdTdVRGt6UGtzU21BSXl3UmltYzQ5VzVmNE5ldnpaVEt0am9wcXhmOGVFYVFiUEpzbmxkWFJIRlgzQTRyZi1fSnVGejJyNzNGREd5eXhacmt5bUFyU3RUdFp6WFVJX2hLTlRaR1ZOZm1fRVVrY0ppT09KYUFUbTU5VGwxQ9IBqAFBVV95cUxQcklnUGhqWV8wS29NWnNrSk1haDNJSHBOQUdnT0FUaUUzcldhOVdzQmEtNlJEWFJvREdUR2xCeUZMWXlyOTNXTVAzUXowUmJqZjFfT1J0R0p5MFlPNmNIOGM1QlpjVmNxa0lEM3FYVDhhNVl1aVFRS2tONmpaUjRnenVmUzNaTXlvbG11MHBPcEc1TDNfX3JNSjRXYTlyWXBmeGxvSFlJZlE?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Red Shark News",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObUszMWZsR3lPSWtMUEpPOUxMRWpxdTdVRGt6UGtzU21BSXl3UmltYzQ5VzVmNE5ldnpaVEt0am9wcXhmOGVFYVFiUEpzbmxkWFJIRlgzQTRyZi1fSnVGejJyNzNGREd5eXhacmt5bUFyU3RUdFp6WFVJX2hLTlRaR1ZOZm1fRVVrY0ppT09KYUFUbTU5VGwxQ9IBqAFBVV95cUxQcklnUGhqWV8wS29NWnNrSk1haDNJSHBOQUdnT0FUaUUzcldhOVdzQmEtNlJEWFJvREdUR2xCeUZMWXlyOTNXTVAzUXowUmJqZjFfT1J0R0p5MFlPNmNIOGM1QlpjVmNxa0lEM3FYVDhhNVl1aVFRS2tONmpaUjRnenVmUzNaTXlvbG11MHBPcEc1TDNfX3JNSjRXYTlyWXBmeGxvSFlJZlE?oc=5"
-    }
-   ],
-   "_k": [
-    "ab4a0403dbd8"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Red Shark News",
-     "domain": "redsharknews.com",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObUszMWZsR3lPSWtMUEpPOUxMRWpxdTdVRGt6UGtzU21BSXl3UmltYzQ5VzVmNE5ldnpaVEt0am9wcXhmOGVFYVFiUEpzbmxkWFJIRlgzQTRyZi1fSnVGejJyNzNGREd5eXhacmt5bUFyU3RUdFp6WFVJX2hLTlRaR1ZOZm1fRVVrY0ppT09KYUFUbTU5VGwxQ9IBqAFBVV95cUxQcklnUGhqWV8wS29NWnNrSk1haDNJSHBOQUdnT0FUaUUzcldhOVdzQmEtNlJEWFJvREdUR2xCeUZMWXlyOTNXTVAzUXowUmJqZjFfT1J0R0p5MFlPNmNIOGM1QlpjVmNxa0lEM3FYVDhhNVl1aVFRS2tONmpaUjRnenVmUzNaTXlvbG11MHBPcEc1TDNfX3JNSjRXYTlyWXBmeGxvSFlJZlE?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "d1d50b0102bf",
-   "title": "Avengers: Doomsday, il teaser svela la battaglia degli eroi contro il Dottor Destino",
-   "summary": "",
-   "published": "2026-11-26T19:32:00.000Z",
-   "updated": "2026-11-28T06:50:32.000Z",
-   "firstSeen": "2026-11-28T20:53:37.804Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMjhMcGtUQWwzcEJ2dTJsUmxVRjZnamV0c3dyRFNoY3hxMXFYTUZKai0zUXRtZWpZQy1MZXdIWmZtdFYwZ2k4eDNBdVhPeEJvNFQ1WHUxLU83X0FVaUF6TEwzRXpyLWxtRF9oclltTVpodzY3bGVPSG41SDhoSjZJOVpBX0trQ3RidEVGa3lBc1dmT2w2dVhaNlRQMThNZlJMbDk5ZXdocDh5aVk?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMjhMcGtUQWwzcEJ2dTJsUmxVRjZnamV0c3dyRFNoY3hxMXFYTUZKai0zUXRtZWpZQy1MZXdIWmZtdFYwZ2k4eDNBdVhPeEJvNFQ1WHUxLU83X0FVaUF6TEwzRXpyLWxtRF9oclltTVpodzY3bGVPSG41SDhoSjZJOVpBX0trQ3RidEVGa3lBc1dmT2w2dVhaNlRQMThNZlJMbDk5ZXdocDh5aVk?oc=5"
-    }
-   ],
-   "_k": [
-    "d1d50b0102bf"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMjhMcGtUQWwzcEJ2dTJsUmxVRjZnamV0c3dyRFNoY3hxMXFYTUZKai0zUXRtZWpZQy1MZXdIWmZtdFYwZ2k4eDNBdVhPeEJvNFQ1WHUxLU83X0FVaUF6TEwzRXpyLWxtRF9oclltTVpodzY3bGVPSG41SDhoSjZJOVpBX0trQ3RidEVGa3lBc1dmT2w2dVhaNlRQMThNZlJMbDk5ZXdocDh5aVk?oc=5",
-     "tier": 55
-    }
-   ]
   }
  ],
  "status": [
@@ -6171,13 +6192,13 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 94
+   "kept": 87
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 24,
-   "kept": 22
+   "read": 25,
+   "kept": 23
   },
   {
    "name": "Google News IT",
@@ -6199,7 +6220,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
