@@ -1,11 +1,50 @@
 {
- "generatedAt": "2026-12-03T09:48:50.256Z",
+ "generatedAt": "2026-12-03T12:25:27.123Z",
  "items": [
+  {
+   "id": "65f2333664cf",
+   "title": "Owen Wilson tornerà nei panni di Mobius in Avengers: Doomsday",
+   "summary": "",
+   "published": "2026-12-03T12:04:46.000Z",
+   "updated": "2026-12-03T12:04:46.000Z",
+   "firstSeen": "2026-12-03T12:25:27.123Z",
+   "source": "Thinkmovies",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON2lOUW9BMWVXYVBockZKd2tfTTdRTGlGZnJhMlJKTXBzOXBOMjdSOG5RQ0lGVzlQdTlGbmZrTFUtZF9ubGU5YjhTV0lVbGpBeFZFTXp0YjVVWGszSndjNXdEeG8wNGpsblBQcjZZZExKZ1g0MHl3NmtBNHNuNjBieHpNcGMtWTlaZEoydlZoeDFXUQ?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Thinkmovies",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON2lOUW9BMWVXYVBockZKd2tfTTdRTGlGZnJhMlJKTXBzOXBOMjdSOG5RQ0lGVzlQdTlGbmZrTFUtZF9ubGU5YjhTV0lVbGpBeFZFTXp0YjVVWGszSndjNXdEeG8wNGpsblBQcjZZZExKZ1g0MHl3NmtBNHNuNjBieHpNcGMtWTlaZEoydlZoeDFXUQ?oc=5"
+    }
+   ],
+   "_k": [
+    "65f2333664cf"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Thinkmovies",
+     "domain": "thinkmovies.it",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON2lOUW9BMWVXYVBockZKd2tfTTdRTGlGZnJhMlJKTXBzOXBOMjdSOG5RQ0lGVzlQdTlGbmZrTFUtZF9ubGU5YjhTV0lVbGpBeFZFTXp0YjVVWGszSndjNXdEeG8wNGpsblBQcjZZZExKZ1g0MHl3NmtBNHNuNjBieHpNcGMtWTlaZEoydlZoeDFXUQ?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "dc15de8fddfc",
    "title": "Avengers: Doomsday, con la riedizione di Spider-Man: Brand New Day è stato svelato il piano di Dottor Destino",
    "summary": "",
-   "published": "2026-12-03T09:04:35.000Z",
+   "published": "2026-12-03T09:00:19.000Z",
    "updated": "2026-12-03T09:04:35.000Z",
    "firstSeen": "2026-12-03T09:48:50.256Z",
    "source": "Movieplayer",
@@ -406,17 +445,21 @@
    "title": "Joe Russo Says Doctor Doom Is A Powerful Sorcerer In 'Avengers: Doomsday'",
    "summary": "",
    "published": "2026-12-03T05:26:18.000Z",
-   "updated": "2026-12-03T05:26:18.000Z",
+   "updated": "2026-12-03T05:51:08.000Z",
    "firstSeen": "2026-12-03T06:56:35.025Z",
    "source": "IMDb",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96QUxESmtjaGEzY0RyWURfMWoxblc2YzZmOEhRZjRJYUhBMWdpVnBoTjBoaEtkU3BYd2d6Q0dWTE5XVnlIc0czSzd5Vng3OVJIeFRpQ0JkbENSNFRzWFQ2bVZ3?oc=5",
    "label": "RUMOR",
    "score": 35,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "IMDb",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96QUxESmtjaGEzY0RyWURfMWoxblc2YzZmOEhRZjRJYUhBMWdpVnBoTjBoaEtkU3BYd2d6Q0dWTE5XVnlIc0czSzd5Vng3OVJIeFRpQ0JkbENSNFRzWFQ2bVZ3?oc=5"
+    },
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3ZTQzZ1JRYnNFaGw4NjNCUnNZYjlVb1dGOWZodnNOYzJsODltVEhhUVdmeExURldMUDR3MjVEVko0RmhZNVl6V01pYXNSakFfWndQb1otOEVwaElMekpuSzBEdDU?oc=5"
     }
    ],
    "_k": [
@@ -436,6 +479,12 @@
      "name": "IMDb",
      "domain": "imdb.com",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96QUxESmtjaGEzY0RyWURfMWoxblc2YzZmOEhRZjRJYUhBMWdpVnBoTjBoaEtkU3BYd2d6Q0dWTE5XVnlIc0czSzd5Vng3OVJIeFRpQ0JkbENSNFRzWFQ2bVZ3?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3ZTQzZ1JRYnNFaGw4NjNCUnNZYjlVb1dGOWZodnNOYzJsODltVEhhUVdmeExURldMUDR3MjVEVko0RmhZNVl6V01pYXNSakFfWndQb1otOEVwaElMekpuSzBEdDU?oc=5",
      "tier": 50
     }
    ]
@@ -6402,6 +6451,45 @@
    ]
   },
   {
+   "id": "6d7c4033ba41",
+   "title": "Avengers: Doomsday in arrivo: ecco come prepararsi al meglio su Disney+",
+   "summary": "",
+   "published": "2026-12-01T12:13:09.000Z",
+   "updated": "2026-12-01T12:13:09.000Z",
+   "firstSeen": "2026-12-03T12:25:27.123Z",
+   "source": "Punto Informatico",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16TVZvNGZacVFwRVZZOXJ5R29OR3dFdmtWZERITTIxQWtFa0xiY2wwUGtEU2ktaVJ0eHQxbGJUWnpZbWE0ZnRHdGtKeUxWUV9Bd3ppNzl5OWl4SFJqQ2FaYVF4aEQ?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Punto Informatico",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16TVZvNGZacVFwRVZZOXJ5R29OR3dFdmtWZERITTIxQWtFa0xiY2wwUGtEU2ktaVJ0eHQxbGJUWnpZbWE0ZnRHdGtKeUxWUV9Bd3ppNzl5OWl4SFJqQ2FaYVF4aEQ?oc=5"
+    }
+   ],
+   "_k": [
+    "6d7c4033ba41"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Punto Informatico",
+     "domain": "punto-informatico.it",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16TVZvNGZacVFwRVZZOXJ5R29OR3dFdmtWZERITTIxQWtFa0xiY2wwUGtEU2ktaVJ0eHQxbGJUWnpZbWE0ZnRHdGtKeUxWUV9Bd3ppNzl5OWl4SFJqQ2FaYVF4aEQ?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "59247f2239d2",
    "title": "Avengers: Doomsday Trailer Unveils Doctor Doom's 2-On-1 Battle Against Thor & Steve Rogers",
    "summary": "",
@@ -6567,84 +6655,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "46d57d7680a3",
-   "title": "Avengers: Doomsday Could Drive Hollywood to ₹2,000 Crore in India, but 2019's 15% Market Share May Remain Unbeaten",
-   "summary": "",
-   "published": "2026-12-01T10:47:15.000Z",
-   "updated": "2026-12-01T10:47:15.000Z",
-   "firstSeen": "2026-12-01T23:13:41.353Z",
-   "source": "IMDb",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCU0Q4UkRTRVY2TW1SY0ppNy1ROXJzZHF1R3J1MnNNUVBKQlhoX1ZzRldwQU5MSVdUaEVzTVdpUUdJTzRfLWxvcTBTdmhJallCdzUxaTZhVUlTUEhScDhQcWlqZmZzT00?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCU0Q4UkRTRVY2TW1SY0ppNy1ROXJzZHF1R3J1MnNNUVBKQlhoX1ZzRldwQU5MSVdUaEVzTVdpUUdJTzRfLWxvcTBTdmhJallCdzUxaTZhVUlTUEhScDhQcWlqZmZzT00?oc=5"
-    }
-   ],
-   "_k": [
-    "46d57d7680a3"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCU0Q4UkRTRVY2TW1SY0ppNy1ROXJzZHF1R3J1MnNNUVBKQlhoX1ZzRldwQU5MSVdUaEVzTVdpUUdJTzRfLWxvcTBTdmhJallCdzUxaTZhVUlTUEhScDhQcWlqZmZzT00?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "5bf855c766de",
-   "title": "Disneyland Paris: Doctor Doom fa la sua comparsa al Marvel Avengers Campus prima dell’uscita di Avengers Doomsday",
-   "summary": "",
-   "published": "2026-12-01T10:43:09.000Z",
-   "updated": "2026-12-01T10:43:09.000Z",
-   "firstSeen": "2026-12-01T15:17:58.527Z",
-   "source": "Sortir à Paris",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOWXk5NGYxSUZuMTBLVUZRS01jQmZyci1XLUk5YmpvQ3dTVlA3WngwOXdhNGVKaVVVMUlGd19IVy1tYkpMOTk5MkVqUXZ6Sl9BaUszQWJUQWxJenFnN0JOSEkwUlpZMVF3eHFtcHhiMElBaEpndFlFYVU4M1AyUGRyTTJqWWZNNlJ4UlVwQ2lBUWZlTHRRR2xhOFdCMVo1aTl1bWo1YWtDeENxNHF5T3lRNlNiQWJUWHlmMnNibVJLMDlZMVFYb01fM21Hb044SXM1NWxIcjZwakJxdm9uTmg3VlJqV0hwLUQ5aUhNMlgyaDItMVlBLWdPQWxtOTFFemJTajZZV3FTMUZERUU0dVJkVi1paEx3N3dzenVTc0xHZw?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Sortir à Paris",
-     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOWXk5NGYxSUZuMTBLVUZRS01jQmZyci1XLUk5YmpvQ3dTVlA3WngwOXdhNGVKaVVVMUlGd19IVy1tYkpMOTk5MkVqUXZ6Sl9BaUszQWJUQWxJenFnN0JOSEkwUlpZMVF3eHFtcHhiMElBaEpndFlFYVU4M1AyUGRyTTJqWWZNNlJ4UlVwQ2lBUWZlTHRRR2xhOFdCMVo1aTl1bWo1YWtDeENxNHF5T3lRNlNiQWJUWHlmMnNibVJLMDlZMVFYb01fM21Hb044SXM1NWxIcjZwakJxdm9uTmg3VlJqV0hwLUQ5aUhNMlgyaDItMVlBLWdPQWxtOTFFemJTajZZV3FTMUZERUU0dVJkVi1paEx3N3dzenVTc0xHZw?oc=5"
-    }
-   ],
-   "_k": [
-    "5bf855c766de"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Sortir à Paris",
-     "domain": "sortiraparis.com",
-     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOWXk5NGYxSUZuMTBLVUZRS01jQmZyci1XLUk5YmpvQ3dTVlA3WngwOXdhNGVKaVVVMUlGd19IVy1tYkpMOTk5MkVqUXZ6Sl9BaUszQWJUQWxJenFnN0JOSEkwUlpZMVF3eHFtcHhiMElBaEpndFlFYVU4M1AyUGRyTTJqWWZNNlJ4UlVwQ2lBUWZlTHRRR2xhOFdCMVo1aTl1bWo1YWtDeENxNHF5T3lRNlNiQWJUWHlmMnNibVJLMDlZMVFYb01fM21Hb044SXM1NWxIcjZwakJxdm9uTmg3VlJqV0hwLUQ5aUhNMlgyaDItMVlBLWdPQWxtOTFFemJTajZZV3FTMUZERUU0dVJkVi1paEx3N3dzenVTc0xHZw?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6667,15 +6677,14 @@
   },
   {
    "name": "Google News EN",
-   "ok": true,
-   "read": 100,
-   "kept": 95
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 42,
-   "kept": 35
+   "read": 40,
+   "kept": 33
   },
   {
    "name": "Google News IT",
