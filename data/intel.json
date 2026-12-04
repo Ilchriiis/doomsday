@@ -1,26 +1,75 @@
 {
- "generatedAt": "2026-12-04T15:13:44.247Z",
+ "generatedAt": "2026-12-04T16:29:35.615Z",
  "items": [
   {
-   "id": "96fd824d7600",
-   "title": "Chris Hemsworth suits up for 'Avengers: Doomsday' event in Australia",
+   "id": "763d6b0055b0",
+   "title": "More Previously Unseen Clips of Avengers: Doomsday Are Hitting the Internet",
    "summary": "",
-   "published": "2026-12-04T15:09:00.000Z",
-   "updated": "2026-12-04T15:09:00.000Z",
+   "published": "2026-12-04T15:02:43.000Z",
+   "updated": "2026-12-04T16:27:09.000Z",
    "firstSeen": "2026-12-04T15:13:44.247Z",
-   "source": "Detroit Free Press",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeDNWZkc0NkhkZEhSVHZEZHAyRlYzM1ZyWTF0SDUycDhOLXdob1A5Y2M1U19lZ2FpNzJxc2djMC0xSmRNYkRoLVQ1ejhkbmNhM3ZTMGJaWVRSUkkxSGs2amRTRU9sRDBXMlFtUmlxaThra0Q1Mkpyd2RLcy1WRUlmZEd3V09QQngwdnhnbmZEX094Q0pXUW9RQzl0bnY0V2l2SEZwX2tTSEVtSGM0aGZXQUZSSWxhUk95YWtsa0FjQ1BNNC1oWEYwQ2hWblloZzgxRFdr?oc=5",
+   "source": "IGN Southeast Asia",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOamZINFE3TEVJemdvU3g2YmFRaThfa0pQTTBHYlRXYlVxOVRHNW5lSHlhek5TUzU1X245YlIwaHR1alpRal9EVGd3dXh4aFhLZXRXVEF1RHV4emZ0U05kc0o3RlM0RUc3bmcwNFh3Uk9waHdzSXpOZGFIMk1CWkRUaXBsSURocFBrVGRoREtvbEppMjcwSHFjUXBJcmFaNUlSQjVaLXV3R2VDbGNoNWVvdk1GVnRBQU5pT1F6ZEcxM1lpc04wc0E?oc=5",
+   "label": "RUMOR",
+   "score": 59,
+   "sourcesCount": 2,
+   "sources": [
+    {
+     "name": "IGN Southeast Asia",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOamZINFE3TEVJemdvU3g2YmFRaThfa0pQTTBHYlRXYlVxOVRHNW5lSHlhek5TUzU1X245YlIwaHR1alpRal9EVGd3dXh4aFhLZXRXVEF1RHV4emZ0U05kc0o3RlM0RUc3bmcwNFh3Uk9waHdzSXpOZGFIMk1CWkRUaXBsSURocFBrVGRoREtvbEppMjcwSHFjUXBJcmFaNUlSQjVaLXV3R2VDbGNoNWVvdk1GVnRBQU5pT1F6ZEcxM1lpc04wc0E?oc=5"
+    },
+    {
+     "name": "IGN",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOE5aS092eG5UWVBwRWpPcnVpYVdBZFB4ell2djlaRTZWV2IzS1JsUkZzS3lfVFF4TUZuNldOWXFYYmc2SmFqYXpfSkVmUW9FbEtRWEtWeDJfMDRWU2tSeFk0b3RmNW1HYWZzOUlIRVFBQUx4Uk1QWnA0Q2ZISU1QbEp3YUJwcy1SYWZZNzE2aF9LbTg5MXFyc0JFdHE0TVRyZ3dwRlJNM0dtUnM2TXQxZmdIeGNSVFF5ZnUtM0NZYmZXa19naU1MaA?oc=5"
+    }
+   ],
+   "_k": [
+    "763d6b0055b0"
+   ],
+   "_t": 70,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "IGN Southeast Asia",
+     "domain": "sea.ign.com",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOamZINFE3TEVJemdvU3g2YmFRaThfa0pQTTBHYlRXYlVxOVRHNW5lSHlhek5TUzU1X245YlIwaHR1alpRal9EVGd3dXh4aFhLZXRXVEF1RHV4emZ0U05kc0o3RlM0RUc3bmcwNFh3Uk9waHdzSXpOZGFIMk1CWkRUaXBsSURocFBrVGRoREtvbEppMjcwSHFjUXBJcmFaNUlSQjVaLXV3R2VDbGNoNWVvdk1GVnRBQU5pT1F6ZEcxM1lpc04wc0E?oc=5",
+     "tier": 70
+    },
+    {
+     "name": "IGN",
+     "domain": "me.ign.com",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOE5aS092eG5UWVBwRWpPcnVpYVdBZFB4ell2djlaRTZWV2IzS1JsUkZzS3lfVFF4TUZuNldOWXFYYmc2SmFqYXpfSkVmUW9FbEtRWEtWeDJfMDRWU2tSeFk0b3RmNW1HYWZzOUlIRVFBQUx4Uk1QWnA0Q2ZISU1QbEp3YUJwcy1SYWZZNzE2aF9LbTg5MXFyc0JFdHE0TVRyZ3dwRlJNM0dtUnM2TXQxZmdIeGNSVFF5ZnUtM0NZYmZXa19naU1MaA?oc=5",
+     "tier": 70
+    }
+   ]
+  },
+  {
+   "id": "9ecde59fcc7e",
+   "title": "Robert Downey Jr.'s Doctor Doom overpowers Thor in new 'Avengers: Doomsday' clip",
+   "summary": "",
+   "published": "2026-12-04T16:17:09.000Z",
+   "updated": "2026-12-04T16:17:09.000Z",
+   "firstSeen": "2026-12-04T16:29:35.615Z",
+   "source": "Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeWp6b0ZWa2ZyV3VwWENYVi0zZjlPX1ZMbUVTVW8wZ2pHWnozVGxiUVd5MW4ycm1xdU5LNnhwTjFCUk1pZTQ3WDFvQU9aSWM1MFl5U3VMMlVQc3N3ZGpiRk1zelJwQk0xZ1RGQzc5U3Z6ekN3Qzg4b3oyWWROZW9jbWZZaEhBMUZPLXFZV0UySUplZnVsS3BhSWxzOTZsT2tpNnV0NVBjWDVqWTlVb0IxRTRVQmdVTG1kb1h1c040bEFsV0h1VTB5WnVGaTZQME11dnBQb1B2Uks?oc=5",
    "label": "RUMOR",
    "score": 35,
    "sourcesCount": 1,
    "sources": [
     {
-     "name": "Detroit Free Press",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeDNWZkc0NkhkZEhSVHZEZHAyRlYzM1ZyWTF0SDUycDhOLXdob1A5Y2M1U19lZ2FpNzJxc2djMC0xSmRNYkRoLVQ1ejhkbmNhM3ZTMGJaWVRSUkkxSGs2amRTRU9sRDBXMlFtUmlxaThra0Q1Mkpyd2RLcy1WRUlmZEd3V09QQngwdnhnbmZEX094Q0pXUW9RQzl0bnY0V2l2SEZwX2tTSEVtSGM0aGZXQUZSSWxhUk95YWtsa0FjQ1BNNC1oWEYwQ2hWblloZzgxRFdr?oc=5"
+     "name": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeWp6b0ZWa2ZyV3VwWENYVi0zZjlPX1ZMbUVTVW8wZ2pHWnozVGxiUVd5MW4ycm1xdU5LNnhwTjFCUk1pZTQ3WDFvQU9aSWM1MFl5U3VMMlVQc3N3ZGpiRk1zelJwQk0xZ1RGQzc5U3Z6ekN3Qzg4b3oyWWROZW9jbWZZaEhBMUZPLXFZV0UySUplZnVsS3BhSWxzOTZsT2tpNnV0NVBjWDVqWTlVb0IxRTRVQmdVTG1kb1h1c040bEFsV0h1VTB5WnVGaTZQME11dnBQb1B2Uks?oc=5"
     }
    ],
    "_k": [
-    "96fd824d7600"
+    "9ecde59fcc7e"
    ],
    "_t": 50,
    "_f": {
@@ -33,33 +82,41 @@
    "_i": null,
    "_s": [
     {
-     "name": "Detroit Free Press",
-     "domain": "freep.com",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeDNWZkc0NkhkZEhSVHZEZHAyRlYzM1ZyWTF0SDUycDhOLXdob1A5Y2M1U19lZ2FpNzJxc2djMC0xSmRNYkRoLVQ1ejhkbmNhM3ZTMGJaWVRSUkkxSGs2amRTRU9sRDBXMlFtUmlxaThra0Q1Mkpyd2RLcy1WRUlmZEd3V09QQngwdnhnbmZEX094Q0pXUW9RQzl0bnY0V2l2SEZwX2tTSEVtSGM0aGZXQUZSSWxhUk95YWtsa0FjQ1BNNC1oWEYwQ2hWblloZzgxRFdr?oc=5",
+     "name": "Yahoo",
+     "domain": "yahoo.com",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeWp6b0ZWa2ZyV3VwWENYVi0zZjlPX1ZMbUVTVW8wZ2pHWnozVGxiUVd5MW4ycm1xdU5LNnhwTjFCUk1pZTQ3WDFvQU9aSWM1MFl5U3VMMlVQc3N3ZGpiRk1zelJwQk0xZ1RGQzc5U3Z6ekN3Qzg4b3oyWWROZW9jbWZZaEhBMUZPLXFZV0UySUplZnVsS3BhSWxzOTZsT2tpNnV0NVBjWDVqWTlVb0IxRTRVQmdVTG1kb1h1c040bEFsV0h1VTB5WnVGaTZQME11dnBQb1B2Uks?oc=5",
      "tier": 50
     }
    ]
   },
   {
-   "id": "3eb8c2fcfc79",
-   "title": "Infamous gatecrasher rushes Chris Hemsworth at ‘Avengers: Doomsday’ event",
+   "id": "ca74e3ce74ea",
+   "title": "Avengers: Doomsday to Give X-Men Star Patrick Stewart a Final Send-Off After His Death",
    "summary": "",
-   "published": "2026-12-04T15:05:43.000Z",
-   "updated": "2026-12-04T15:05:43.000Z",
-   "firstSeen": "2026-12-04T15:13:44.247Z",
-   "source": "Boston 25 News",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa09LLXNXdjFYY08tcVZvSzY3cDN3eGFCbG1fUVVDNTdQN2NST00xNHNGeldIcndzeTRsUmRxelMwOERrNzhLY2QyOW1lLU1EOURETVZBcW1yUEpwN0JYUmRIVnRwRzZfX1FaVWRUdGJ1d2w0NmVHeWZBLVl5RTRSTEQydWZiNnp4Y1ZUSlNUSmlwdExBNE5OYldUcHFFZmZSVlg3dGwxMG1NWUd3T05KN2FyQ1NzQ19oMm5kamZ2MDRTbmxON2o3SGd2V2NlRkFUSy1uNtIB6AFBVV95cUxPUXZMS1RYWHd1OEJ3UmVMaXhoWGl3cEQzSVFpMThsekZ4N1JrR09RY2FPeXZuZjlFY056X2ROQmd2bXVrdm5KdGtVemhpWFZETFozNkFiOGhvSXpuV1M0d3k3ZHJxVzl0czRVQ2pPV3lOdzdaMndjOW5tdENDZmZtYzYyYXloMUpQM2dCb3JmMjBWb1J5VlhueVU5d1ZXem1hOXY4aEVDRDN1LXlXWmlxc25FR2Ztb2RnN2gtVUdLYWw0emJlYXB1eXE0WnRKLS1vbjVWd1VoVnJWcFJ3TTBqdlVpQi1qSUdK?oc=5",
+   "published": "2026-12-03T17:01:10.000Z",
+   "updated": "2026-12-04T16:12:08.000Z",
+   "firstSeen": "2026-12-03T17:05:30.682Z",
+   "source": "SYFY",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcUp5d0N4WTlJTk4xVFFSb2lYZTVLUkJ5S2toYnVFTjBDRENHdEVyWjlDbWtkOEZXcnBPTWZ6cHFxd0JSZmZwTllta1dCNGtlSWZ0V21mWXE2N1NQQ2JJR3VrcTM5ZEkxQWtQbHAzWW9UbU9GWGY5SDd5Z1ktT0RPbWFZNS1ZUk5GXzc4WEVEUlVpLTlHMEJTSg?oc=5",
    "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
+   "score": 45,
+   "sourcesCount": 3,
    "sources": [
     {
-     "name": "Boston 25 News",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa09LLXNXdjFYY08tcVZvSzY3cDN3eGFCbG1fUVVDNTdQN2NST00xNHNGeldIcndzeTRsUmRxelMwOERrNzhLY2QyOW1lLU1EOURETVZBcW1yUEpwN0JYUmRIVnRwRzZfX1FaVWRUdGJ1d2w0NmVHeWZBLVl5RTRSTEQydWZiNnp4Y1ZUSlNUSmlwdExBNE5OYldUcHFFZmZSVlg3dGwxMG1NWUd3T05KN2FyQ1NzQ19oMm5kamZ2MDRTbmxON2o3SGd2V2NlRkFUSy1uNtIB6AFBVV95cUxPUXZMS1RYWHd1OEJ3UmVMaXhoWGl3cEQzSVFpMThsekZ4N1JrR09RY2FPeXZuZjlFY056X2ROQmd2bXVrdm5KdGtVemhpWFZETFozNkFiOGhvSXpuV1M0d3k3ZHJxVzl0czRVQ2pPV3lOdzdaMndjOW5tdENDZmZtYzYyYXloMUpQM2dCb3JmMjBWb1J5VlhueVU5d1ZXem1hOXY4aEVDRDN1LXlXWmlxc25FR2Ztb2RnN2gtVUdLYWw0emJlYXB1eXE0WnRKLS1vbjVWd1VoVnJWcFJ3TTBqdlVpQi1qSUdK?oc=5"
+     "name": "SYFY",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcUp5d0N4WTlJTk4xVFFSb2lYZTVLUkJ5S2toYnVFTjBDRENHdEVyWjlDbWtkOEZXcnBPTWZ6cHFxd0JSZmZwTllta1dCNGtlSWZ0V21mWXE2N1NQQ2JJR3VrcTM5ZEkxQWtQbHAzWW9UbU9GWGY5SDd5Z1ktT0RPbWFZNS1ZUk5GXzc4WEVEUlVpLTlHMEJTSg?oc=5"
+    },
+    {
+     "name": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeWxSV2g4RTJNR2p3MjBqWWh2ajU4bjhtWlY2b1FiZ2UwU2FtX0dHcUQwSzNPTGhfRTdHT1dVZ2xybGJDQXZVQWFtZkNRTTRZaTI5MTgwbUpUdkU5YnNmRUU3RG8zd3hoUDVuNW9Fc3d5SnlDLUxvNm1ZVWJhN24xU0dMVzFqZTNSOWFzYnAzRW5lNF9XZnlnWDd5M3lfQ0hvQmZvX0NLS1ctVWhka3hHcVY1a2wyc0k?oc=5"
+    },
+    {
+     "name": "SYFY",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVDR4US1jRVdsd3AtZWt4OFN3WjgyRS1oc25DN1dzXzZFNWZESUo5TGRVOVVyV3g5MmFuTHlqMGJUNVdzRjZ4YXhibUo0Y0Z5Rmh5YXpmak9ieGNVUHR6ZVZZWFA3Y3ZXZWxiMnVnSGtvelNiOUc4bUlLTFp2akFwWXpEM1VGZEtUMmRYc1p6ODh0blJNVUptVUFfcEFBZHhndDFLWVVUUTJXMDZLbDRRQ1hGWQ?oc=5"
     }
    ],
    "_k": [
-    "3eb8c2fcfc79"
+    "ca74e3ce74ea"
    ],
    "_t": 50,
    "_f": {
@@ -72,9 +129,348 @@
    "_i": null,
    "_s": [
     {
-     "name": "Boston 25 News",
-     "domain": "boston25news.com",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa09LLXNXdjFYY08tcVZvSzY3cDN3eGFCbG1fUVVDNTdQN2NST00xNHNGeldIcndzeTRsUmRxelMwOERrNzhLY2QyOW1lLU1EOURETVZBcW1yUEpwN0JYUmRIVnRwRzZfX1FaVWRUdGJ1d2w0NmVHeWZBLVl5RTRSTEQydWZiNnp4Y1ZUSlNUSmlwdExBNE5OYldUcHFFZmZSVlg3dGwxMG1NWUd3T05KN2FyQ1NzQ19oMm5kamZ2MDRTbmxON2o3SGd2V2NlRkFUSy1uNtIB6AFBVV95cUxPUXZMS1RYWHd1OEJ3UmVMaXhoWGl3cEQzSVFpMThsekZ4N1JrR09RY2FPeXZuZjlFY056X2ROQmd2bXVrdm5KdGtVemhpWFZETFozNkFiOGhvSXpuV1M0d3k3ZHJxVzl0czRVQ2pPV3lOdzdaMndjOW5tdENDZmZtYzYyYXloMUpQM2dCb3JmMjBWb1J5VlhueVU5d1ZXem1hOXY4aEVDRDN1LXlXWmlxc25FR2Ztb2RnN2gtVUdLYWw0emJlYXB1eXE0WnRKLS1vbjVWd1VoVnJWcFJ3TTBqdlVpQi1qSUdK?oc=5",
+     "name": "SYFY",
+     "domain": "syfy.com",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcUp5d0N4WTlJTk4xVFFSb2lYZTVLUkJ5S2toYnVFTjBDRENHdEVyWjlDbWtkOEZXcnBPTWZ6cHFxd0JSZmZwTllta1dCNGtlSWZ0V21mWXE2N1NQQ2JJR3VrcTM5ZEkxQWtQbHAzWW9UbU9GWGY5SDd5Z1ktT0RPbWFZNS1ZUk5GXzc4WEVEUlVpLTlHMEJTSg?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Yahoo",
+     "domain": "yahoo.com",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeWxSV2g4RTJNR2p3MjBqWWh2ajU4bjhtWlY2b1FiZ2UwU2FtX0dHcUQwSzNPTGhfRTdHT1dVZ2xybGJDQXZVQWFtZkNRTTRZaTI5MTgwbUpUdkU5YnNmRUU3RG8zd3hoUDVuNW9Fc3d5SnlDLUxvNm1ZVWJhN24xU0dMVzFqZTNSOWFzYnAzRW5lNF9XZnlnWDd5M3lfQ0hvQmZvX0NLS1ctVWhka3hHcVY1a2wyc0k?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "SYFY",
+     "domain": "syfy.com",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVDR4US1jRVdsd3AtZWt4OFN3WjgyRS1oc25DN1dzXzZFNWZESUo5TGRVOVVyV3g5MmFuTHlqMGJUNVdzRjZ4YXhibUo0Y0Z5Rmh5YXpmak9ieGNVUHR6ZVZZWFA3Y3ZXZWxiMnVnSGtvelNiOUc4bUlLTFp2akFwWXpEM1VGZEtUMmRYc1p6ODh0blJNVUptVUFfcEFBZHhndDFLWVVUUTJXMDZLbDRRQ1hGWQ?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "931a0d755d34",
+   "title": "‘Violent Night 2’ Scares Up $950K Previews; ‘Hunger Games’ To Win Weekend With $20M+ – Box Office",
+   "summary": "The delta following Thanksgiving at the B.O. and the explosion of Avengers: Doomsday and Dune: Part Three will be a dry one, and we’ll have to rely on carryovers, genre films and specialty titles to get us through; the hope being a $10M billion end of. year of which there is stil",
+   "published": "2026-12-04T16:01:00.000Z",
+   "updated": "2026-12-04T16:01:00.000Z",
+   "firstSeen": "2026-12-04T16:29:35.615Z",
+   "source": "Deadline",
+   "link": "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Deadline",
+     "link": "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/"
+    }
+   ],
+   "_k": [
+    "931a0d755d34"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "e8f334f071f8",
+   "title": "‘Avengers: Doomsday’ Directors Reveal the Secret Behind Marvel’s Biggest Crossover",
+   "summary": "Avengers: Doomsday directors Anthony and Joe Russo exclusively reveal how family and trust bring Marvel's biggest superhero teams together.",
+   "published": "2026-12-04T16:00:12.000Z",
+   "updated": "2026-12-04T16:00:12.000Z",
+   "firstSeen": "2026-12-04T16:29:35.615Z",
+   "source": "Collider",
+   "link": "https://collider.com/avengers-doomsday-russo-brothers-cast-family-story/",
+   "label": "RUMOR",
+   "score": 46,
+   "sourcesCount": 2,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/avengers-doomsday-russo-brothers-cast-family-story/"
+    },
+    {
+     "name": "Collider",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvT3RoRlhFZWpwdElKZnVIa0hTN3dhemczV2Y1REpZVmlldEdPR2pRUDFvWGZuSElZQ0VZa00wRGJUZklTdEhyQzZTRndEY01iY1dYVnVZeE9ESjJCQm54ZFg3VGVfQks4amZjM0t0Ylc0TDZCMEFFNDFJWGI?oc=5"
+    }
+   ],
+   "_k": [
+    "e8f334f071f8",
+    "81eb98af2437"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/avengers-doomsday-russo-brothers-cast-family-story/",
+     "tier": 65
+    },
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvT3RoRlhFZWpwdElKZnVIa0hTN3dhemczV2Y1REpZVmlldEdPR2pRUDFvWGZuSElZQ0VZa00wRGJUZklTdEhyQzZTRndEY01iY1dYVnVZeE9ESjJCQm54ZFg3VGVfQks4amZjM0t0Ylc0TDZCMEFFNDFJWGI?oc=5",
+     "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "535805a78932",
+   "title": "Chris Hemsworth lunged at by red carpet gatecrasher at Avengers Doomsday event",
+   "summary": "",
+   "published": "2026-12-04T15:58:00.000Z",
+   "updated": "2026-12-04T15:58:00.000Z",
+   "firstSeen": "2026-12-04T16:29:35.615Z",
+   "source": "The Independent",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3IxbFh4LXVzc3BvV1M1UDJDeXVBU1ZieHdWdTh4eFJqMlJjWWI3U2ZnY1I3RklsTjl0bTZYZGdBVVprd1NzbnladGhBSXUxX0RhS2NPNzJyOE1kTUVFRXlUUzZCbjNRSkpCSzd4SUc0SEpMLTlMQTlOQXdmb2x0T0NOMnBwZnp2R3NnNTVPVG8zSGJQdjBGSF9wcXdQZkpyY0laQjBnLWtjRHgzTzIyeWpackVaQjh2?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "The Independent",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3IxbFh4LXVzc3BvV1M1UDJDeXVBU1ZieHdWdTh4eFJqMlJjWWI3U2ZnY1I3RklsTjl0bTZYZGdBVVprd1NzbnladGhBSXUxX0RhS2NPNzJyOE1kTUVFRXlUUzZCbjNRSkpCSzd4SUc0SEpMLTlMQTlOQXdmb2x0T0NOMnBwZnp2R3NnNTVPVG8zSGJQdjBGSF9wcXdQZkpyY0laQjBnLWtjRHgzTzIyeWpackVaQjh2?oc=5"
+    }
+   ],
+   "_k": [
+    "535805a78932"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "The Independent",
+     "domain": "independent.co.uk",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3IxbFh4LXVzc3BvV1M1UDJDeXVBU1ZieHdWdTh4eFJqMlJjWWI3U2ZnY1I3RklsTjl0bTZYZGdBVVprd1NzbnladGhBSXUxX0RhS2NPNzJyOE1kTUVFRXlUUzZCbjNRSkpCSzd4SUc0SEpMLTlMQTlOQXdmb2x0T0NOMnBwZnp2R3NnNTVPVG8zSGJQdjBGSF9wcXdQZkpyY0laQjBnLWtjRHgzTzIyeWpackVaQjh2?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "6d70130f34de",
+   "title": "Chris Hemsworth, irruzione sul red carpet di Avengers: Doomsday: un uomo gli piomba addosso, ma la sua reazione diventa virale",
+   "summary": "",
+   "published": "2026-12-04T15:50:00.000Z",
+   "updated": "2026-12-04T15:50:00.000Z",
+   "firstSeen": "2026-12-04T16:29:35.615Z",
+   "source": "Libero",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNnRsMFZxUnVMTkhXX1Z5N2VfVzdXSkg4LXREd0R4T2l6VlI1SVdDNjhvTmNhTFN1UWNFQ0ZtUWk1SlNseTZiX1gzbDVFT2cwU2YxZ3Bwb1VSeUEwcFNWSW9WZDhTTHVIWXpzWFpYU181THdfUldsUTlaTy1aVk9CdzdRa2ZkajhlaG9VRklnYkZNM3NITkRlMXc0Q2dtbHRXOXFmcVJOREhKRzdWc05mY2pWOXRDYzRKWWJDWHRWUGdnUdIBxwFBVV95cUxNLS1SdmRyUWNtWFZHVlZyZXh6ajFmRS1mTUpTN29CYm1CZDV4Z0VsRk1VRDlIZEVFVnV4eFN2VFN6b0tySVM2TnNqZlN1VXB6WVduMWxRa19qbm44TGF2cWhJZmlZT1d5VVJFeXhoYXFTcjZLYkV3ZUZYSEZxZWdMRUtMbTR1ckNxODdPU3dCbldyZEZIVi1Sbi1ITTEzbkdxQmdCd2JOOW1uQVZMOF9WUW5fU3VTLW1tM2NxbUFRM2NVRC1aTWtV?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Libero",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNnRsMFZxUnVMTkhXX1Z5N2VfVzdXSkg4LXREd0R4T2l6VlI1SVdDNjhvTmNhTFN1UWNFQ0ZtUWk1SlNseTZiX1gzbDVFT2cwU2YxZ3Bwb1VSeUEwcFNWSW9WZDhTTHVIWXpzWFpYU181THdfUldsUTlaTy1aVk9CdzdRa2ZkajhlaG9VRklnYkZNM3NITkRlMXc0Q2dtbHRXOXFmcVJOREhKRzdWc05mY2pWOXRDYzRKWWJDWHRWUGdnUdIBxwFBVV95cUxNLS1SdmRyUWNtWFZHVlZyZXh6ajFmRS1mTUpTN29CYm1CZDV4Z0VsRk1VRDlIZEVFVnV4eFN2VFN6b0tySVM2TnNqZlN1VXB6WVduMWxRa19qbm44TGF2cWhJZmlZT1d5VVJFeXhoYXFTcjZLYkV3ZUZYSEZxZWdMRUtMbTR1ckNxODdPU3dCbldyZEZIVi1Sbi1ITTEzbkdxQmdCd2JOOW1uQVZMOF9WUW5fU3VTLW1tM2NxbUFRM2NVRC1aTWtV?oc=5"
+    }
+   ],
+   "_k": [
+    "6d70130f34de"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Libero",
+     "domain": "libero.it",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNnRsMFZxUnVMTkhXX1Z5N2VfVzdXSkg4LXREd0R4T2l6VlI1SVdDNjhvTmNhTFN1UWNFQ0ZtUWk1SlNseTZiX1gzbDVFT2cwU2YxZ3Bwb1VSeUEwcFNWSW9WZDhTTHVIWXpzWFpYU181THdfUldsUTlaTy1aVk9CdzdRa2ZkajhlaG9VRklnYkZNM3NITkRlMXc0Q2dtbHRXOXFmcVJOREhKRzdWc05mY2pWOXRDYzRKWWJDWHRWUGdnUdIBxwFBVV95cUxNLS1SdmRyUWNtWFZHVlZyZXh6ajFmRS1mTUpTN29CYm1CZDV4Z0VsRk1VRDlIZEVFVnV4eFN2VFN6b0tySVM2TnNqZlN1VXB6WVduMWxRa19qbm44TGF2cWhJZmlZT1d5VVJFeXhoYXFTcjZLYkV3ZUZYSEZxZWdMRUtMbTR1ckNxODdPU3dCbldyZEZIVi1Sbi1ITTEzbkdxQmdCd2JOOW1uQVZMOF9WUW5fU3VTLW1tM2NxbUFRM2NVRC1aTWtV?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "4f034cc784d9",
+   "title": "Chris Hemsworth Stays Calm While Stormed by Fan During ‘Avengers: Doomsday' Event in Australia: Watch",
+   "summary": "",
+   "published": "2026-12-04T15:36:19.000Z",
+   "updated": "2026-12-04T15:36:19.000Z",
+   "firstSeen": "2026-12-04T16:29:35.615Z",
+   "source": "Yahoo Lifestyle Canada",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJT2o4T2VFa21OemlVLVkwM3dyVTBwd1VBaVFRTVk4a2RndjN3MHN2cFRfZHpKdEY0OEpGQUVaUnUxTlBSUERza2M5UUJkMndLMEUwZ0FUNlVzUVNTaXg4RHpLNmV3RWhPYjNvMmJvcVBHTTc4MkVfbExEckxIaE0?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Yahoo Lifestyle Canada",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJT2o4T2VFa21OemlVLVkwM3dyVTBwd1VBaVFRTVk4a2RndjN3MHN2cFRfZHpKdEY0OEpGQUVaUnUxTlBSUERza2M5UUJkMndLMEUwZ0FUNlVzUVNTaXg4RHpLNmV3RWhPYjNvMmJvcVBHTTc4MkVfbExEckxIaE0?oc=5"
+    }
+   ],
+   "_k": [
+    "4f034cc784d9"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Yahoo Lifestyle Canada",
+     "domain": "ca.style.yahoo.com",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJT2o4T2VFa21OemlVLVkwM3dyVTBwd1VBaVFRTVk4a2RndjN3MHN2cFRfZHpKdEY0OEpGQUVaUnUxTlBSUERza2M5UUJkMndLMEUwZ0FUNlVzUVNTaXg4RHpLNmV3RWhPYjNvMmJvcVBHTTc4MkVfbExEckxIaE0?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "c8d8a5fd00ce",
+   "title": "Chris Hemsworth Attacked At Avengers: Doomsday Event",
+   "summary": "Avengers: Doomsday press got violent, as Chris Hemsworth was attacked during an event in Australia ahead of his return in the MCU as Thor.",
+   "published": "2026-12-04T13:22:20.000Z",
+   "updated": "2026-12-04T15:33:07.000Z",
+   "firstSeen": "2026-12-04T12:36:33.524Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/chris-hemsworth-avengers-doomsday-press-attack/",
+   "label": "RUMOR",
+   "score": 72,
+   "sourcesCount": 5,
+   "sources": [
+    {
+     "name": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcTQ5bVJqSjRHNGgwSkwwSE5kcGp4anY4cHFFRmxfcHRGTl8tZFhzZjdjVDlHVzliRm5KMVVUYkIxYVNNMHhuMVJWSmpoanpBTVI1RW52TFpVeHF4M3FrN3YxWWFLVjN5TWhUX1RrREd2dExyWlVlOS1JRnZZend4QUx6NExYaUJyblhBaHFRc2FJYjFsMTRoRFBZNnVkNUQ5dTBENUY1S29KclVZTWtz?oc=5"
+    },
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/chris-hemsworth-avengers-doomsday-press-attack/"
+    },
+    {
+     "name": "ScreenRant",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jQkh4SjkxeDFrZWdfamtVMkZUdWVNM3kyTWc3YTlIQlNWV0J2aEJQQnc1RFRuNFo0aVlNUTdkRm95UjdfRnZ0enVKMUluRXVGX2c2d1RQZkNhejVlMWpVZEZOWHc5bm14NlllcktBOW9tOVBiWnhMQ0Jn?oc=5"
+    },
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ES1hGT2NYTzJqVG9hTWVLX2tRQVRRY09NdU53OWZVR1lHM1VvWWo4MVlHa3NhMFJzZkNHY2pNbFBLbVliaGhxSTh6LU1Ia3lyOTZJWkRKcFZ3LUM3LWwxcVVkb3MtY28?oc=5"
+    },
+    {
+     "name": "NewsNation",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSHVZaWF5NWljZ2FKNU5oM1Y5RklBZGVRQVlqM1VaLWdJa3M5NVByNW1xOXk4NnV2OEdESUJkMDZNSEhUOFZ2NHZiOHFJNU9SUlpyeGM4eWdDLVRjMlI0NEFlUnc1cmtHX3JqdlZhQlJOMXF3aW1RYmhfVmVLVDgxclpSTlRCajVwdVliMEo5bldtWm1PNC03Nml4YTZlZk1NNkHSAacBQVVfeXFMT2hweHl5LUw5Y3hib0V4QkZWUXZnVjlIVHBXbXhYX0pzczRGeDdnYUo2Q1RPYzZHVXV5WGJKSXM4eTd3WVpkZXkzT09oUkt2dWt4T0FQMUtxbkpWNGpkMnlHZkdydXc3RHlmUnNsLTFOQVItak9jS3lrNlBQa1FRYnZTRjZfZk42a09FUmtJR2RhaV90RWlvYUlxekx5MkZUZVBnd0NPejg?oc=5"
+    }
+   ],
+   "_k": [
+    "c8d8a5fd00ce",
+    "348ee0b7dc76",
+    "ebbde41b5ccd",
+    "bb6db8804bcf"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Yahoo",
+     "domain": "yahoo.com",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcTQ5bVJqSjRHNGgwSkwwSE5kcGp4anY4cHFFRmxfcHRGTl8tZFhzZjdjVDlHVzliRm5KMVVUYkIxYVNNMHhuMVJWSmpoanpBTVI1RW52TFpVeHF4M3FrN3YxWWFLVjN5TWhUX1RrREd2dExyWlVlOS1JRnZZend4QUx6NExYaUJyblhBaHFRc2FJYjFsMTRoRFBZNnVkNUQ5dTBENUY1S29KclVZTWtz?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/chris-hemsworth-avengers-doomsday-press-attack/",
+     "tier": 60
+    },
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jQkh4SjkxeDFrZWdfamtVMkZUdWVNM3kyTWc3YTlIQlNWV0J2aEJQQnc1RFRuNFo0aVlNUTdkRm95UjdfRnZ0enVKMUluRXVGX2c2d1RQZkNhejVlMWpVZEZOWHc5bm14NlllcktBOW9tOVBiWnhMQ0Jn?oc=5",
+     "tier": 60
+    },
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ES1hGT2NYTzJqVG9hTWVLX2tRQVRRY09NdU53OWZVR1lHM1VvWWo4MVlHa3NhMFJzZkNHY2pNbFBLbVliaGhxSTh6LU1Ia3lyOTZJWkRKcFZ3LUM3LWwxcVVkb3MtY28?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "NewsNation",
+     "domain": "newsnationnow.com",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSHVZaWF5NWljZ2FKNU5oM1Y5RklBZGVRQVlqM1VaLWdJa3M5NVByNW1xOXk4NnV2OEdESUJkMDZNSEhUOFZ2NHZiOHFJNU9SUlpyeGM4eWdDLVRjMlI0NEFlUnc1cmtHX3JqdlZhQlJOMXF3aW1RYmhfVmVLVDgxclpSTlRCajVwdVliMEo5bldtWm1PNC03Nml4YTZlZk1NNkHSAacBQVVfeXFMT2hweHl5LUw5Y3hib0V4QkZWUXZnVjlIVHBXbXhYX0pzczRGeDdnYUo2Q1RPYzZHVXV5WGJKSXM4eTd3WVpkZXkzT09oUkt2dWt4T0FQMUtxbkpWNGpkMnlHZkdydXc3RHlmUnNsLTFOQVItak9jS3lrNlBQa1FRYnZTRjZfZk42a09FUmtJR2RhaV90RWlvYUlxekx5MkZUZVBnd0NPejg?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "297e8ffde96d",
+   "title": "Chris Hemsworth Lunged at by Man in Shocking Red Carpet Incident at Avengers: Doomsday Event: ‘It Was Chaos’",
+   "summary": "",
+   "published": "2026-12-04T15:30:20.000Z",
+   "updated": "2026-12-04T15:30:20.000Z",
+   "firstSeen": "2026-12-04T16:29:35.615Z",
+   "source": "People.com",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRG40c1dIRTBZTUlIZXNfdVhlbkl4enpfT0pwdUkzZ2hpeERRS2NPdk9hcDFBU05SYTZvVnBrTWoycjlraGhwUDRiOXplVDVYbTAxTF9mWUJ0RlBJY2wyQWl5YmZER2VWdzFISmJ1dE5CTnA3NVJjUVFXNENLT2JISVhRMm9FeXNNTm1JWFJqWlM?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "People.com",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRG40c1dIRTBZTUlIZXNfdVhlbkl4enpfT0pwdUkzZ2hpeERRS2NPdk9hcDFBU05SYTZvVnBrTWoycjlraGhwUDRiOXplVDVYbTAxTF9mWUJ0RlBJY2wyQWl5YmZER2VWdzFISmJ1dE5CTnA3NVJjUVFXNENLT2JISVhRMm9FeXNNTm1JWFJqWlM?oc=5"
+    }
+   ],
+   "_k": [
+    "297e8ffde96d"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "People.com",
+     "domain": "people.com",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRG40c1dIRTBZTUlIZXNfdVhlbkl4enpfT0pwdUkzZ2hpeERRS2NPdk9hcDFBU05SYTZvVnBrTWoycjlraGhwUDRiOXplVDVYbTAxTF9mWUJ0RlBJY2wyQWl5YmZER2VWdzFISmJ1dE5CTnA3NVJjUVFXNENLT2JISVhRMm9FeXNNTm1JWFJqWlM?oc=5",
      "tier": 50
     }
    ]
@@ -84,7 +480,7 @@
    "title": "Man Charges at Chris Hemsworth on ‘Avengers: Doomsday’ Red Carpet",
    "summary": "",
    "published": "2026-12-04T15:03:41.000Z",
-   "updated": "2026-12-04T15:03:41.000Z",
+   "updated": "2026-12-04T15:27:12.000Z",
    "firstSeen": "2026-12-04T15:13:44.247Z",
    "source": "extratv.com",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNek5LT0didTZucTJaRUhSM3FYU0FxNjRSSVJuTzF1TDR6dHRhbk9WOWNPcVVkU0syeGJoUWg2TjJKeVVmeXlJNVptOXBXZDdvNlM1V1F5UUF5MmpDT1lmV0tQUjlhYlFKYnNuRXVZT0xHTFdjVVVLTVl0ODBNeUVmSnMzbnFSNm9DNnNaQnc3Sm9wX2YzRDJZLVpR?oc=5",
@@ -119,27 +515,27 @@
    ]
   },
   {
-   "id": "763d6b0055b0",
-   "title": "More Previously Unseen Clips of Avengers: Doomsday Are Hitting the Internet",
+   "id": "12d72ed8ca2c",
+   "title": "Sienna Spiro drops Avengers: Doomsday soundtrack with new take on Skeeter Davis classic",
    "summary": "",
-   "published": "2026-12-04T15:02:43.000Z",
-   "updated": "2026-12-04T15:02:43.000Z",
-   "firstSeen": "2026-12-04T15:13:44.247Z",
-   "source": "IGN Southeast Asia",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOamZINFE3TEVJemdvU3g2YmFRaThfa0pQTTBHYlRXYlVxOVRHNW5lSHlhek5TUzU1X245YlIwaHR1alpRal9EVGd3dXh4aFhLZXRXVEF1RHV4emZ0U05kc0o3RlM0RUc3bmcwNFh3Uk9waHdzSXpOZGFIMk1CWkRUaXBsSURocFBrVGRoREtvbEppMjcwSHFjUXBJcmFaNUlSQjVaLXV3R2VDbGNoNWVvdk1GVnRBQU5pT1F6ZEcxM1lpc04wc0E?oc=5",
+   "published": "2026-12-04T15:24:09.000Z",
+   "updated": "2026-12-04T15:24:09.000Z",
+   "firstSeen": "2026-12-04T16:29:35.615Z",
+   "source": "Contactmusic.com",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYkZGWUNGLXRLU00tV1lNVGJrWEFsSGIzeS13RjQzUWZRLTM2WEcxRjAyTldva19TYlNZOERrYmJFVUpCQnRVX1RGUXFsdENvdXhQeHpQTEs0V3FvTWtkSG9yY2ZDbWtTdVVxQnZzQWFfS0s3TGduUjJxZEdYSWs4WXh2VFhLTzZGcDJXVXZWRmlVb3AzZlR1b2dwRXpsVzVOSFc2NVZSb1FwQ0VnTkNCVGpYcG8zd25UTEcxWjN3cUl1LVJTU3pfbFFmSXdsUQ?oc=5",
    "label": "RUMOR",
-   "score": 49,
+   "score": 35,
    "sourcesCount": 1,
    "sources": [
     {
-     "name": "IGN Southeast Asia",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOamZINFE3TEVJemdvU3g2YmFRaThfa0pQTTBHYlRXYlVxOVRHNW5lSHlhek5TUzU1X245YlIwaHR1alpRal9EVGd3dXh4aFhLZXRXVEF1RHV4emZ0U05kc0o3RlM0RUc3bmcwNFh3Uk9waHdzSXpOZGFIMk1CWkRUaXBsSURocFBrVGRoREtvbEppMjcwSHFjUXBJcmFaNUlSQjVaLXV3R2VDbGNoNWVvdk1GVnRBQU5pT1F6ZEcxM1lpc04wc0E?oc=5"
+     "name": "Contactmusic.com",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYkZGWUNGLXRLU00tV1lNVGJrWEFsSGIzeS13RjQzUWZRLTM2WEcxRjAyTldva19TYlNZOERrYmJFVUpCQnRVX1RGUXFsdENvdXhQeHpQTEs0V3FvTWtkSG9yY2ZDbWtTdVVxQnZzQWFfS0s3TGduUjJxZEdYSWs4WXh2VFhLTzZGcDJXVXZWRmlVb3AzZlR1b2dwRXpsVzVOSFc2NVZSb1FwQ0VnTkNCVGpYcG8zd25UTEcxWjN3cUl1LVJTU3pfbFFmSXdsUQ?oc=5"
     }
    ],
    "_k": [
-    "763d6b0055b0"
+    "12d72ed8ca2c"
    ],
-   "_t": 70,
+   "_t": 50,
    "_f": {
     "confirm": false,
     "officialConfirm": false,
@@ -150,10 +546,186 @@
    "_i": null,
    "_s": [
     {
-     "name": "IGN Southeast Asia",
-     "domain": "sea.ign.com",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOamZINFE3TEVJemdvU3g2YmFRaThfa0pQTTBHYlRXYlVxOVRHNW5lSHlhek5TUzU1X245YlIwaHR1alpRal9EVGd3dXh4aFhLZXRXVEF1RHV4emZ0U05kc0o3RlM0RUc3bmcwNFh3Uk9waHdzSXpOZGFIMk1CWkRUaXBsSURocFBrVGRoREtvbEppMjcwSHFjUXBJcmFaNUlSQjVaLXV3R2VDbGNoNWVvdk1GVnRBQU5pT1F6ZEcxM1lpc04wc0E?oc=5",
-     "tier": 70
+     "name": "Contactmusic.com",
+     "domain": "contactmusic.com",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYkZGWUNGLXRLU00tV1lNVGJrWEFsSGIzeS13RjQzUWZRLTM2WEcxRjAyTldva19TYlNZOERrYmJFVUpCQnRVX1RGUXFsdENvdXhQeHpQTEs0V3FvTWtkSG9yY2ZDbWtTdVVxQnZzQWFfS0s3TGduUjJxZEdYSWs4WXh2VFhLTzZGcDJXVXZWRmlVb3AzZlR1b2dwRXpsVzVOSFc2NVZSb1FwQ0VnTkNCVGpYcG8zd25UTEcxWjN3cUl1LVJTU3pfbFFmSXdsUQ?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "e1820cf64692",
+   "title": "'Avengers: Secret Wars' Officially Reaches Major Milestone Ahead of 'Doomsday'",
+   "summary": "",
+   "published": "2026-12-04T15:21:06.000Z",
+   "updated": "2026-12-04T15:21:06.000Z",
+   "firstSeen": "2026-12-04T16:29:35.615Z",
+   "source": "MovieWeb",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WYnRSNExKVy14VkY2eUc2ZUg3QVlSQlZJTmtpZGtUdEpPZFI2RW41RjJLQ0NlYjNIQXVQb3EtRldnbXVDcHBQRmFCdGh1MlFLazNETnNtOWNFb091aFNneUdrX2MxaFBl?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "MovieWeb",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WYnRSNExKVy14VkY2eUc2ZUg3QVlSQlZJTmtpZGtUdEpPZFI2RW41RjJLQ0NlYjNIQXVQb3EtRldnbXVDcHBQRmFCdGh1MlFLazNETnNtOWNFb091aFNneUdrX2MxaFBl?oc=5"
+    }
+   ],
+   "_k": [
+    "e1820cf64692"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "MovieWeb",
+     "domain": "movieweb.com",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WYnRSNExKVy14VkY2eUc2ZUg3QVlSQlZJTmtpZGtUdEpPZFI2RW41RjJLQ0NlYjNIQXVQb3EtRldnbXVDcHBQRmFCdGh1MlFLazNETnNtOWNFb091aFNneUdrX2MxaFBl?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "7b6306b7314c",
+   "title": "Sienna Spiro Covers Skeeter Davis For 'Avengers: Doomsday': Listen",
+   "summary": "",
+   "published": "2026-12-04T15:14:00.000Z",
+   "updated": "2026-12-04T15:14:00.000Z",
+   "firstSeen": "2026-12-04T16:29:35.615Z",
+   "source": "Stereogum",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1k0ZHRzTEthR1Boc0l0T0duWDNvWkFGdTQ2SkVBUnBkQlZjTE41bmxzbU51dHRrT09CbUVSU25XenlWcFFtZmlPbHR4elNaYTZaS1NlR3RGajJub255SmVJMFVlSFA5QlpjYk5JRUIxZU8zcTlTaEhXNmNhVDFJaXVoSGtabEU2Z04zWVBUSkx4Rk8ybEJ2bzBGRllEREFRY1FHOUcxbzRvVERQQ24yNXZ3?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Stereogum",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1k0ZHRzTEthR1Boc0l0T0duWDNvWkFGdTQ2SkVBUnBkQlZjTE41bmxzbU51dHRrT09CbUVSU25XenlWcFFtZmlPbHR4elNaYTZaS1NlR3RGajJub255SmVJMFVlSFA5QlpjYk5JRUIxZU8zcTlTaEhXNmNhVDFJaXVoSGtabEU2Z04zWVBUSkx4Rk8ybEJ2bzBGRllEREFRY1FHOUcxbzRvVERQQ24yNXZ3?oc=5"
+    }
+   ],
+   "_k": [
+    "7b6306b7314c"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Stereogum",
+     "domain": "stereogum.com",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1k0ZHRzTEthR1Boc0l0T0duWDNvWkFGdTQ2SkVBUnBkQlZjTE41bmxzbU51dHRrT09CbUVSU25XenlWcFFtZmlPbHR4elNaYTZaS1NlR3RGajJub255SmVJMFVlSFA5QlpjYk5JRUIxZU8zcTlTaEhXNmNhVDFJaXVoSGtabEU2Z04zWVBUSkx4Rk8ybEJ2bzBGRllEREFRY1FHOUcxbzRvVERQQ24yNXZ3?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "96fd824d7600",
+   "title": "Chris Hemsworth suits up for 'Avengers: Doomsday' event in Australia",
+   "summary": "",
+   "published": "2026-12-04T15:09:00.000Z",
+   "updated": "2026-12-04T15:09:00.000Z",
+   "firstSeen": "2026-12-04T15:13:44.247Z",
+   "source": "Detroit Free Press",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeDNWZkc0NkhkZEhSVHZEZHAyRlYzM1ZyWTF0SDUycDhOLXdob1A5Y2M1U19lZ2FpNzJxc2djMC0xSmRNYkRoLVQ1ejhkbmNhM3ZTMGJaWVRSUkkxSGs2amRTRU9sRDBXMlFtUmlxaThra0Q1Mkpyd2RLcy1WRUlmZEd3V09QQngwdnhnbmZEX094Q0pXUW9RQzl0bnY0V2l2SEZwX2tTSEVtSGM0aGZXQUZSSWxhUk95YWtsa0FjQ1BNNC1oWEYwQ2hWblloZzgxRFdr?oc=5",
+   "label": "RUMOR",
+   "score": 45,
+   "sourcesCount": 2,
+   "sources": [
+    {
+     "name": "Detroit Free Press",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeDNWZkc0NkhkZEhSVHZEZHAyRlYzM1ZyWTF0SDUycDhOLXdob1A5Y2M1U19lZ2FpNzJxc2djMC0xSmRNYkRoLVQ1ejhkbmNhM3ZTMGJaWVRSUkkxSGs2amRTRU9sRDBXMlFtUmlxaThra0Q1Mkpyd2RLcy1WRUlmZEd3V09QQngwdnhnbmZEX094Q0pXUW9RQzl0bnY0V2l2SEZwX2tTSEVtSGM0aGZXQUZSSWxhUk95YWtsa0FjQ1BNNC1oWEYwQ2hWblloZzgxRFdr?oc=5"
+    },
+    {
+     "name": "USA Today",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVkVwdDFkbEdnTlk2UkUtaE5uWG5EVGpVY3BNcU5fenZxMGhtaXBVSHlWU0pwT2t4VUlvS191UFp3VTVTYlJKaXRSVGJteHIyQzYzZDNLYjIzenZjUFBQYW5nZU5VQm1QNDJIQkI5b09ZaU1Eemtra3VnQWZkbkNDN0tJcFNGMjlxVFRubWJ4NTlfTkZNLXZOb2otVmxraW1lVFB6ZF9ES3gtc2swZ3RtMnQ1dG5YWDg0TWZSdTZXbUNCc2tJWW90LWhGVWRCRmRHckVDTFRYUQ?oc=5"
+    }
+   ],
+   "_k": [
+    "96fd824d7600"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Detroit Free Press",
+     "domain": "freep.com",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeDNWZkc0NkhkZEhSVHZEZHAyRlYzM1ZyWTF0SDUycDhOLXdob1A5Y2M1U19lZ2FpNzJxc2djMC0xSmRNYkRoLVQ1ejhkbmNhM3ZTMGJaWVRSUkkxSGs2amRTRU9sRDBXMlFtUmlxaThra0Q1Mkpyd2RLcy1WRUlmZEd3V09QQngwdnhnbmZEX094Q0pXUW9RQzl0bnY0V2l2SEZwX2tTSEVtSGM0aGZXQUZSSWxhUk95YWtsa0FjQ1BNNC1oWEYwQ2hWblloZzgxRFdr?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "USA Today",
+     "domain": "usatoday.com",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVkVwdDFkbEdnTlk2UkUtaE5uWG5EVGpVY3BNcU5fenZxMGhtaXBVSHlWU0pwT2t4VUlvS191UFp3VTVTYlJKaXRSVGJteHIyQzYzZDNLYjIzenZjUFBQYW5nZU5VQm1QNDJIQkI5b09ZaU1Eemtra3VnQWZkbkNDN0tJcFNGMjlxVFRubWJ4NTlfTkZNLXZOb2otVmxraW1lVFB6ZF9ES3gtc2swZ3RtMnQ1dG5YWDg0TWZSdTZXbUNCc2tJWW90LWhGVWRCRmRHckVDTFRYUQ?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "3eb8c2fcfc79",
+   "title": "Infamous gatecrasher rushes Chris Hemsworth at ‘Avengers: Doomsday’ event",
+   "summary": "",
+   "published": "2026-12-04T15:05:43.000Z",
+   "updated": "2026-12-04T15:05:43.000Z",
+   "firstSeen": "2026-12-04T15:13:44.247Z",
+   "source": "Boston 25 News",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa09LLXNXdjFYY08tcVZvSzY3cDN3eGFCbG1fUVVDNTdQN2NST00xNHNGeldIcndzeTRsUmRxelMwOERrNzhLY2QyOW1lLU1EOURETVZBcW1yUEpwN0JYUmRIVnRwRzZfX1FaVWRUdGJ1d2w0NmVHeWZBLVl5RTRSTEQydWZiNnp4Y1ZUSlNUSmlwdExBNE5OYldUcHFFZmZSVlg3dGwxMG1NWUd3T05KN2FyQ1NzQ19oMm5kamZ2MDRTbmxON2o3SGd2V2NlRkFUSy1uNtIB6AFBVV95cUxPUXZMS1RYWHd1OEJ3UmVMaXhoWGl3cEQzSVFpMThsekZ4N1JrR09RY2FPeXZuZjlFY056X2ROQmd2bXVrdm5KdGtVemhpWFZETFozNkFiOGhvSXpuV1M0d3k3ZHJxVzl0czRVQ2pPV3lOdzdaMndjOW5tdENDZmZtYzYyYXloMUpQM2dCb3JmMjBWb1J5VlhueVU5d1ZXem1hOXY4aEVDRDN1LXlXWmlxc25FR2Ztb2RnN2gtVUdLYWw0emJlYXB1eXE0WnRKLS1vbjVWd1VoVnJWcFJ3TTBqdlVpQi1qSUdK?oc=5",
+   "label": "RUMOR",
+   "score": 45,
+   "sourcesCount": 2,
+   "sources": [
+    {
+     "name": "Boston 25 News",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa09LLXNXdjFYY08tcVZvSzY3cDN3eGFCbG1fUVVDNTdQN2NST00xNHNGeldIcndzeTRsUmRxelMwOERrNzhLY2QyOW1lLU1EOURETVZBcW1yUEpwN0JYUmRIVnRwRzZfX1FaVWRUdGJ1d2w0NmVHeWZBLVl5RTRSTEQydWZiNnp4Y1ZUSlNUSmlwdExBNE5OYldUcHFFZmZSVlg3dGwxMG1NWUd3T05KN2FyQ1NzQ19oMm5kamZ2MDRTbmxON2o3SGd2V2NlRkFUSy1uNtIB6AFBVV95cUxPUXZMS1RYWHd1OEJ3UmVMaXhoWGl3cEQzSVFpMThsekZ4N1JrR09RY2FPeXZuZjlFY056X2ROQmd2bXVrdm5KdGtVemhpWFZETFozNkFiOGhvSXpuV1M0d3k3ZHJxVzl0czRVQ2pPV3lOdzdaMndjOW5tdENDZmZtYzYyYXloMUpQM2dCb3JmMjBWb1J5VlhueVU5d1ZXem1hOXY4aEVDRDN1LXlXWmlxc25FR2Ztb2RnN2gtVUdLYWw0emJlYXB1eXE0WnRKLS1vbjVWd1VoVnJWcFJ3TTBqdlVpQi1qSUdK?oc=5"
+    },
+    {
+     "name": "WPXI",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZzBXbnF0YzFocnFMQnRBcm9IVWI3UHA2TnZtWTN3RG04Y2pzWWdKZllyek1OODd1MUdPUlJlTlVjcUJubktza1ZwZExuaFQ4OE5mZURJcUY4b3k0VTJ0UjFVY1hlOWVYWEQ0Qmxscjd1b3gzb3Rlb1VaRktMZ3ZhXzBnOGN3aERMYVR4MFRjMHVpVGl5aXJuWGxwVWN0WG5VQW1vZnNsMUxuVGY3Y01KcElnb2dUME1FM3lYbHZaSXVoWjNlck5fNVNB0gHeAUFVX3lxTE5rRW5GbHpXaU0xQkU2NzByX1FHT1hRTWdUQzRGclF1ZzNJZGZQWlBnckFGSzFBbENyX2NDMmZvd0pic3BjODJmbGhnRDZxRjNNZnhFMk4yYW94WVlCWENyUTFDczFPd3RsR3BTVzU0Ull0S1VoLVhZOUkySmNKckFUelFLbEdPSmlFNXdRWEU2TjE2MUsycTh1c0tyVVA2MG9UVHhaSE54ckl5ZHppMDFVZW04dW1PSDNGU3U1T2xONHItOE41aWVydjVXbk5hNmxMc293XzFKY2dsQlBVQQ?oc=5"
+    }
+   ],
+   "_k": [
+    "3eb8c2fcfc79"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Boston 25 News",
+     "domain": "boston25news.com",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa09LLXNXdjFYY08tcVZvSzY3cDN3eGFCbG1fUVVDNTdQN2NST00xNHNGeldIcndzeTRsUmRxelMwOERrNzhLY2QyOW1lLU1EOURETVZBcW1yUEpwN0JYUmRIVnRwRzZfX1FaVWRUdGJ1d2w0NmVHeWZBLVl5RTRSTEQydWZiNnp4Y1ZUSlNUSmlwdExBNE5OYldUcHFFZmZSVlg3dGwxMG1NWUd3T05KN2FyQ1NzQ19oMm5kamZ2MDRTbmxON2o3SGd2V2NlRkFUSy1uNtIB6AFBVV95cUxPUXZMS1RYWHd1OEJ3UmVMaXhoWGl3cEQzSVFpMThsekZ4N1JrR09RY2FPeXZuZjlFY056X2ROQmd2bXVrdm5KdGtVemhpWFZETFozNkFiOGhvSXpuV1M0d3k3ZHJxVzl0czRVQ2pPV3lOdzdaMndjOW5tdENDZmZtYzYyYXloMUpQM2dCb3JmMjBWb1J5VlhueVU5d1ZXem1hOXY4aEVDRDN1LXlXWmlxc25FR2Ztb2RnN2gtVUdLYWw0emJlYXB1eXE0WnRKLS1vbjVWd1VoVnJWcFJ3TTBqdlVpQi1qSUdK?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "WPXI",
+     "domain": "wpxi.com",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZzBXbnF0YzFocnFMQnRBcm9IVWI3UHA2TnZtWTN3RG04Y2pzWWdKZllyek1OODd1MUdPUlJlTlVjcUJubktza1ZwZExuaFQ4OE5mZURJcUY4b3k0VTJ0UjFVY1hlOWVYWEQ0Qmxscjd1b3gzb3Rlb1VaRktMZ3ZhXzBnOGN3aERMYVR4MFRjMHVpVGl5aXJuWGxwVWN0WG5VQW1vZnNsMUxuVGY3Y01KcElnb2dUME1FM3lYbHZaSXVoWjNlck5fNVNB0gHeAUFVX3lxTE5rRW5GbHpXaU0xQkU2NzByX1FHT1hRTWdUQzRGclF1ZzNJZGZQWlBnckFGSzFBbENyX2NDMmZvd0pic3BjODJmbGhnRDZxRjNNZnhFMk4yYW94WVlCWENyUTFDczFPd3RsR3BTVzU0Ull0S1VoLVhZOUkySmNKckFUelFLbEdPSmlFNXdRWEU2TjE2MUsycTh1c0tyVVA2MG9UVHhaSE54ckl5ZHppMDFVZW04dW1PSDNGU3U1T2xONHItOE41aWVydjVXbk5hNmxMc293XzFKY2dsQlBVQQ?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -161,7 +733,7 @@
    "id": "2228965ec5ae",
    "title": "Avengers: Doomsday, svelata la durata ufficiale e non è \"estrema\" come quella di Endgame",
    "summary": "",
-   "published": "2026-12-04T15:01:40.000Z",
+   "published": "2026-12-04T15:00:41.000Z",
    "updated": "2026-12-04T15:01:40.000Z",
    "firstSeen": "2026-12-04T15:13:44.247Z",
    "source": "Movieplayer",
@@ -215,7 +787,8 @@
     }
    ],
    "_k": [
-    "c3b9a4e307e3"
+    "c3b9a4e307e3",
+    "697e08015341"
    ],
    "_t": 50,
    "_f": {
@@ -275,41 +848,27 @@
    ]
   },
   {
-   "id": "c8d8a5fd00ce",
-   "title": "Chris Hemsworth Attacked At Avengers: Doomsday Event",
-   "summary": "Avengers: Doomsday press got violent, as Chris Hemsworth was attacked during an event in Australia ahead of his return in the MCU as Thor.",
-   "published": "2026-12-04T13:22:20.000Z",
-   "updated": "2026-12-04T14:53:20.000Z",
-   "firstSeen": "2026-12-04T12:36:33.524Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/chris-hemsworth-avengers-doomsday-press-attack/",
+   "id": "7a954e6df454",
+   "title": "Notorious Celebrity Gatecrasher Lunges At Chris Hemsworth During Avengers: Doomsday Interview",
+   "summary": "",
+   "published": "2026-12-04T14:57:56.000Z",
+   "updated": "2026-12-04T14:57:56.000Z",
+   "firstSeen": "2026-12-04T16:29:35.615Z",
+   "source": "Kotaku",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYUI3c1R0bDhXX09MMkZIMW5kRm5YUjNvaXE0cHQ0eFhibS1tN0xXVl94Vjl1RGZqQ214YzZfa2NFMmdHdDlZdU4xMGh0bmx6anpNU1NQUmFLR2RkbTBjellLRUlORF9NTFE5Mm1YYXF4MlRfY0V6ZjlUSlV5Vm5sakhESGFjS05keUlpb0tadE1KS2ZfN3piWGpxR2xNZw?oc=5",
    "label": "RUMOR",
-   "score": 62,
-   "sourcesCount": 4,
+   "score": 35,
+   "sourcesCount": 1,
    "sources": [
     {
-     "name": "Yahoo",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcTQ5bVJqSjRHNGgwSkwwSE5kcGp4anY4cHFFRmxfcHRGTl8tZFhzZjdjVDlHVzliRm5KMVVUYkIxYVNNMHhuMVJWSmpoanpBTVI1RW52TFpVeHF4M3FrN3YxWWFLVjN5TWhUX1RrREd2dExyWlVlOS1JRnZZend4QUx6NExYaUJyblhBaHFRc2FJYjFsMTRoRFBZNnVkNUQ5dTBENUY1S29KclVZTWtz?oc=5"
-    },
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/chris-hemsworth-avengers-doomsday-press-attack/"
-    },
-    {
-     "name": "ScreenRant",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jQkh4SjkxeDFrZWdfamtVMkZUdWVNM3kyTWc3YTlIQlNWV0J2aEJQQnc1RFRuNFo0aVlNUTdkRm95UjdfRnZ0enVKMUluRXVGX2c2d1RQZkNhejVlMWpVZEZOWHc5bm14NlllcktBOW9tOVBiWnhMQ0Jn?oc=5"
-    },
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ES1hGT2NYTzJqVG9hTWVLX2tRQVRRY09NdU53OWZVR1lHM1VvWWo4MVlHa3NhMFJzZkNHY2pNbFBLbVliaGhxSTh6LU1Ia3lyOTZJWkRKcFZ3LUM3LWwxcVVkb3MtY28?oc=5"
+     "name": "Kotaku",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYUI3c1R0bDhXX09MMkZIMW5kRm5YUjNvaXE0cHQ0eFhibS1tN0xXVl94Vjl1RGZqQ214YzZfa2NFMmdHdDlZdU4xMGh0bmx6anpNU1NQUmFLR2RkbTBjellLRUlORF9NTFE5Mm1YYXF4MlRfY0V6ZjlUSlV5Vm5sakhESGFjS05keUlpb0tadE1KS2ZfN3piWGpxR2xNZw?oc=5"
     }
    ],
    "_k": [
-    "c8d8a5fd00ce",
-    "348ee0b7dc76",
-    "ebbde41b5ccd"
+    "7a954e6df454"
    ],
-   "_t": 60,
+   "_t": 50,
    "_f": {
     "confirm": false,
     "officialConfirm": false,
@@ -320,27 +879,9 @@
    "_i": null,
    "_s": [
     {
-     "name": "Yahoo",
-     "domain": "yahoo.com",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcTQ5bVJqSjRHNGgwSkwwSE5kcGp4anY4cHFFRmxfcHRGTl8tZFhzZjdjVDlHVzliRm5KMVVUYkIxYVNNMHhuMVJWSmpoanpBTVI1RW52TFpVeHF4M3FrN3YxWWFLVjN5TWhUX1RrREd2dExyWlVlOS1JRnZZend4QUx6NExYaUJyblhBaHFRc2FJYjFsMTRoRFBZNnVkNUQ5dTBENUY1S29KclVZTWtz?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/chris-hemsworth-avengers-doomsday-press-attack/",
-     "tier": 60
-    },
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jQkh4SjkxeDFrZWdfamtVMkZUdWVNM3kyTWc3YTlIQlNWV0J2aEJQQnc1RFRuNFo0aVlNUTdkRm95UjdfRnZ0enVKMUluRXVGX2c2d1RQZkNhejVlMWpVZEZOWHc5bm14NlllcktBOW9tOVBiWnhMQ0Jn?oc=5",
-     "tier": 60
-    },
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ES1hGT2NYTzJqVG9hTWVLX2tRQVRRY09NdU53OWZVR1lHM1VvWWo4MVlHa3NhMFJzZkNHY2pNbFBLbVliaGhxSTh6LU1Ia3lyOTZJWkRKcFZ3LUM3LWwxcVVkb3MtY28?oc=5",
+     "name": "Kotaku",
+     "domain": "kotaku.com",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYUI3c1R0bDhXX09MMkZIMW5kRm5YUjNvaXE0cHQ0eFhibS1tN0xXVl94Vjl1RGZqQ214YzZfa2NFMmdHdDlZdU4xMGh0bmx6anpNU1NQUmFLR2RkbTBjellLRUlORF9NTFE5Mm1YYXF4MlRfY0V6ZjlUSlV5Vm5sakhESGFjS05keUlpb0tadE1KS2ZfN3piWGpxR2xNZw?oc=5",
      "tier": 50
     }
    ]
@@ -472,12 +1013,16 @@
    "source": "Forbes",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOclFpZmxvRTVKLUJkSDBnMWhRV1NDX1dyMXp4TkRiR1duVktFQnBsTkhJV1ZMOHdBbnlGM2taZGk3d2NKYnl2ZEltYmFVSUFYX211YW9WOFlZZ25wd2RBZFF4WU9IMHJ0M2djcHFaLUVYSHVmbUp2bEpIdXFfZnRxOWI3RVZRN3NtZUFKaE9HbVRzb2lpRGVVXzRRLXltSzdyamlLWHFSclZJdw?oc=5",
    "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
+   "score": 45,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "Forbes",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOclFpZmxvRTVKLUJkSDBnMWhRV1NDX1dyMXp4TkRiR1duVktFQnBsTkhJV1ZMOHdBbnlGM2taZGk3d2NKYnl2ZEltYmFVSUFYX211YW9WOFlZZ25wd2RBZFF4WU9IMHJ0M2djcHFaLUVYSHVmbUp2bEpIdXFfZnRxOWI3RVZRN3NtZUFKaE9HbVRzb2lpRGVVXzRRLXltSzdyamlLWHFSclZJdw?oc=5"
+    },
+    {
+     "name": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOUZydk85anpRcEtGQUlKMV9BVFVRUWU4QVpJdE1SeUI2QWZQeHZZQ2hucHJUc0VYOTBwMDJSaFZHZXNhVWtzU19NX01zVENiWTcyWUZBZzZZdmhSWFAwTXNkVGNONXpQREgwbXdKM29mTzgwX1FJZW1adXQ2S1pHa1VMOEVLRFBDdUh4aUZxeDNaYTRSYXVWMG54cTRWTllTUVdHaVBMcHZrc2U3VHc?oc=5"
     }
    ],
    "_k": [
@@ -497,6 +1042,12 @@
      "name": "Forbes",
      "domain": "forbes.com",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOclFpZmxvRTVKLUJkSDBnMWhRV1NDX1dyMXp4TkRiR1duVktFQnBsTkhJV1ZMOHdBbnlGM2taZGk3d2NKYnl2ZEltYmFVSUFYX211YW9WOFlZZ25wd2RBZFF4WU9IMHJ0M2djcHFaLUVYSHVmbUp2bEpIdXFfZnRxOWI3RVZRN3NtZUFKaE9HbVRzb2lpRGVVXzRRLXltSzdyamlLWHFSclZJdw?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Yahoo",
+     "domain": "yahoo.com",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOUZydk85anpRcEtGQUlKMV9BVFVRUWU4QVpJdE1SeUI2QWZQeHZZQ2hucHJUc0VYOTBwMDJSaFZHZXNhVWtzU19NX01zVENiWTcyWUZBZzZZdmhSWFAwTXNkVGNONXpQREgwbXdKM29mTzgwX1FJZW1adXQ2S1pHa1VMOEVLRFBDdUh4aUZxeDNaYTRSYXVWMG54cTRWTllTUVdHaVBMcHZrc2U3VHc?oc=5",
      "tier": 50
     }
    ]
@@ -576,6 +1127,45 @@
      "domain": "imdb.com",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5T3pPWU9tYlVRaFFXaGYtVl9mOXBub01NYVBzdER4aEQ2S0RtYjlhSHlPUWF1eFVCQmVxSkxTeWRNN2U1T3ZkNDFoMWctSk9GY1ZIVTJ2MUJmU21GYVZJMF9n?oc=5",
      "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "6b22fbafa3d5",
+   "title": "There Are Really Only Two Things You Need to See to Understand Avengers: Doomsday, the Russo Brothers Insist",
+   "summary": "",
+   "published": "2026-12-04T12:00:09.000Z",
+   "updated": "2026-12-04T14:06:23.000Z",
+   "firstSeen": "2026-12-04T15:13:44.247Z",
+   "source": "IGN",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUjdWc0xGQm9IbGxLYk1INjdpbkpwRklnTUxZZDZIWWNMQ184eTRpbGwzc05TMXlRTXdLXzY1Q1lsZ1dYd0hIbnBXaEE3Y2xJM0ZIWFFXRkZ6N01EaEJxQ0drb1kyTUZzZDFpUjhZTDFMR3NlaE5vY1p4cG9CcmFOLURyQUdYRUNfcUNZZHRUV2ZzeEdmVFcwU1NnZEhsUnN4YVZGaEJIRG9Mc2MyQmQ0S05RbFo0ZnFfcXJrTjhsbVFHcXZYWnVVTGFLdXp0bnVD?oc=5",
+   "label": "RUMOR",
+   "score": 49,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "IGN",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUjdWc0xGQm9IbGxLYk1INjdpbkpwRklnTUxZZDZIWWNMQ184eTRpbGwzc05TMXlRTXdLXzY1Q1lsZ1dYd0hIbnBXaEE3Y2xJM0ZIWFFXRkZ6N01EaEJxQ0drb1kyTUZzZDFpUjhZTDFMR3NlaE5vY1p4cG9CcmFOLURyQUdYRUNfcUNZZHRUV2ZzeEdmVFcwU1NnZEhsUnN4YVZGaEJIRG9Mc2MyQmQ0S05RbFo0ZnFfcXJrTjhsbVFHcXZYWnVVTGFLdXp0bnVD?oc=5"
+    }
+   ],
+   "_k": [
+    "6b22fbafa3d5"
+   ],
+   "_t": 70,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "IGN",
+     "domain": "ign.com",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUjdWc0xGQm9IbGxLYk1INjdpbkpwRklnTUxZZDZIWWNMQ184eTRpbGwzc05TMXlRTXdLXzY1Q1lsZ1dYd0hIbnBXaEE3Y2xJM0ZIWFFXRkZ6N01EaEJxQ0drb1kyTUZzZDFpUjhZTDFMR3NlaE5vY1p4cG9CcmFOLURyQUdYRUNfcUNZZHRUV2ZzeEdmVFcwU1NnZEhsUnN4YVZGaEJIRG9Mc2MyQmQ0S05RbFo0ZnFfcXJrTjhsbVFHcXZYWnVVTGFLdXp0bnVD?oc=5",
+     "tier": 70
     }
    ]
   },
@@ -844,6 +1434,56 @@
    ]
   },
   {
+   "id": "286b64434c4a",
+   "title": "Avengers: Doomsday, Sienna Spiro nella colonna sonora del film",
+   "summary": "",
+   "published": "2026-12-02T17:29:17.000Z",
+   "updated": "2026-12-04T13:51:06.000Z",
+   "firstSeen": "2026-12-04T16:29:35.615Z",
+   "source": "Sky TG24",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONDFJUzBHNEpIWWZjemVPR0dXXzZzazVIRFZoZTk0SldVZ3B4dG1aa2VNYkdZRGxmaFpWZTVwaHMxaEQwV054ZkJZcG1lcFhNT0VaVkhnT3lGam9Telg3bnZWa0s5eW45UF9sZ0hQMDJlckJVcnJQbktVVGJhQk5tbTNKNkd4dw?oc=5",
+   "label": "RUMOR",
+   "score": 45,
+   "sourcesCount": 2,
+   "sources": [
+    {
+     "name": "Sky TG24",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONDFJUzBHNEpIWWZjemVPR0dXXzZzazVIRFZoZTk0SldVZ3B4dG1aa2VNYkdZRGxmaFpWZTVwaHMxaEQwV054ZkJZcG1lcFhNT0VaVkhnT3lGam9Telg3bnZWa0s5eW45UF9sZ0hQMDJlckJVcnJQbktVVGJhQk5tbTNKNkd4dw?oc=5"
+    },
+    {
+     "name": "Tgcom24",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTnlqOGI3RERzOEU3ZHJLdUdPZUIxQXBPdVhla1hxSk5UQnU5ZkNtb0lxWWgtbmlVSW5oelhGZTlUY0RGZnB1dEtveHVTdGtPRldHVDd1aEdUY3VTMXJ6c3hwUGtJSTc1ZHRLU3B0SXJJQko0MnZLd3M0U2hUY0ZQTGZQU3c1Y2thcmpVSjRFRUI5WllpNGc5TTkwVGFXMEs2TnRHN281RVhRS3VicTQwaDJacEhxNENWZS15NHBrQVVwZ9IBaEFVX3lxTE52OWEwZ25sNDNCUVE2Q1pOMm4tMnBIY2t4QWtNb0xxMHNpVXh4OE5KU05hSGQzMkV6RkRvSWc0Qks0NHZhUWRzN0hBWTN6X3FNNXNJbThSRk53bnpnX0VqdjRyVERtVXFI?oc=5"
+    }
+   ],
+   "_k": [
+    "286b64434c4a",
+    "87210f4f00df"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Sky TG24",
+     "domain": "tg24.sky.it",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONDFJUzBHNEpIWWZjemVPR0dXXzZzazVIRFZoZTk0SldVZ3B4dG1aa2VNYkdZRGxmaFpWZTVwaHMxaEQwV054ZkJZcG1lcFhNT0VaVkhnT3lGam9Telg3bnZWa0s5eW45UF9sZ0hQMDJlckJVcnJQbktVVGJhQk5tbTNKNkd4dw?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Tgcom24",
+     "domain": "tgcom24.mediaset.it",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTnlqOGI3RERzOEU3ZHJLdUdPZUIxQXBPdVhla1hxSk5UQnU5ZkNtb0lxWWgtbmlVSW5oelhGZTlUY0RGZnB1dEtveHVTdGtPRldHVDd1aEdUY3VTMXJ6c3hwUGtJSTc1ZHRLU3B0SXJJQko0MnZLd3M0U2hUY0ZQTGZQU3c1Y2thcmpVSjRFRUI5WllpNGc5TTkwVGFXMEs2TnRHN281RVhRS3VicTQwaDJacEhxNENWZS15NHBrQVVwZ9IBaEFVX3lxTE52OWEwZ25sNDNCUVE2Q1pOMm4tMnBIY2t4QWtNb0xxMHNpVXh4OE5KU05hSGQzMkV6RkRvSWc0Qks0NHZhUWRzN0hBWTN6X3FNNXNJbThSRk53bnpnX0VqdjRyVERtVXFI?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "e2d41ffc9802",
    "title": "Avengers: Doomsday, ecco la prima clip del film che mostra Dottor Destino contro Thor e Reed Richards!",
    "summary": "",
@@ -1039,6 +1679,45 @@
    ]
   },
   {
+   "id": "6f3b35c78a69",
+   "title": "Marvel’s Doctor Doom takes over Orchard Road ahead of ‘Avengers: Doomsday’",
+   "summary": "",
+   "published": "2026-12-04T12:55:37.000Z",
+   "updated": "2026-12-04T12:55:37.000Z",
+   "firstSeen": "2026-12-04T16:29:35.615Z",
+   "source": "marketech apac",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWWoycERLaEx3X3JHdmtqbWV5bl81Tmg1TjR2M1A3d1dSbXN1aXQ2WUMyM2hoZXotQms0UlZyQllSMDAxRThLUkpvdlB2VmtvUkpYaUJic3BDWUhFeFpvR3V3N1EtNE53dlNGcG5zSUhJZkpzSXc4MXE2dVA1bjFMR2ptUmg5MjlkSWREdWF0enlJOWpxWmI4aW92bVlGZjA?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "marketech apac",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWWoycERLaEx3X3JHdmtqbWV5bl81Tmg1TjR2M1A3d1dSbXN1aXQ2WUMyM2hoZXotQms0UlZyQllSMDAxRThLUkpvdlB2VmtvUkpYaUJic3BDWUhFeFpvR3V3N1EtNE53dlNGcG5zSUhJZkpzSXc4MXE2dVA1bjFMR2ptUmg5MjlkSWREdWF0enlJOWpxWmI4aW92bVlGZjA?oc=5"
+    }
+   ],
+   "_k": [
+    "6f3b35c78a69"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "marketech apac",
+     "domain": "marketech-apac.com",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWWoycERLaEx3X3JHdmtqbWV5bl81Tmg1TjR2M1A3d1dSbXN1aXQ2WUMyM2hoZXotQms0UlZyQllSMDAxRThLUkpvdlB2VmtvUkpYaUJic3BDWUhFeFpvR3V3N1EtNE53dlNGcG5zSUhJZkpzSXc4MXE2dVA1bjFMR2ptUmg5MjlkSWREdWF0enlJOWpxWmI4aW92bVlGZjA?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "5b77ebecd88e",
    "title": "Spider-Man: Brand New Day's Post-Credits Sets Up Tom Holland's MCU Future, The X-Men & Doomsday",
    "summary": "At the end of the film, Spider-Man: Brand New Day has three credits scenes, teasing the X-Men movie, Avengers: Doomsday and what's next for Spidey.",
@@ -1212,45 +1891,6 @@
      "domain": "romatoday.it",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3luZ29hNnR6OWkxZDdZU3NCV2loUDZ2Mml5ZWlxUkU4RnNLX1FHSFJhemFZMDBMMXNtTTFPbS1KSzRfRnZSMzluQWxoODVBZ1JiMzg5YkdaMGVzYmdJcHVMU2ZhYVRVV1ZPNUdtWGhUcVVRNXR2Z2RaS2FZeXVTSV9rMUllSklST3pZ?oc=5",
      "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "6b22fbafa3d5",
-   "title": "There Are Really Only Two Things You Need to See to Understand Avengers: Doomsday, the Russo Brothers Insist",
-   "summary": "",
-   "published": "2026-12-04T12:00:09.000Z",
-   "updated": "2026-12-04T12:00:09.000Z",
-   "firstSeen": "2026-12-04T15:13:44.247Z",
-   "source": "IGN",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUjdWc0xGQm9IbGxLYk1INjdpbkpwRklnTUxZZDZIWWNMQ184eTRpbGwzc05TMXlRTXdLXzY1Q1lsZ1dYd0hIbnBXaEE3Y2xJM0ZIWFFXRkZ6N01EaEJxQ0drb1kyTUZzZDFpUjhZTDFMR3NlaE5vY1p4cG9CcmFOLURyQUdYRUNfcUNZZHRUV2ZzeEdmVFcwU1NnZEhsUnN4YVZGaEJIRG9Mc2MyQmQ0S05RbFo0ZnFfcXJrTjhsbVFHcXZYWnVVTGFLdXp0bnVD?oc=5",
-   "label": "RUMOR",
-   "score": 49,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "IGN",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUjdWc0xGQm9IbGxLYk1INjdpbkpwRklnTUxZZDZIWWNMQ184eTRpbGwzc05TMXlRTXdLXzY1Q1lsZ1dYd0hIbnBXaEE3Y2xJM0ZIWFFXRkZ6N01EaEJxQ0drb1kyTUZzZDFpUjhZTDFMR3NlaE5vY1p4cG9CcmFOLURyQUdYRUNfcUNZZHRUV2ZzeEdmVFcwU1NnZEhsUnN4YVZGaEJIRG9Mc2MyQmQ0S05RbFo0ZnFfcXJrTjhsbVFHcXZYWnVVTGFLdXp0bnVD?oc=5"
-    }
-   ],
-   "_k": [
-    "6b22fbafa3d5"
-   ],
-   "_t": 70,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "IGN",
-     "domain": "ign.com",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUjdWc0xGQm9IbGxLYk1INjdpbkpwRklnTUxZZDZIWWNMQ184eTRpbGwzc05TMXlRTXdLXzY1Q1lsZ1dYd0hIbnBXaEE3Y2xJM0ZIWFFXRkZ6N01EaEJxQ0drb1kyTUZzZDFpUjhZTDFMR3NlaE5vY1p4cG9CcmFOLURyQUdYRUNfcUNZZHRUV2ZzeEdmVFcwU1NnZEhsUnN4YVZGaEJIRG9Mc2MyQmQ0S05RbFo0ZnFfcXJrTjhsbVFHcXZYWnVVTGFLdXp0bnVD?oc=5",
-     "tier": 70
     }
    ]
   },
@@ -2183,6 +2823,45 @@
    ]
   },
   {
+   "id": "779f56ff059e",
+   "title": "Avengers: Doomsday, Pedro Pascal non conosce il finale: la sceneggiatura cambia continuamente",
+   "summary": "",
+   "published": "2026-12-04T09:11:51.000Z",
+   "updated": "2026-12-04T09:11:51.000Z",
+   "firstSeen": "2026-12-04T16:29:35.615Z",
+   "source": "GameLegends.it",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaUtncUFDYy1SMmR1N0JWdTJiUXVGV2xpaXVoajQ4TEV5TV9SYnEwOWI2anpMcWtoLW5saU5sUmU5Vm1Ra29UNkQxYXFtNkVHVXZ5OFJNTmdnSG52SHNXcDVxcEE3OWhPM1p2cXcxVTdQaFB2enFnU2xJcDNrTzNrcGxSRV9pWF9JZ3RTaFl0RjRGUFJTU3ZEb09TNk9Gd2RtZXBQemxNaVUwaE5sbzB4aUZsSjNNOTdiMjQ3RzIwWFVSdVdr?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "GameLegends.it",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaUtncUFDYy1SMmR1N0JWdTJiUXVGV2xpaXVoajQ4TEV5TV9SYnEwOWI2anpMcWtoLW5saU5sUmU5Vm1Ra29UNkQxYXFtNkVHVXZ5OFJNTmdnSG52SHNXcDVxcEE3OWhPM1p2cXcxVTdQaFB2enFnU2xJcDNrTzNrcGxSRV9pWF9JZ3RTaFl0RjRGUFJTU3ZEb09TNk9Gd2RtZXBQemxNaVUwaE5sbzB4aUZsSjNNOTdiMjQ3RzIwWFVSdVdr?oc=5"
+    }
+   ],
+   "_k": [
+    "779f56ff059e"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "GameLegends.it",
+     "domain": "gamelegends.it",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaUtncUFDYy1SMmR1N0JWdTJiUXVGV2xpaXVoajQ4TEV5TV9SYnEwOWI2anpMcWtoLW5saU5sUmU5Vm1Ra29UNkQxYXFtNkVHVXZ5OFJNTmdnSG52SHNXcDVxcEE3OWhPM1p2cXcxVTdQaFB2enFnU2xJcDNrTzNrcGxSRV9pWF9JZ3RTaFl0RjRGUFJTU3ZEb09TNk9Gd2RtZXBQemxNaVUwaE5sbzB4aUZsSjNNOTdiMjQ3RzIwWFVSdVdr?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "bc490ad6577e",
    "title": "Avengers: Doomsday, un indizio nella colonna sonora anticipa il ritorno degli Eterni?",
    "summary": "",
@@ -2980,6 +3659,45 @@
      "domain": "screenrant.com",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWXkzTFo1UE5xNWJPSUhtRzZ0d0RnSC1hNGlhNnlhSFNLVU54ZHVOUzltbXcwaW1IMVJlN3o4NldCVlB1R1ZMa2pKYWVqV2ZVQ0N5ZVdiNU1UWW1nd2xwWEtSemxVMFpnQ0JwUmJNODFRTEhIc2EwQnNJT1BNV3o0M0NjQ3lqcWhBV3ZlYg?oc=5",
      "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "921d76630df3",
+   "title": "X-Men Actor Explains How Avengers: Doomsday Fixed 1 Key Mutant",
+   "summary": "",
+   "published": "2026-12-04T03:55:00.000Z",
+   "updated": "2026-12-04T03:55:00.000Z",
+   "firstSeen": "2026-12-04T16:29:35.615Z",
+   "source": "Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa1NuRi1HNG5ETnlWMXNxNU4zZlFBb3pYM2RqWllyRHlHd2MwQXlGS3R1Z0tXS3JSTG9UU1lKN2pKSmtoMlBGQTlDQzg1MXktaHhFbks5cG5hU2gxSkJOdlkwMGxvTTByTzhZOVJuM3VWTGNaQnBEQ0hfbFE2eHd5Q3F5eWdsX0ZVUTZiaFFXYnpEV0d2enJtUHBvX1c?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa1NuRi1HNG5ETnlWMXNxNU4zZlFBb3pYM2RqWllyRHlHd2MwQXlGS3R1Z0tXS3JSTG9UU1lKN2pKSmtoMlBGQTlDQzg1MXktaHhFbks5cG5hU2gxSkJOdlkwMGxvTTByTzhZOVJuM3VWTGNaQnBEQ0hfbFE2eHd5Q3F5eWdsX0ZVUTZiaFFXYnpEV0d2enJtUHBvX1c?oc=5"
+    }
+   ],
+   "_k": [
+    "921d76630df3"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Yahoo",
+     "domain": "yahoo.com",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa1NuRi1HNG5ETnlWMXNxNU4zZlFBb3pYM2RqWllyRHlHd2MwQXlGS3R1Z0tXS3JSTG9UU1lKN2pKSmtoMlBGQTlDQzg1MXktaHhFbks5cG5hU2gxSkJOdlkwMGxvTTByTzhZOVJuM3VWTGNaQnBEQ0hfbFE2eHd5Q3F5eWdsX0ZVUTZiaFFXYnpEV0d2enJtUHBvX1c?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -5043,55 +5761,6 @@
    ]
   },
   {
-   "id": "ca74e3ce74ea",
-   "title": "Avengers: Doomsday to Give X-Men Star Patrick Stewart a Final Send-Off After His Death",
-   "summary": "",
-   "published": "2026-12-03T17:01:10.000Z",
-   "updated": "2026-12-03T17:01:10.000Z",
-   "firstSeen": "2026-12-03T17:05:30.682Z",
-   "source": "SYFY",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcUp5d0N4WTlJTk4xVFFSb2lYZTVLUkJ5S2toYnVFTjBDRENHdEVyWjlDbWtkOEZXcnBPTWZ6cHFxd0JSZmZwTllta1dCNGtlSWZ0V21mWXE2N1NQQ2JJR3VrcTM5ZEkxQWtQbHAzWW9UbU9GWGY5SDd5Z1ktT0RPbWFZNS1ZUk5GXzc4WEVEUlVpLTlHMEJTSg?oc=5",
-   "label": "RUMOR",
-   "score": 45,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "SYFY",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcUp5d0N4WTlJTk4xVFFSb2lYZTVLUkJ5S2toYnVFTjBDRENHdEVyWjlDbWtkOEZXcnBPTWZ6cHFxd0JSZmZwTllta1dCNGtlSWZ0V21mWXE2N1NQQ2JJR3VrcTM5ZEkxQWtQbHAzWW9UbU9GWGY5SDd5Z1ktT0RPbWFZNS1ZUk5GXzc4WEVEUlVpLTlHMEJTSg?oc=5"
-    },
-    {
-     "name": "Yahoo",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeWxSV2g4RTJNR2p3MjBqWWh2ajU4bjhtWlY2b1FiZ2UwU2FtX0dHcUQwSzNPTGhfRTdHT1dVZ2xybGJDQXZVQWFtZkNRTTRZaTI5MTgwbUpUdkU5YnNmRUU3RG8zd3hoUDVuNW9Fc3d5SnlDLUxvNm1ZVWJhN24xU0dMVzFqZTNSOWFzYnAzRW5lNF9XZnlnWDd5M3lfQ0hvQmZvX0NLS1ctVWhka3hHcVY1a2wyc0k?oc=5"
-    }
-   ],
-   "_k": [
-    "ca74e3ce74ea"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "SYFY",
-     "domain": "syfy.com",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcUp5d0N4WTlJTk4xVFFSb2lYZTVLUkJ5S2toYnVFTjBDRENHdEVyWjlDbWtkOEZXcnBPTWZ6cHFxd0JSZmZwTllta1dCNGtlSWZ0V21mWXE2N1NQQ2JJR3VrcTM5ZEkxQWtQbHAzWW9UbU9GWGY5SDd5Z1ktT0RPbWFZNS1ZUk5GXzc4WEVEUlVpLTlHMEJTSg?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Yahoo",
-     "domain": "yahoo.com",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeWxSV2g4RTJNR2p3MjBqWWh2ajU4bjhtWlY2b1FiZ2UwU2FtX0dHcUQwSzNPTGhfRTdHT1dVZ2xybGJDQXZVQWFtZkNRTTRZaTI5MTgwbUpUdkU5YnNmRUU3RG8zd3hoUDVuNW9Fc3d5SnlDLUxvNm1ZVWJhN24xU0dMVzFqZTNSOWFzYnAzRW5lNF9XZnlnWDd5M3lfQ0hvQmZvX0NLS1ctVWhka3hHcVY1a2wyc0k?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
    "id": "40cbfcadb87e",
    "title": "‘Dune’ Stars Weigh in on Going Up Against ‘Avengers: Doomsday’ for “Dunesday” Weekend",
    "summary": "",
@@ -5828,663 +6497,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "f9cd25fec82f",
-   "title": "‘Avengers: Doomsday’ Plot Seemingly Leaks, Causing “Nightmare” Behind-the-Scenes",
-   "summary": "",
-   "published": "2026-12-03T14:39:00.000Z",
-   "updated": "2026-12-03T14:39:37.000Z",
-   "firstSeen": "2026-12-03T14:55:31.897Z",
-   "source": "Cosmopolitan",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU3p0a3gwaHY1U3VTNjM3bC1lMmFpQnVnbHgwbGVjcjltYzU5QTR6ajdqT01hSXVueURSQ2dSM0lxaGxnT0dUY2owUU04OE9wNF9JbTh1bTJoMWQ2YUZFcnFueUVjOVJwam90TERJX1hPWW1oU1NCTmpFS0tVcEQ1ampQeTZLemRpa2hqN1pjRmlCdw?oc=5",
-   "label": "LEAK",
-   "score": 41,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "Cosmopolitan",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU3p0a3gwaHY1U3VTNjM3bC1lMmFpQnVnbHgwbGVjcjltYzU5QTR6ajdqT01hSXVueURSQ2dSM0lxaGxnT0dUY2owUU04OE9wNF9JbTh1bTJoMWQ2YUZFcnFueUVjOVJwam90TERJX1hPWW1oU1NCTmpFS0tVcEQ1ampQeTZLemRpa2hqN1pjRmlCdw?oc=5"
-    },
-    {
-     "name": "Yahoo",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWnFsR2xUNHhRRTY5M1VGT3RHekNHY3FRaWF6bmtUdW00MWo3cTRyUTFrMGNZc0lMMndveXZZOUlDSXZaek5IYWZJcFdMTW1LVTh0N3dPV3hQQnZmeEVUNmM5WkctTHotbmkxYzZ6LW5rWTF5ZmRLdi1GR0RNRUpQR2tLckgxdFpkMXVjZEh1Z01EM2JuYk0wVmxIZFVDN1I1OW5Tei1jcEI?oc=5"
-    }
-   ],
-   "_k": [
-    "f9cd25fec82f"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Cosmopolitan",
-     "domain": "cosmopolitan.com",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU3p0a3gwaHY1U3VTNjM3bC1lMmFpQnVnbHgwbGVjcjltYzU5QTR6ajdqT01hSXVueURSQ2dSM0lxaGxnT0dUY2owUU04OE9wNF9JbTh1bTJoMWQ2YUZFcnFueUVjOVJwam90TERJX1hPWW1oU1NCTmpFS0tVcEQ1ampQeTZLemRpa2hqN1pjRmlCdw?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Yahoo",
-     "domain": "yahoo.com",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWnFsR2xUNHhRRTY5M1VGT3RHekNHY3FRaWF6bmtUdW00MWo3cTRyUTFrMGNZc0lMMndveXZZOUlDSXZaek5IYWZJcFdMTW1LVTh0N3dPV3hQQnZmeEVUNmM5WkctTHotbmkxYzZ6LW5rWTF5ZmRLdi1GR0RNRUpQR2tLckgxdFpkMXVjZEh1Z01EM2JuYk0wVmxIZFVDN1I1OW5Tei1jcEI?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "959e082c6165",
-   "title": "Joe Russo Says Avengers: Doomsday Opens With 'Highest Stakes You Could Possibly Imagine'",
-   "summary": "",
-   "published": "2026-12-03T14:37:16.000Z",
-   "updated": "2026-12-03T14:37:16.000Z",
-   "firstSeen": "2026-12-03T17:05:30.682Z",
-   "source": "IMDb",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BcklvYmFrUGk2T3hQbkNFRGoxSTd4N2diZHZDN0NMUm5sRHl1cWNaMEU1ZGVBODBBMjRmWTVBdVNoZXdlS2NHVGhhSThmRVlqeDZzUnk0elkya19hUmdMU05n?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BcklvYmFrUGk2T3hQbkNFRGoxSTd4N2diZHZDN0NMUm5sRHl1cWNaMEU1ZGVBODBBMjRmWTVBdVNoZXdlS2NHVGhhSThmRVlqeDZzUnk0elkya19hUmdMU05n?oc=5"
-    }
-   ],
-   "_k": [
-    "959e082c6165"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BcklvYmFrUGk2T3hQbkNFRGoxSTd4N2diZHZDN0NMUm5sRHl1cWNaMEU1ZGVBODBBMjRmWTVBdVNoZXdlS2NHVGhhSThmRVlqeDZzUnk0elkya19hUmdMU05n?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "652def10db71",
-   "title": "Marvel Unveils Ultra-Rare ‘Avengers: Doomsday’ Trading Cards Featuring Autographed Cards From Chris Evans, Florence Pugh and Pedro Pascal",
-   "summary": "",
-   "published": "2026-12-03T14:32:00.000Z",
-   "updated": "2026-12-03T14:32:44.000Z",
-   "firstSeen": "2026-12-03T14:55:31.897Z",
-   "source": "Variety",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPakV6Z2FzanJnV1VvWGJ0NGNrSGx6UWZlRmo3Qy1YNy1Ya1pnY1k5UDhiN3BuZFU0aXgtQUl3dzhQRVNjVjlKSXY3UmFXTUxBTV95cGNOTE5NMktIdTdMRUNHVWFXZUI5TXhtYklYTjZYckFKWTBKckVWMjVsZmNfcEhoandQajZDaGsza2ZWaElJWXkxaHl4TDN4ZmRNMmFpb0pGaG0xa0otTk5EZ0RCcVZmdw?oc=5",
-   "label": "CONFERMATO",
-   "score": 75,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "Variety",
-     "link": "https://variety.com/2026/shopping/news/avengers-doomsday-trading-cards-autographed-marvel-shop-online-1236964271/"
-    },
-    {
-     "name": "Variety",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPakV6Z2FzanJnV1VvWGJ0NGNrSGx6UWZlRmo3Qy1YNy1Ya1pnY1k5UDhiN3BuZFU0aXgtQUl3dzhQRVNjVjlKSXY3UmFXTUxBTV95cGNOTE5NMktIdTdMRUNHVWFXZUI5TXhtYklYTjZYckFKWTBKckVWMjVsZmNfcEhoandQajZDaGsza2ZWaElJWXkxaHl4TDN4ZmRNMmFpb0pGaG0xa0otTk5EZ0RCcVZmdw?oc=5"
-    }
-   ],
-   "_k": [
-    "652def10db71",
-    "660f44f8358d"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": true,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://variety.com/2026/shopping/news/avengers-doomsday-trading-cards-autographed-marvel-shop-online-1236964271/",
-     "tier": 80
-    },
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPakV6Z2FzanJnV1VvWGJ0NGNrSGx6UWZlRmo3Qy1YNy1Ya1pnY1k5UDhiN3BuZFU0aXgtQUl3dzhQRVNjVjlKSXY3UmFXTUxBTV95cGNOTE5NMktIdTdMRUNHVWFXZUI5TXhtYklYTjZYckFKWTBKckVWMjVsZmNfcEhoandQajZDaGsza2ZWaElJWXkxaHl4TDN4ZmRNMmFpb0pGaG0xa0otTk5EZ0RCcVZmdw?oc=5",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "156dc6bf8fca",
-   "title": "Avengers: Doomsday plot allegedly leaked days before release: Loki killed, Ghost Rider's appearance revealed as insider claims ‘it’s real’",
-   "summary": "",
-   "published": "2026-12-03T14:23:44.000Z",
-   "updated": "2026-12-03T14:23:44.000Z",
-   "firstSeen": "2026-12-04T13:58:03.896Z",
-   "source": "Indiatimes",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPMnFPaHlVeFV5a0xoLXlmWEtXbUJ0Y2FQNmZfSW5jT1NWZ0hSSG5DamlaVFVCSlRVSmtwVm00Q2Y2ZW50bWJxb0YyT0gwUDRqc1ZYWTA5ZVloekhjcEkwR2xuWDlHVjMtU2J5andXSkhCQVhLNnltdE5vdGdZUDRja19CQ2JqQUE1UXkxQmhaUVFNbzdRNzZIZXJHeTJXM3Y4UGNjN2l5S3BVdEg4WlRWR0o3NlBFYWk3VnBNMXVtcFljNC1hTzZOYXRRd0ZMWEJSbEVlcl9ja21GbUZZQUFMYlhOMi1ocUk1Nk55ZFdaOXlaZ25laGxyN2FjZDBzeEVUMmZYSi1pc1d4SmM0eFdCeS1PZ3I3cUZUZ0xPVHQ2MNIBpAJBVV95cUxNY0lNa3dxZ2RubWh1SHdZakQtelBtQWViQUx4eGk3b2MzMG5rR3hfLXoxdWFldnItRUlFMk5WNnpBR01ScjFma09XODY2VzdHc1JhbEtab0ZjWVZQbElQVjFEeGg3TGtFdXJxUFkzQ1I5UFdfaFE1OEhyb1c3dlhVbUNtOElzWHdibTBHZDB1N28zQzZLd19SNTFmUGlpM2hsOUx2ME1IbG1BNXZhb2J3Mk9BS1pLaDU4R2l4UXdPZWVBNEI5LURnRFk5VDVENHF4X3JnWVpHNHJ4ZnVuODJqRU1keWNnWjNDa1YxTmw5dVIyQTBVNjFlaDlEQ2hKMXhNNTlaV01xRlBsbkJvVWxEQlRlQUJrNVdOb2pIclR2eEZiZWlu?oc=5",
-   "label": "LEAK",
-   "score": 23,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Indiatimes",
-     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPMnFPaHlVeFV5a0xoLXlmWEtXbUJ0Y2FQNmZfSW5jT1NWZ0hSSG5DamlaVFVCSlRVSmtwVm00Q2Y2ZW50bWJxb0YyT0gwUDRqc1ZYWTA5ZVloekhjcEkwR2xuWDlHVjMtU2J5andXSkhCQVhLNnltdE5vdGdZUDRja19CQ2JqQUE1UXkxQmhaUVFNbzdRNzZIZXJHeTJXM3Y4UGNjN2l5S3BVdEg4WlRWR0o3NlBFYWk3VnBNMXVtcFljNC1hTzZOYXRRd0ZMWEJSbEVlcl9ja21GbUZZQUFMYlhOMi1ocUk1Nk55ZFdaOXlaZ25laGxyN2FjZDBzeEVUMmZYSi1pc1d4SmM0eFdCeS1PZ3I3cUZUZ0xPVHQ2MNIBpAJBVV95cUxNY0lNa3dxZ2RubWh1SHdZakQtelBtQWViQUx4eGk3b2MzMG5rR3hfLXoxdWFldnItRUlFMk5WNnpBR01ScjFma09XODY2VzdHc1JhbEtab0ZjWVZQbElQVjFEeGg3TGtFdXJxUFkzQ1I5UFdfaFE1OEhyb1c3dlhVbUNtOElzWHdibTBHZDB1N28zQzZLd19SNTFmUGlpM2hsOUx2ME1IbG1BNXZhb2J3Mk9BS1pLaDU4R2l4UXdPZWVBNEI5LURnRFk5VDVENHF4X3JnWVpHNHJ4ZnVuODJqRU1keWNnWjNDa1YxTmw5dVIyQTBVNjFlaDlEQ2hKMXhNNTlaV01xRlBsbkJvVWxEQlRlQUJrNVdOb2pIclR2eEZiZWlu?oc=5"
-    }
-   ],
-   "_k": [
-    "156dc6bf8fca"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": true,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Indiatimes",
-     "domain": "indiatimes.com",
-     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPMnFPaHlVeFV5a0xoLXlmWEtXbUJ0Y2FQNmZfSW5jT1NWZ0hSSG5DamlaVFVCSlRVSmtwVm00Q2Y2ZW50bWJxb0YyT0gwUDRqc1ZYWTA5ZVloekhjcEkwR2xuWDlHVjMtU2J5andXSkhCQVhLNnltdE5vdGdZUDRja19CQ2JqQUE1UXkxQmhaUVFNbzdRNzZIZXJHeTJXM3Y4UGNjN2l5S3BVdEg4WlRWR0o3NlBFYWk3VnBNMXVtcFljNC1hTzZOYXRRd0ZMWEJSbEVlcl9ja21GbUZZQUFMYlhOMi1ocUk1Nk55ZFdaOXlaZ25laGxyN2FjZDBzeEVUMmZYSi1pc1d4SmM0eFdCeS1PZ3I3cUZUZ0xPVHQ2MNIBpAJBVV95cUxNY0lNa3dxZ2RubWh1SHdZakQtelBtQWViQUx4eGk3b2MzMG5rR3hfLXoxdWFldnItRUlFMk5WNnpBR01ScjFma09XODY2VzdHc1JhbEtab0ZjWVZQbElQVjFEeGg3TGtFdXJxUFkzQ1I5UFdfaFE1OEhyb1c3dlhVbUNtOElzWHdibTBHZDB1N28zQzZLd19SNTFmUGlpM2hsOUx2ME1IbG1BNXZhb2J3Mk9BS1pLaDU4R2l4UXdPZWVBNEI5LURnRFk5VDVENHF4X3JnWVpHNHJ4ZnVuODJqRU1keWNnWjNDa1YxTmw5dVIyQTBVNjFlaDlEQ2hKMXhNNTlaV01xRlBsbkJvVWxEQlRlQUJrNVdOb2pIclR2eEZiZWlu?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "e13dbb5d85d9",
-   "title": "Avengers: Doomsday BBFC Rating And Runtime Revealed As First Footage Preview Details Surface",
-   "summary": "",
-   "published": "2026-12-03T13:18:00.000Z",
-   "updated": "2026-12-03T13:36:36.000Z",
-   "firstSeen": "2026-12-03T14:55:31.897Z",
-   "source": "ComicBookMovie.com",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSF9UMDZOUEFXQnJ6YVBDLTJ6ck43NzV1c0RZSUVvaElrWHM5eC1wcW1JY3JkRkZuaTMwMXJPTFhfRWR6Q3d6WjhFc3dtSVdyTllmN3JlVC1yV1kyOElZUC0yeFE2VWJWR2hLZEJEaXc5RUNZQ3M1dXdnNHpPRFdtcGRubG9JaEgzaTdIZ1VnbEp0V0UxNHd3dE9zeXlkM0pEV3ZPYlNDVktSMlVhbGVfNG1BdlNfR2VHWm5jcngzQ2RVV1VBMnFvTXVDMFJRaXQ2cUg0Z3U5ZlJ3cUpQeVY5bzdKMnJhbGFC?oc=5",
-   "label": "RUMOR",
-   "score": 45,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "ComicBookMovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSF9UMDZOUEFXQnJ6YVBDLTJ6ck43NzV1c0RZSUVvaElrWHM5eC1wcW1JY3JkRkZuaTMwMXJPTFhfRWR6Q3d6WjhFc3dtSVdyTllmN3JlVC1yV1kyOElZUC0yeFE2VWJWR2hLZEJEaXc5RUNZQ3M1dXdnNHpPRFdtcGRubG9JaEgzaTdIZ1VnbEp0V0UxNHd3dE9zeXlkM0pEV3ZPYlNDVktSMlVhbGVfNG1BdlNfR2VHWm5jcngzQ2RVV1VBMnFvTXVDMFJRaXQ2cUg0Z3U5ZlJ3cUpQeVY5bzdKMnJhbGFC?oc=5"
-    },
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5udUE5dzRmS3gwa1F5bGd2enRySnZLaXY0bDQwRDh5WTdIUlNYS25OYnFkcEVqVVJvSFV3aTh3clQ3YlhhalIyNjM3eENZV1JLcDBrOXZZa3ZYQnQ0dm5tOThIUUw0Tlk?oc=5"
-    }
-   ],
-   "_k": [
-    "e13dbb5d85d9"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ComicBookMovie.com",
-     "domain": "comicbookmovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSF9UMDZOUEFXQnJ6YVBDLTJ6ck43NzV1c0RZSUVvaElrWHM5eC1wcW1JY3JkRkZuaTMwMXJPTFhfRWR6Q3d6WjhFc3dtSVdyTllmN3JlVC1yV1kyOElZUC0yeFE2VWJWR2hLZEJEaXc5RUNZQ3M1dXdnNHpPRFdtcGRubG9JaEgzaTdIZ1VnbEp0V0UxNHd3dE9zeXlkM0pEV3ZPYlNDVktSMlVhbGVfNG1BdlNfR2VHWm5jcngzQ2RVV1VBMnFvTXVDMFJRaXQ2cUg0Z3U5ZlJ3cUpQeVY5bzdKMnJhbGFC?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5udUE5dzRmS3gwa1F5bGd2enRySnZLaXY0bDQwRDh5WTdIUlNYS25OYnFkcEVqVVJvSFV3aTh3clQ3YlhhalIyNjM3eENZV1JLcDBrOXZZa3ZYQnQ0dm5tOThIUUw0Tlk?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "5595ab4bb917",
-   "title": "Avengers: Doomsday, il finale non è ancora deciso? La rivelazione inaspettata di Pedro Pascal",
-   "summary": "",
-   "published": "2026-12-03T13:20:00.000Z",
-   "updated": "2026-12-03T13:20:00.000Z",
-   "firstSeen": "2026-12-03T14:55:31.897Z",
-   "source": "ComingSoon.it",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWFRyajFPRzdQUU50QVFlUktHZ0JGX1Q3N2tPSmxaWmtyRjNaLXRiZkp6dWVidHljUUIyaE41N3kzWGhXWmxWZ3hmVmR3bXdicy1UeXlyYVc3NzdZb2kxSFBJM1pjVjYtcm1YcVhCOEpHR3hmZjY1SEphZkgzRUhzTlVPWldXc3B4MFZUbkIxcG1hRDl6elYwZklOT2FTdnloRVRNZ1pZd25fUFdZczJyQUtGRGE2M1dXZURZeEt3?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ComingSoon.it",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWFRyajFPRzdQUU50QVFlUktHZ0JGX1Q3N2tPSmxaWmtyRjNaLXRiZkp6dWVidHljUUIyaE41N3kzWGhXWmxWZ3hmVmR3bXdicy1UeXlyYVc3NzdZb2kxSFBJM1pjVjYtcm1YcVhCOEpHR3hmZjY1SEphZkgzRUhzTlVPWldXc3B4MFZUbkIxcG1hRDl6elYwZklOT2FTdnloRVRNZ1pZd25fUFdZczJyQUtGRGE2M1dXZURZeEt3?oc=5"
-    }
-   ],
-   "_k": [
-    "5595ab4bb917"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ComingSoon.it",
-     "domain": "comingsoon.it",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWFRyajFPRzdQUU50QVFlUktHZ0JGX1Q3N2tPSmxaWmtyRjNaLXRiZkp6dWVidHljUUIyaE41N3kzWGhXWmxWZ3hmVmR3bXdicy1UeXlyYVc3NzdZb2kxSFBJM1pjVjYtcm1YcVhCOEpHR3hmZjY1SEphZkgzRUhzTlVPWldXc3B4MFZUbkIxcG1hRDl6elYwZklOT2FTdnloRVRNZ1pZd25fUFdZczJyQUtGRGE2M1dXZURZeEt3?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "e5285cb3781f",
-   "title": "'Avengers: Doomsday' takes over São Paulo",
-   "summary": "",
-   "published": "2026-12-03T08:02:54.000Z",
-   "updated": "2026-12-03T13:08:43.000Z",
-   "firstSeen": "2026-12-03T17:05:30.682Z",
-   "source": "Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWHZzM2tDbHlsRmprU2dVNDlZU1ZsMi1KN3hncWR5UDJBYUR6RDctbVByeEc1a2RWaEU1d0pNUFF1TnVRRHpXTjlXMUlwU0xRTjNVRkxKMnRDX2c0MUtjaXBTaVM0emhLZHNTSGVBSlo5eUZwbGFkR0tYby1HeEVmSzBXbHRoZw?oc=5",
-   "label": "RUMOR",
-   "score": 45,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "ABC News - Breaking News, Latest News and Videos",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LeTVQOGt4YjB2dWdOdVYyQ21MUjI5LXB0Uy1oVk5WZFVhWjFRcVJqQ21wZVpNV3hrWVV1YUk0UW5ybjY1aFJrS0hQTkI?oc=5"
-    },
-    {
-     "name": "Yahoo",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWHZzM2tDbHlsRmprU2dVNDlZU1ZsMi1KN3hncWR5UDJBYUR6RDctbVByeEc1a2RWaEU1d0pNUFF1TnVRRHpXTjlXMUlwU0xRTjNVRkxKMnRDX2c0MUtjaXBTaVM0emhLZHNTSGVBSlo5eUZwbGFkR0tYby1HeEVmSzBXbHRoZw?oc=5"
-    }
-   ],
-   "_k": [
-    "e5285cb3781f",
-    "d4f0172cadba"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ABC News - Breaking News, Latest News and Videos",
-     "domain": "abcnews.com",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LeTVQOGt4YjB2dWdOdVYyQ21MUjI5LXB0Uy1oVk5WZFVhWjFRcVJqQ21wZVpNV3hrWVV1YUk0UW5ybjY1aFJrS0hQTkI?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Yahoo",
-     "domain": "yahoo.com",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWHZzM2tDbHlsRmprU2dVNDlZU1ZsMi1KN3hncWR5UDJBYUR6RDctbVByeEc1a2RWaEU1d0pNUFF1TnVRRHpXTjlXMUlwU0xRTjNVRkxKMnRDX2c0MUtjaXBTaVM0emhLZHNTSGVBSlo5eUZwbGFkR0tYby1HeEVmSzBXbHRoZw?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "c0ed546bd0fe",
-   "title": "Predicting Which 10 Avengers: Doomsday Characters Will Get The Most Screen Time",
-   "summary": "",
-   "published": "2026-12-03T13:00:19.000Z",
-   "updated": "2026-12-03T13:00:19.000Z",
-   "firstSeen": "2026-12-03T17:05:30.682Z",
-   "source": "ScreenRant",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcGVQYlZackExRTljc1FZdHZianFjYXdYQXJKMnpURUNRNnpUMEIwU2JnSEFFaWE4N2kxSldxOTQwbndCTnpMY3JkQktrdWswV3gwNExhQ19PUTNpNS1KMDZMWGZuME1HWEhoanQ5dDRzMDkxRUMzcGhvVDFldlNZaEd0OWVGRjVWSWhHTkx3UQ?oc=5",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcGVQYlZackExRTljc1FZdHZianFjYXdYQXJKMnpURUNRNnpUMEIwU2JnSEFFaWE4N2kxSldxOTQwbndCTnpMY3JkQktrdWswV3gwNExhQ19PUTNpNS1KMDZMWGZuME1HWEhoanQ5dDRzMDkxRUMzcGhvVDFldlNZaEd0OWVGRjVWSWhHTkx3UQ?oc=5"
-    }
-   ],
-   "_k": [
-    "c0ed546bd0fe"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcGVQYlZackExRTljc1FZdHZianFjYXdYQXJKMnpURUNRNnpUMEIwU2JnSEFFaWE4N2kxSldxOTQwbndCTnpMY3JkQktrdWswV3gwNExhQ19PUTNpNS1KMDZMWGZuME1HWEhoanQ5dDRzMDkxRUMzcGhvVDFldlNZaEd0OWVGRjVWSWhHTkx3UQ?oc=5",
-     "tier": 60
-    }
-   ]
-  },
-  {
-   "id": "68e1569dffc4",
-   "title": "Loki Star Owen Wilson Confirms Avengers: Doomsday Return — Teases Scenes With \"Iconic\" Characters",
-   "summary": "",
-   "published": "2026-12-03T12:49:00.000Z",
-   "updated": "2026-12-03T12:49:00.000Z",
-   "firstSeen": "2026-12-03T14:55:31.897Z",
-   "source": "ComicBookMovie.com",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYlBFQXVBY0ZaZFkxdllYT0d5OGpVWERpeWZJMGtPM0NWVGNrYlJKalo4bjZxR2dZaUNfdXZ4TDJ0N0pVNl9UVVprQXFhaFJqMlhFUVE4aTJUaTFvMFdCbF9QWExJM1FOc3VETXZIQlJINEdMUEg4Yzh6endrYWxXbFpBTElkN2pzMzljRzVmNjZyT2szMzc2Q19fTDJOeG4ycXEtMEFWaWZOWXhHTjZNM2RMWUVIcW90MVFpMDdPNkxPcWx5dDNsYnNBSWVhdE5lak5YRlpfUDVYUC05bkNxamNOSklHYmVoM3c?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ComicBookMovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYlBFQXVBY0ZaZFkxdllYT0d5OGpVWERpeWZJMGtPM0NWVGNrYlJKalo4bjZxR2dZaUNfdXZ4TDJ0N0pVNl9UVVprQXFhaFJqMlhFUVE4aTJUaTFvMFdCbF9QWExJM1FOc3VETXZIQlJINEdMUEg4Yzh6endrYWxXbFpBTElkN2pzMzljRzVmNjZyT2szMzc2Q19fTDJOeG4ycXEtMEFWaWZOWXhHTjZNM2RMWUVIcW90MVFpMDdPNkxPcWx5dDNsYnNBSWVhdE5lak5YRlpfUDVYUC05bkNxamNOSklHYmVoM3c?oc=5"
-    }
-   ],
-   "_k": [
-    "68e1569dffc4"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ComicBookMovie.com",
-     "domain": "comicbookmovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYlBFQXVBY0ZaZFkxdllYT0d5OGpVWERpeWZJMGtPM0NWVGNrYlJKalo4bjZxR2dZaUNfdXZ4TDJ0N0pVNl9UVVprQXFhaFJqMlhFUVE4aTJUaTFvMFdCbF9QWExJM1FOc3VETXZIQlJINEdMUEg4Yzh6endrYWxXbFpBTElkN2pzMzljRzVmNjZyT2szMzc2Q19fTDJOeG4ycXEtMEFWaWZOWXhHTjZNM2RMWUVIcW90MVFpMDdPNkxPcWx5dDNsYnNBSWVhdE5lak5YRlpfUDVYUC05bkNxamNOSklHYmVoM3c?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "b14d2f623422",
-   "title": "5 Years Later, Marvel Officially Teases The Eternals’ Doomsday Return With New Release",
-   "summary": "",
-   "published": "2026-12-03T12:30:20.000Z",
-   "updated": "2026-12-03T12:30:20.000Z",
-   "firstSeen": "2026-12-03T21:25:34.296Z",
-   "source": "ScreenRant",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbG1LTEFjTzlLUHZRbFRXR2hrcFBHa2QyajZZT0pPQkFRVnR2OVZMci1vdGpBeGVkRU5xTk9NeFNpS1AxMmpjNVAyUTFna2NNdmxiQ3pGVnJvc1gwX0xyU0QyelFwRWtFeFUtWG9yWEd6aWYxMDMtUEhEdHV5U0N3dlNsblVSVUhD?oc=5",
-   "label": "RUMOR",
-   "score": 52,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbG1LTEFjTzlLUHZRbFRXR2hrcFBHa2QyajZZT0pPQkFRVnR2OVZMci1vdGpBeGVkRU5xTk9NeFNpS1AxMmpjNVAyUTFna2NNdmxiQ3pGVnJvc1gwX0xyU0QyelFwRWtFeFUtWG9yWEd6aWYxMDMtUEhEdHV5U0N3dlNsblVSVUhD?oc=5"
-    }
-   ],
-   "_k": [
-    "b14d2f623422"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": true,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbG1LTEFjTzlLUHZRbFRXR2hrcFBHa2QyajZZT0pPQkFRVnR2OVZMci1vdGpBeGVkRU5xTk9NeFNpS1AxMmpjNVAyUTFna2NNdmxiQ3pGVnJvc1gwX0xyU0QyelFwRWtFeFUtWG9yWEd6aWYxMDMtUEhEdHV5U0N3dlNsblVSVUhD?oc=5",
-     "tier": 60
-    }
-   ]
-  },
-  {
-   "id": "65f2333664cf",
-   "title": "Owen Wilson tornerà nei panni di Mobius in Avengers: Doomsday",
-   "summary": "",
-   "published": "2026-12-03T12:04:46.000Z",
-   "updated": "2026-12-03T12:04:46.000Z",
-   "firstSeen": "2026-12-03T12:25:27.123Z",
-   "source": "Thinkmovies",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON2lOUW9BMWVXYVBockZKd2tfTTdRTGlGZnJhMlJKTXBzOXBOMjdSOG5RQ0lGVzlQdTlGbmZrTFUtZF9ubGU5YjhTV0lVbGpBeFZFTXp0YjVVWGszSndjNXdEeG8wNGpsblBQcjZZZExKZ1g0MHl3NmtBNHNuNjBieHpNcGMtWTlaZEoydlZoeDFXUQ?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Thinkmovies",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON2lOUW9BMWVXYVBockZKd2tfTTdRTGlGZnJhMlJKTXBzOXBOMjdSOG5RQ0lGVzlQdTlGbmZrTFUtZF9ubGU5YjhTV0lVbGpBeFZFTXp0YjVVWGszSndjNXdEeG8wNGpsblBQcjZZZExKZ1g0MHl3NmtBNHNuNjBieHpNcGMtWTlaZEoydlZoeDFXUQ?oc=5"
-    }
-   ],
-   "_k": [
-    "65f2333664cf"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Thinkmovies",
-     "domain": "thinkmovies.it",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON2lOUW9BMWVXYVBockZKd2tfTTdRTGlGZnJhMlJKTXBzOXBOMjdSOG5RQ0lGVzlQdTlGbmZrTFUtZF9ubGU5YjhTV0lVbGpBeFZFTXp0YjVVWGszSndjNXdEeG8wNGpsblBQcjZZZExKZ1g0MHl3NmtBNHNuNjBieHpNcGMtWTlaZEoydlZoeDFXUQ?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "930cd9e2ba94",
-   "title": "Marvel fans debate if Thor will keep the Odinforce after Avengers: Doomsday, and some think Doctor Doom will kill him",
-   "summary": "",
-   "published": "2026-12-03T10:49:22.000Z",
-   "updated": "2026-12-03T10:49:22.000Z",
-   "firstSeen": "2026-12-04T06:06:11.013Z",
-   "source": "Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNlJEaDJDRFUtc1FDaEdKZ3d2UlNVd2VTUVRTcDkyUS1ueG1mUmExNjhhWG00NjVJdmgtSDNGOVlVUi1JRElURkJJc3hFejNCQXdYZFRIZ01ZOTJaenZNVWJvWEtxblRxSUJCdVpqS1I4aVNSUnhBdDllekhvYVFwcHlhbWt1eEg5dU02SzgzLVhBMUZ0MWl0R0dzZw?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Yahoo",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNlJEaDJDRFUtc1FDaEdKZ3d2UlNVd2VTUVRTcDkyUS1ueG1mUmExNjhhWG00NjVJdmgtSDNGOVlVUi1JRElURkJJc3hFejNCQXdYZFRIZ01ZOTJaenZNVWJvWEtxblRxSUJCdVpqS1I4aVNSUnhBdDllekhvYVFwcHlhbWt1eEg5dU02SzgzLVhBMUZ0MWl0R0dzZw?oc=5"
-    }
-   ],
-   "_k": [
-    "930cd9e2ba94"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Yahoo",
-     "domain": "yahoo.com",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNlJEaDJDRFUtc1FDaEdKZ3d2UlNVd2VTUVRTcDkyUS1ueG1mUmExNjhhWG00NjVJdmgtSDNGOVlVUi1JRElURkJJc3hFejNCQXdYZFRIZ01ZOTJaenZNVWJvWEtxblRxSUJCdVpqS1I4aVNSUnhBdDllekhvYVFwcHlhbWt1eEg5dU02SzgzLVhBMUZ0MWl0R0dzZw?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "088c70fd0126",
-   "title": "Avengers: Doomsday, uno spoiler bello grosso",
-   "summary": "",
-   "published": "2026-12-03T10:35:12.000Z",
-   "updated": "2026-12-03T10:35:12.000Z",
-   "firstSeen": "2026-12-03T14:55:31.897Z",
-   "source": "screenWEEK",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40VkMzRm5Sb29yems5bkJta0VXTWdsWkZFbEJGSnQzQVVxRkw2VGV5RVNEQVA0OUN6SjJzTGs4aW4tRU5STFNJU0Y4Q2lHcGVlQlZOeUJoUTBJa0R3SFJFZXhvY1NVemVjdEtnX0RXcHlxdFc1N2ZkbtIBfkFVX3lxTFBPaXBhT2RsaEtxWjBxeWdUNzJBdXphRlhEYXZ3NU5CY1kza0pZV1hWQjZBUU5TYi1RdXRRZEpJaWQxTUNyY0pFcTZHMTVETVd5NW9KZTA0S1ozeHZId1A3LW9oQjctTGR3TzUwNzdVdHlRSDNSaFRsc0JwUTVkdw?oc=5",
-   "label": "LEAK",
-   "score": 31,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "screenWEEK",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40VkMzRm5Sb29yems5bkJta0VXTWdsWkZFbEJGSnQzQVVxRkw2VGV5RVNEQVA0OUN6SjJzTGs4aW4tRU5STFNJU0Y4Q2lHcGVlQlZOeUJoUTBJa0R3SFJFZXhvY1NVemVjdEtnX0RXcHlxdFc1N2ZkbtIBfkFVX3lxTFBPaXBhT2RsaEtxWjBxeWdUNzJBdXphRlhEYXZ3NU5CY1kza0pZV1hWQjZBUU5TYi1RdXRRZEpJaWQxTUNyY0pFcTZHMTVETVd5NW9KZTA0S1ozeHZId1A3LW9oQjctTGR3TzUwNzdVdHlRSDNSaFRsc0JwUTVkdw?oc=5"
-    }
-   ],
-   "_k": [
-    "088c70fd0126"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "screenWEEK",
-     "domain": "screenweek.it",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40VkMzRm5Sb29yems5bkJta0VXTWdsWkZFbEJGSnQzQVVxRkw2VGV5RVNEQVA0OUN6SjJzTGs4aW4tRU5STFNJU0Y4Q2lHcGVlQlZOeUJoUTBJa0R3SFJFZXhvY1NVemVjdEtnX0RXcHlxdFc1N2ZkbtIBfkFVX3lxTFBPaXBhT2RsaEtxWjBxeWdUNzJBdXphRlhEYXZ3NU5CY1kza0pZV1hWQjZBUU5TYi1RdXRRZEpJaWQxTUNyY0pFcTZHMTVETVd5NW9KZTA0S1ozeHZId1A3LW9oQjctTGR3TzUwNzdVdHlRSDNSaFRsc0JwUTVkdw?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "b468af6ce494",
-   "title": "Avengers: Doomsday Spoilers: 5 Things The Leaked Spider-Man: Brand New Day Stinger Reveals About The Movie",
-   "summary": "",
-   "published": "2026-12-02T20:05:00.000Z",
-   "updated": "2026-12-03T10:21:27.000Z",
-   "firstSeen": "2026-12-02T21:44:25.525Z",
-   "source": "ComicBookMovie.com",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdmJxWGZyLW05R3NucHB4enBHTUR4QjdPY2xnZ016aURoTEpEWmRIR1JKeTFuMTdsWG9pZHVibC1EbmtuTHBBS3lOV2x1a3M1ZFMyN3BrTVBUVklWQ1ZSQWVtaWpSUVJrNVBkenhBNFJuZU11YU1JZ0VrWnJpa2lmU3Z3bFVQeEhzNzVEeEhjdDFVMi1lSkRtUmxwNkV1NlUtWWdWY0ZiTnBVRTRjWkN2S0lJQkkzcGx6Si1LNGpmZlI0UDQwTC1LcWkzS015LVlWNF81UmU1NFV0azl3eHlRWGUwbHB5VE9sbEZ3UmoycGU5SnFkR25adw?oc=5",
-   "label": "LEAK",
-   "score": 41,
-   "sourcesCount": 4,
-   "sources": [
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WdVJLVlJjSTYwZW5Pb0hzTG10ZUVsNkxIdEhoOERJdmVPbGdnYzgwend1UXlPUlNzYjlES3RuSlBZMUp4c1gxaGNRZGdFV3FOYXJkWm1LcFNqSEFNREhRVzBEc2JWYm8?oc=5"
-    },
-    {
-     "name": "ComicBookMovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdmJxWGZyLW05R3NucHB4enBHTUR4QjdPY2xnZ016aURoTEpEWmRIR1JKeTFuMTdsWG9pZHVibC1EbmtuTHBBS3lOV2x1a3M1ZFMyN3BrTVBUVklWQ1ZSQWVtaWpSUVJrNVBkenhBNFJuZU11YU1JZ0VrWnJpa2lmU3Z3bFVQeEhzNzVEeEhjdDFVMi1lSkRtUmxwNkV1NlUtWWdWY0ZiTnBVRTRjWkN2S0lJQkkzcGx6Si1LNGpmZlI0UDQwTC1LcWkzS015LVlWNF81UmU1NFV0azl3eHlRWGUwbHB5VE9sbEZ3UmoycGU5SnFkR25adw?oc=5"
-    },
-    {
-     "name": "ComicBookMovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdzhzS0pIOEotRThGaHd6dU04eFQ0a2JEMU5hbGRoeU1TRXVlVFhDLXBfN1YtQm5jbWM0R0MwdDVyT2VtS0hoM1FFdlRfelVNSDNqQmVrNm5pTzZmNzdXNmZkN1NfeVMxWk5IS0dKWWVaZTBoVUNoYnlfcVhxUllQd0QxSndrUlZ4WS14WWV4RnNtNDJEeG1ZZGd0bmVQZ2RMTTNPTXV2alMxanVnSGQtbmJWMGw5UFpqX3JRU3NEc2FqczlnSUhXTHpscFNPZS1veW02azNpZDlDeVgzYjhfQlZBLUp2eVBYakY3YnNkZDJGaVI0TjMwNg?oc=5"
-    },
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXNzNESEd6a1FUT3NVRk9lRTFfRk1iOEcwMUd0MUtxUWNITHQ5MDlJMVExTlZMTElxendIYTF0b1hlbURDeExmMUppaklkSHIwbElUOG1rODFEMVpQZ1ZLLTJXSQ?oc=5"
-    }
-   ],
-   "_k": [
-    "b468af6ce494"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WdVJLVlJjSTYwZW5Pb0hzTG10ZUVsNkxIdEhoOERJdmVPbGdnYzgwend1UXlPUlNzYjlES3RuSlBZMUp4c1gxaGNRZGdFV3FOYXJkWm1LcFNqSEFNREhRVzBEc2JWYm8?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "ComicBookMovie.com",
-     "domain": "comicbookmovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdmJxWGZyLW05R3NucHB4enBHTUR4QjdPY2xnZ016aURoTEpEWmRIR1JKeTFuMTdsWG9pZHVibC1EbmtuTHBBS3lOV2x1a3M1ZFMyN3BrTVBUVklWQ1ZSQWVtaWpSUVJrNVBkenhBNFJuZU11YU1JZ0VrWnJpa2lmU3Z3bFVQeEhzNzVEeEhjdDFVMi1lSkRtUmxwNkV1NlUtWWdWY0ZiTnBVRTRjWkN2S0lJQkkzcGx6Si1LNGpmZlI0UDQwTC1LcWkzS015LVlWNF81UmU1NFV0azl3eHlRWGUwbHB5VE9sbEZ3UmoycGU5SnFkR25adw?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "ComicBookMovie.com",
-     "domain": "comicbookmovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdzhzS0pIOEotRThGaHd6dU04eFQ0a2JEMU5hbGRoeU1TRXVlVFhDLXBfN1YtQm5jbWM0R0MwdDVyT2VtS0hoM1FFdlRfelVNSDNqQmVrNm5pTzZmNzdXNmZkN1NfeVMxWk5IS0dKWWVaZTBoVUNoYnlfcVhxUllQd0QxSndrUlZ4WS14WWV4RnNtNDJEeG1ZZGd0bmVQZ2RMTTNPTXV2alMxanVnSGQtbmJWMGw5UFpqX3JRU3NEc2FqczlnSUhXTHpscFNPZS1veW02azNpZDlDeVgzYjhfQlZBLUp2eVBYakY3YnNkZDJGaVI0TjMwNg?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXNzNESEd6a1FUT3NVRk9lRTFfRk1iOEcwMUd0MUtxUWNITHQ5MDlJMVExTlZMTElxendIYTF0b1hlbURDeExmMUppaklkSHIwbElUOG1rODFEMVpQZ1ZLLTJXSQ?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "c4a9025c9d9b",
-   "title": "Spider-Man: Brand New Day, trapela la nuova scena post-credit: svelati indizi chiave su Avengers: Doomsday",
-   "summary": "",
-   "published": "2026-12-03T09:40:00.000Z",
-   "updated": "2026-12-03T09:40:00.000Z",
-   "firstSeen": "2026-12-04T15:13:44.247Z",
-   "source": "ComingSoon.it",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMHpWRndFLUg2ZFlMVm80NHJ0Y0ZHdklRTVl6bGZhb1prdnFxcGY5VjF6YkVNVDVYWGR2LVFJdHBWYWpHUjhnS3REckNNc0E3TDFNY24zRkNfU05pemN1X1E4aTlKUWhaMUhWWXotTGNPMkdFeFB0NWMxTGVtZlY5Um9qOEJINTd1RUNaczZFaFZSYmpaNEhmZ1Zza3VKQTZXaGVjRndCa2NEUmtyMV82LXpiODRsbFlvMURVX1NR?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ComingSoon.it",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMHpWRndFLUg2ZFlMVm80NHJ0Y0ZHdklRTVl6bGZhb1prdnFxcGY5VjF6YkVNVDVYWGR2LVFJdHBWYWpHUjhnS3REckNNc0E3TDFNY24zRkNfU05pemN1X1E4aTlKUWhaMUhWWXotTGNPMkdFeFB0NWMxTGVtZlY5Um9qOEJINTd1RUNaczZFaFZSYmpaNEhmZ1Zza3VKQTZXaGVjRndCa2NEUmtyMV82LXpiODRsbFlvMURVX1NR?oc=5"
-    }
-   ],
-   "_k": [
-    "c4a9025c9d9b"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ComingSoon.it",
-     "domain": "comingsoon.it",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMHpWRndFLUg2ZFlMVm80NHJ0Y0ZHdklRTVl6bGZhb1prdnFxcGY5VjF6YkVNVDVYWGR2LVFJdHBWYWpHUjhnS3REckNNc0E3TDFNY24zRkNfU05pemN1X1E4aTlKUWhaMUhWWXotTGNPMkdFeFB0NWMxTGVtZlY5Um9qOEJINTd1RUNaczZFaFZSYmpaNEhmZ1Zza3VKQTZXaGVjRndCa2NEUmtyMV82LXpiODRsbFlvMURVX1NR?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6497,7 +6509,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Deadline",
@@ -6509,13 +6521,13 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 96
+   "kept": 94
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 40,
-   "kept": 31
+   "read": 37,
+   "kept": 28
   },
   {
    "name": "Google News IT",
