@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-04T22:58:18.831Z",
+ "generatedAt": "2026-12-04T23:58:06.178Z",
  "items": [
+  {
+   "id": "144f55aea884",
+   "title": "Chris Evans Is Officially the King of Prime Video Ahead of ‘Avengers: Doomsday’",
+   "summary": "Red One, starring Johnson and Evans, is officially rewriting history on streaming after flopping at the box office.",
+   "published": "2026-12-04T23:45:12.000Z",
+   "updated": "2026-12-04T23:45:12.000Z",
+   "firstSeen": "2026-12-04T23:58:06.178Z",
+   "source": "Collider",
+   "link": "https://collider.com/chris-evans-dwayne-johnson-red-one-streaming-success-prime-video-december-2026/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/chris-evans-dwayne-johnson-red-one-streaming-success-prime-video-december-2026/"
+    }
+   ],
+   "_k": [
+    "144f55aea884"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": true,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/chris-evans-dwayne-johnson-red-one-streaming-success-prime-video-december-2026/",
+     "tier": 65
+    }
+   ]
+  },
   {
    "id": "b28277846238",
    "title": "Tobey Maguire’s Spider-Man Officially Sets Return Ahead of ‘Avengers: Doomsday’",
@@ -75,6 +114,45 @@
      "name": "House of Heat°",
      "domain": "houseofheat.co",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pdFRpZi1CcHlicFRMUDJ2dENsV2hOT1pOdXZ4LVVRMmxyMmJndGxaeHliSGtIb2stN0xHaEROTmFYZUxkMVU1c0dkc0kxdU1DOElZMGF5dUp5SnJjcVlTSVU5TFlGWGZpNnNGNDNNSWZOR0N4Y0xLVGpQeThfLWc?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "3cdac0ddd909",
+   "title": "Man charges at Chris Hemsworth mid-interview at 'Avengers: Doomsday' event",
+   "summary": "",
+   "published": "2026-12-04T21:47:15.000Z",
+   "updated": "2026-12-04T21:47:15.000Z",
+   "firstSeen": "2026-12-04T23:58:06.178Z",
+   "source": "Good Morning America",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUHMxVDhFbFJKX3hWRTRDSUFvV080RnJOdFRnZDFOTnZabmVTSVNIRE53bm9DdDlzUmdEVzhZT0lKOFpGR0x0WmRZM0tvYURuYkh5T1VKVGl5LXp1SmVZbDhMbU5OUXlURkVNTWJGSXphNHhaVURXQWV4eEZ4aFBuYXVZN0o1TWRsMkxGWEloMHdGa2pCWG5lM1BaSGM0dGVsUlEwblVLVUhuZTZfb1FsZHVlVjBqQdIBuwFBVV95cUxNWi1ZZ3hSQWNlVkV0Uml3Zl9aNUxWNzBqXzZSUTZJc2hGUEI5SVRwR08wcU00R3NLYnR6NnltandhU2dLeWhtc3M1OVRxV0JCSlRXVHNwUG4yV2lzaUl2TEdLS1JzY1ptYkpmaXFySHRiMGNOWldMNkNEV290S2FrdTN2UUlaLUVEemwtZ1VuQXJUOU1pYUE3ZFJtY3VONFdNUDRGRFQzRnpPWnlyRGdHSlZjQVd3ZkhOZXVj?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Good Morning America",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUHMxVDhFbFJKX3hWRTRDSUFvV080RnJOdFRnZDFOTnZabmVTSVNIRE53bm9DdDlzUmdEVzhZT0lKOFpGR0x0WmRZM0tvYURuYkh5T1VKVGl5LXp1SmVZbDhMbU5OUXlURkVNTWJGSXphNHhaVURXQWV4eEZ4aFBuYXVZN0o1TWRsMkxGWEloMHdGa2pCWG5lM1BaSGM0dGVsUlEwblVLVUhuZTZfb1FsZHVlVjBqQdIBuwFBVV95cUxNWi1ZZ3hSQWNlVkV0Uml3Zl9aNUxWNzBqXzZSUTZJc2hGUEI5SVRwR08wcU00R3NLYnR6NnltandhU2dLeWhtc3M1OVRxV0JCSlRXVHNwUG4yV2lzaUl2TEdLS1JzY1ptYkpmaXFySHRiMGNOWldMNkNEV290S2FrdTN2UUlaLUVEemwtZ1VuQXJUOU1pYUE3ZFJtY3VONFdNUDRGRFQzRnpPWnlyRGdHSlZjQVd3ZkhOZXVj?oc=5"
+    }
+   ],
+   "_k": [
+    "3cdac0ddd909"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Good Morning America",
+     "domain": "goodmorningamerica.com",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUHMxVDhFbFJKX3hWRTRDSUFvV080RnJOdFRnZDFOTnZabmVTSVNIRE53bm9DdDlzUmdEVzhZT0lKOFpGR0x0WmRZM0tvYURuYkh5T1VKVGl5LXp1SmVZbDhMbU5OUXlURkVNTWJGSXphNHhaVURXQWV4eEZ4aFBuYXVZN0o1TWRsMkxGWEloMHdGa2pCWG5lM1BaSGM0dGVsUlEwblVLVUhuZTZfb1FsZHVlVjBqQdIBuwFBVV95cUxNWi1ZZ3hSQWNlVkV0Uml3Zl9aNUxWNzBqXzZSUTZJc2hGUEI5SVRwR08wcU00R3NLYnR6NnltandhU2dLeWhtc3M1OVRxV0JCSlRXVHNwUG4yV2lzaUl2TEdLS1JzY1ptYkpmaXFySHRiMGNOWldMNkNEV290S2FrdTN2UUlaLUVEemwtZ1VuQXJUOU1pYUE3ZFJtY3VONFdNUDRGRFQzRnpPWnlyRGdHSlZjQVd3ZkhOZXVj?oc=5",
      "tier": 50
     }
    ]
@@ -296,15 +374,20 @@
    "link": "https://screenrant.com/avengers-doomsday-captain-marvel-role-confirmed/",
    "label": "RUMOR",
    "score": 52,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "ScreenRant",
      "link": "https://screenrant.com/avengers-doomsday-captain-marvel-role-confirmed/"
+    },
+    {
+     "name": "ScreenRant",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44X1BoZWNDbVB4OE5TOFJCS2Z2RFNVTHZZRWhJLThKM2xHLW1oSTFZRkZ5TEtiOVY5UFF6aVY1Vy1DTGpUQV9SYkVxbEdudWN0VTFlM1N3TmNuVkJENmhZY2ZwNi1SYzE0ZTFTNUlHRHZhWWJWbHFTQzdfaw?oc=5"
     }
    ],
    "_k": [
-    "a1827a722a49"
+    "a1827a722a49",
+    "be1b506cfba1"
    ],
    "_t": 60,
    "_f": {
@@ -320,6 +403,12 @@
      "name": "ScreenRant",
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-doomsday-captain-marvel-role-confirmed/",
+     "tier": 60
+    },
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44X1BoZWNDbVB4OE5TOFJCS2Z2RFNVTHZZRWhJLThKM2xHLW1oSTFZRkZ5TEtiOVY5UFF6aVY1Vy1DTGpUQV9SYkVxbEdudWN0VTFlM1N3TmNuVkJENmhZY2ZwNi1SYzE0ZTFTNUlHRHZhWWJWbHFTQzdfaw?oc=5",
      "tier": 60
     }
    ]
@@ -6527,95 +6616,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "1936aea75cb6",
-   "title": "Avengers: Doomsday Promo Stars Chris Evans, Chris Hemsworth, And Chris Pratt — Is Star-Lord Returning?",
-   "summary": "",
-   "published": "2026-12-03T23:02:38.000Z",
-   "updated": "2026-12-03T23:02:38.000Z",
-   "firstSeen": "2026-12-04T01:35:24.618Z",
-   "source": "IMDb",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQN2dlLVNQd1RGalpsZTVhVU4xTW5vSjZLWWZhZU9TVWRIbXZBRGpNaGxtMTNWYXdXOGF6SDBtNUYtZzNJYkdRNTRhQ0ZxanZxSm9nUlBhaEhzU2REcGpldlA5REhUcW8?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQN2dlLVNQd1RGalpsZTVhVU4xTW5vSjZLWWZhZU9TVWRIbXZBRGpNaGxtMTNWYXdXOGF6SDBtNUYtZzNJYkdRNTRhQ0ZxanZxSm9nUlBhaEhzU2REcGpldlA5REhUcW8?oc=5"
-    }
-   ],
-   "_k": [
-    "1936aea75cb6"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQN2dlLVNQd1RGalpsZTVhVU4xTW5vSjZLWWZhZU9TVWRIbXZBRGpNaGxtMTNWYXdXOGF6SDBtNUYtZzNJYkdRNTRhQ0ZxanZxSm9nUlBhaEhzU2REcGpldlA5REhUcW8?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "545b921cff71",
-   "title": "Channing Tatum’s Gambit Gets Massive Power Upgrade & Professor X Fights Doom In New Avengers: Doomsday Footage",
-   "summary": "Marvel Studios has officially debuted new Avengers: Doomsday footage weeks before the MCU movie's theatrical release, showcasing more action.",
-   "published": "2026-12-03T22:54:38.000Z",
-   "updated": "2026-12-03T22:54:38.000Z",
-   "firstSeen": "2026-12-03T23:13:36.125Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-footage-gambit-power-upgrade-professor-x-doom-fight/",
-   "label": "RUMOR",
-   "score": 52,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-footage-gambit-power-upgrade-professor-x-doom-fight/"
-    },
-    {
-     "name": "ScreenRant",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLW9OakZ3a0Y5dktEZHJwNmRBYmhSUENjVy1Hb0xSdzVjdHg0c1lrYUxsUXpyZFNSLWdPcDgzLUcyRGUzN3BTWVpfNGVyZ1hZY2tTa18xNXZ5aEhDVUMwdklic3hheWVDUHdzanVpYXVWSGJVQVRRaUdnX0RPU1JFMnlhcWpQWE5Fb3dnUDdRMjFkV0FPS1V6aw?oc=5"
-    }
-   ],
-   "_k": [
-    "545b921cff71",
-    "44b95f51cb07"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": true,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-footage-gambit-power-upgrade-professor-x-doom-fight/",
-     "tier": 60
-    },
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLW9OakZ3a0Y5dktEZHJwNmRBYmhSUENjVy1Hb0xSdzVjdHg0c1lrYUxsUXpyZFNSLWdPcDgzLUcyRGUzN3BTWVpfNGVyZ1hZY2tTa18xNXZ5aEhDVUMwdklic3hheWVDUHdzanVpYXVWSGJVQVRRaUdnX0RPU1JFMnlhcWpQWE5Fb3dnUDdRMjFkV0FPS1V6aw?oc=5",
-     "tier": 60
-    }
-   ]
   }
  ],
  "status": [
@@ -6628,7 +6628,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Deadline",
@@ -6640,13 +6640,13 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 93
+   "kept": 94
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 50,
-   "kept": 38
+   "read": 49,
+   "kept": 36
   },
   {
    "name": "Google News IT",
