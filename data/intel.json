@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-04T03:27:55.486Z",
+ "generatedAt": "2026-12-04T04:56:16.146Z",
  "items": [
+  {
+   "id": "c534d44fc199",
+   "title": "Marvel Studios Leadership Officially Changes Ahead Of Avengers: Doomsday",
+   "summary": "Avengers: Doomsday hits theaters later this month, and ahead of that release, there's news of two major Marvel Studios leadership promotions.",
+   "published": "2026-12-04T04:11:26.000Z",
+   "updated": "2026-12-04T04:11:26.000Z",
+   "firstSeen": "2026-12-04T04:56:16.146Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/marvel-studios-stephen-broussard-jonathan-schwartz-promotion/",
+   "label": "RUMOR",
+   "score": 52,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/marvel-studios-stephen-broussard-jonathan-schwartz-promotion/"
+    }
+   ],
+   "_k": [
+    "c534d44fc199"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": true,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/marvel-studios-stephen-broussard-jonathan-schwartz-promotion/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "859a00cc0e1d",
    "title": "“Avengers: Doomsday” in China",
@@ -6557,45 +6596,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "4135b73e7bc0",
-   "title": "Avengers: Doomsday, il film potrebbe includere una scena Marvel che abbiamo già visto",
-   "summary": "",
-   "published": "2026-12-02T11:00:00.000Z",
-   "updated": "2026-12-02T11:00:00.000Z",
-   "firstSeen": "2026-12-02T13:14:45.022Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNREpIMng3NDI1dkJrUVlhS0xJbTV5T3JpRU8zeWp3eHZfaTFhaFN2WE5TN1lCekxFRHJUbmlQQThXNjZadWtKSEVIUkFuRlJzSllBS2VzNDBZZWlXR0JsLW9lVXRjNHhvZ1hadXJkQTlUMWp5Tk1LNTFLNm9FR3g3dk1LT3N4djNPTmRyYkRjZlVSUUpfNDZWTjhQcmpTXzA?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNREpIMng3NDI1dkJrUVlhS0xJbTV5T3JpRU8zeWp3eHZfaTFhaFN2WE5TN1lCekxFRHJUbmlQQThXNjZadWtKSEVIUkFuRlJzSllBS2VzNDBZZWlXR0JsLW9lVXRjNHhvZ1hadXJkQTlUMWp5Tk1LNTFLNm9FR3g3dk1LT3N4djNPTmRyYkRjZlVSUUpfNDZWTjhQcmpTXzA?oc=5"
-    }
-   ],
-   "_k": [
-    "4135b73e7bc0"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNREpIMng3NDI1dkJrUVlhS0xJbTV5T3JpRU8zeWp3eHZfaTFhaFN2WE5TN1lCekxFRHJUbmlQQThXNjZadWtKSEVIUkFuRlJzSllBS2VzNDBZZWlXR0JsLW9lVXRjNHhvZ1hadXJkQTlUMWp5Tk1LNTFLNm9FR3g3dk1LT3N4djNPTmRyYkRjZlVSUUpfNDZWTjhQcmpTXzA?oc=5",
-     "tier": 55
-    }
-   ]
   }
  ],
  "status": [
@@ -6620,29 +6620,29 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 96
+   "kept": 95
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 50,
-   "kept": 39
+   "read": 36,
+   "kept": 28
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 97
+   "kept": 90
   },
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
