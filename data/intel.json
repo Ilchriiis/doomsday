@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-12-05T12:41:43.673Z",
+ "generatedAt": "2026-12-05T13:55:07.807Z",
  "items": [
+  {
+   "id": "73eb55db2281",
+   "title": "Avengers: Doomsday Is Already Hurting One Of The Greatest Scenes In MCU History",
+   "summary": "",
+   "published": "2026-12-05T13:30:19.000Z",
+   "updated": "2026-12-05T13:30:19.000Z",
+   "firstSeen": "2026-12-05T13:55:07.807Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-endgame-captain-america-mjolnir-hurt/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-endgame-captain-america-mjolnir-hurt/"
+    }
+   ],
+   "_k": [
+    "73eb55db2281"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-endgame-captain-america-mjolnir-hurt/",
+     "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "edaab02ae16b",
+   "title": "Avengers: Doomsday IMDb Page Lists Stunt Doubles For Halle Berry And Oscar Isaac",
+   "summary": "Avengers: Doomsday could bring back even more iconic superheroes, as two new listings for the cast in Marvel's upcoming release tease a major return.",
+   "published": "2026-12-05T13:29:27.000Z",
+   "updated": "2026-12-05T13:29:27.000Z",
+   "firstSeen": "2026-12-05T13:55:07.807Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-moon-knight-return-oscar-isaac-stunt-double-imdb/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-moon-knight-return-oscar-isaac-stunt-double-imdb/"
+    }
+   ],
+   "_k": [
+    "edaab02ae16b"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-moon-knight-return-oscar-isaac-stunt-double-imdb/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "1de2bd02bb5f",
    "title": "Avengers: Doomsday TV Spot Reveals New Look At Doctor Doom And Magneto — And Confirms Another Plot Leak",
@@ -1837,6 +1915,45 @@
    ]
   },
   {
+   "id": "17d3ddee1bdf",
+   "title": "Man Charges at Chris Hemsworth on ‘Avengers: Doomsday’ Red Carpet",
+   "summary": "",
+   "published": "2026-12-04T15:03:41.000Z",
+   "updated": "2026-12-04T18:58:56.000Z",
+   "firstSeen": "2026-12-04T15:13:44.247Z",
+   "source": "extratv.com",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNek5LT0didTZucTJaRUhSM3FYU0FxNjRSSVJuTzF1TDR6dHRhbk9WOWNPcVVkU0syeGJoUWg2TjJKeVVmeXlJNVptOXBXZDdvNlM1V1F5UUF5MmpDT1lmV0tQUjlhYlFKYnNuRXVZT0xHTFdjVVVLTVl0ODBNeUVmSnMzbnFSNm9DNnNaQnc3Sm9wX2YzRDJZLVpR?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "extratv.com",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNek5LT0didTZucTJaRUhSM3FYU0FxNjRSSVJuTzF1TDR6dHRhbk9WOWNPcVVkU0syeGJoUWg2TjJKeVVmeXlJNVptOXBXZDdvNlM1V1F5UUF5MmpDT1lmV0tQUjlhYlFKYnNuRXVZT0xHTFdjVVVLTVl0ODBNeUVmSnMzbnFSNm9DNnNaQnc3Sm9wX2YzRDJZLVpR?oc=5"
+    }
+   ],
+   "_k": [
+    "17d3ddee1bdf"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "extratv.com",
+     "domain": "extratv.com",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNek5LT0didTZucTJaRUhSM3FYU0FxNjRSSVJuTzF1TDR6dHRhbk9WOWNPcVVkU0syeGJoUWg2TjJKeVVmeXlJNVptOXBXZDdvNlM1V1F5UUF5MmpDT1lmV0tQUjlhYlFKYnNuRXVZT0xHTFdjVVVLTVl0ODBNeUVmSnMzbnFSNm9DNnNaQnc3Sm9wX2YzRDJZLVpR?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "92751f45566a",
    "title": "'Avengers: Doomsday's' Chris Hemsworth dodges and guards reporter from a familiar red carpet crasher",
    "summary": "",
@@ -3666,45 +3783,6 @@
      "name": "MovieWeb",
      "domain": "movieweb.com",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15RTZuZFk2N25qUlhYSU9YLUJtc2NTUVZraWlmU05qY0FsYVJad1lCNndnOUhGalJ2X1pDaHZBbGpROGFFSnpWVkRWdUp6Q2tVR0NYRnB6VU13YzJ4SElBQ2k4SVV2RHRCYmowSQ?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "17d3ddee1bdf",
-   "title": "Man Charges at Chris Hemsworth on ‘Avengers: Doomsday’ Red Carpet",
-   "summary": "",
-   "published": "2026-12-04T15:03:41.000Z",
-   "updated": "2026-12-04T15:27:12.000Z",
-   "firstSeen": "2026-12-04T15:13:44.247Z",
-   "source": "extratv.com",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNek5LT0didTZucTJaRUhSM3FYU0FxNjRSSVJuTzF1TDR6dHRhbk9WOWNPcVVkU0syeGJoUWg2TjJKeVVmeXlJNVptOXBXZDdvNlM1V1F5UUF5MmpDT1lmV0tQUjlhYlFKYnNuRXVZT0xHTFdjVVVLTVl0ODBNeUVmSnMzbnFSNm9DNnNaQnc3Sm9wX2YzRDJZLVpR?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "extratv.com",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNek5LT0didTZucTJaRUhSM3FYU0FxNjRSSVJuTzF1TDR6dHRhbk9WOWNPcVVkU0syeGJoUWg2TjJKeVVmeXlJNVptOXBXZDdvNlM1V1F5UUF5MmpDT1lmV0tQUjlhYlFKYnNuRXVZT0xHTFdjVVVLTVl0ODBNeUVmSnMzbnFSNm9DNnNaQnc3Sm9wX2YzRDJZLVpR?oc=5"
-    }
-   ],
-   "_k": [
-    "17d3ddee1bdf"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "extratv.com",
-     "domain": "extratv.com",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNek5LT0didTZucTJaRUhSM3FYU0FxNjRSSVJuTzF1TDR6dHRhbk9WOWNPcVVkU0syeGJoUWg2TjJKeVVmeXlJNVptOXBXZDdvNlM1V1F5UUF5MmpDT1lmV0tQUjlhYlFKYnNuRXVZT0xHTFdjVVVLTVl0ODBNeUVmSnMzbnFSNm9DNnNaQnc3Sm9wX2YzRDJZLVpR?oc=5",
      "tier": 50
     }
    ]
@@ -6426,84 +6504,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "cd3a65548bed",
-   "title": "VIAGGIO NEL MONDO DEI COMICS: ANCHE A RUVO DI PUGLIA SI ATTENDE AVENGERS: DOOMSDAY",
-   "summary": "",
-   "published": "2026-12-04T06:42:05.000Z",
-   "updated": "2026-12-04T06:42:11.000Z",
-   "firstSeen": "2026-12-04T12:36:33.524Z",
-   "source": "Ruvesi.it",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQnc2akJTaVk1N1kxcmpLa2RQclFFb2hzb29CcUpnSEt0QUxQSU5lcWZ5SXhKMVpaMlpHR0ZXM0hkOWpSU1A2emhUNFFVTGtndHBHbV8ta3R2S3U3Vmp4RHdWSG8wbWthNFN0YVZVV1llcVpmSVpvdF9BQmNwRm5HbENfVHlGTDdMLUpqNVk2UGlUUzdQWE5teDhfdENRY0lxbVp0MVFZMTlfb0dQVXc?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Ruvesi.it",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQnc2akJTaVk1N1kxcmpLa2RQclFFb2hzb29CcUpnSEt0QUxQSU5lcWZ5SXhKMVpaMlpHR0ZXM0hkOWpSU1A2emhUNFFVTGtndHBHbV8ta3R2S3U3Vmp4RHdWSG8wbWthNFN0YVZVV1llcVpmSVpvdF9BQmNwRm5HbENfVHlGTDdMLUpqNVk2UGlUUzdQWE5teDhfdENRY0lxbVp0MVFZMTlfb0dQVXc?oc=5"
-    }
-   ],
-   "_k": [
-    "cd3a65548bed"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Ruvesi.it",
-     "domain": "ruvochannel.com",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQnc2akJTaVk1N1kxcmpLa2RQclFFb2hzb29CcUpnSEt0QUxQSU5lcWZ5SXhKMVpaMlpHR0ZXM0hkOWpSU1A2emhUNFFVTGtndHBHbV8ta3R2S3U3Vmp4RHdWSG8wbWthNFN0YVZVV1llcVpmSVpvdF9BQmNwRm5HbENfVHlGTDdMLUpqNVk2UGlUUzdQWE5teDhfdENRY0lxbVp0MVFZMTlfb0dQVXc?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "821f1bb78df7",
-   "title": "Avengers: Doomsday, il trailer internazionale svela scene inedite del film MCU",
-   "summary": "",
-   "published": "2026-12-04T06:32:00.000Z",
-   "updated": "2026-12-04T06:32:00.000Z",
-   "firstSeen": "2026-12-04T07:33:07.856Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWWtjZndQcURlM0VnWlNzeU5OQk1GTG4xbW1DVnlyaEFBaUNjd1FkalY3am40aUIzX2tDakw1WW1sR3BNa2ZqNmgyb2I3YlYwc242SjI2UktkVC1JS19jcU1jUEI5TUhoNC1CUm9EcDZIVlFmRXpYRjJyYTdTNnpyTUttQkEtUklONm40UVp4VU8yNTRSSUxCd2JmVF9zYWJuRVJqTVdDUDJPZ2tjNGpEUHBSaHNDSTg?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWWtjZndQcURlM0VnWlNzeU5OQk1GTG4xbW1DVnlyaEFBaUNjd1FkalY3am40aUIzX2tDakw1WW1sR3BNa2ZqNmgyb2I3YlYwc242SjI2UktkVC1JS19jcU1jUEI5TUhoNC1CUm9EcDZIVlFmRXpYRjJyYTdTNnpyTUttQkEtUklONm40UVp4VU8yNTRSSUxCd2JmVF9zYWJuRVJqTVdDUDJPZ2tjNGpEUHBSaHNDSTg?oc=5"
-    }
-   ],
-   "_k": [
-    "821f1bb78df7"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWWtjZndQcURlM0VnWlNzeU5OQk1GTG4xbW1DVnlyaEFBaUNjd1FkalY3am40aUIzX2tDakw1WW1sR3BNa2ZqNmgyb2I3YlYwc242SjI2UktkVC1JS19jcU1jUEI5TUhoNC1CUm9EcDZIVlFmRXpYRjJyYTdTNnpyTUttQkEtUklONm40UVp4VU8yNTRSSUxCd2JmVF9zYWJuRVJqTVdDUDJPZ2tjNGpEUHBSaHNDSTg?oc=5",
-     "tier": 55
-    }
-   ]
   }
  ],
  "status": [
@@ -6533,8 +6533,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 49,
-   "kept": 33
+   "read": 50,
+   "kept": 32
   },
   {
    "name": "Google News IT",
@@ -6545,18 +6545,18 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 2
   },
   {
    "name": "The Hollywood Reporter",
