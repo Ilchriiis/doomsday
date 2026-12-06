@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T20:33:37.357Z",
+ "generatedAt": "2026-12-06T21:31:53.658Z",
  "items": [
   {
    "id": "da28b0be7d7c",
@@ -101,7 +101,7 @@
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSmFVTGtWdzNJLWJWc0NlMXREd0h4VHJmS1JTZUVvLUw2dy1TS1BqcVlZa3lCSm9wbGUxVllhZ1U1UWpUSm5jTDJTeVpaWGVYU2VBVGtaejZ3N2NLbnc5M3JvajFhT3k0Mjd1VndhenNkS2ZlNGZBam1ycnUzMzFHZEd3QWdtU05zRGNyUF82azRQR2pfeFVSZ3l4R0dRakxOZi1ySWs5S1Fzc3h2RzRwcW9GWThUbGF1TVFsSW5PdlBGOFg0S1hnTE5HU3lKLXE1OWJiVV84OXB3QTMwZmcwaDdpNExBRDTSAewBQVVfeXFMTTJ5Wm1aUERpbjRXdS1xZDZlOUNfV2lWcDRJNlRtazV0WFdYUHVrdElkUWtuLUVuTTIyMFd3Nk9TbF9ReXNadG95cS1Ccl9PYnAzWUNLTHVNUUJZY2cyc1B1cDdjQjdYSGVOcnNiZE8xZTFUeTliS1ViWUs3VXkxRmJ5Z0V5eDdzZHJRdUZxUDdfaU83SVFaTlV1SU9pMmpQTXRRVzg4Tmdrd1VRbUVQR3Yxa3dVbExMMkxyWFRjTjBxZFJ0NkhsekVLeXVJaHV1Sm1jWDNYZ1lxS3JqNkdzbFJtc0ZLdllRd25nT3A?oc=5",
    "label": "RUMOR",
    "score": 55,
-   "sourcesCount": 3,
+   "sourcesCount": 4,
    "sources": [
     {
      "name": "ANSA",
@@ -114,6 +114,10 @@
     {
      "name": "Il Mattino di Padova",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa3ZWVkpVNUlna0U1eURWLXhES1ZTem1CcFJxTXh5a29vX3FSUjFFYXlTbXFhZHQzTUV6bEZxSGtCLTZqa2JTMUJ5NjFiWFFVUnJva01yRVVWTXc3OTdSU1F5V0tqcnVLQVoxLXVjczZFeE9vWHhtVXNhckFmeExCaFdVRlpvckZQeWNnV1hZSGNqN29MRXF4MlZXQ3JUdWtNd1NxNDFLczRySDNkZVRfdA?oc=5"
+    },
+    {
+     "name": "ANSA",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOS2xJc1JHTlB0b05MbjREelFLcHVOWEdnM016a0M3VXhRZkRkLTJrbm9uemNSZGE4M2lkYlFQUmRSZE5oV3d3aU9JdEtfem8wWXNZSHNhUkxuX2F3aGhaNWcteEZfR2lLVWxZX21Wd2hFbEE2RU8zaENEa29ZRm9LQ3ZhOF9JWkZlSkRzNW5oUzFRS0g0XzhIdkdHVUdJc0IyQXJyVlR2SVlLdHUyb1pQNXFaVDhFSk83UnNISmxVV2pKRVFxYzRESG9ibWRyTmpDbnN5SmN2cjlQWGlUMzRMM1p6bVg0aHhKcDB1ejVCa3o1dlUtcmV1elF30gH_AUFVX3lxTE1ObDk4Z01PYjMtMlkxOVVtNm94WW5SdDlNc3o1VHN5ZzRwc3NXcDFtS3gteFZXcDNjZzhpd2hwX0RUbGRxTU54VnBkV1BlQ3VrTllTNTc5azlDYTNRNzdTVll5N083NEZySmhIem12Vmx2czlHMnpVcXNyeVJKLUVBZmhxV2FHbzlHVUdiZTExSy1aaW1GSDJlTkZ4ZFotaHpBOVdSR0oxS1g2SnMtbjBMVW04ZF9VSVZmS3NvSFRKcTFYUUU3RmkyUndKbU1zTENHR1NRVEZoRFR4QW9oaWppQXVaUUhCMUc5MlQxZUVjOWFVS000U0VkcXJwVWViaw?oc=5"
     }
    ],
    "_k": [
@@ -145,6 +149,12 @@
      "name": "Il Mattino di Padova",
      "domain": "mattinopadova.it",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa3ZWVkpVNUlna0U1eURWLXhES1ZTem1CcFJxTXh5a29vX3FSUjFFYXlTbXFhZHQzTUV6bEZxSGtCLTZqa2JTMUJ5NjFiWFFVUnJva01yRVVWTXc3OTdSU1F5V0tqcnVLQVoxLXVjczZFeE9vWHhtVXNhckFmeExCaFdVRlpvckZQeWNnV1hZSGNqN29MRXF4MlZXQ3JUdWtNd1NxNDFLczRySDNkZVRfdA?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "ANSA",
+     "domain": "ansa.it",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOS2xJc1JHTlB0b05MbjREelFLcHVOWEdnM016a0M3VXhRZkRkLTJrbm9uemNSZGE4M2lkYlFQUmRSZE5oV3d3aU9JdEtfem8wWXNZSHNhUkxuX2F3aGhaNWcteEZfR2lLVWxZX21Wd2hFbEE2RU8zaENEa29ZRm9LQ3ZhOF9JWkZlSkRzNW5oUzFRS0g0XzhIdkdHVUdJc0IyQXJyVlR2SVlLdHUyb1pQNXFaVDhFSk83UnNISmxVV2pKRVFxYzRESG9ibWRyTmpDbnN5SmN2cjlQWGlUMzRMM1p6bVg0aHhKcDB1ejVCa3o1dlUtcmV1elF30gH_AUFVX3lxTE1ObDk4Z01PYjMtMlkxOVVtNm94WW5SdDlNc3o1VHN5ZzRwc3NXcDFtS3gteFZXcDNjZzhpd2hwX0RUbGRxTU54VnBkV1BlQ3VrTllTNTc5azlDYTNRNzdTVll5N083NEZySmhIem12Vmx2czlHMnpVcXNyeVJKLUVBZmhxV2FHbzlHVUdiZTExSy1aaW1GSDJlTkZ4ZFotaHpBOVdSR0oxS1g2SnMtbjBMVW04ZF9VSVZmS3NvSFRKcTFYUUU3RmkyUndKbU1zTENHR1NRVEZoRFR4QW9oaWppQXVaUUhCMUc5MlQxZUVjOWFVS000U0VkcXJwVWViaw?oc=5",
      "tier": 50
     }
    ]
@@ -6568,9 +6578,8 @@
   },
   {
    "name": "Google News EN",
-   "ok": true,
-   "read": 100,
-   "kept": 93
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "name": "Google News EN leak",
