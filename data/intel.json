@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T07:15:31.077Z",
+ "generatedAt": "2026-12-06T08:26:50.486Z",
  "items": [
   {
    "id": "251cec50f549",
@@ -2378,17 +2378,21 @@
    "title": "Robert Downey Jr., Chris Hemsworth and Marvel stars join the \"Avengers: Doomsday\" global press tour",
    "summary": "",
    "published": "2026-12-04T20:28:40.000Z",
-   "updated": "2026-12-04T20:28:40.000Z",
+   "updated": "2026-12-04T20:29:21.000Z",
    "firstSeen": "2026-12-04T20:56:29.168Z",
    "source": "ABC7 Los Angeles",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZUZ5TldqSTZSRXNPUkxyNHR0cjNBeW9oTmY5d2szX1A2alNVY2U0WDNIMEZlOGFMWTNmUm1NeDlhSUpZWnJGQXJhNDBMUUk4Vmxnd0laSnZyU0NneF9zLWpUMHNBRHlJbncxM0VlUWN2NWRlRUFFQ1Zkem9qNExQcVlpREtzZHl2akRJUUNHYlBtZlNSTzNFdHJfcUd1LV8ybllwelgwQ21wOVN4clJ2b0tURzdiS0NITEHSAb8BQVVfeXFMT2VzUmpOVk9Yd3B1NTZMNVY5OF9Gc3hPaGpxR054d2RXWDhfS0hkZVZpTkRiUjB5RUk2Sy1qZU8xZDh0dkltSDZrcUZJcklZUkpDNzg1LXptTm13UHUzbExNODlHS3FqZ0dPTEhGM2o5clpBbl9NRFNybC1acUFnYWgtVkNHOE5YRGZBRzdFb0cyVUNOcEFsSExJQ2tLYVV0Z0tsQTdYVVdrRVpBVDd5ZjZpcEtsYVFJTzBlR0I0ZEk?oc=5",
    "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
+   "score": 45,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "ABC7 Los Angeles",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZUZ5TldqSTZSRXNPUkxyNHR0cjNBeW9oTmY5d2szX1A2alNVY2U0WDNIMEZlOGFMWTNmUm1NeDlhSUpZWnJGQXJhNDBMUUk4Vmxnd0laSnZyU0NneF9zLWpUMHNBRHlJbncxM0VlUWN2NWRlRUFFQ1Zkem9qNExQcVlpREtzZHl2akRJUUNHYlBtZlNSTzNFdHJfcUd1LV8ybllwelgwQ21wOVN4clJ2b0tURzdiS0NITEHSAb8BQVVfeXFMT2VzUmpOVk9Yd3B1NTZMNVY5OF9Gc3hPaGpxR054d2RXWDhfS0hkZVZpTkRiUjB5RUk2Sy1qZU8xZDh0dkltSDZrcUZJcklZUkpDNzg1LXptTm13UHUzbExNODlHS3FqZ0dPTEhGM2o5clpBbl9NRFNybC1acUFnYWgtVkNHOE5YRGZBRzdFb0cyVUNOcEFsSExJQ2tLYVV0Z0tsQTdYVVdrRVpBVDd5ZjZpcEtsYVFJTzBlR0I0ZEk?oc=5"
+    },
+    {
+     "name": "ABC7 Bay Area",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRkl0MTFvMS1IeVBNVjNacktqN1pNMjloeWtNSm5fMEhmeFZ2YTZJWGJpWnBLN0ljMEJIT2RLblZyU3NzMWt3a3c1TFBQVm1qenFPeXlDa3ZLQzRPOEhubkc4dm5GY1J3Q3d3MDZpcTQ0c1NRSFdzdERrdkpWQnR0bmZuMlhHZWhKanFoUlpVSDhUODlrb2pUTWlMWU1Pdi03UUJENXlsbG13aFl1Nnp4VkxKQVExNlhsQ3N5SFBBZ9IBxAFBVV95cUxOMW9FTnlNWTlLVWwzaTZZMTBSbzg1c0R4dnJ1aEZqcVZiSEd1VEtTUUdpVEZEUTBhSzRvcHlJZ29JSUZfRHpkNVRYTU8tRlkxN3V6WkN0RjUwWFAwcHJ5by0yYkNaaFlnOTl3MkdySzJ1SU9KRlJIYlNOUE5uck04Umt6dHpwSFFNV3c4Umxsc3B1VEdNdnlGa3Y1R1dWN2FiaU9NTFVobFJ0amVyaGZtWUtjYVRLbVg5LWxEQTVjdXJFa00x?oc=5"
     }
    ],
    "_k": [
@@ -2408,6 +2412,12 @@
      "name": "ABC7 Los Angeles",
      "domain": "abc7.com",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZUZ5TldqSTZSRXNPUkxyNHR0cjNBeW9oTmY5d2szX1A2alNVY2U0WDNIMEZlOGFMWTNmUm1NeDlhSUpZWnJGQXJhNDBMUUk4Vmxnd0laSnZyU0NneF9zLWpUMHNBRHlJbncxM0VlUWN2NWRlRUFFQ1Zkem9qNExQcVlpREtzZHl2akRJUUNHYlBtZlNSTzNFdHJfcUd1LV8ybllwelgwQ21wOVN4clJ2b0tURzdiS0NITEHSAb8BQVVfeXFMT2VzUmpOVk9Yd3B1NTZMNVY5OF9Gc3hPaGpxR054d2RXWDhfS0hkZVZpTkRiUjB5RUk2Sy1qZU8xZDh0dkltSDZrcUZJcklZUkpDNzg1LXptTm13UHUzbExNODlHS3FqZ0dPTEhGM2o5clpBbl9NRFNybC1acUFnYWgtVkNHOE5YRGZBRzdFb0cyVUNOcEFsSExJQ2tLYVV0Z0tsQTdYVVdrRVpBVDd5ZjZpcEtsYVFJTzBlR0I0ZEk?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "ABC7 Bay Area",
+     "domain": "abc7news.com",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRkl0MTFvMS1IeVBNVjNacktqN1pNMjloeWtNSm5fMEhmeFZ2YTZJWGJpWnBLN0ljMEJIT2RLblZyU3NzMWt3a3c1TFBQVm1qenFPeXlDa3ZLQzRPOEhubkc4dm5GY1J3Q3d3MDZpcTQ0c1NRSFdzdERrdkpWQnR0bmZuMlhHZWhKanFoUlpVSDhUODlrb2pUTWlMWU1Pdi03UUJENXlsbG13aFl1Nnp4VkxKQVExNlhsQ3N5SFBBZ9IBxAFBVV95cUxOMW9FTnlNWTlLVWwzaTZZMTBSbzg1c0R4dnJ1aEZqcVZiSEd1VEtTUUdpVEZEUTBhSzRvcHlJZ29JSUZfRHpkNVRYTU8tRlkxN3V6WkN0RjUwWFAwcHJ5by0yYkNaaFlnOTl3MkdySzJ1SU9KRlJIYlNOUE5uck04Umt6dHpwSFFNV3c4Umxsc3B1VEdNdnlGa3Y1R1dWN2FiaU9NTFVobFJ0amVyaGZtWUtjYVRLbVg5LWxEQTVjdXJFa00x?oc=5",
      "tier": 50
     }
    ]
@@ -6524,12 +6534,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
