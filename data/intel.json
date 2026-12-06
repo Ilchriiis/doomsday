@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-06T22:30:13.812Z",
+ "generatedAt": "2026-12-06T23:28:12.847Z",
  "items": [
   {
    "id": "da28b0be7d7c",
    "title": "Chris Hemsworth Officially Addresses Cillian Murphy’s Doctor Doom Casting Rumor In Avengers: Doomsday",
    "summary": "With Avengers: Doomsday rumors suggesting that Robert Downey Jr. isn't the only one playing Doctor Doom, Chris Hemsworth responds to the theories.",
    "published": "2026-12-06T20:27:18.000Z",
-   "updated": "2026-12-06T20:27:18.000Z",
+   "updated": "2026-12-06T22:35:48.000Z",
    "firstSeen": "2026-12-06T20:33:37.357Z",
    "source": "ScreenRant",
    "link": "https://screenrant.com/avengers-doomsday-cillian-murphy-doctor-doom-theory-chris-hemsworth-response/",
    "label": "RUMOR",
-   "score": 44,
-   "sourcesCount": 2,
+   "score": 54,
+   "sourcesCount": 3,
    "sources": [
     {
      "name": "ScreenRant",
@@ -21,6 +21,10 @@
     {
      "name": "ScreenRant",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLXFIWjhsSE1hYV9VeEt3RXk1S0tnRG54WVdDRjd5bVFEQ25TU3FXaGJMOXNGenMwMUtOX2M1WldzYWZZcmZmSV9LR3BpWTUtblhqLThCVmUwdFlmNG9lUXh3VWdCcThwR3VlV1A4U0o1cnVuRlJtVkVobmd1VXAzMmNDcWVFaE00cDlKY0tHbHpyWXZCbTF0TGhvdVdZQjZNSFE?oc=5"
+    },
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aUEljazFtUEhVZ1NuVTVNYVVxR1Z5ZzgxeU5tWmwxNUotaFNyWjJMSUNZWng5S2FvSmk3c1ktYk1Rb1lFeXplSXAwX2dlRmxoOF9ZaF9vSWNCejUtWjJqQg?oc=5"
     }
    ],
    "_k": [
@@ -48,6 +52,152 @@
      "domain": "screenrant.com",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLXFIWjhsSE1hYV9VeEt3RXk1S0tnRG54WVdDRjd5bVFEQ25TU3FXaGJMOXNGenMwMUtOX2M1WldzYWZZcmZmSV9LR3BpWTUtblhqLThCVmUwdFlmNG9lUXh3VWdCcThwR3VlV1A4U0o1cnVuRlJtVkVobmd1VXAzMmNDcWVFaE00cDlKY0tHbHpyWXZCbTF0TGhvdVdZQjZNSFE?oc=5",
      "tier": 60
+    },
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aUEljazFtUEhVZ1NuVTVNYVVxR1Z5ZzgxeU5tWmwxNUotaFNyWjJMSUNZWng5S2FvSmk3c1ktYk1Rb1lFeXplSXAwX2dlRmxoOF9ZaF9vSWNCejUtWjJqQg?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "c69727ccec7a",
+   "title": "A Roma è il giorno di Avengers:Doomsday, show a Caracalla per i fan",
+   "summary": "",
+   "published": "2026-12-06T18:02:00.000Z",
+   "updated": "2026-12-06T21:18:39.000Z",
+   "firstSeen": "2026-12-06T18:28:07.355Z",
+   "source": "ANSA",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSmFVTGtWdzNJLWJWc0NlMXREd0h4VHJmS1JTZUVvLUw2dy1TS1BqcVlZa3lCSm9wbGUxVllhZ1U1UWpUSm5jTDJTeVpaWGVYU2VBVGtaejZ3N2NLbnc5M3JvajFhT3k0Mjd1VndhenNkS2ZlNGZBam1ycnUzMzFHZEd3QWdtU05zRGNyUF82azRQR2pfeFVSZ3l4R0dRakxOZi1ySWs5S1Fzc3h2RzRwcW9GWThUbGF1TVFsSW5PdlBGOFg0S1hnTE5HU3lKLXE1OWJiVV84OXB3QTMwZmcwaDdpNExBRDTSAewBQVVfeXFMTTJ5Wm1aUERpbjRXdS1xZDZlOUNfV2lWcDRJNlRtazV0WFdYUHVrdElkUWtuLUVuTTIyMFd3Nk9TbF9ReXNadG95cS1Ccl9PYnAzWUNLTHVNUUJZY2cyc1B1cDdjQjdYSGVOcnNiZE8xZTFUeTliS1ViWUs3VXkxRmJ5Z0V5eDdzZHJRdUZxUDdfaU83SVFaTlV1SU9pMmpQTXRRVzg4Tmdrd1VRbUVQR3Yxa3dVbExMMkxyWFRjTjBxZFJ0NkhsekVLeXVJaHV1Sm1jWDNYZ1lxS3JqNkdzbFJtc0ZLdllRd25nT3A?oc=5",
+   "label": "RUMOR",
+   "score": 65,
+   "sourcesCount": 5,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSmFVTGtWdzNJLWJWc0NlMXREd0h4VHJmS1JTZUVvLUw2dy1TS1BqcVlZa3lCSm9wbGUxVllhZ1U1UWpUSm5jTDJTeVpaWGVYU2VBVGtaejZ3N2NLbnc5M3JvajFhT3k0Mjd1VndhenNkS2ZlNGZBam1ycnUzMzFHZEd3QWdtU05zRGNyUF82azRQR2pfeFVSZ3l4R0dRakxOZi1ySWs5S1Fzc3h2RzRwcW9GWThUbGF1TVFsSW5PdlBGOFg0S1hnTE5HU3lKLXE1OWJiVV84OXB3QTMwZmcwaDdpNExBRDTSAewBQVVfeXFMTTJ5Wm1aUERpbjRXdS1xZDZlOUNfV2lWcDRJNlRtazV0WFdYUHVrdElkUWtuLUVuTTIyMFd3Nk9TbF9ReXNadG95cS1Ccl9PYnAzWUNLTHVNUUJZY2cyc1B1cDdjQjdYSGVOcnNiZE8xZTFUeTliS1ViWUs3VXkxRmJ5Z0V5eDdzZHJRdUZxUDdfaU83SVFaTlV1SU9pMmpQTXRRVzg4Tmdrd1VRbUVQR3Yxa3dVbExMMkxyWFRjTjBxZFJ0NkhsekVLeXVJaHV1Sm1jWDNYZ1lxS3JqNkdzbFJtc0ZLdllRd25nT3A?oc=5"
+    },
+    {
+     "name": "Corriere delle Alpi",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOTBGLVByUmhFN1RMdHYxbDNVTjJkY0N3RHpSWkdYUGRtS2g1NUVvb3JqWmlMRUR6R3NoekZScHFnSnR1WFVwaTVIVXdkNEdpdTNfd2t6bnhTLU9zYzBlOHNEbExEdm5CWlFnZEpIWjNzOElKdkhaVWRfbUR1SkVIX0Z0c2Jvdld1RFZ2VjhvM1RlMGFqRm1mYWpmeXpmMlZ1Q3pramxlNFBQa3RHWk5j?oc=5"
+    },
+    {
+     "name": "Il Mattino di Padova",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa3ZWVkpVNUlna0U1eURWLXhES1ZTem1CcFJxTXh5a29vX3FSUjFFYXlTbXFhZHQzTUV6bEZxSGtCLTZqa2JTMUJ5NjFiWFFVUnJva01yRVVWTXc3OTdSU1F5V0tqcnVLQVoxLXVjczZFeE9vWHhtVXNhckFmeExCaFdVRlpvckZQeWNnV1hZSGNqN29MRXF4MlZXQ3JUdWtNd1NxNDFLczRySDNkZVRfdA?oc=5"
+    },
+    {
+     "name": "ANSA",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOS2xJc1JHTlB0b05MbjREelFLcHVOWEdnM016a0M3VXhRZkRkLTJrbm9uemNSZGE4M2lkYlFQUmRSZE5oV3d3aU9JdEtfem8wWXNZSHNhUkxuX2F3aGhaNWcteEZfR2lLVWxZX21Wd2hFbEE2RU8zaENEa29ZRm9LQ3ZhOF9JWkZlSkRzNW5oUzFRS0g0XzhIdkdHVUdJc0IyQXJyVlR2SVlLdHUyb1pQNXFaVDhFSk83UnNISmxVV2pKRVFxYzRESG9ibWRyTmpDbnN5SmN2cjlQWGlUMzRMM1p6bVg0aHhKcDB1ejVCa3o1dlUtcmV1elF30gH_AUFVX3lxTE1ObDk4Z01PYjMtMlkxOVVtNm94WW5SdDlNc3o1VHN5ZzRwc3NXcDFtS3gteFZXcDNjZzhpd2hwX0RUbGRxTU54VnBkV1BlQ3VrTllTNTc5azlDYTNRNzdTVll5N083NEZySmhIem12Vmx2czlHMnpVcXNyeVJKLUVBZmhxV2FHbzlHVUdiZTExSy1aaW1GSDJlTkZ4ZFotaHpBOVdSR0oxS1g2SnMtbjBMVW04ZF9VSVZmS3NvSFRKcTFYUUU3RmkyUndKbU1zTENHR1NRVEZoRFR4QW9oaWppQXVaUUhCMUc5MlQxZUVjOWFVS000U0VkcXJwVWViaw?oc=5"
+    },
+    {
+     "name": "L'Arena",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeXV1eUI5R1VvcjJwcm9uN25wTE90OXhvejJYTVd5SHotTFktSXVRZFViTDVxTDBOaTVLa2djRVF4aDUtWGxGQUJBYnpXd0ZsUjhtUHhoSU45RlR2NDhzX0xteVpoMDJNQ21ILWZESC1lS1NLRDR4RFF5eXVGN2FhWmREQk95NFkyNTFzRnhPTXpTQjV2alIzUklWQkVoRGM4dnJRc2J2cUtlS2otbDJQcHkwX1hocURja0NlUmdLVzVJNXdIbmRTb0FEOXFESWtEQ1NBNjNVTVhBbmp2eXc?oc=5"
+    }
+   ],
+   "_k": [
+    "c69727ccec7a",
+    "b22d9f6235c5"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ANSA",
+     "domain": "ansa.it",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSmFVTGtWdzNJLWJWc0NlMXREd0h4VHJmS1JTZUVvLUw2dy1TS1BqcVlZa3lCSm9wbGUxVllhZ1U1UWpUSm5jTDJTeVpaWGVYU2VBVGtaejZ3N2NLbnc5M3JvajFhT3k0Mjd1VndhenNkS2ZlNGZBam1ycnUzMzFHZEd3QWdtU05zRGNyUF82azRQR2pfeFVSZ3l4R0dRakxOZi1ySWs5S1Fzc3h2RzRwcW9GWThUbGF1TVFsSW5PdlBGOFg0S1hnTE5HU3lKLXE1OWJiVV84OXB3QTMwZmcwaDdpNExBRDTSAewBQVVfeXFMTTJ5Wm1aUERpbjRXdS1xZDZlOUNfV2lWcDRJNlRtazV0WFdYUHVrdElkUWtuLUVuTTIyMFd3Nk9TbF9ReXNadG95cS1Ccl9PYnAzWUNLTHVNUUJZY2cyc1B1cDdjQjdYSGVOcnNiZE8xZTFUeTliS1ViWUs3VXkxRmJ5Z0V5eDdzZHJRdUZxUDdfaU83SVFaTlV1SU9pMmpQTXRRVzg4Tmdrd1VRbUVQR3Yxa3dVbExMMkxyWFRjTjBxZFJ0NkhsekVLeXVJaHV1Sm1jWDNYZ1lxS3JqNkdzbFJtc0ZLdllRd25nT3A?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Corriere delle Alpi",
+     "domain": "corrierealpi.it",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOTBGLVByUmhFN1RMdHYxbDNVTjJkY0N3RHpSWkdYUGRtS2g1NUVvb3JqWmlMRUR6R3NoekZScHFnSnR1WFVwaTVIVXdkNEdpdTNfd2t6bnhTLU9zYzBlOHNEbExEdm5CWlFnZEpIWjNzOElKdkhaVWRfbUR1SkVIX0Z0c2Jvdld1RFZ2VjhvM1RlMGFqRm1mYWpmeXpmMlZ1Q3pramxlNFBQa3RHWk5j?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Il Mattino di Padova",
+     "domain": "mattinopadova.it",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa3ZWVkpVNUlna0U1eURWLXhES1ZTem1CcFJxTXh5a29vX3FSUjFFYXlTbXFhZHQzTUV6bEZxSGtCLTZqa2JTMUJ5NjFiWFFVUnJva01yRVVWTXc3OTdSU1F5V0tqcnVLQVoxLXVjczZFeE9vWHhtVXNhckFmeExCaFdVRlpvckZQeWNnV1hZSGNqN29MRXF4MlZXQ3JUdWtNd1NxNDFLczRySDNkZVRfdA?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "ANSA",
+     "domain": "ansa.it",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOS2xJc1JHTlB0b05MbjREelFLcHVOWEdnM016a0M3VXhRZkRkLTJrbm9uemNSZGE4M2lkYlFQUmRSZE5oV3d3aU9JdEtfem8wWXNZSHNhUkxuX2F3aGhaNWcteEZfR2lLVWxZX21Wd2hFbEE2RU8zaENEa29ZRm9LQ3ZhOF9JWkZlSkRzNW5oUzFRS0g0XzhIdkdHVUdJc0IyQXJyVlR2SVlLdHUyb1pQNXFaVDhFSk83UnNISmxVV2pKRVFxYzRESG9ibWRyTmpDbnN5SmN2cjlQWGlUMzRMM1p6bVg0aHhKcDB1ejVCa3o1dlUtcmV1elF30gH_AUFVX3lxTE1ObDk4Z01PYjMtMlkxOVVtNm94WW5SdDlNc3o1VHN5ZzRwc3NXcDFtS3gteFZXcDNjZzhpd2hwX0RUbGRxTU54VnBkV1BlQ3VrTllTNTc5azlDYTNRNzdTVll5N083NEZySmhIem12Vmx2czlHMnpVcXNyeVJKLUVBZmhxV2FHbzlHVUdiZTExSy1aaW1GSDJlTkZ4ZFotaHpBOVdSR0oxS1g2SnMtbjBMVW04ZF9VSVZmS3NvSFRKcTFYUUU3RmkyUndKbU1zTENHR1NRVEZoRFR4QW9oaWppQXVaUUhCMUc5MlQxZUVjOWFVS000U0VkcXJwVWViaw?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "L'Arena",
+     "domain": "larena.it",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeXV1eUI5R1VvcjJwcm9uN25wTE90OXhvejJYTVd5SHotTFktSXVRZFViTDVxTDBOaTVLa2djRVF4aDUtWGxGQUJBYnpXd0ZsUjhtUHhoSU45RlR2NDhzX0xteVpoMDJNQ21ILWZESC1lS1NLRDR4RFF5eXVGN2FhWmREQk95NFkyNTFzRnhPTXpTQjV2alIzUklWQkVoRGM4dnJRc2J2cUtlS2otbDJQcHkwX1hocURja0NlUmdLVzVJNXdIbmRTb0FEOXFESWtEQ1NBNjNVTVhBbmp2eXc?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "70b72ad3829d",
+   "title": "Avengers: Doomsday: Marvel Fans Are Convinced They've Spotted A Telltale Sign Of Reshoots",
+   "summary": "",
+   "published": "2026-12-06T09:24:05.000Z",
+   "updated": "2026-12-06T20:34:54.000Z",
+   "firstSeen": "2026-12-06T10:26:43.987Z",
+   "source": "IMDb",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NQlBuMU9Da1pqdUpQOXdBOG1hSEpHT3Q4MzhUaDlvNDBHbDA1aEs2TTZ1QWhiY1BvVnBCWEZjakVuelB5VkZwb3JBMFcwc3JUSFNVV05fbkZYWnZScUZEZl9YT24?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 3,
+   "sources": [
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NQlBuMU9Da1pqdUpQOXdBOG1hSEpHT3Q4MzhUaDlvNDBHbDA1aEs2TTZ1QWhiY1BvVnBCWEZjakVuelB5VkZwb3JBMFcwc3JUSFNVV05fbkZYWnZScUZEZl9YT24?oc=5"
+    },
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBVkxyNjBQVUVneHVqcmhUb2NSWUlxbHNDNFlLeTB5RnVkZG5iOG9hR3Noa3pvTzJmZ2JYSzgzZGdFLU5GTS1MQkxIaXNGel9Qcnc?oc=5"
+    },
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BNzFINmw0N2sxMl9CRGVfM3RnMWtkV0x4NGdDano2WjBqRG44MExOcC12OGtpY2hTVVBxWjZqOGxDcV9fT1hndENJc3cwdXZXb3owX3VxbHVUSGxmdGZvNzFKcXJvUXM?oc=5"
+    }
+   ],
+   "_k": [
+    "70b72ad3829d",
+    "9d66cb4d9d98"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NQlBuMU9Da1pqdUpQOXdBOG1hSEpHT3Q4MzhUaDlvNDBHbDA1aEs2TTZ1QWhiY1BvVnBCWEZjakVuelB5VkZwb3JBMFcwc3JUSFNVV05fbkZYWnZScUZEZl9YT24?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBVkxyNjBQVUVneHVqcmhUb2NSWUlxbHNDNFlLeTB5RnVkZG5iOG9hR3Noa3pvTzJmZ2JYSzgzZGdFLU5GTS1MQkxIaXNGel9Qcnc?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BNzFINmw0N2sxMl9CRGVfM3RnMWtkV0x4NGdDano2WjBqRG44MExOcC12OGtpY2hTVVBxWjZqOGxDcV9fT1hndENJc3cwdXZXb3owX3VxbHVUSGxmdGZvNzFKcXJvUXM?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -204,75 +354,6 @@
      "domain": "screenrant.com",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMndCdThHeDlRNG1MYjNZX0I2MTFuT2ZMT05GQy1ycl9oaWVabXdzVWNYcXdCWGpUams2dHVGbzZQN2c3bTRfSFpJMmYyQWVnTl84c21iZ0p4ZWRFNTBEakI2YUlDZlpTVVJqRWVQTUN6Sy0xaUZUUllVUDFVVHdIbld3RGRpRHZOSTBBYTlMQ3Q4UXZBdFBlMUZ3?oc=5",
      "tier": 60
-    }
-   ]
-  },
-  {
-   "id": "c69727ccec7a",
-   "title": "A Roma è il giorno di Avengers:Doomsday, show a Caracalla per i fan",
-   "summary": "",
-   "published": "2026-12-06T18:02:00.000Z",
-   "updated": "2026-12-06T18:03:52.000Z",
-   "firstSeen": "2026-12-06T18:28:07.355Z",
-   "source": "ANSA",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSmFVTGtWdzNJLWJWc0NlMXREd0h4VHJmS1JTZUVvLUw2dy1TS1BqcVlZa3lCSm9wbGUxVllhZ1U1UWpUSm5jTDJTeVpaWGVYU2VBVGtaejZ3N2NLbnc5M3JvajFhT3k0Mjd1VndhenNkS2ZlNGZBam1ycnUzMzFHZEd3QWdtU05zRGNyUF82azRQR2pfeFVSZ3l4R0dRakxOZi1ySWs5S1Fzc3h2RzRwcW9GWThUbGF1TVFsSW5PdlBGOFg0S1hnTE5HU3lKLXE1OWJiVV84OXB3QTMwZmcwaDdpNExBRDTSAewBQVVfeXFMTTJ5Wm1aUERpbjRXdS1xZDZlOUNfV2lWcDRJNlRtazV0WFdYUHVrdElkUWtuLUVuTTIyMFd3Nk9TbF9ReXNadG95cS1Ccl9PYnAzWUNLTHVNUUJZY2cyc1B1cDdjQjdYSGVOcnNiZE8xZTFUeTliS1ViWUs3VXkxRmJ5Z0V5eDdzZHJRdUZxUDdfaU83SVFaTlV1SU9pMmpQTXRRVzg4Tmdrd1VRbUVQR3Yxa3dVbExMMkxyWFRjTjBxZFJ0NkhsekVLeXVJaHV1Sm1jWDNYZ1lxS3JqNkdzbFJtc0ZLdllRd25nT3A?oc=5",
-   "label": "RUMOR",
-   "score": 55,
-   "sourcesCount": 4,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSmFVTGtWdzNJLWJWc0NlMXREd0h4VHJmS1JTZUVvLUw2dy1TS1BqcVlZa3lCSm9wbGUxVllhZ1U1UWpUSm5jTDJTeVpaWGVYU2VBVGtaejZ3N2NLbnc5M3JvajFhT3k0Mjd1VndhenNkS2ZlNGZBam1ycnUzMzFHZEd3QWdtU05zRGNyUF82azRQR2pfeFVSZ3l4R0dRakxOZi1ySWs5S1Fzc3h2RzRwcW9GWThUbGF1TVFsSW5PdlBGOFg0S1hnTE5HU3lKLXE1OWJiVV84OXB3QTMwZmcwaDdpNExBRDTSAewBQVVfeXFMTTJ5Wm1aUERpbjRXdS1xZDZlOUNfV2lWcDRJNlRtazV0WFdYUHVrdElkUWtuLUVuTTIyMFd3Nk9TbF9ReXNadG95cS1Ccl9PYnAzWUNLTHVNUUJZY2cyc1B1cDdjQjdYSGVOcnNiZE8xZTFUeTliS1ViWUs3VXkxRmJ5Z0V5eDdzZHJRdUZxUDdfaU83SVFaTlV1SU9pMmpQTXRRVzg4Tmdrd1VRbUVQR3Yxa3dVbExMMkxyWFRjTjBxZFJ0NkhsekVLeXVJaHV1Sm1jWDNYZ1lxS3JqNkdzbFJtc0ZLdllRd25nT3A?oc=5"
-    },
-    {
-     "name": "Corriere delle Alpi",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOTBGLVByUmhFN1RMdHYxbDNVTjJkY0N3RHpSWkdYUGRtS2g1NUVvb3JqWmlMRUR6R3NoekZScHFnSnR1WFVwaTVIVXdkNEdpdTNfd2t6bnhTLU9zYzBlOHNEbExEdm5CWlFnZEpIWjNzOElKdkhaVWRfbUR1SkVIX0Z0c2Jvdld1RFZ2VjhvM1RlMGFqRm1mYWpmeXpmMlZ1Q3pramxlNFBQa3RHWk5j?oc=5"
-    },
-    {
-     "name": "Il Mattino di Padova",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa3ZWVkpVNUlna0U1eURWLXhES1ZTem1CcFJxTXh5a29vX3FSUjFFYXlTbXFhZHQzTUV6bEZxSGtCLTZqa2JTMUJ5NjFiWFFVUnJva01yRVVWTXc3OTdSU1F5V0tqcnVLQVoxLXVjczZFeE9vWHhtVXNhckFmeExCaFdVRlpvckZQeWNnV1hZSGNqN29MRXF4MlZXQ3JUdWtNd1NxNDFLczRySDNkZVRfdA?oc=5"
-    },
-    {
-     "name": "ANSA",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOS2xJc1JHTlB0b05MbjREelFLcHVOWEdnM016a0M3VXhRZkRkLTJrbm9uemNSZGE4M2lkYlFQUmRSZE5oV3d3aU9JdEtfem8wWXNZSHNhUkxuX2F3aGhaNWcteEZfR2lLVWxZX21Wd2hFbEE2RU8zaENEa29ZRm9LQ3ZhOF9JWkZlSkRzNW5oUzFRS0g0XzhIdkdHVUdJc0IyQXJyVlR2SVlLdHUyb1pQNXFaVDhFSk83UnNISmxVV2pKRVFxYzRESG9ibWRyTmpDbnN5SmN2cjlQWGlUMzRMM1p6bVg0aHhKcDB1ejVCa3o1dlUtcmV1elF30gH_AUFVX3lxTE1ObDk4Z01PYjMtMlkxOVVtNm94WW5SdDlNc3o1VHN5ZzRwc3NXcDFtS3gteFZXcDNjZzhpd2hwX0RUbGRxTU54VnBkV1BlQ3VrTllTNTc5azlDYTNRNzdTVll5N083NEZySmhIem12Vmx2czlHMnpVcXNyeVJKLUVBZmhxV2FHbzlHVUdiZTExSy1aaW1GSDJlTkZ4ZFotaHpBOVdSR0oxS1g2SnMtbjBMVW04ZF9VSVZmS3NvSFRKcTFYUUU3RmkyUndKbU1zTENHR1NRVEZoRFR4QW9oaWppQXVaUUhCMUc5MlQxZUVjOWFVS000U0VkcXJwVWViaw?oc=5"
-    }
-   ],
-   "_k": [
-    "c69727ccec7a"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ANSA",
-     "domain": "ansa.it",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSmFVTGtWdzNJLWJWc0NlMXREd0h4VHJmS1JTZUVvLUw2dy1TS1BqcVlZa3lCSm9wbGUxVllhZ1U1UWpUSm5jTDJTeVpaWGVYU2VBVGtaejZ3N2NLbnc5M3JvajFhT3k0Mjd1VndhenNkS2ZlNGZBam1ycnUzMzFHZEd3QWdtU05zRGNyUF82azRQR2pfeFVSZ3l4R0dRakxOZi1ySWs5S1Fzc3h2RzRwcW9GWThUbGF1TVFsSW5PdlBGOFg0S1hnTE5HU3lKLXE1OWJiVV84OXB3QTMwZmcwaDdpNExBRDTSAewBQVVfeXFMTTJ5Wm1aUERpbjRXdS1xZDZlOUNfV2lWcDRJNlRtazV0WFdYUHVrdElkUWtuLUVuTTIyMFd3Nk9TbF9ReXNadG95cS1Ccl9PYnAzWUNLTHVNUUJZY2cyc1B1cDdjQjdYSGVOcnNiZE8xZTFUeTliS1ViWUs3VXkxRmJ5Z0V5eDdzZHJRdUZxUDdfaU83SVFaTlV1SU9pMmpQTXRRVzg4Tmdrd1VRbUVQR3Yxa3dVbExMMkxyWFRjTjBxZFJ0NkhsekVLeXVJaHV1Sm1jWDNYZ1lxS3JqNkdzbFJtc0ZLdllRd25nT3A?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Corriere delle Alpi",
-     "domain": "corrierealpi.it",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOTBGLVByUmhFN1RMdHYxbDNVTjJkY0N3RHpSWkdYUGRtS2g1NUVvb3JqWmlMRUR6R3NoekZScHFnSnR1WFVwaTVIVXdkNEdpdTNfd2t6bnhTLU9zYzBlOHNEbExEdm5CWlFnZEpIWjNzOElKdkhaVWRfbUR1SkVIX0Z0c2Jvdld1RFZ2VjhvM1RlMGFqRm1mYWpmeXpmMlZ1Q3pramxlNFBQa3RHWk5j?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Il Mattino di Padova",
-     "domain": "mattinopadova.it",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa3ZWVkpVNUlna0U1eURWLXhES1ZTem1CcFJxTXh5a29vX3FSUjFFYXlTbXFhZHQzTUV6bEZxSGtCLTZqa2JTMUJ5NjFiWFFVUnJva01yRVVWTXc3OTdSU1F5V0tqcnVLQVoxLXVjczZFeE9vWHhtVXNhckFmeExCaFdVRlpvckZQeWNnV1hZSGNqN29MRXF4MlZXQ3JUdWtNd1NxNDFLczRySDNkZVRfdA?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "ANSA",
-     "domain": "ansa.it",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOS2xJc1JHTlB0b05MbjREelFLcHVOWEdnM016a0M3VXhRZkRkLTJrbm9uemNSZGE4M2lkYlFQUmRSZE5oV3d3aU9JdEtfem8wWXNZSHNhUkxuX2F3aGhaNWcteEZfR2lLVWxZX21Wd2hFbEE2RU8zaENEa29ZRm9LQ3ZhOF9JWkZlSkRzNW5oUzFRS0g0XzhIdkdHVUdJc0IyQXJyVlR2SVlLdHUyb1pQNXFaVDhFSk83UnNISmxVV2pKRVFxYzRESG9ibWRyTmpDbnN5SmN2cjlQWGlUMzRMM1p6bVg0aHhKcDB1ejVCa3o1dlUtcmV1elF30gH_AUFVX3lxTE1ObDk4Z01PYjMtMlkxOVVtNm94WW5SdDlNc3o1VHN5ZzRwc3NXcDFtS3gteFZXcDNjZzhpd2hwX0RUbGRxTU54VnBkV1BlQ3VrTllTNTc5azlDYTNRNzdTVll5N083NEZySmhIem12Vmx2czlHMnpVcXNyeVJKLUVBZmhxV2FHbzlHVUdiZTExSy1aaW1GSDJlTkZ4ZFotaHpBOVdSR0oxS1g2SnMtbjBMVW04ZF9VSVZmS3NvSFRKcTFYUUU3RmkyUndKbU1zTENHR1NRVEZoRFR4QW9oaWppQXVaUUhCMUc5MlQxZUVjOWFVS000U0VkcXJwVWViaw?oc=5",
-     "tier": 50
     }
    ]
   },
@@ -1152,55 +1233,6 @@
      "domain": "cinema.everyeye.it",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcDBSX1RQUXE2dWE0MzZ4Tk5Vam1neVFGTVZJd1BhVGZRTFNGcE5VZTZma002SE83SzBUVXB1MmJvSTB3VnBZRXN5OGo4ZTNfcE12UkNrVFZhX1kwa2hWYjhjMEtzc3dacm5WemJ6RzQteXBJYjFfWU9QSXJrU0ZuU0ZyQXpTaTFVUjBBcllLT1FiWk10NmpneFJCODZGc29pOUFKeVEtd01LSnN0UDRpMDlCUXlZV2d6?oc=5",
      "tier": 55
-    }
-   ]
-  },
-  {
-   "id": "70b72ad3829d",
-   "title": "Avengers: Doomsday: Marvel Fans Are Convinced They've Spotted A Telltale Sign Of Reshoots",
-   "summary": "",
-   "published": "2026-12-06T09:24:05.000Z",
-   "updated": "2026-12-06T09:32:45.000Z",
-   "firstSeen": "2026-12-06T10:26:43.987Z",
-   "source": "IMDb",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NQlBuMU9Da1pqdUpQOXdBOG1hSEpHT3Q4MzhUaDlvNDBHbDA1aEs2TTZ1QWhiY1BvVnBCWEZjakVuelB5VkZwb3JBMFcwc3JUSFNVV05fbkZYWnZScUZEZl9YT24?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NQlBuMU9Da1pqdUpQOXdBOG1hSEpHT3Q4MzhUaDlvNDBHbDA1aEs2TTZ1QWhiY1BvVnBCWEZjakVuelB5VkZwb3JBMFcwc3JUSFNVV05fbkZYWnZScUZEZl9YT24?oc=5"
-    },
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBVkxyNjBQVUVneHVqcmhUb2NSWUlxbHNDNFlLeTB5RnVkZG5iOG9hR3Noa3pvTzJmZ2JYSzgzZGdFLU5GTS1MQkxIaXNGel9Qcnc?oc=5"
-    }
-   ],
-   "_k": [
-    "70b72ad3829d"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NQlBuMU9Da1pqdUpQOXdBOG1hSEpHT3Q4MzhUaDlvNDBHbDA1aEs2TTZ1QWhiY1BvVnBCWEZjakVuelB5VkZwb3JBMFcwc3JUSFNVV05fbkZYWnZScUZEZl9YT24?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBVkxyNjBQVUVneHVqcmhUb2NSWUlxbHNDNFlLeTB5RnVkZG5iOG9hR3Noa3pvTzJmZ2JYSzgzZGdFLU5GTS1MQkxIaXNGel9Qcnc?oc=5",
-     "tier": 50
     }
    ]
   },
@@ -3735,7 +3767,7 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTHJfRFVZYURHX1hmNEtJRzRNNEtaWF8tVm5SZnFpdWw5NmU2NTNmNDhGZlZVV3VBQng3a29RX3E3UVYzekVVLU1EMHhqTnppaFhSdjl2WVBfbDFEMFZoVXQ5ZzJvYkd5Ylo3V0piSHl3WVl2XzJnRDNLV2VsQmk4QmVYejhuNnc1LU9lXzM3dEN1enpxMFdUQkp4UTgzMW8?oc=5",
    "label": "RUMOR",
    "score": 86,
-   "sourcesCount": 6,
+   "sourcesCount": 7,
    "sources": [
     {
      "name": "upi",
@@ -3760,6 +3792,10 @@
     {
      "name": "Variety",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTHJfRFVZYURHX1hmNEtJRzRNNEtaWF8tVm5SZnFpdWw5NmU2NTNmNDhGZlZVV3VBQng3a29RX3E3UVYzekVVLU1EMHhqTnppaFhSdjl2WVBfbDFEMFZoVXQ5ZzJvYkd5Ylo3V0piSHl3WVl2XzJnRDNLV2VsQmk4QmVYejhuNnc1LU9lXzM3dEN1enpxMFdUQkp4UTgzMW8?oc=5"
+    },
+    {
+     "name": "Stereogum",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1k0ZHRzTEthR1Boc0l0T0duWDNvWkFGdTQ2SkVBUnBkQlZjTE41bmxzbU51dHRrT09CbUVSU25XenlWcFFtZmlPbHR4elNaYTZaS1NlR3RGajJub255SmVJMFVlSFA5QlpjYk5JRUIxZU8zcTlTaEhXNmNhVDFJaXVoSGtabEU2Z04zWVBUSkx4Rk8ybEJ2bzBGRllEREFRY1FHOUcxbzRvVERQQ24yNXZ3?oc=5"
     }
    ],
    "_k": [
@@ -3768,7 +3804,8 @@
     "75f7f82527b1",
     "3d3a83d6b57a",
     "6dd01aaad781",
-    "3a7cc885d0f6"
+    "3a7cc885d0f6",
+    "774d1ecd52d8"
    ],
    "_t": 80,
    "_f": {
@@ -3815,6 +3852,12 @@
      "domain": "variety.com",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTHJfRFVZYURHX1hmNEtJRzRNNEtaWF8tVm5SZnFpdWw5NmU2NTNmNDhGZlZVV3VBQng3a29RX3E3UVYzekVVLU1EMHhqTnppaFhSdjl2WVBfbDFEMFZoVXQ5ZzJvYkd5Ylo3V0piSHl3WVl2XzJnRDNLV2VsQmk4QmVYejhuNnc1LU9lXzM3dEN1enpxMFdUQkp4UTgzMW8?oc=5",
      "tier": 80
+    },
+    {
+     "name": "Stereogum",
+     "domain": "stereogum.com",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1k0ZHRzTEthR1Boc0l0T0duWDNvWkFGdTQ2SkVBUnBkQlZjTE41bmxzbU51dHRrT09CbUVSU25XenlWcFFtZmlPbHR4elNaYTZaS1NlR3RGajJub255SmVJMFVlSFA5QlpjYk5JRUIxZU8zcTlTaEhXNmNhVDFJaXVoSGtabEU2Z04zWVBUSkx4Rk8ybEJ2bzBGRllEREFRY1FHOUcxbzRvVERQQ24yNXZ3?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -6570,7 +6613,7 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 93
+   "kept": 94
   },
   {
    "name": "Google News EN leak",
