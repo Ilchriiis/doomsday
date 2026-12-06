@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T08:26:50.486Z",
+ "generatedAt": "2026-12-06T09:25:28.330Z",
  "items": [
   {
    "id": "251cec50f549",
@@ -164,6 +164,45 @@
      "name": "Red Shark News",
      "domain": "redsharknews.com",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObUszMWZsR3lPSWtMUEpPOUxMRWpxdTdVRGt6UGtzU21BSXl3UmltYzQ5VzVmNE5ldnpaVEt0am9wcXhmOGVFYVFiUEpzbmxkWFJIRlgzQTRyZi1fSnVGejJyNzNGREd5eXhacmt5bUFyU3RUdFp6WFVJX2hLTlRaR1ZOZm1fRVVrY0ppT09KYUFUbTU5VGwxQ9IBqAFBVV95cUxQcklnUGhqWV8wS29NWnNrSk1haDNJSHBOQUdnT0FUaUUzcldhOVdzQmEtNlJEWFJvREdUR2xCeUZMWXlyOTNXTVAzUXowUmJqZjFfT1J0R0p5MFlPNmNIOGM1QlpjVmNxa0lEM3FYVDhhNVl1aVFRS2tONmpaUjRnenVmUzNaTXlvbG11MHBPcEc1TDNfX3JNSjRXYTlyWXBmeGxvSFlJZlE?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "cca9310bac23",
+   "title": "If Marvel used AI in Avengers: Doomsday, then they have become the death of cinema",
+   "summary": "",
+   "published": "2026-12-06T00:50:14.000Z",
+   "updated": "2026-12-06T00:50:14.000Z",
+   "firstSeen": "2026-12-06T09:25:28.330Z",
+   "source": "IMDb",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15WTluMG5qT1E5R3R1TjRnSW5OYnFIcXhrYlB4QzlhaWxWd2hyT2txTllleVd6amJ4UnJBUUxiMmxCcG5rOUp3SGdXNEhicUlfVndRMUVQR1NWQ2s1cjBhRXBjZmw?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15WTluMG5qT1E5R3R1TjRnSW5OYnFIcXhrYlB4QzlhaWxWd2hyT2txTllleVd6amJ4UnJBUUxiMmxCcG5rOUp3SGdXNEhicUlfVndRMUVQR1NWQ2s1cjBhRXBjZmw?oc=5"
+    }
+   ],
+   "_k": [
+    "cca9310bac23"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15WTluMG5qT1E5R3R1TjRnSW5OYnFIcXhrYlB4QzlhaWxWd2hyT2txTllleVd6amJ4UnJBUUxiMmxCcG5rOUp3SGdXNEhicUlfVndRMUVQR1NWQ2s1cjBhRXBjZmw?oc=5",
      "tier": 50
     }
    ]
@@ -4681,50 +4720,11 @@
    ]
   },
   {
-   "id": "e26147d07f13",
-   "title": "Pillsbury Unveils Avengers: Doomsday Ready-to-Bake Sugar Cookies",
-   "summary": "",
-   "published": "2026-12-04T15:58:55.000Z",
-   "updated": "2026-12-04T15:58:55.000Z",
-   "firstSeen": "2026-12-04T18:45:42.380Z",
-   "source": "FlickDirect",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFVtaEJhekdHVWxzTkxIYjctOVg3SUxzSThNOVc5UmgzV3p0dUFLNDVtYUp4a1hieDRPWjg4NDRwQ0ppM0dUeXZkTlQ3LUNQdDRlTE9Rd040b1BmRU5sZVdhUEdnVkRHRlFGeGh6ZGxFa0NFRGU2a0MyX19hWVlKeWRKOER4Q0kyZ1htbUtHd3p6ai1XNjFVS3I2WUdDNkdscVEta3pKLVJEdnV4Z240?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "FlickDirect",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFVtaEJhekdHVWxzTkxIYjctOVg3SUxzSThNOVc5UmgzV3p0dUFLNDVtYUp4a1hieDRPWjg4NDRwQ0ppM0dUeXZkTlQ3LUNQdDRlTE9Rd040b1BmRU5sZVdhUEdnVkRHRlFGeGh6ZGxFa0NFRGU2a0MyX19hWVlKeWRKOER4Q0kyZ1htbUtHd3p6ai1XNjFVS3I2WUdDNkdscVEta3pKLVJEdnV4Z240?oc=5"
-    }
-   ],
-   "_k": [
-    "e26147d07f13"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "FlickDirect",
-     "domain": "flickdirect.com",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFVtaEJhekdHVWxzTkxIYjctOVg3SUxzSThNOVc5UmgzV3p0dUFLNDVtYUp4a1hieDRPWjg4NDRwQ0ppM0dUeXZkTlQ3LUNQdDRlTE9Rd040b1BmRU5sZVdhUEdnVkRHRlFGeGh6ZGxFa0NFRGU2a0MyX19hWVlKeWRKOER4Q0kyZ1htbUtHd3p6ai1XNjFVS3I2WUdDNkdscVEta3pKLVJEdnV4Z240?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
    "id": "6d70130f34de",
    "title": "Chris Hemsworth, irruzione sul red carpet di Avengers: Doomsday: un uomo gli piomba addosso, ma la sua reazione diventa virale",
    "summary": "",
    "published": "2026-12-04T15:50:00.000Z",
-   "updated": "2026-12-04T15:50:00.000Z",
+   "updated": "2026-12-04T15:59:00.000Z",
    "firstSeen": "2026-12-04T16:29:35.615Z",
    "source": "Libero",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNnRsMFZxUnVMTkhXX1Z5N2VfVzdXSkg4LXREd0R4T2l6VlI1SVdDNjhvTmNhTFN1UWNFQ0ZtUWk1SlNseTZiX1gzbDVFT2cwU2YxZ3Bwb1VSeUEwcFNWSW9WZDhTTHVIWXpzWFpYU181THdfUldsUTlaTy1aVk9CdzdRa2ZkajhlaG9VRklnYkZNM3NITkRlMXc0Q2dtbHRXOXFmcVJOREhKRzdWc05mY2pWOXRDYzRKWWJDWHRWUGdnUdIBxwFBVV95cUxNLS1SdmRyUWNtWFZHVlZyZXh6ajFmRS1mTUpTN29CYm1CZDV4Z0VsRk1VRDlIZEVFVnV4eFN2VFN6b0tySVM2TnNqZlN1VXB6WVduMWxRa19qbm44TGF2cWhJZmlZT1d5VVJFeXhoYXFTcjZLYkV3ZUZYSEZxZWdMRUtMbTR1ckNxODdPU3dCbldyZEZIVi1Sbi1ITTEzbkdxQmdCd2JOOW1uQVZMOF9WUW5fU3VTLW1tM2NxbUFRM2NVRC1aTWtV?oc=5",
@@ -4764,6 +4764,45 @@
      "name": "Libero",
      "domain": "libero.it",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLS1SdmRyUWNtWFZHVlZyZXh6ajFmRS1mTUpTN29CYm1CZDV4Z0VsRk1VRDlIZEVFVnV4eFN2VFN6b0tySVM2TnNqZlN1VXB6WVduMWxRa19qbm44TGF2cWhJZmlZT1d5VVJFeXhoYXFTcjZLYkV3ZUZYSEZxZWdMRUtMbTR1ckNxODdPU3dCbldyZEZIVi1Sbi1ITTEzbkdxQmdCd2JOOW1uQVZMOF9WUW5fU3VTLW1tM2NxbUFRM2NVRC1aTWtV0gHHAUFVX3lxTE0tLVJ2ZHJRY21YVkdWVnJleHpqMWZFLWZNSlM3b0JibUJkNXhnRWxGTVVEOUhkRUVWdXh4U3ZUU3pvS3JJUzZOc2pmU3VVcHpZV24xbFFrX2pubjhMYXZxaElmaVlPV3lVUkV5eGhhcVNyNktiRXdlRlhIRnFlZ0xFS0xtNHVyQ3E4N09Td0JuV3JkRkhWLVJuLUhNMTNuR3FCZ0J3Yk45bW5BVkw4X1ZRbl9TdVMtbW0zY3FtQVEzY1VELVpNa1U?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "e26147d07f13",
+   "title": "Pillsbury Unveils Avengers: Doomsday Ready-to-Bake Sugar Cookies",
+   "summary": "",
+   "published": "2026-12-04T15:58:55.000Z",
+   "updated": "2026-12-04T15:58:55.000Z",
+   "firstSeen": "2026-12-04T18:45:42.380Z",
+   "source": "FlickDirect",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFVtaEJhekdHVWxzTkxIYjctOVg3SUxzSThNOVc5UmgzV3p0dUFLNDVtYUp4a1hieDRPWjg4NDRwQ0ppM0dUeXZkTlQ3LUNQdDRlTE9Rd040b1BmRU5sZVdhUEdnVkRHRlFGeGh6ZGxFa0NFRGU2a0MyX19hWVlKeWRKOER4Q0kyZ1htbUtHd3p6ai1XNjFVS3I2WUdDNkdscVEta3pKLVJEdnV4Z240?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "FlickDirect",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFVtaEJhekdHVWxzTkxIYjctOVg3SUxzSThNOVc5UmgzV3p0dUFLNDVtYUp4a1hieDRPWjg4NDRwQ0ppM0dUeXZkTlQ3LUNQdDRlTE9Rd040b1BmRU5sZVdhUEdnVkRHRlFGeGh6ZGxFa0NFRGU2a0MyX19hWVlKeWRKOER4Q0kyZ1htbUtHd3p6ai1XNjFVS3I2WUdDNkdscVEta3pKLVJEdnV4Z240?oc=5"
+    }
+   ],
+   "_k": [
+    "e26147d07f13"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "FlickDirect",
+     "domain": "flickdirect.com",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFVtaEJhekdHVWxzTkxIYjctOVg3SUxzSThNOVc5UmgzV3p0dUFLNDVtYUp4a1hieDRPWjg4NDRwQ0ppM0dUeXZkTlQ3LUNQdDRlTE9Rd040b1BmRU5sZVdhUEdnVkRHRlFGeGh6ZGxFa0NFRGU2a0MyX19hWVlKeWRKOER4Q0kyZ1htbUtHd3p6ai1XNjFVS3I2WUdDNkdscVEta3pKLVJEdnV4Z240?oc=5",
      "tier": 50
     }
    ]
@@ -6400,99 +6439,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "7538bd49ff39",
-   "title": "Sienna Spiro reinterpreta The End of the World per Avengers: Doomsday",
-   "summary": "",
-   "published": "2026-12-02T09:21:32.000Z",
-   "updated": "2026-12-04T11:28:34.000Z",
-   "firstSeen": "2026-12-04T11:26:22.436Z",
-   "source": "megamodo",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZmhEcDVNaV95M05IZVk1UHZyeU9rcHFlVlIzOG51Sk82cGh6aUlmUnlkcGw5alZaOVFZR3NwSFJJSGRUbVRBck9jRHJRSS02M0tzWEJ2LW43ZFNJTWV6b1kzSHpUTHJxbVo5RjJCUlQ1LXRHZWxBVzNacEczd3M4VGRhRQ?oc=5",
-   "label": "RUMOR",
-   "score": 65,
-   "sourcesCount": 6,
-   "sources": [
-    {
-     "name": "Rolling Stone",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNanp3bEhYcEJLU0dJclMyUWNMT0N4NFQ1Vm1Sb0ZSTTVSZGg3WEVSTzhpcllJUjFwaVZmbmZfUjhDR2M1dnh6aVRKVU1ibkw2N0dyWFIyZEczWEZsUHJHaE9EMkNMbGtocU9XaDJwanVnSWxTdXdENlhRanNhckw2cUNaTjBVNXVtSE1tc0pnR1lOS0xwbVlkaVlWUFZNRHdKaDY5RElkSGlUVmdEd0tmbGR6UDE5Zw?oc=5"
-    },
-    {
-     "name": "Billboard Italia",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORlFMN1FuUm9HbE9wcFIxekRSeUJsZ1Vmc1dBU1VDQXVocDM1SGlIT2VDSHg2WlR4clhCVkFaMEZ3ZThKWFNmRWtQQTloWEZFQXpEZS1NWkZsWUp0b0QyUVZMSVdMWTNyZFZzRl95cnRpZURRTS1kUkllN1ZoeGdNRTZnSHhreTgyZEJDYWZtc25SWkFYMTd0SG12Y1J2OXQwNzI2Vm53?oc=5"
-    },
-    {
-     "name": "megamodo",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZmhEcDVNaV95M05IZVk1UHZyeU9rcHFlVlIzOG51Sk82cGh6aUlmUnlkcGw5alZaOVFZR3NwSFJJSGRUbVRBck9jRHJRSS02M0tzWEJ2LW43ZFNJTWV6b1kzSHpUTHJxbVo5RjJCUlQ1LXRHZWxBVzNacEczd3M4VGRhRQ?oc=5"
-    },
-    {
-     "name": "Italpress",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ0x2bjFrRUkwN2JWTExRbkdCVUw2dmk2NGJpbEJXVnA4ZE9tNmpMSHZLRHNpZFlHa3A4aUc5cC1uejd0QmtRSWF5RDFPVUQwN09vRFZ1R2Jka1YtTHJNaDhfNGFNeUNnX29HRXFNZzNzaVBaWDEwcE02SElhMFZhVkFrTzQ1X2hxS3UtMDFzeGNBdm5EYlVMSU1kWGEwcU9HM21qekNn?oc=5"
-    },
-    {
-     "name": "Cosmopolitan",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOHV3TVNva25OVnZOUk9DQldGc3hLVkVKNTBka3N0S21DT2lNTmlYNFRpMzYyNTdtcGliZHg4bDNyNjNCVnhiRGM4UmZKOUJjZTktc0cxbEpuV3VZRllrQU51LThFQXpfS0cwREFJM3BRcHVHX3NIamMyZ2k1aFNkSy1nbFBmWFIzNzJXckhVeWdPYnNQY1dtb1BsRUs0Yy0zajkwcFBsQXBGTHpZd3NyTXppSkt3NXd0?oc=5"
-    },
-    {
-     "name": "Radio Time",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOUxLb3dpMlJaTWx0RWtxRG9Nc01CQ2pwY25ubGFQU09URU1LYTVtSDhJcTlKLXNiaUJ3bk1iX05IYllHQmVwcmNqNU9tWlNwUWdRQWdjMGQ1dlRVN2p5cjhkTl8tY3NRaHhQQUtmdEF2aGhiTEJoYUVLVmtvOXAzdE80VktJdHhCakI3U2JFR0dRdUlLaVpfTGw4UFlZODdsbFptbEZYTmJSNzFmWVRybjFxaw?oc=5"
-    }
-   ],
-   "_k": [
-    "7538bd49ff39",
-    "75f7f82527b1",
-    "7c35070f5750",
-    "6407cbd16121",
-    "3d3a83d6b57a"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Rolling Stone",
-     "domain": "rollingstone.com",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNanp3bEhYcEJLU0dJclMyUWNMT0N4NFQ1Vm1Sb0ZSTTVSZGg3WEVSTzhpcllJUjFwaVZmbmZfUjhDR2M1dnh6aVRKVU1ibkw2N0dyWFIyZEczWEZsUHJHaE9EMkNMbGtocU9XaDJwanVnSWxTdXdENlhRanNhckw2cUNaTjBVNXVtSE1tc0pnR1lOS0xwbVlkaVlWUFZNRHdKaDY5RElkSGlUVmdEd0tmbGR6UDE5Zw?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Billboard Italia",
-     "domain": "billboard.it",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORlFMN1FuUm9HbE9wcFIxekRSeUJsZ1Vmc1dBU1VDQXVocDM1SGlIT2VDSHg2WlR4clhCVkFaMEZ3ZThKWFNmRWtQQTloWEZFQXpEZS1NWkZsWUp0b0QyUVZMSVdMWTNyZFZzRl95cnRpZURRTS1kUkllN1ZoeGdNRTZnSHhreTgyZEJDYWZtc25SWkFYMTd0SG12Y1J2OXQwNzI2Vm53?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "megamodo",
-     "domain": "megamodo.com",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZmhEcDVNaV95M05IZVk1UHZyeU9rcHFlVlIzOG51Sk82cGh6aUlmUnlkcGw5alZaOVFZR3NwSFJJSGRUbVRBck9jRHJRSS02M0tzWEJ2LW43ZFNJTWV6b1kzSHpUTHJxbVo5RjJCUlQ1LXRHZWxBVzNacEczd3M4VGRhRQ?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Italpress",
-     "domain": "italpress.com",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ0x2bjFrRUkwN2JWTExRbkdCVUw2dmk2NGJpbEJXVnA4ZE9tNmpMSHZLRHNpZFlHa3A4aUc5cC1uejd0QmtRSWF5RDFPVUQwN09vRFZ1R2Jka1YtTHJNaDhfNGFNeUNnX29HRXFNZzNzaVBaWDEwcE02SElhMFZhVkFrTzQ1X2hxS3UtMDFzeGNBdm5EYlVMSU1kWGEwcU9HM21qekNn?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Cosmopolitan",
-     "domain": "cosmopolitan.com",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOHV3TVNva25OVnZOUk9DQldGc3hLVkVKNTBka3N0S21DT2lNTmlYNFRpMzYyNTdtcGliZHg4bDNyNjNCVnhiRGM4UmZKOUJjZTktc0cxbEpuV3VZRllrQU51LThFQXpfS0cwREFJM3BRcHVHX3NIamMyZ2k1aFNkSy1nbFBmWFIzNzJXckhVeWdPYnNQY1dtb1BsRUs0Yy0zajkwcFBsQXBGTHpZd3NyTXppSkt3NXd0?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Radio Time",
-     "domain": "radiotime.it",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOUxLb3dpMlJaTWx0RWtxRG9Nc01CQ2pwY25ubGFQU09URU1LYTVtSDhJcTlKLXNiaUJ3bk1iX05IYllHQmVwcmNqNU9tWlNwUWdRQWdjMGQ1dlRVN2p5cjhkTl8tY3NRaHhQQUtmdEF2aGhiTEJoYUVLVmtvOXAzdE80VktJdHhCakI3U2JFR0dRdUlLaVpfTGw4UFlZODdsbFptbEZYTmJSNzFmWVRybjFxaw?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6534,12 +6480,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
