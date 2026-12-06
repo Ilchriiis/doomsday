@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-05T22:50:02.907Z",
+ "generatedAt": "2026-12-06T01:13:32.300Z",
  "items": [
+  {
+   "id": "e8083b7d1ace",
+   "title": "Marvel’s Best TV Series Is Perfect from Start to Finish",
+   "summary": "Loki revolutionized Marvel storytelling on Disney+, and if there's one show you need to watch before Doomsday, it's this one.",
+   "published": "2026-12-06T00:36:12.000Z",
+   "updated": "2026-12-06T00:36:12.000Z",
+   "firstSeen": "2026-12-06T01:13:32.300Z",
+   "source": "Collider",
+   "link": "https://collider.com/loki-marvel-best-tv-show/",
+   "label": "RUMOR",
+   "score": 46,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/loki-marvel-best-tv-show/"
+    }
+   ],
+   "_k": [
+    "e8083b7d1ace"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/loki-marvel-best-tv-show/",
+     "tier": 65
+    }
+   ]
+  },
   {
    "id": "9ba060140385",
    "title": "What to know for Avengers Doomsday: Box office, watchlist",
@@ -2547,6 +2586,45 @@
      "name": "GeekTyrant",
      "domain": "geektyrant.com",
      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQd2hELUxCOUZUZkVaQVZzWENtVHBoV3VlcGNGWElQRk80WlB2QVN0eVdLd0NSdzZhY0phQnZyaDRBZ2FhVFQ3Szl6dFpHcFc1d3YtMmVLU2R5TWw2SVVjT1EwUHNQaHdFRUJXeFZ1b20tZUZaNkpwUElHVF9BS2Jqd1FNV0dIdU0wX1dFMmRIbkhMUFVjTi14aWxLRkJLemJpR2NsZ3dWak1qZmwzdlgwRTZVN0oxTEtGbWEwV3BoWTJ2ZC1QNjVxNHlyMWhqdw?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "6106f8b94a21",
+   "title": "Kevin Feige Reveals Where Fans Can Find ‘Avengers: Doomsday’ and ‘Secret Wars’ Spoilers",
+   "summary": "",
+   "published": "2026-12-04T19:25:07.000Z",
+   "updated": "2026-12-04T19:25:07.000Z",
+   "firstSeen": "2026-12-06T01:13:32.300Z",
+   "source": "IMDb",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03ZUdxa3laYmIwNERiS3hROV9FMk5iMWtWRFkzZDhDbzBLd1RtanQwZG1aYmYyYWpzX0M4YUhDTGlpSGNDeUpmVkhJajJveThja01WWEZIRWVPS2pvaDFyeTNzTE5Wdw?oc=5",
+   "label": "LEAK",
+   "score": 31,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03ZUdxa3laYmIwNERiS3hROV9FMk5iMWtWRFkzZDhDbzBLd1RtanQwZG1aYmYyYWpzX0M4YUhDTGlpSGNDeUpmVkhJajJveThja01WWEZIRWVPS2pvaDFyeTNzTE5Wdw?oc=5"
+    }
+   ],
+   "_k": [
+    "6106f8b94a21"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": true,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03ZUdxa3laYmIwNERiS3hROV9FMk5iMWtWRFkzZDhDbzBLd1RtanQwZG1aYmYyYWpzX0M4YUhDTGlpSGNDeUpmVkhJajJveThja01WWEZIRWVPS2pvaDFyeTNzTE5Wdw?oc=5",
      "tier": 50
     }
    ]
@@ -6393,84 +6471,6 @@
      "tier": 80
     }
    ]
-  },
-  {
-   "id": "ab91b881835b",
-   "title": "The best Avengers: Doomsday merchandise to buy now",
-   "summary": "",
-   "published": "2026-12-04T10:44:45.000Z",
-   "updated": "2026-12-04T10:44:45.000Z",
-   "firstSeen": "2026-12-04T11:26:22.436Z",
-   "source": "Digital Spy",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTWdVbUhhXzhZZ2ZCUkM4OHdWUGFzY2RwVk5nMzQzT2xhVFRDdm9DeGUxZVNCNlRZUFpLSlBoa0JiRF9tcGVXQWRHemFaaVJlVTVWWE92WnZXWTUxSUp3RzEtSExjdVVLSmZWN1hob0MtZVFiblVTMVRrY2lMbVZrWVhmcjJuQVotaWRHZG9qSHM?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Digital Spy",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTWdVbUhhXzhZZ2ZCUkM4OHdWUGFzY2RwVk5nMzQzT2xhVFRDdm9DeGUxZVNCNlRZUFpLSlBoa0JiRF9tcGVXQWRHemFaaVJlVTVWWE92WnZXWTUxSUp3RzEtSExjdVVLSmZWN1hob0MtZVFiblVTMVRrY2lMbVZrWVhmcjJuQVotaWRHZG9qSHM?oc=5"
-    }
-   ],
-   "_k": [
-    "ab91b881835b"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Digital Spy",
-     "domain": "digitalspy.com",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTWdVbUhhXzhZZ2ZCUkM4OHdWUGFzY2RwVk5nMzQzT2xhVFRDdm9DeGUxZVNCNlRZUFpLSlBoa0JiRF9tcGVXQWRHemFaaVJlVTVWWE92WnZXWTUxSUp3RzEtSExjdVVLSmZWN1hob0MtZVFiblVTMVRrY2lMbVZrWVhmcjJuQVotaWRHZG9qSHM?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "d58b0390142f",
-   "title": "Chris Hemsworth rushed at by crazed fan during ‘Avengers: Doomsday’ event in Australia",
-   "summary": "",
-   "published": "2026-12-04T10:41:00.000Z",
-   "updated": "2026-12-04T10:41:00.000Z",
-   "firstSeen": "2026-12-04T11:26:22.436Z",
-   "source": "Page Six",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdmplU3B4bEVDdEVuWW5xMmpMVlVNUWpYbnV1cW8tYUdXU3Z6MV9EU2VFRmFESkZLSmZEWi1XTERYQktTZVZHa2lBYWdlRG1ZY0hVMkdvS2szVXhVMGg4ckFyRllYSDk4bkNvMTVWV2pSdmk5TVp2a0I2bWhGdDJaSXRfa2hxdzRIalVlZU1MVmpoa2Nra2U5VmtCcVJfVjg0MFBaRUE5MDVZYWlrRUVJbWx2S0FDdFV0d3FTaGxlVURyU09wNVkzNk93?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Page Six",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdmplU3B4bEVDdEVuWW5xMmpMVlVNUWpYbnV1cW8tYUdXU3Z6MV9EU2VFRmFESkZLSmZEWi1XTERYQktTZVZHa2lBYWdlRG1ZY0hVMkdvS2szVXhVMGg4ckFyRllYSDk4bkNvMTVWV2pSdmk5TVp2a0I2bWhGdDJaSXRfa2hxdzRIalVlZU1MVmpoa2Nra2U5VmtCcVJfVjg0MFBaRUE5MDVZYWlrRUVJbWx2S0FDdFV0d3FTaGxlVURyU09wNVkzNk93?oc=5"
-    }
-   ],
-   "_k": [
-    "d58b0390142f"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Page Six",
-     "domain": "pagesix.com",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdmplU3B4bEVDdEVuWW5xMmpMVlVNUWpYbnV1cW8tYUdXU3Z6MV9EU2VFRmFESkZLSmZEWi1XTERYQktTZVZHa2lBYWdlRG1ZY0hVMkdvS2szVXhVMGg4ckFyRllYSDk4bkNvMTVWV2pSdmk5TVp2a0I2bWhGdDJaSXRfa2hxdzRIalVlZU1MVmpoa2Nra2U5VmtCcVJfVjg0MFBaRUE5MDVZYWlrRUVJbWx2S0FDdFV0d3FTaGxlVURyU09wNVkzNk93?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6483,7 +6483,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Deadline",
@@ -6500,8 +6500,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 53,
-   "kept": 38
+   "read": 55,
+   "kept": 41
   },
   {
    "name": "Google News IT",
@@ -6512,12 +6512,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
