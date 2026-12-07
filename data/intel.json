@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T05:45:09.712Z",
+ "generatedAt": "2026-12-07T07:01:47.784Z",
  "items": [
   {
    "id": "1e7427f41a1f",
@@ -114,6 +114,45 @@
      "name": "Facebook",
      "domain": "facebook.com",
      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUGM4UE9iZG8yZnFfeEdNUDhEUG1KVXAzV1Y1R05HQXRpSXhhNDBaS2xrLWpGZ0VaZ1d2VDNadm5NR1E0a01fLVpfYXQxaTRZbk1MYlozZTZRWTRkcEQtRVF1UFNkY3lDeEdhUG1nVUtEckdVRVBDZGVBU05KMWJ3Y1Z3c1FMZWxFZlJSY2dFeG0xeFBhMnlsUFVoeGlYLTVlaWhiLXdQNDMxbldELW9ENS1mcENMZlRPRUdZZHdWX3JxOXphcEE2bVBOWlNObGd0ckwtbUVfWQ?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "0f1df2727148",
+   "title": "Avengers: Doomsday, i fratelli Russo: \"Il progetto è nato intorno a Robert Downey Jr\"",
+   "summary": "",
+   "published": "2026-12-07T05:04:01.000Z",
+   "updated": "2026-12-07T05:04:01.000Z",
+   "firstSeen": "2026-12-07T07:01:47.784Z",
+   "source": "RaiNews",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWnZmZDh2M3luZkVvVndrajEzcm15V29WSElZM1JTcThneExuM3lVTm5hOExfal96V0p6TW1vdVYtRE0yZW9LVjJMWF9URG1USmJ3SUc2ZHN6QWhtVXNYVGI4bUl0Q0V0MUUwY1lCMHZoSE00NEJoa29DcENrazhLX2dJX2ZqWG9OdGRzd25od2FpdHhFb3hPLXI1ZUZVdmdvaVRJZ3MwbG9NMjN4em43SmNpZGdYMlhDNFRfYmZFUmk0S2FpV1huOFV0eWJmcHZaUDIxaUJkZHpzMko2OFdSM1AwVWVTWi1KQVV0Ty11aVZ2OW9fcmfSAfYBQVVfeXFMTVp2ZmQ4djN5bmZFb1Z3a2oxM3JteVdvVkhJWTNSU3E4Z3hMbjN5VU5uYThMX2pfeldKek1tb3VWLURNMmVvS1YyTFhfVERtVEpid0lHNmRzekFobVVzWFRiOG1JdENFdDFFMGNZQjB2aEhNNDRCaGtvQ3BDa2s4S19nSV9malhvTnRkc3duaHdhaXR4RW94Ty1yNWVGVXZnb2lUSWdzMGxvTTIzeHpuN0pjaWRnWDJYQzRUX2JmRVJpNEthaVdYbjhVdHliZnB2WlAyMWlCZGR6czJKNjhXUjNQMFVlU1otSkFVdE8tdWlWdjlvX3Jn?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "RaiNews",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWnZmZDh2M3luZkVvVndrajEzcm15V29WSElZM1JTcThneExuM3lVTm5hOExfal96V0p6TW1vdVYtRE0yZW9LVjJMWF9URG1USmJ3SUc2ZHN6QWhtVXNYVGI4bUl0Q0V0MUUwY1lCMHZoSE00NEJoa29DcENrazhLX2dJX2ZqWG9OdGRzd25od2FpdHhFb3hPLXI1ZUZVdmdvaVRJZ3MwbG9NMjN4em43SmNpZGdYMlhDNFRfYmZFUmk0S2FpV1huOFV0eWJmcHZaUDIxaUJkZHpzMko2OFdSM1AwVWVTWi1KQVV0Ty11aVZ2OW9fcmfSAfYBQVVfeXFMTVp2ZmQ4djN5bmZFb1Z3a2oxM3JteVdvVkhJWTNSU3E4Z3hMbjN5VU5uYThMX2pfeldKek1tb3VWLURNMmVvS1YyTFhfVERtVEpid0lHNmRzekFobVVzWFRiOG1JdENFdDFFMGNZQjB2aEhNNDRCaGtvQ3BDa2s4S19nSV9malhvTnRkc3duaHdhaXR4RW94Ty1yNWVGVXZnb2lUSWdzMGxvTTIzeHpuN0pjaWRnWDJYQzRUX2JmRVJpNEthaVdYbjhVdHliZnB2WlAyMWlCZGR6czJKNjhXUjNQMFVlU1otSkFVdE8tdWlWdjlvX3Jn?oc=5"
+    }
+   ],
+   "_k": [
+    "0f1df2727148"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "RaiNews",
+     "domain": "rainews.it",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWnZmZDh2M3luZkVvVndrajEzcm15V29WSElZM1JTcThneExuM3lVTm5hOExfal96V0p6TW1vdVYtRE0yZW9LVjJMWF9URG1USmJ3SUc2ZHN6QWhtVXNYVGI4bUl0Q0V0MUUwY1lCMHZoSE00NEJoa29DcENrazhLX2dJX2ZqWG9OdGRzd25od2FpdHhFb3hPLXI1ZUZVdmdvaVRJZ3MwbG9NMjN4em43SmNpZGdYMlhDNFRfYmZFUmk0S2FpV1huOFV0eWJmcHZaUDIxaUJkZHpzMko2OFdSM1AwVWVTWi1KQVV0Ty11aVZ2OW9fcmfSAfYBQVVfeXFMTVp2ZmQ4djN5bmZFb1Z3a2oxM3JteVdvVkhJWTNSU3E4Z3hMbjN5VU5uYThMX2pfeldKek1tb3VWLURNMmVvS1YyTFhfVERtVEpid0lHNmRzekFobVVzWFRiOG1JdENFdDFFMGNZQjB2aEhNNDRCaGtvQ3BDa2s4S19nSV9malhvTnRkc3duaHdhaXR4RW94Ty1yNWVGVXZnb2lUSWdzMGxvTTIzeHpuN0pjaWRnWDJYQzRUX2JmRVJpNEthaVdYbjhVdHliZnB2WlAyMWlCZGR6czJKNjhXUjNQMFVlU1otSkFVdE8tdWlWdjlvX3Jn?oc=5",
      "tier": 50
     }
    ]
@@ -1985,7 +2024,7 @@
    "title": "Avengers: Doomsday, Reed Richards affronta il Dottor Destino in questa clip ufficiale del blockbuster Marvel",
    "summary": "",
    "published": "2026-12-05T21:56:03.000Z",
-   "updated": "2026-12-05T21:56:03.000Z",
+   "updated": "2026-12-05T21:56:49.000Z",
    "firstSeen": "2026-12-05T22:50:02.907Z",
    "source": "Comics Universe",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ2Z6OUJhYlU2QkJNdkYtazIzS3JKTXo5alE3X0J4aGp5T2R2ZkN5N004RG1KV29wTzJSRWZTUUlHbzZhV0swWHY1elJ2bjJYWG12bDUyZlEwV210TWY3QVZOdDE4cGJzQjhZYnZHQy01S3BpN3JYeUtCRFREMDNMT2MwX0tybnFNYzJSWWVfXzBlUDQ3Y3l6UDVDZXc3RGVUbzNLSElUVk93LS03eHc0ajFMTVdYR2hSYW1raExqaGRUcHpLLVZnU0NBVVk0YmZua2dr?oc=5",
@@ -6550,56 +6589,6 @@
      "tier": 80
     }
    ]
-  },
-  {
-   "id": "e8f334f071f8",
-   "title": "‘Avengers: Doomsday’ Directors Reveal the Secret Behind Marvel’s Biggest Crossover",
-   "summary": "Avengers: Doomsday directors Anthony and Joe Russo exclusively reveal how family and trust bring Marvel's biggest superhero teams together.",
-   "published": "2026-12-04T16:00:12.000Z",
-   "updated": "2026-12-04T16:00:12.000Z",
-   "firstSeen": "2026-12-04T16:29:35.615Z",
-   "source": "Collider",
-   "link": "https://collider.com/avengers-doomsday-russo-brothers-cast-family-story/",
-   "label": "RUMOR",
-   "score": 46,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/avengers-doomsday-russo-brothers-cast-family-story/"
-    },
-    {
-     "name": "Collider",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvT3RoRlhFZWpwdElKZnVIa0hTN3dhemczV2Y1REpZVmlldEdPR2pRUDFvWGZuSElZQ0VZa00wRGJUZklTdEhyQzZTRndEY01iY1dYVnVZeE9ESjJCQm54ZFg3VGVfQks4amZjM0t0Ylc0TDZCMEFFNDFJWGI?oc=5"
-    }
-   ],
-   "_k": [
-    "e8f334f071f8",
-    "81eb98af2437"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/avengers-doomsday-russo-brothers-cast-family-story/",
-     "tier": 65
-    },
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvT3RoRlhFZWpwdElKZnVIa0hTN3dhemczV2Y1REpZVmlldEdPR2pRUDFvWGZuSElZQ0VZa00wRGJUZklTdEhyQzZTRndEY01iY1dYVnVZeE9ESjJCQm54ZFg3VGVfQks4amZjM0t0Ylc0TDZCMEFFNDFJWGI?oc=5",
-     "tier": 65
-    }
-   ]
   }
  ],
  "status": [
@@ -6636,7 +6625,7 @@
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 97
+   "kept": 96
   },
   {
    "name": "r/marvelstudios",
