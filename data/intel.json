@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-12-06T23:28:12.847Z",
+ "generatedAt": "2026-12-07T02:04:39.455Z",
  "items": [
+  {
+   "id": "7d396a65d673",
+   "title": "Owen Wilson Officially Breaks Silence on Rumored ‘Avengers: Doomsday’ Role",
+   "summary": "Owen Wilson discusses Mobius' return in Avengers: Doomsday, hinting at exciting Marvel character crossovers.",
+   "published": "2026-12-07T01:30:12.000Z",
+   "updated": "2026-12-07T01:30:12.000Z",
+   "firstSeen": "2026-12-07T02:04:39.455Z",
+   "source": "Collider",
+   "link": "https://collider.com/owen-wilson-avengers-doomsday-return-confirmed/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/owen-wilson-avengers-doomsday-return-confirmed/"
+    }
+   ],
+   "_k": [
+    "7d396a65d673"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": true,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/owen-wilson-avengers-doomsday-return-confirmed/",
+     "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "81e9e0ec3b18",
+   "title": "Avengers: Doomsday, Robert Downey Jr. a sorpresa a Roma per il fan event: \"Dottor Doom è qui!\"",
+   "summary": "",
+   "published": "2026-12-07T00:38:23.000Z",
+   "updated": "2026-12-07T00:38:23.000Z",
+   "firstSeen": "2026-12-07T02:04:39.455Z",
+   "source": "MegaNerd",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWmFHdFVHNGg0MGw2NWFpNVk2MDJxaHNBbmRZLU9tYmRzYVBoVVM1UURHRFFQcW5kbVYzTk1hQjE5VUJpWUFRUDR4ZnotTGh2a21ieHpkWGs5M2R5Wm9FaWRabnlNSDgyRTRwdHQ1Q3lSZmJQUkh2MmctMHZyd0xYYg?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "MegaNerd",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWmFHdFVHNGg0MGw2NWFpNVk2MDJxaHNBbmRZLU9tYmRzYVBoVVM1UURHRFFQcW5kbVYzTk1hQjE5VUJpWUFRUDR4ZnotTGh2a21ieHpkWGs5M2R5Wm9FaWRabnlNSDgyRTRwdHQ1Q3lSZmJQUkh2MmctMHZyd0xYYg?oc=5"
+    }
+   ],
+   "_k": [
+    "81e9e0ec3b18"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "MegaNerd",
+     "domain": "meganerd.it",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWmFHdFVHNGg0MGw2NWFpNVk2MDJxaHNBbmRZLU9tYmRzYVBoVVM1UURHRFFQcW5kbVYzTk1hQjE5VUJpWUFRUDR4ZnotTGh2a21ieHpkWGs5M2R5Wm9FaWRabnlNSDgyRTRwdHQ1Q3lSZmJQUkh2MmctMHZyd0xYYg?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "da28b0be7d7c",
    "title": "Chris Hemsworth Officially Addresses Cillian Murphy’s Doctor Doom Casting Rumor In Avengers: Doomsday",
@@ -6511,84 +6589,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "32efe35ae30a",
-   "title": "Marvel Director Officially Removes 13 Titles From 'Avengers: Doomsday' Watch List",
-   "summary": "",
-   "published": "2026-12-04T15:27:39.000Z",
-   "updated": "2026-12-04T15:27:39.000Z",
-   "firstSeen": "2026-12-04T18:45:42.380Z",
-   "source": "MovieWeb",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15RTZuZFk2N25qUlhYSU9YLUJtc2NTUVZraWlmU05qY0FsYVJad1lCNndnOUhGalJ2X1pDaHZBbGpROGFFSnpWVkRWdUp6Q2tVR0NYRnB6VU13YzJ4SElBQ2k4SVV2RHRCYmowSQ?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "MovieWeb",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15RTZuZFk2N25qUlhYSU9YLUJtc2NTUVZraWlmU05qY0FsYVJad1lCNndnOUhGalJ2X1pDaHZBbGpROGFFSnpWVkRWdUp6Q2tVR0NYRnB6VU13YzJ4SElBQ2k4SVV2RHRCYmowSQ?oc=5"
-    }
-   ],
-   "_k": [
-    "32efe35ae30a"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "MovieWeb",
-     "domain": "movieweb.com",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15RTZuZFk2N25qUlhYSU9YLUJtc2NTUVZraWlmU05qY0FsYVJad1lCNndnOUhGalJ2X1pDaHZBbGpROGFFSnpWVkRWdUp6Q2tVR0NYRnB6VU13YzJ4SElBQ2k4SVV2RHRCYmowSQ?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "e1820cf64692",
-   "title": "'Avengers: Secret Wars' Officially Reaches Major Milestone Ahead of 'Doomsday'",
-   "summary": "",
-   "published": "2026-12-04T15:21:06.000Z",
-   "updated": "2026-12-04T15:21:06.000Z",
-   "firstSeen": "2026-12-04T16:29:35.615Z",
-   "source": "MovieWeb",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WYnRSNExKVy14VkY2eUc2ZUg3QVlSQlZJTmtpZGtUdEpPZFI2RW41RjJLQ0NlYjNIQXVQb3EtRldnbXVDcHBQRmFCdGh1MlFLazNETnNtOWNFb091aFNneUdrX2MxaFBl?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "MovieWeb",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WYnRSNExKVy14VkY2eUc2ZUg3QVlSQlZJTmtpZGtUdEpPZFI2RW41RjJLQ0NlYjNIQXVQb3EtRldnbXVDcHBQRmFCdGh1MlFLazNETnNtOWNFb091aFNneUdrX2MxaFBl?oc=5"
-    }
-   ],
-   "_k": [
-    "e1820cf64692"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "MovieWeb",
-     "domain": "movieweb.com",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WYnRSNExKVy14VkY2eUc2ZUg3QVlSQlZJTmtpZGtUdEpPZFI2RW41RjJLQ0NlYjNIQXVQb3EtRldnbXVDcHBQRmFCdGh1MlFLazNETnNtOWNFb091aFNneUdrX2MxaFBl?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6601,7 +6601,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Deadline",
@@ -6618,7 +6618,7 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 55,
+   "read": 56,
    "kept": 42
   },
   {
