@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T02:04:39.455Z",
+ "generatedAt": "2026-12-07T03:05:55.312Z",
  "items": [
   {
    "id": "7d396a65d673",
@@ -140,6 +140,76 @@
    ]
   },
   {
+   "id": "70b72ad3829d",
+   "title": "Avengers: Doomsday: Marvel Fans Are Convinced They've Spotted A Telltale Sign Of Reshoots",
+   "summary": "",
+   "published": "2026-12-06T09:24:05.000Z",
+   "updated": "2026-12-06T21:41:38.000Z",
+   "firstSeen": "2026-12-06T10:26:43.987Z",
+   "source": "IMDb",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NQlBuMU9Da1pqdUpQOXdBOG1hSEpHT3Q4MzhUaDlvNDBHbDA1aEs2TTZ1QWhiY1BvVnBCWEZjakVuelB5VkZwb3JBMFcwc3JUSFNVV05fbkZYWnZScUZEZl9YT24?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 4,
+   "sources": [
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NQlBuMU9Da1pqdUpQOXdBOG1hSEpHT3Q4MzhUaDlvNDBHbDA1aEs2TTZ1QWhiY1BvVnBCWEZjakVuelB5VkZwb3JBMFcwc3JUSFNVV05fbkZYWnZScUZEZl9YT24?oc=5"
+    },
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBVkxyNjBQVUVneHVqcmhUb2NSWUlxbHNDNFlLeTB5RnVkZG5iOG9hR3Noa3pvTzJmZ2JYSzgzZGdFLU5GTS1MQkxIaXNGel9Qcnc?oc=5"
+    },
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BNzFINmw0N2sxMl9CRGVfM3RnMWtkV0x4NGdDano2WjBqRG44MExOcC12OGtpY2hTVVBxWjZqOGxDcV9fT1hndENJc3cwdXZXb3owX3VxbHVUSGxmdGZvNzFKcXJvUXM?oc=5"
+    },
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiQXl1TU5TSi1nU3FJbloxUVJBalNUOGh4VTdpSkVZcnJPNG5GVFJ0YzBuYlJOZ25KdDZlcHNQTXMxTXFvREZGdGxmYnNhNHhnVGc?oc=5"
+    }
+   ],
+   "_k": [
+    "70b72ad3829d",
+    "9d66cb4d9d98"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NQlBuMU9Da1pqdUpQOXdBOG1hSEpHT3Q4MzhUaDlvNDBHbDA1aEs2TTZ1QWhiY1BvVnBCWEZjakVuelB5VkZwb3JBMFcwc3JUSFNVV05fbkZYWnZScUZEZl9YT24?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBVkxyNjBQVUVneHVqcmhUb2NSWUlxbHNDNFlLeTB5RnVkZG5iOG9hR3Noa3pvTzJmZ2JYSzgzZGdFLU5GTS1MQkxIaXNGel9Qcnc?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BNzFINmw0N2sxMl9CRGVfM3RnMWtkV0x4NGdDano2WjBqRG44MExOcC12OGtpY2hTVVBxWjZqOGxDcV9fT1hndENJc3cwdXZXb3owX3VxbHVUSGxmdGZvNzFKcXJvUXM?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiQXl1TU5TSi1nU3FJbloxUVJBalNUOGh4VTdpSkVZcnJPNG5GVFJ0YzBuYlJOZ25KdDZlcHNQTXMxTXFvREZGdGxmYnNhNHhnVGc?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "c69727ccec7a",
    "title": "A Roma è il giorno di Avengers:Doomsday, show a Caracalla per i fan",
    "summary": "",
@@ -215,66 +285,6 @@
      "name": "L'Arena",
      "domain": "larena.it",
      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeXV1eUI5R1VvcjJwcm9uN25wTE90OXhvejJYTVd5SHotTFktSXVRZFViTDVxTDBOaTVLa2djRVF4aDUtWGxGQUJBYnpXd0ZsUjhtUHhoSU45RlR2NDhzX0xteVpoMDJNQ21ILWZESC1lS1NLRDR4RFF5eXVGN2FhWmREQk95NFkyNTFzRnhPTXpTQjV2alIzUklWQkVoRGM4dnJRc2J2cUtlS2otbDJQcHkwX1hocURja0NlUmdLVzVJNXdIbmRTb0FEOXFESWtEQ1NBNjNVTVhBbmp2eXc?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "70b72ad3829d",
-   "title": "Avengers: Doomsday: Marvel Fans Are Convinced They've Spotted A Telltale Sign Of Reshoots",
-   "summary": "",
-   "published": "2026-12-06T09:24:05.000Z",
-   "updated": "2026-12-06T20:34:54.000Z",
-   "firstSeen": "2026-12-06T10:26:43.987Z",
-   "source": "IMDb",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NQlBuMU9Da1pqdUpQOXdBOG1hSEpHT3Q4MzhUaDlvNDBHbDA1aEs2TTZ1QWhiY1BvVnBCWEZjakVuelB5VkZwb3JBMFcwc3JUSFNVV05fbkZYWnZScUZEZl9YT24?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 3,
-   "sources": [
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NQlBuMU9Da1pqdUpQOXdBOG1hSEpHT3Q4MzhUaDlvNDBHbDA1aEs2TTZ1QWhiY1BvVnBCWEZjakVuelB5VkZwb3JBMFcwc3JUSFNVV05fbkZYWnZScUZEZl9YT24?oc=5"
-    },
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBVkxyNjBQVUVneHVqcmhUb2NSWUlxbHNDNFlLeTB5RnVkZG5iOG9hR3Noa3pvTzJmZ2JYSzgzZGdFLU5GTS1MQkxIaXNGel9Qcnc?oc=5"
-    },
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BNzFINmw0N2sxMl9CRGVfM3RnMWtkV0x4NGdDano2WjBqRG44MExOcC12OGtpY2hTVVBxWjZqOGxDcV9fT1hndENJc3cwdXZXb3owX3VxbHVUSGxmdGZvNzFKcXJvUXM?oc=5"
-    }
-   ],
-   "_k": [
-    "70b72ad3829d",
-    "9d66cb4d9d98"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NQlBuMU9Da1pqdUpQOXdBOG1hSEpHT3Q4MzhUaDlvNDBHbDA1aEs2TTZ1QWhiY1BvVnBCWEZjakVuelB5VkZwb3JBMFcwc3JUSFNVV05fbkZYWnZScUZEZl9YT24?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBVkxyNjBQVUVneHVqcmhUb2NSWUlxbHNDNFlLeTB5RnVkZG5iOG9hR3Noa3pvTzJmZ2JYSzgzZGdFLU5GTS1MQkxIaXNGel9Qcnc?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BNzFINmw0N2sxMl9CRGVfM3RnMWtkV0x4NGdDano2WjBqRG44MExOcC12OGtpY2hTVVBxWjZqOGxDcV9fT1hndENJc3cwdXZXb3owX3VxbHVUSGxmdGZvNzFKcXJvUXM?oc=5",
      "tier": 50
     }
    ]
@@ -6619,7 +6629,7 @@
    "name": "Google News EN leak",
    "ok": true,
    "read": 56,
-   "kept": 42
+   "kept": 43
   },
   {
    "name": "Google News IT",
@@ -6630,12 +6640,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
