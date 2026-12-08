@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T03:30:39.504Z",
+ "generatedAt": "2026-12-08T04:49:30.113Z",
  "items": [
   {
    "id": "27beea66ad80",
@@ -48,6 +48,45 @@
      "name": "Variety",
      "domain": "variety.com",
      "link": "https://variety.com/2026/film/news/thor-avengers-doomsday-chris-hemsworth-1236968450/",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "0e57f6542175",
+   "title": "Thor's Avengers: Doomsday Speech Was Written the Day Before Filming",
+   "summary": "",
+   "published": "2026-12-08T03:15:00.000Z",
+   "updated": "2026-12-08T03:15:00.000Z",
+   "firstSeen": "2026-12-08T04:49:30.113Z",
+   "source": "Variety",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1Rtek9scWUycEplcDFfLXFuaC1uOVJBNXZpSml6YllMOUVPaTBQbU12aWVwZkdfc2dLaXFRcUZIZ3A0b003X29ZeWJPdzUyeVZRbGs1ZWJiM1YwX1V6VWJ5RHBXRmFxVUtIZjJ3ZVRkZzU0SENxNHc5cG5fa19jSWM1V0RWN01lMXcxTWZ3?oc=5",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Variety",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1Rtek9scWUycEplcDFfLXFuaC1uOVJBNXZpSml6YllMOUVPaTBQbU12aWVwZkdfc2dLaXFRcUZIZ3A0b003X29ZeWJPdzUyeVZRbGs1ZWJiM1YwX1V6VWJ5RHBXRmFxVUtIZjJ3ZVRkZzU0SENxNHc5cG5fa19jSWM1V0RWN01lMXcxTWZ3?oc=5"
+    }
+   ],
+   "_k": [
+    "0e57f6542175"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Variety",
+     "domain": "variety.com",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1Rtek9scWUycEplcDFfLXFuaC1uOVJBNXZpSml6YllMOUVPaTBQbU12aWVwZkdfc2dLaXFRcUZIZ3A0b003X29ZeWJPdzUyeVZRbGs1ZWJiM1YwX1V6VWJ5RHBXRmFxVUtIZjJ3ZVRkZzU0SENxNHc5cG5fa19jSWM1V0RWN01lMXcxTWZ3?oc=5",
      "tier": 80
     }
    ]
@@ -677,6 +716,45 @@
      "name": "The Direct",
      "domain": "thedirect.com",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41bFVUYUtYbWFlU0wybGFMTTBZNnVuS0FBVXVqa0Z6Q3NPUFVvd2ZhcExweHRmY2pNdUo2Q3VNN05JQ0I4T0Ryc1FlTW42dUNDX3ZySS1mU05YdHhJMTZOS0ExaHIyNUtl?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "b380f79687bb",
+   "title": "Avengers: Doomsday, il discorso di Thor agli altri eroi è stato scritto il giorno prima delle riprese, svela Chris Hemsworth",
+   "summary": "",
+   "published": "2026-12-07T22:01:24.000Z",
+   "updated": "2026-12-07T22:01:24.000Z",
+   "firstSeen": "2026-12-08T04:49:30.113Z",
+   "source": "Comics Universe",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORTZpUXZ0TTI3VjctQ3c4eEdoUU9GQnVwNmdvemVGTjg0X2RsWDNCb21QcWtSVlk5dXJ0RU1GZFBUVzlfWm9XbDJHWFQ5QzRnQUhDWG5iZlVsa2JLZ1BoREkyMTJVZlFJdGR6QThucjlPZ3BJYlB3Mlp1N0FPbnJLUzRpb1VhQ1E5OUlwZmFNbXp2VDMyY2JWVWptZ0puUjVVbjNaRlprTW9CbEJSSDloSEhPTmZRZGhKei0waHFiWEh3RFBPcnJ1TUxLM3NtWHhiS2Noa05GcDBKenFNc2RBQlhpdzA0VVU?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Comics Universe",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORTZpUXZ0TTI3VjctQ3c4eEdoUU9GQnVwNmdvemVGTjg0X2RsWDNCb21QcWtSVlk5dXJ0RU1GZFBUVzlfWm9XbDJHWFQ5QzRnQUhDWG5iZlVsa2JLZ1BoREkyMTJVZlFJdGR6QThucjlPZ3BJYlB3Mlp1N0FPbnJLUzRpb1VhQ1E5OUlwZmFNbXp2VDMyY2JWVWptZ0puUjVVbjNaRlprTW9CbEJSSDloSEhPTmZRZGhKei0waHFiWEh3RFBPcnJ1TUxLM3NtWHhiS2Noa05GcDBKenFNc2RBQlhpdzA0VVU?oc=5"
+    }
+   ],
+   "_k": [
+    "b380f79687bb"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Comics Universe",
+     "domain": "comicsuniverse.it",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORTZpUXZ0TTI3VjctQ3c4eEdoUU9GQnVwNmdvemVGTjg0X2RsWDNCb21QcWtSVlk5dXJ0RU1GZFBUVzlfWm9XbDJHWFQ5QzRnQUhDWG5iZlVsa2JLZ1BoREkyMTJVZlFJdGR6QThucjlPZ3BJYlB3Mlp1N0FPbnJLUzRpb1VhQ1E5OUlwZmFNbXp2VDMyY2JWVWptZ0puUjVVbjNaRlprTW9CbEJSSDloSEhPTmZRZGhKei0waHFiWEh3RFBPcnJ1TUxLM3NtWHhiS2Noa05GcDBKenFNc2RBQlhpdzA0VVU?oc=5",
      "tier": 50
     }
    ]
@@ -6440,84 +6518,6 @@
      "tier": 55
     }
    ]
-  },
-  {
-   "id": "4f94b8c5e063",
-   "title": "‘Avengers: Doomsday’ Lists Ryan Reynolds and Hugh Jackman Among 10 Writers",
-   "summary": "",
-   "published": "2026-12-05T10:52:02.000Z",
-   "updated": "2026-12-05T10:52:02.000Z",
-   "firstSeen": "2026-12-05T19:58:47.549Z",
-   "source": "IMDb",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUSUZKTlNoVUJlQl9VOU0zYlZ3dzBNT0tObWlOMzZZZW85WmVrSHRXM3ZiSGNYSkxXeWNYeGxncGlMX2pXRWU2ZlNJM1lSQXVjalZybUhHVG0ydVo4VW9zM0ZYOEQ?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUSUZKTlNoVUJlQl9VOU0zYlZ3dzBNT0tObWlOMzZZZW85WmVrSHRXM3ZiSGNYSkxXeWNYeGxncGlMX2pXRWU2ZlNJM1lSQXVjalZybUhHVG0ydVo4VW9zM0ZYOEQ?oc=5"
-    }
-   ],
-   "_k": [
-    "4f94b8c5e063"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUSUZKTlNoVUJlQl9VOU0zYlZ3dzBNT0tObWlOMzZZZW85WmVrSHRXM3ZiSGNYSkxXeWNYeGxncGlMX2pXRWU2ZlNJM1lSQXVjalZybUhHVG0ydVo4VW9zM0ZYOEQ?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "dd0612494933",
-   "title": "BAPE STA x Avengers: Doomsday, la maschera del Dottor Destino appare sulla sneaker",
-   "summary": "",
-   "published": "2026-12-05T10:49:17.000Z",
-   "updated": "2026-12-05T10:49:17.000Z",
-   "firstSeen": "2026-12-06T14:30:35.675Z",
-   "source": "selecta bisso",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOUxuN1lCb0EzNjJ5UEdWRzVPQWUyV2VJOERoVENVd0VOd2Y5WUdodkdlQjBNdU5DaDJ6c2UxcUd2SGZXRk5aNGxQbFNJSHIwQ190c29lTS1RVlJjMDg5NV9lU1BNRnVhVk54RGl0enNhYzBNWFFKOVduUWFTVksyOWZKcFJtQ0JnUWszNmVVVUhzNmJXb2pRTmRNdGVuN3RXYnY3Q3l1LXRPYUZIeHBRMVUxMA?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "selecta bisso",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOUxuN1lCb0EzNjJ5UEdWRzVPQWUyV2VJOERoVENVd0VOd2Y5WUdodkdlQjBNdU5DaDJ6c2UxcUd2SGZXRk5aNGxQbFNJSHIwQ190c29lTS1RVlJjMDg5NV9lU1BNRnVhVk54RGl0enNhYzBNWFFKOVduUWFTVksyOWZKcFJtQ0JnUWszNmVVVUhzNmJXb2pRTmRNdGVuN3RXYnY3Q3l1LXRPYUZIeHBRMVUxMA?oc=5"
-    }
-   ],
-   "_k": [
-    "dd0612494933"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "selecta bisso",
-     "domain": "selectabisso.com",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOUxuN1lCb0EzNjJ5UEdWRzVPQWUyV2VJOERoVENVd0VOd2Y5WUdodkdlQjBNdU5DaDJ6c2UxcUd2SGZXRk5aNGxQbFNJSHIwQ190c29lTS1RVlJjMDg5NV9lU1BNRnVhVk54RGl0enNhYzBNWFFKOVduUWFTVksyOWZKcFJtQ0JnUWszNmVVVUhzNmJXb2pRTmRNdGVuN3RXYnY3Q3l1LXRPYUZIeHBRMVUxMA?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6530,7 +6530,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Deadline",
@@ -6542,13 +6542,13 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 97
+   "kept": 96
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 54,
-   "kept": 42
+   "read": 55,
+   "kept": 43
   },
   {
    "name": "Google News IT",
