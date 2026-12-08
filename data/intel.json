@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-07T23:44:56.423Z",
+ "generatedAt": "2026-12-08T00:42:05.831Z",
  "items": [
+  {
+   "id": "db2a28f86876",
+   "title": "\"Avengers: Doomsday\": Chris Hemsworth opens up about daughter's return",
+   "summary": "",
+   "published": "2026-12-08T00:15:11.000Z",
+   "updated": "2026-12-08T00:15:11.000Z",
+   "firstSeen": "2026-12-08T00:42:05.831Z",
+   "source": "ABC7 Bay Area",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4T3RvZXo5TVRYMWV6ZGZZdy1ZY2xNS1c3U3htOVpjTEdNVzUyV3p6OW9WQXZhM1ZKXzV1NnJoeTM1cERsOF8xVDVrU1NYVFJNUUE?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ABC7 Bay Area",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4T3RvZXo5TVRYMWV6ZGZZdy1ZY2xNS1c3U3htOVpjTEdNVzUyV3p6OW9WQXZhM1ZKXzV1NnJoeTM1cERsOF8xVDVrU1NYVFJNUUE?oc=5"
+    }
+   ],
+   "_k": [
+    "db2a28f86876"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ABC7 Bay Area",
+     "domain": "abc7news.com",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4T3RvZXo5TVRYMWV6ZGZZdy1ZY2xNS1c3U3htOVpjTEdNVzUyV3p6OW9WQXZhM1ZKXzV1NnJoeTM1cERsOF8xVDVrU1NYVFJNUUE?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "3bcfd97628a7",
    "title": "Avengers Doomsday conquista Roma: Robert Downey Jr. e 2.000 droni illuminano il cielo delle Terme di Caracalla",
@@ -246,7 +285,7 @@
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdkdDcjdLcGMwaVkwMDJmaEE2VGI5Z1hySTdBOU5QejgzVXhwR1ljZmIxbmhvVzIyUFNKcFI4MFVrWDRGVFZhaVhqWG14a0FFTFBqZFVmWVlLaC0zMHBILUUzSzc1eE51V2dsVFloZHdyQ2ZTUXUySFBTM19hTnd4UC1ISXlCS1k5eS13MEN3ZU8xRnFFOXJ0Sy16N29MUnJCMk05eFBfR3ZzSUdkWG9oUTNUTDE0ai1JdmxZ0gHAAUFVX3lxTE9RT1dhSktjZGxaeVk3MW13TmxIMUhzaVRsSndFY0FGbXZPUWhZTURELUhJOHdGelI4YjZCM3NRMmVINWpXNzVabmRjcG1TdFkxc3J2emRwbEVJblRmVWdNQzZCQ3hDeEhfN25LWnRFcEpSNlMxclFSWWNnZm9YWUo1dHhhMXlReXpCdHdyU1RVcmpqNl9XLS0wU3lLWjVyd2lXRHdFdDBPdVdmb20waVl2VFFRdm12RlJ0NEFBcEx4dQ?oc=5",
    "label": "RUMOR",
    "score": 55,
-   "sourcesCount": 3,
+   "sourcesCount": 4,
    "sources": [
     {
      "name": "Good Morning America",
@@ -259,6 +298,10 @@
     {
      "name": "ABC7 Chicago",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMl9YNzU3TGhxX2xRUllMbXNLUUZTNHBJa2l6NS1XR29mYjNqX0VIVXViLUpXN3BNQTBIMjJUVWhTY29NRlo5Vjd3MEZldk1MOHg2b1l1NUloLUw3ekR4Q0lGelVFQWV4aklSUXl2cGk1NGpYOERfMU1XWVJjSDltc3VyeXVPWjhWaUV6RHVaVjh1eGxucVlwNFNR0gGfAUFVX3lxTE5BYjlZUElxOWo3cE5oWGVfc19qVXU3RDZkbzFTSWlfUVpoazlFdm14d040cG93TjJyRmM0amxGSGxLWjU3c0VpWGVWWWlGTVhGSmdQaE5KMjFYUnQ3NEFScDU2T3NHdWw3cWwzYTFmUVBWQjc1MjF3b0FycHhBdWlVYWQyMFlwVWRBcm9fMkc5SnpLTE1UZGdlRnpJcjVncw?oc=5"
+    },
+    {
+     "name": "ABC7 Bay Area",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMXFMbkxlTkZxWldSaG5qc2RSMDBpbElHY2hNTHVRNEZfMGFpOVRYR21ILVNZZEt3cHJxa1I0V19DNmtLdk1paEdPYzczaWN1eWhYU2UzS2V4djQ1UWxvb1NwS21LR0xzZFBma1pBSXNUcGJ0eTZqeGQtUkp6YUtQd0NtSVNUc2Z0enpYWmZTLU5nbFllbFhqT2VXTdIBmwFBVV95cUxPMXFMbkxlTkZxWldSaG5qc2RSMDBpbElHY2hNTHVRNEZfMGFpOVRYR21ILVNZZEt3cHJxa1I0V19DNmtLdk1paEdPYzczaWN1eWhYU2UzS2V4djQ1UWxvb1NwS21LR0xzZFBma1pBSXNUcGJ0eTZqeGQtUkp6YUtQd0NtSVNUc2Z0enpYWmZTLU5nbFllbFhqT2VXTQ?oc=5"
     }
    ],
    "_k": [
@@ -291,6 +334,12 @@
      "name": "ABC7 Chicago",
      "domain": "abc7chicago.com",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMl9YNzU3TGhxX2xRUllMbXNLUUZTNHBJa2l6NS1XR29mYjNqX0VIVXViLUpXN3BNQTBIMjJUVWhTY29NRlo5Vjd3MEZldk1MOHg2b1l1NUloLUw3ekR4Q0lGelVFQWV4aklSUXl2cGk1NGpYOERfMU1XWVJjSDltc3VyeXVPWjhWaUV6RHVaVjh1eGxucVlwNFNR0gGfAUFVX3lxTE5BYjlZUElxOWo3cE5oWGVfc19qVXU3RDZkbzFTSWlfUVpoazlFdm14d040cG93TjJyRmM0amxGSGxLWjU3c0VpWGVWWWlGTVhGSmdQaE5KMjFYUnQ3NEFScDU2T3NHdWw3cWwzYTFmUVBWQjc1MjF3b0FycHhBdWlVYWQyMFlwVWRBcm9fMkc5SnpLTE1UZGdlRnpJcjVncw?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "ABC7 Bay Area",
+     "domain": "abc7news.com",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMXFMbkxlTkZxWldSaG5qc2RSMDBpbElHY2hNTHVRNEZfMGFpOVRYR21ILVNZZEt3cHJxa1I0V19DNmtLdk1paEdPYzczaWN1eWhYU2UzS2V4djQ1UWxvb1NwS21LR0xzZFBma1pBSXNUcGJ0eTZqeGQtUkp6YUtQd0NtSVNUc2Z0enpYWmZTLU5nbFllbFhqT2VXTdIBmwFBVV95cUxPMXFMbkxlTkZxWldSaG5qc2RSMDBpbElHY2hNTHVRNEZfMGFpOVRYR21ILVNZZEt3cHJxa1I0V19DNmtLdk1paEdPYzczaWN1eWhYU2UzS2V4djQ1UWxvb1NwS21LR0xzZFBma1pBSXNUcGJ0eTZqeGQtUkp6YUtQd0NtSVNUc2Z0enpYWmZTLU5nbFllbFhqT2VXTQ?oc=5",
      "tier": 50
     }
    ]
@@ -384,11 +433,15 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeGFNNWs2bkNGUVg0bW5RUXU1X1R4NUpoU0JieVF2b0FFbUhKY2ZMdE1VdzJHcGRIUXAweU8zbExQSkFOMUFmVFNTQWZXT1ZuM28zcmxvV3hKT3dIRTdOc1pSbE5faTRSYmJpZFoyMS1ER1V0Y3c4TXJZSURvenU3MHNpZ0NMRlpLN0Uzc1lwRGxPczNTT0dTUGZR?oc=5",
    "label": "RUMOR",
    "score": 27,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "BuzzFeed",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeGFNNWs2bkNGUVg0bW5RUXU1X1R4NUpoU0JieVF2b0FFbUhKY2ZMdE1VdzJHcGRIUXAweU8zbExQSkFOMUFmVFNTQWZXT1ZuM28zcmxvV3hKT3dIRTdOc1pSbE5faTRSYmJpZFoyMS1ER1V0Y3c4TXJZSURvenU3MHNpZ0NMRlpLN0Uzc1lwRGxPczNTT0dTUGZR?oc=5"
+    },
+    {
+     "name": "BuzzFeed",
+     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPQnQwaVFENklXXzAyQXI1TW1hZ3pFZDFRSHN2cFlXSFJPdTVybFNEdzE5TFNnVUUwaTZ1NDI2SVUwcjFRYXd1SHdqMkJpUjZFQTVxblAwbFEwWFFldWQ5TWZXS3E0RkRzZWdHUFhUbEJ6Smw0RDE3cDRfVkJWMkwtREtCdXZpYUlrZWlETVpRT0hZemtEY0Zud2FWMFd2ZDNBQ3h1LU1GYWRhTmM5aTZPS1R0M3I5XzNvVlVrNm1yWGpKczBPZTdMeFVIR3pLNUt6WVJzQm5sdG9sYUs2NnZYSTZKMEQtTFY2Z1RsbzAzSmZzUG9ncHZiTlFqdUVGLWowXzVRT1FmS01BUmxYY1V1dzE0U2w?oc=5"
     }
    ],
    "_k": [
@@ -408,6 +461,12 @@
      "name": "BuzzFeed",
      "domain": "buzzfeed.com",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeGFNNWs2bkNGUVg0bW5RUXU1X1R4NUpoU0JieVF2b0FFbUhKY2ZMdE1VdzJHcGRIUXAweU8zbExQSkFOMUFmVFNTQWZXT1ZuM28zcmxvV3hKT3dIRTdOc1pSbE5faTRSYmJpZFoyMS1ER1V0Y3c4TXJZSURvenU3MHNpZ0NMRlpLN0Uzc1lwRGxPczNTT0dTUGZR?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "BuzzFeed",
+     "domain": "buzzfeed.com",
+     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPQnQwaVFENklXXzAyQXI1TW1hZ3pFZDFRSHN2cFlXSFJPdTVybFNEdzE5TFNnVUUwaTZ1NDI2SVUwcjFRYXd1SHdqMkJpUjZFQTVxblAwbFEwWFFldWQ5TWZXS3E0RkRzZWdHUFhUbEJ6Smw0RDE3cDRfVkJWMkwtREtCdXZpYUlrZWlETVpRT0hZemtEY0Zud2FWMFd2ZDNBQ3h1LU1GYWRhTmM5aTZPS1R0M3I5XzNvVlVrNm1yWGpKczBPZTdMeFVIR3pLNUt6WVJzQm5sdG9sYUs2NnZYSTZKMEQtTFY2Z1RsbzAzSmZzUG9ncHZiTlFqdUVGLWowXzVRT1FmS01BUmxYY1V1dzE0U2w?oc=5",
      "tier": 50
     }
    ]
@@ -1105,6 +1164,45 @@
      "domain": "upi.com",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQmJ2cnh5R2luV3lNYmxaYjdpYm5oSFZScTJEcEpRMTZ1LVdsTmgtYWxVZGNycjNkMENfcXdhTTNha3BUZ3hkNDB6X2ZKM2pXdmdLQ3V2V3FsNXdJcTc0dXNYNjRmbTR3Zk8tSXBIYjM4SjBuN0ozZF9yaXZNaDhma1FpQkhHVTR3VWdwWm5paThBdWl5N1FFd2FNbmgxMUczUXNLUnBjM1lUbTVj0gGyAUFVX3lxTE5EQW9HQUxvQkU0QWZQUmd0NklZcnFMWXJJM09SOW9LRF9KSHM5QjFYTkVRZkp1U1dvWUt3VHJmSi0wS0l5RTlGRElKbWpXOHlIQ0FvZC1vYmlURUloYXBVQlJHY1R1aFAyM1lNWTRSazNPSmgtSGljUXRobU5UTEw5SjlfNWtSODBWcHVLcGpoRFFheVNpdmVmUWVBT1A5cDdDN3dSdzRhb2N6ZEhfMlpUdXc?oc=5",
      "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "96e1c93762ae",
+   "title": "Moon Knight’s Avengers: Doomsday Return Speculation Sparked By New Stunt Actor Post",
+   "summary": "",
+   "published": "2026-12-07T17:53:06.000Z",
+   "updated": "2026-12-07T17:53:06.000Z",
+   "firstSeen": "2026-12-08T00:42:05.831Z",
+   "source": "ScreenRant",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWTc0bkZNS2thZ2lVYmdpaFdBYUJNOHFCS0p5SHpwUnJPeW8wMXRrb19IUWdTSy1YSk1oSThFZF92eHBGQ2NFR1BtSkNKOHVzQm9WT0ZjYklHREFXSUZ4czItc011Nm9HWnNIb3dYcWsyN1JHbzdFMWtRZGlNRHRQaHpqbWJuWkRfcGc?oc=5",
+   "label": "RUMOR",
+   "score": 34,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWTc0bkZNS2thZ2lVYmdpaFdBYUJNOHFCS0p5SHpwUnJPeW8wMXRrb19IUWdTSy1YSk1oSThFZF92eHBGQ2NFR1BtSkNKOHVzQm9WT0ZjYklHREFXSUZ4czItc011Nm9HWnNIb3dYcWsyN1JHbzdFMWtRZGlNRHRQaHpqbWJuWkRfcGc?oc=5"
+    }
+   ],
+   "_k": [
+    "96e1c93762ae"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": true,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWTc0bkZNS2thZ2lVYmdpaFdBYUJNOHFCS0p5SHpwUnJPeW8wMXRrb19IUWdTSy1YSk1oSThFZF92eHBGQ2NFR1BtSkNKOHVzQm9WT0ZjYklHREFXSUZ4czItc011Nm9HWnNIb3dYcWsyN1JHbzdFMWtRZGlNRHRQaHpqbWJuWkRfcGc?oc=5",
+     "tier": 60
     }
    ]
   },
@@ -6317,94 +6415,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "0db42627cf08",
-   "title": "Avengers: Doomsday, Marvel annuncia le carte ultra-rare ufficiali: ci sono gli autografi delle star!",
-   "summary": "",
-   "published": "2026-12-05T08:00:00.000Z",
-   "updated": "2026-12-05T08:00:00.000Z",
-   "firstSeen": "2026-12-05T08:40:07.687Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQURPMFdQQ082UUFxckxUUkhzeWlYOHMybkU0QVZhNDNlcmlqN21UQm16SzVMN0RsRUVGSGhWc0VrZmdUaXRDVzNTNGVuVzU1OVVTb082eFltMnk2UjZ4cnV0SF9CUVN5WDdsblZWWXdNTnBHTzQyOHhwT0NrblNCZUFwOVVUNFg2bVB4YXlIWEptbTlrZW00WTV6RGRMemV0Q01iaTl6NlkzLXlBcU0xQjRsTDdNcTNPM0ROUVhjZw?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQURPMFdQQ082UUFxckxUUkhzeWlYOHMybkU0QVZhNDNlcmlqN21UQm16SzVMN0RsRUVGSGhWc0VrZmdUaXRDVzNTNGVuVzU1OVVTb082eFltMnk2UjZ4cnV0SF9CUVN5WDdsblZWWXdNTnBHTzQyOHhwT0NrblNCZUFwOVVUNFg2bVB4YXlIWEptbTlrZW00WTV6RGRMemV0Q01iaTl6NlkzLXlBcU0xQjRsTDdNcTNPM0ROUVhjZw?oc=5"
-    }
-   ],
-   "_k": [
-    "0db42627cf08"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQURPMFdQQ082UUFxckxUUkhzeWlYOHMybkU0QVZhNDNlcmlqN21UQm16SzVMN0RsRUVGSGhWc0VrZmdUaXRDVzNTNGVuVzU1OVVTb082eFltMnk2UjZ4cnV0SF9CUVN5WDdsblZWWXdNTnBHTzQyOHhwT0NrblNCZUFwOVVUNFg2bVB4YXlIWEptbTlrZW00WTV6RGRMemV0Q01iaTl6NlkzLXlBcU0xQjRsTDdNcTNPM0ROUVhjZw?oc=5",
-     "tier": 55
-    }
-   ]
-  },
-  {
-   "id": "8550fb88c2f0",
-   "title": "Fan irrompe sul red carpet alla prima di Avengers: Doomsday, il sangue freeddo di Chris Hemsworth",
-   "summary": "",
-   "published": "2026-12-05T06:16:40.000Z",
-   "updated": "2026-12-05T06:17:00.000Z",
-   "firstSeen": "2026-12-05T07:45:41.533Z",
-   "source": "RaiNews",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNdjkxLXFZdjJQRDlHZkV3TkxQUFZubkJTVE9nZUZyZ05aRnZDZ2E0ZjQ4WVExUmhLMzQ4bE9xQ2dKbmJlRkIyeEtjLWJ4QWdFVGZXSVZ1UzVGSWxLTDl5WDN6Yno2Y3hXZW5JMXcybjNtcUlvYS15WkVvbk44Q2NyTHBLS2VtT3BHYTE0RmpTSGJoaFVBYml1RUs4d2ZuTFFvbHZOQmgwakVLT3JNQmM5X1JXVHdRYk1mWVMwTXVnT3FNejRDTnkwNGRsM3JaZnZwa3VIdWZsYVRTRmJyVHZfQTdZZjVBbS1SU2I0V2UxNXc4MU5aaUNnZWlHQXRraFRERVN6d0xMQ3JySXViSXpzazN6dS1zUzTSAZcCQVVfeXFMTXY5MS1xWXYyUEQ5R2ZFd05MUFBWbm5CU1RPZ2VGcmdOWkZ2Q2dhNGY0OFlRMVJoSzM0OGxPcUNnSm5iZUZCMnhLYy1ieEFnRVRmV0lWdVM1RklsS0w5eVgzemJ6NmN4V2VuSTF3Mm4zbXFJb2EteVpFb25OOENjckxwS0tlbU9wR2ExNEZqU0hiaGhVQWJpdUVLOHdmbkxRb2x2TkJoMGpFS09yTUJjOV9SV1R3UWJNZllTME11Z09xTXo0Q055MDRkbDNyWmZ2cGt1SHVmbGFUU0ZiclR2X0E3WWY1QW0tUlNiNFdlMTV3ODFOWmlDZ2VpR0F0a2hUREVTendMTENyckl1Ykl6c2szenUtc1M0?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "RaiNews",
-     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPdEpTQ2ZyMXVZVmZmUnhDbDI4bjI0NVJTUW5pOXFxSGFkN29HR3VVRmt6aS1PUkVvTldQRjBGc0Y5cUpxdjRNQm4tc29NSkptdHk4Nmd0Ri14eG5oQ3JMM19vZ0p6VThMckk2Uldva1MzSnNEQnBES28ycmM2dk9CUFVIQmduMVBNMDE5ME1JX2E1T0Y5OUo2OWg0d1VLRm5PVXd5VFU3RDZHNnFxQXY3WjBjUmlXTW1fWFh2bnNrQXc1VWNqTGJpQTRkMm52SnJFNkR6MXdKRGpFaHFDR0QyTFBuOE96eWZ3QXZzd0JUbTBQbm5IZm4yWnJBdFRFOTZiWERqcHlUTUlqRXF3REtZOENB0gGXAkFVX3lxTE12OTEtcVl2MlBEOUdmRXdOTFBQVm5uQlNUT2dlRnJnTlpGdkNnYTRmNDhZUTFSaEszNDhsT3FDZ0puYmVGQjJ4S2MtYnhBZ0VUZldJVnVTNUZJbEtMOXlYM3piejZjeFdlbkkxdzJuM21xSW9hLXlaRW9uTjhDY3JMcEtLZW1PcEdhMTRGalNIYmhoVUFiaXVFSzh3Zm5MUW9sdk5CaDBqRUtPck1CYzlfUldUd1FiTWZZUzBNdWdPcU16NENOeTA0ZGwzclpmdnBrdUh1ZmxhVFNGYnJUdl9BN1lmNUFtLVJTYjRXZTE1dzgxTlppQ2dlaUdBdGtoVERFU3p3TExDcnJJdWJJenNrM3p1LXNTNA?oc=5"
-    },
-    {
-     "name": "RaiNews",
-     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNdjkxLXFZdjJQRDlHZkV3TkxQUFZubkJTVE9nZUZyZ05aRnZDZ2E0ZjQ4WVExUmhLMzQ4bE9xQ2dKbmJlRkIyeEtjLWJ4QWdFVGZXSVZ1UzVGSWxLTDl5WDN6Yno2Y3hXZW5JMXcybjNtcUlvYS15WkVvbk44Q2NyTHBLS2VtT3BHYTE0RmpTSGJoaFVBYml1RUs4d2ZuTFFvbHZOQmgwakVLT3JNQmM5X1JXVHdRYk1mWVMwTXVnT3FNejRDTnkwNGRsM3JaZnZwa3VIdWZsYVRTRmJyVHZfQTdZZjVBbS1SU2I0V2UxNXc4MU5aaUNnZWlHQXRraFRERVN6d0xMQ3JySXViSXpzazN6dS1zUzTSAZcCQVVfeXFMTXY5MS1xWXYyUEQ5R2ZFd05MUFBWbm5CU1RPZ2VGcmdOWkZ2Q2dhNGY0OFlRMVJoSzM0OGxPcUNnSm5iZUZCMnhLYy1ieEFnRVRmV0lWdVM1RklsS0w5eVgzemJ6NmN4V2VuSTF3Mm4zbXFJb2EteVpFb25OOENjckxwS0tlbU9wR2ExNEZqU0hiaGhVQWJpdUVLOHdmbkxRb2x2TkJoMGpFS09yTUJjOV9SV1R3UWJNZllTME11Z09xTXo0Q055MDRkbDNyWmZ2cGt1SHVmbGFUU0ZiclR2X0E3WWY1QW0tUlNiNFdlMTV3ODFOWmlDZ2VpR0F0a2hUREVTendMTENyckl1Ykl6c2szenUtc1M0?oc=5"
-    }
-   ],
-   "_k": [
-    "8550fb88c2f0"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "RaiNews",
-     "domain": "rainews.it",
-     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPdEpTQ2ZyMXVZVmZmUnhDbDI4bjI0NVJTUW5pOXFxSGFkN29HR3VVRmt6aS1PUkVvTldQRjBGc0Y5cUpxdjRNQm4tc29NSkptdHk4Nmd0Ri14eG5oQ3JMM19vZ0p6VThMckk2Uldva1MzSnNEQnBES28ycmM2dk9CUFVIQmduMVBNMDE5ME1JX2E1T0Y5OUo2OWg0d1VLRm5PVXd5VFU3RDZHNnFxQXY3WjBjUmlXTW1fWFh2bnNrQXc1VWNqTGJpQTRkMm52SnJFNkR6MXdKRGpFaHFDR0QyTFBuOE96eWZ3QXZzd0JUbTBQbm5IZm4yWnJBdFRFOTZiWERqcHlUTUlqRXF3REtZOENB0gGXAkFVX3lxTE12OTEtcVl2MlBEOUdmRXdOTFBQVm5uQlNUT2dlRnJnTlpGdkNnYTRmNDhZUTFSaEszNDhsT3FDZ0puYmVGQjJ4S2MtYnhBZ0VUZldJVnVTNUZJbEtMOXlYM3piejZjeFdlbkkxdzJuM21xSW9hLXlaRW9uTjhDY3JMcEtLZW1PcEdhMTRGalNIYmhoVUFiaXVFSzh3Zm5MUW9sdk5CaDBqRUtPck1CYzlfUldUd1FiTWZZUzBNdWdPcU16NENOeTA0ZGwzclpmdnBrdUh1ZmxhVFNGYnJUdl9BN1lmNUFtLVJTYjRXZTE1dzgxTlppQ2dlaUdBdGtoVERFU3p3TExDcnJJdWJJenNrM3p1LXNTNA?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "RaiNews",
-     "domain": "rainews.it",
-     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNdjkxLXFZdjJQRDlHZkV3TkxQUFZubkJTVE9nZUZyZ05aRnZDZ2E0ZjQ4WVExUmhLMzQ4bE9xQ2dKbmJlRkIyeEtjLWJ4QWdFVGZXSVZ1UzVGSWxLTDl5WDN6Yno2Y3hXZW5JMXcybjNtcUlvYS15WkVvbk44Q2NyTHBLS2VtT3BHYTE0RmpTSGJoaFVBYml1RUs4d2ZuTFFvbHZOQmgwakVLT3JNQmM5X1JXVHdRYk1mWVMwTXVnT3FNejRDTnkwNGRsM3JaZnZwa3VIdWZsYVRTRmJyVHZfQTdZZjVBbS1SU2I0V2UxNXc4MU5aaUNnZWlHQXRraFRERVN6d0xMQ3JySXViSXpzazN6dS1zUzTSAZcCQVVfeXFMTXY5MS1xWXYyUEQ5R2ZFd05MUFBWbm5CU1RPZ2VGcmdOWkZ2Q2dhNGY0OFlRMVJoSzM0OGxPcUNnSm5iZUZCMnhLYy1ieEFnRVRmV0lWdVM1RklsS0w5eVgzemJ6NmN4V2VuSTF3Mm4zbXFJb2EteVpFb25OOENjckxwS0tlbU9wR2ExNEZqU0hiaGhVQWJpdUVLOHdmbkxRb2x2TkJoMGpFS09yTUJjOV9SV1R3UWJNZllTME11Z09xTXo0Q055MDRkbDNyWmZ2cGt1SHVmbGFUU0ZiclR2X0E3WWY1QW0tUlNiNFdlMTV3ODFOWmlDZ2VpR0F0a2hUREVTendMTENyckl1Ykl6c2szenUtc1M0?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6429,19 +6439,19 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 97
+   "kept": 96
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 57,
-   "kept": 43
+   "read": 54,
+   "kept": 41
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 96
+   "kept": 97
   },
   {
    "name": "r/marvelstudios",
