@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-08T04:49:30.113Z",
+ "generatedAt": "2026-12-08T06:06:29.162Z",
  "items": [
+  {
+   "id": "37a540e7dcc0",
+   "title": "AVENGERS: DOOMSDAY ROBERT DOWNEY JR., ANTHONY E JOE RUSSO E LOUIS D’ESPOSITO A ROMA",
+   "summary": "",
+   "published": "2026-12-08T05:47:07.000Z",
+   "updated": "2026-12-08T05:47:07.000Z",
+   "firstSeen": "2026-12-08T06:06:29.162Z",
+   "source": "Senza Linea",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcFBlcGk1eWdBN0t6c1FCR3J6MVB3Z0hOQ3pGZnF5amlfLVdxTUd0WmpDUk5qQ25tVDNaZEJaUVB6dzhlREl6ZXpvekFzMjh5ckhtUXV3dDhIWUtBY2VSUThsc29VbXdDY2pFRVUxby1jSXluaDJtMFNodnNhQ1VCWkVoUkVGNXNTQ1oyVTZReGJidVR2WHpJZnNvRWk2R1B4ZUZySVY2UHJLNHZjdTNJMkh1aTBfUQ?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Senza Linea",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcFBlcGk1eWdBN0t6c1FCR3J6MVB3Z0hOQ3pGZnF5amlfLVdxTUd0WmpDUk5qQ25tVDNaZEJaUVB6dzhlREl6ZXpvekFzMjh5ckhtUXV3dDhIWUtBY2VSUThsc29VbXdDY2pFRVUxby1jSXluaDJtMFNodnNhQ1VCWkVoUkVGNXNTQ1oyVTZReGJidVR2WHpJZnNvRWk2R1B4ZUZySVY2UHJLNHZjdTNJMkh1aTBfUQ?oc=5"
+    }
+   ],
+   "_k": [
+    "37a540e7dcc0"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Senza Linea",
+     "domain": "senzalinea.it",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcFBlcGk1eWdBN0t6c1FCR3J6MVB3Z0hOQ3pGZnF5amlfLVdxTUd0WmpDUk5qQ25tVDNaZEJaUVB6dzhlREl6ZXpvekFzMjh5ckhtUXV3dDhIWUtBY2VSUThsc29VbXdDY2pFRVUxby1jSXluaDJtMFNodnNhQ1VCWkVoUkVGNXNTQ1oyVTZReGJidVR2WHpJZnNvRWk2R1B4ZUZySVY2UHJLNHZjdTNJMkh1aTBfUQ?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "27beea66ad80",
    "title": "Thor’s ‘Avengers: Doomsday’ Speech Was Written the ‘Day Before’ Filming, Says Chris Hemsworth: ‘It Was Quite Pivotal’ for ‘My Arc in the Film’",
@@ -190,8 +229,8 @@
    "source": "ABC7 Bay Area",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JTzBveFR0VFE3T3dZaHNVVDR5cU5CS1E3Z3hrZ242Mk0wVTdINW9RUm04djlrMVBPR1M4SGRkQkhidE5nUldiVEl5UC1CNXVxZVE?oc=5",
    "label": "RUMOR",
-   "score": 55,
-   "sourcesCount": 3,
+   "score": 65,
+   "sourcesCount": 4,
    "sources": [
     {
      "name": "ABC7 Bay Area",
@@ -204,6 +243,10 @@
     {
      "name": "ABC7 Chicago",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYVUwSUE2YmZCemo1dk9LUjRQcjlNbE5BTFB5YzB6VUxHNXNoNFhfLTZ3NjJvZV9FYlBtT0ZYZTQ5Uk9qc3U3UFpuNnllaFV0cW5Tb2VldnRvbjU5NWJPbmJKYXhLMXhNM0RzSEk4RjVIb3VUQ3RNNDNhYWN4S2JsbGtIZ25VNEt4SE9YTVN5QjROWk0?oc=5"
+    },
+    {
+     "name": "6abc Philadelphia",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9GUXVJdFlxR0kwQ0dKTnNmdVVQUk5nZE1yQ2NVVmpvNnhJelY1aVVNU21Oa3NyTFJEM0Y5NUxzSm5WSnBhRkJ3NEU0UmE?oc=5"
     }
    ],
    "_k": [
@@ -235,6 +278,12 @@
      "name": "ABC7 Chicago",
      "domain": "abc7chicago.com",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYVUwSUE2YmZCemo1dk9LUjRQcjlNbE5BTFB5YzB6VUxHNXNoNFhfLTZ3NjJvZV9FYlBtT0ZYZTQ5Uk9qc3U3UFpuNnllaFV0cW5Tb2VldnRvbjU5NWJPbmJKYXhLMXhNM0RzSEk4RjVIb3VUQ3RNNDNhYWN4S2JsbGtIZ25VNEt4SE9YTVN5QjROWk0?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "6abc Philadelphia",
+     "domain": "6abc.com",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9GUXVJdFlxR0kwQ0dKTnNmdVVQUk5nZE1yQ2NVVmpvNnhJelY1aVVNU21Oa3NyTFJEM0Y5NUxzSm5WSnBhRkJ3NEU0UmE?oc=5",
      "tier": 50
     }
    ]
@@ -279,6 +328,56 @@
    ]
   },
   {
+   "id": "78c1245c30e7",
+   "title": "Avengers: Doomsday, l'incontro tra Steve Rogers e Thor nella nuova clip ufficiale pubblicata da Marvel",
+   "summary": "",
+   "published": "2026-12-07T21:51:02.000Z",
+   "updated": "2026-12-08T01:00:00.000Z",
+   "firstSeen": "2026-12-07T22:46:52.392Z",
+   "source": "Comics Universe",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRDRvM3ZnVFpjamRHTTJoRGpjU21hV0xRRHE1OHhTeWRqbzcwRGFCSEk3ZDdBWV9YSFdHSVlVek9hcFhQMzYzYU5tbFhNZFZCeGpRNFdPdHhMeC1aU0JDTGZnTTNXMm1TbHlqQ3BpYzdCdlp3WFR1aURqQnA4dkJBeTlwbnpYNm1HY2dveGRiNndoTVhYRmp2c2ozeHotTy1XS0l5MzFReXB6bHBrVVFPZkRobkdWX1F1R1pjalRPNEZXRnlGNGw2MzNR?oc=5",
+   "label": "RUMOR",
+   "score": 45,
+   "sourcesCount": 2,
+   "sources": [
+    {
+     "name": "Comics Universe",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRDRvM3ZnVFpjamRHTTJoRGpjU21hV0xRRHE1OHhTeWRqbzcwRGFCSEk3ZDdBWV9YSFdHSVlVek9hcFhQMzYzYU5tbFhNZFZCeGpRNFdPdHhMeC1aU0JDTGZnTTNXMm1TbHlqQ3BpYzdCdlp3WFR1aURqQnA4dkJBeTlwbnpYNm1HY2dveGRiNndoTVhYRmp2c2ozeHotTy1XS0l5MzFReXB6bHBrVVFPZkRobkdWX1F1R1pjalRPNEZXRnlGNGw2MzNR?oc=5"
+    },
+    {
+     "name": "Gametimers",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVHdpY3ZzZENZcWJzUTVRZWJ3UkxJb0NmaFVXaUcwRkRJWnJqOUdBTS1QNWZTQ0JQRDFPVFBNNVNCM01QYlhWWWphQW12ekdfSW9INEFXVElCbmlBZ3oxdEJ0WllQWmVQZmxkTHVVVUoteHpDTENqZ2JEVjZfN0NQSjJ3SkVKNlU0dTJBM3FVZGQtSXc4eFdrSnJlUkc5YjhPVVRJRk56YVBOck9kSVRNOWRHTQ?oc=5"
+    }
+   ],
+   "_k": [
+    "78c1245c30e7",
+    "a8863b640443"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Comics Universe",
+     "domain": "comicsuniverse.it",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRDRvM3ZnVFpjamRHTTJoRGpjU21hV0xRRHE1OHhTeWRqbzcwRGFCSEk3ZDdBWV9YSFdHSVlVek9hcFhQMzYzYU5tbFhNZFZCeGpRNFdPdHhMeC1aU0JDTGZnTTNXMm1TbHlqQ3BpYzdCdlp3WFR1aURqQnA4dkJBeTlwbnpYNm1HY2dveGRiNndoTVhYRmp2c2ozeHotTy1XS0l5MzFReXB6bHBrVVFPZkRobkdWX1F1R1pjalRPNEZXRnlGNGw2MzNR?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Gametimers",
+     "domain": "gametimers.it",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVHdpY3ZzZENZcWJzUTVRZWJ3UkxJb0NmaFVXaUcwRkRJWnJqOUdBTS1QNWZTQ0JQRDFPVFBNNVNCM01QYlhWWWphQW12ekdfSW9INEFXVElCbmlBZ3oxdEJ0WllQWmVQZmxkTHVVVUoteHpDTENqZ2JEVjZfN0NQSjJ3SkVKNlU0dTJBM3FVZGQtSXc4eFdrSnJlUkc5YjhPVVRJRk56YVBOck9kSVRNOWRHTQ?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "db2a28f86876",
    "title": "\"Avengers: Doomsday\": Chris Hemsworth opens up about daughter's return",
    "summary": "",
@@ -288,8 +387,8 @@
    "source": "ABC7 Bay Area",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4T3RvZXo5TVRYMWV6ZGZZdy1ZY2xNS1c3U3htOVpjTEdNVzUyV3p6OW9WQXZhM1ZKXzV1NnJoeTM1cERsOF8xVDVrU1NYVFJNUUE?oc=5",
    "label": "RUMOR",
-   "score": 45,
-   "sourcesCount": 2,
+   "score": 55,
+   "sourcesCount": 3,
    "sources": [
     {
      "name": "ABC7 Bay Area",
@@ -298,6 +397,10 @@
     {
      "name": "ABC7 Los Angeles",
      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9IdVJPYWU2aU1qVkVNamJXSFBCdUdqRzAyTWJvQl80X002Uk1MVmxKbVM3Yk1CSHFmbUdQZ0VqTDJnalFVQ1l6bEp2LXQ?oc=5"
+    },
+    {
+     "name": "ABC7 New York",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qSHZuSHpqY1BXN1YzZW54UnQ2QUtCdnhENjlxdVVSdFFPUVR4bDJ0LUNscWRqY1FxY3A3bU4xVHJ0VlJ2c0xDVDYzWnd3bFU?oc=5"
     }
    ],
    "_k": [
@@ -323,6 +426,12 @@
      "name": "ABC7 Los Angeles",
      "domain": "abc7.com",
      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9IdVJPYWU2aU1qVkVNamJXSFBCdUdqRzAyTWJvQl80X002Uk1MVmxKbVM3Yk1CSHFmbUdQZ0VqTDJnalFVQ1l6bEp2LXQ?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "ABC7 New York",
+     "domain": "abc7ny.com",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qSHZuSHpqY1BXN1YzZW54UnQ2QUtCdnhENjlxdVVSdFFPUVR4bDJ0LUNscWRqY1FxY3A3bU4xVHJ0VlJ2c0xDVDYzWnd3bFU?oc=5",
      "tier": 50
     }
    ]
@@ -498,7 +607,7 @@
    "id": "8cccb6a64d8e",
    "title": "Avengers: Doomsday, l'ultimo giorno di Patrick Stewart sul set del film in questo video pubblicato da Marvel",
    "summary": "",
-   "published": "2026-12-07T22:58:38.000Z",
+   "published": "2026-12-07T22:55:43.000Z",
    "updated": "2026-12-07T22:58:38.000Z",
    "firstSeen": "2026-12-07T23:44:56.423Z",
    "source": "Comics Universe",
@@ -621,8 +730,8 @@
    "source": "Good Morning America",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdkdDcjdLcGMwaVkwMDJmaEE2VGI5Z1hySTdBOU5QejgzVXhwR1ljZmIxbmhvVzIyUFNKcFI4MFVrWDRGVFZhaVhqWG14a0FFTFBqZFVmWVlLaC0zMHBILUUzSzc1eE51V2dsVFloZHdyQ2ZTUXUySFBTM19hTnd4UC1ISXlCS1k5eS13MEN3ZU8xRnFFOXJ0Sy16N29MUnJCMk05eFBfR3ZzSUdkWG9oUTNUTDE0ai1JdmxZ0gHAAUFVX3lxTE9RT1dhSktjZGxaeVk3MW13TmxIMUhzaVRsSndFY0FGbXZPUWhZTURELUhJOHdGelI4YjZCM3NRMmVINWpXNzVabmRjcG1TdFkxc3J2emRwbEVJblRmVWdNQzZCQ3hDeEhfN25LWnRFcEpSNlMxclFSWWNnZm9YWUo1dHhhMXlReXpCdHdyU1RVcmpqNl9XLS0wU3lLWjVyd2lXRHdFdDBPdVdmb20waVl2VFFRdm12RlJ0NEFBcEx4dQ?oc=5",
    "label": "RUMOR",
-   "score": 55,
-   "sourcesCount": 4,
+   "score": 65,
+   "sourcesCount": 5,
    "sources": [
     {
      "name": "Good Morning America",
@@ -639,6 +748,10 @@
     {
      "name": "ABC7 Bay Area",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMXFMbkxlTkZxWldSaG5qc2RSMDBpbElHY2hNTHVRNEZfMGFpOVRYR21ILVNZZEt3cHJxa1I0V19DNmtLdk1paEdPYzczaWN1eWhYU2UzS2V4djQ1UWxvb1NwS21LR0xzZFBma1pBSXNUcGJ0eTZqeGQtUkp6YUtQd0NtSVNUc2Z0enpYWmZTLU5nbFllbFhqT2VXTdIBmwFBVV95cUxPMXFMbkxlTkZxWldSaG5qc2RSMDBpbElHY2hNTHVRNEZfMGFpOVRYR21ILVNZZEt3cHJxa1I0V19DNmtLdk1paEdPYzczaWN1eWhYU2UzS2V4djQ1UWxvb1NwS21LR0xzZFBma1pBSXNUcGJ0eTZqeGQtUkp6YUtQd0NtSVNUc2Z0enpYWmZTLU5nbFllbFhqT2VXTQ?oc=5"
+    },
+    {
+     "name": "ABC11 News",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLWluTVk0ZjB5THRfTEV0TXdhMXp4NDJES1B2Q04yU3NoTU1NNzZ2TkNVTk5vVGg0WDdUVW5laHpJNHRrX3JxaUdienE2bTdMdzM2UThqUW9hQTN5NDFONEFXSXlYY1Q3UTVhNXIzcUdHOFlKWWVmT2FiQl9pdEdwN0FBRlJzYjhSZVZ2MWlnSGZkREtwOUN30gGXAUFVX3lxTFAtaW5NWTRmMHlMdF9MRXRNd2Exeng0MkRLUHZDTjJTc2hNTU03NnZOQ1VOTm9UaDRYN1RVbmVoekk0dGtfcnFpR2J6cTZtN0x3MzZROGpRb2FBM3k0MU40QVdJeVhjVDdRNWE1cjNxR0c4WUpZZWZPYWJCX2l0R3A3QUFGUnNiOFJlVnYxaWdIZmRES3A5Q3c?oc=5"
     }
    ],
    "_k": [
@@ -677,6 +790,12 @@
      "name": "ABC7 Bay Area",
      "domain": "abc7news.com",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMXFMbkxlTkZxWldSaG5qc2RSMDBpbElHY2hNTHVRNEZfMGFpOVRYR21ILVNZZEt3cHJxa1I0V19DNmtLdk1paEdPYzczaWN1eWhYU2UzS2V4djQ1UWxvb1NwS21LR0xzZFBma1pBSXNUcGJ0eTZqeGQtUkp6YUtQd0NtSVNUc2Z0enpYWmZTLU5nbFllbFhqT2VXTdIBmwFBVV95cUxPMXFMbkxlTkZxWldSaG5qc2RSMDBpbElHY2hNTHVRNEZfMGFpOVRYR21ILVNZZEt3cHJxa1I0V19DNmtLdk1paEdPYzczaWN1eWhYU2UzS2V4djQ1UWxvb1NwS21LR0xzZFBma1pBSXNUcGJ0eTZqeGQtUkp6YUtQd0NtSVNUc2Z0enpYWmZTLU5nbFllbFhqT2VXTQ?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "ABC11 News",
+     "domain": "abc11.com",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLWluTVk0ZjB5THRfTEV0TXdhMXp4NDJES1B2Q04yU3NoTU1NNzZ2TkNVTk5vVGg0WDdUVW5laHpJNHRrX3JxaUdienE2bTdMdzM2UThqUW9hQTN5NDFONEFXSXlYY1Q3UTVhNXIzcUdHOFlKWWVmT2FiQl9pdEdwN0FBRlJzYjhSZVZ2MWlnSGZkREtwOUN30gGXAUFVX3lxTFAtaW5NWTRmMHlMdF9MRXRNd2Exeng0MkRLUHZDTjJTc2hNTU03NnZOQ1VOTm9UaDRYN1RVbmVoekk0dGtfcnFpR2J6cTZtN0x3MzZROGpRb2FBM3k0MU40QVdJeVhjVDdRNWE1cjNxR0c4WUpZZWZPYWJCX2l0R3A3QUFGUnNiOFJlVnYxaWdIZmRES3A5Q3c?oc=5",
      "tier": 50
     }
    ]
@@ -853,45 +972,6 @@
      "name": "BuzzFeed",
      "domain": "buzzfeed.com",
      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPQnQwaVFENklXXzAyQXI1TW1hZ3pFZDFRSHN2cFlXSFJPdTVybFNEdzE5TFNnVUUwaTZ1NDI2SVUwcjFRYXd1SHdqMkJpUjZFQTVxblAwbFEwWFFldWQ5TWZXS3E0RkRzZWdHUFhUbEJ6Smw0RDE3cDRfVkJWMkwtREtCdXZpYUlrZWlETVpRT0hZemtEY0Zud2FWMFd2ZDNBQ3h1LU1GYWRhTmM5aTZPS1R0M3I5XzNvVlVrNm1yWGpKczBPZTdMeFVIR3pLNUt6WVJzQm5sdG9sYUs2NnZYSTZKMEQtTFY2Z1RsbzAzSmZzUG9ncHZiTlFqdUVGLWowXzVRT1FmS01BUmxYY1V1dzE0U2w?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "78c1245c30e7",
-   "title": "Avengers: Doomsday, l'incontro tra Steve Rogers e Thor nella nuova clip ufficiale pubblicata da Marvel",
-   "summary": "",
-   "published": "2026-12-07T21:51:02.000Z",
-   "updated": "2026-12-07T21:51:02.000Z",
-   "firstSeen": "2026-12-07T22:46:52.392Z",
-   "source": "Comics Universe",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRDRvM3ZnVFpjamRHTTJoRGpjU21hV0xRRHE1OHhTeWRqbzcwRGFCSEk3ZDdBWV9YSFdHSVlVek9hcFhQMzYzYU5tbFhNZFZCeGpRNFdPdHhMeC1aU0JDTGZnTTNXMm1TbHlqQ3BpYzdCdlp3WFR1aURqQnA4dkJBeTlwbnpYNm1HY2dveGRiNndoTVhYRmp2c2ozeHotTy1XS0l5MzFReXB6bHBrVVFPZkRobkdWX1F1R1pjalRPNEZXRnlGNGw2MzNR?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Comics Universe",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRDRvM3ZnVFpjamRHTTJoRGpjU21hV0xRRHE1OHhTeWRqbzcwRGFCSEk3ZDdBWV9YSFdHSVlVek9hcFhQMzYzYU5tbFhNZFZCeGpRNFdPdHhMeC1aU0JDTGZnTTNXMm1TbHlqQ3BpYzdCdlp3WFR1aURqQnA4dkJBeTlwbnpYNm1HY2dveGRiNndoTVhYRmp2c2ozeHotTy1XS0l5MzFReXB6bHBrVVFPZkRobkdWX1F1R1pjalRPNEZXRnlGNGw2MzNR?oc=5"
-    }
-   ],
-   "_k": [
-    "78c1245c30e7"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Comics Universe",
-     "domain": "comicsuniverse.it",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRDRvM3ZnVFpjamRHTTJoRGpjU21hV0xRRHE1OHhTeWRqbzcwRGFCSEk3ZDdBWV9YSFdHSVlVek9hcFhQMzYzYU5tbFhNZFZCeGpRNFdPdHhMeC1aU0JDTGZnTTNXMm1TbHlqQ3BpYzdCdlp3WFR1aURqQnA4dkJBeTlwbnpYNm1HY2dveGRiNndoTVhYRmp2c2ozeHotTy1XS0l5MzFReXB6bHBrVVFPZkRobkdWX1F1R1pjalRPNEZXRnlGNGw2MzNR?oc=5",
      "tier": 50
     }
    ]
@@ -6479,45 +6559,6 @@
      "tier": 60
     }
    ]
-  },
-  {
-   "id": "fe8d3283748f",
-   "title": "Avengers: Doomsday, Magneto svela il volto del Dottor Destino nel trailer",
-   "summary": "",
-   "published": "2026-12-05T11:32:00.000Z",
-   "updated": "2026-12-05T11:32:00.000Z",
-   "firstSeen": "2026-12-05T11:39:48.826Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRzctRTVFbzdwOUU5VzV0YVFSRncydUhMM2N5OFNZWUJFNU9kTmIwY2Z1MVI4T3FQdHpiakYzUks3TnZZNVBEVDdJX0MzbUptMlpPVlJDUFA4dzFOejUyNG9BYmQ0TkJhaFFMbllybW5wUnQxc05NaDBQeE5USm1DMkNaNDRReVhKay1McU5GdmJiLUVCV1dnV0pxV3ZCZ3NOTmJ2bS1mVFJxOWs?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRzctRTVFbzdwOUU5VzV0YVFSRncydUhMM2N5OFNZWUJFNU9kTmIwY2Z1MVI4T3FQdHpiakYzUks3TnZZNVBEVDdJX0MzbUptMlpPVlJDUFA4dzFOejUyNG9BYmQ0TkJhaFFMbllybW5wUnQxc05NaDBQeE5USm1DMkNaNDRReVhKay1McU5GdmJiLUVCV1dnV0pxV3ZCZ3NOTmJ2bS1mVFJxOWs?oc=5"
-    }
-   ],
-   "_k": [
-    "fe8d3283748f"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRzctRTVFbzdwOUU5VzV0YVFSRncydUhMM2N5OFNZWUJFNU9kTmIwY2Z1MVI4T3FQdHpiakYzUks3TnZZNVBEVDdJX0MzbUptMlpPVlJDUFA4dzFOejUyNG9BYmQ0TkJhaFFMbllybW5wUnQxc05NaDBQeE5USm1DMkNaNDRReVhKay1McU5GdmJiLUVCV1dnV0pxV3ZCZ3NOTmJ2bS1mVFJxOWs?oc=5",
-     "tier": 55
-    }
-   ]
   }
  ],
  "status": [
@@ -6554,7 +6595,7 @@
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 97
+   "kept": 96
   },
   {
    "name": "r/marvelstudios",
