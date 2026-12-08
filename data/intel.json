@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T06:06:29.162Z",
+ "generatedAt": "2026-12-08T07:29:53.391Z",
  "items": [
   {
    "id": "37a540e7dcc0",
@@ -731,7 +731,7 @@
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdkdDcjdLcGMwaVkwMDJmaEE2VGI5Z1hySTdBOU5QejgzVXhwR1ljZmIxbmhvVzIyUFNKcFI4MFVrWDRGVFZhaVhqWG14a0FFTFBqZFVmWVlLaC0zMHBILUUzSzc1eE51V2dsVFloZHdyQ2ZTUXUySFBTM19hTnd4UC1ISXlCS1k5eS13MEN3ZU8xRnFFOXJ0Sy16N29MUnJCMk05eFBfR3ZzSUdkWG9oUTNUTDE0ai1JdmxZ0gHAAUFVX3lxTE9RT1dhSktjZGxaeVk3MW13TmxIMUhzaVRsSndFY0FGbXZPUWhZTURELUhJOHdGelI4YjZCM3NRMmVINWpXNzVabmRjcG1TdFkxc3J2emRwbEVJblRmVWdNQzZCQ3hDeEhfN25LWnRFcEpSNlMxclFSWWNnZm9YWUo1dHhhMXlReXpCdHdyU1RVcmpqNl9XLS0wU3lLWjVyd2lXRHdFdDBPdVdmb20waVl2VFFRdm12RlJ0NEFBcEx4dQ?oc=5",
    "label": "RUMOR",
    "score": 65,
-   "sourcesCount": 5,
+   "sourcesCount": 6,
    "sources": [
     {
      "name": "Good Morning America",
@@ -752,6 +752,10 @@
     {
      "name": "ABC11 News",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLWluTVk0ZjB5THRfTEV0TXdhMXp4NDJES1B2Q04yU3NoTU1NNzZ2TkNVTk5vVGg0WDdUVW5laHpJNHRrX3JxaUdienE2bTdMdzM2UThqUW9hQTN5NDFONEFXSXlYY1Q3UTVhNXIzcUdHOFlKWWVmT2FiQl9pdEdwN0FBRlJzYjhSZVZ2MWlnSGZkREtwOUN30gGXAUFVX3lxTFAtaW5NWTRmMHlMdF9MRXRNd2Exeng0MkRLUHZDTjJTc2hNTU03NnZOQ1VOTm9UaDRYN1RVbmVoekk0dGtfcnFpR2J6cTZtN0x3MzZROGpRb2FBM3k0MU40QVdJeVhjVDdRNWE1cjNxR0c4WUpZZWZPYWJCX2l0R3A3QUFGUnNiOFJlVnYxaWdIZmRES3A5Q3c?oc=5"
+    },
+    {
+     "name": "ABC7 Los Angeles",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTkcwaXQ1bk9Qc3M0M2hnaFR5ZGx1SDV6TzIxTlBIaFZNc2RTQ0pGVVltQVhQczd6a0c2UnRGN2VDdDNYS1cyakEtbE9ZUUNyenNrQTNBYVY0RnhxOWF0bVplM3hKZkk5X3lxYTkyVGFoVlVqOUlONHQ4bFF2NVhBVHp6UjZoZ1hUOFBEVEVWWVLSAZYBQVVfeXFMT2VqWU5mdFp0a2lFdGNXZ2lqTFo4RWltczhyZXNvbFVjcVRYT0dUTVJxT0lCbVBFeUNqUFdVRjJyQVA3UHZHTk9aa2lIM0lWUk9WMWFwRmpPOVUyUWV2S0x6b0lSQlFuWnhHbE16YXl2VDRwdmJVMlROY3dISXkxa19IeXBJWXFYV3BoVmVtX18zd2dJdm1B?oc=5"
     }
    ],
    "_k": [
@@ -796,6 +800,12 @@
      "name": "ABC11 News",
      "domain": "abc11.com",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLWluTVk0ZjB5THRfTEV0TXdhMXp4NDJES1B2Q04yU3NoTU1NNzZ2TkNVTk5vVGg0WDdUVW5laHpJNHRrX3JxaUdienE2bTdMdzM2UThqUW9hQTN5NDFONEFXSXlYY1Q3UTVhNXIzcUdHOFlKWWVmT2FiQl9pdEdwN0FBRlJzYjhSZVZ2MWlnSGZkREtwOUN30gGXAUFVX3lxTFAtaW5NWTRmMHlMdF9MRXRNd2Exeng0MkRLUHZDTjJTc2hNTU03NnZOQ1VOTm9UaDRYN1RVbmVoekk0dGtfcnFpR2J6cTZtN0x3MzZROGpRb2FBM3k0MU40QVdJeVhjVDdRNWE1cjNxR0c4WUpZZWZPYWJCX2l0R3A3QUFGUnNiOFJlVnYxaWdIZmRES3A5Q3c?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "ABC7 Los Angeles",
+     "domain": "abc7.com",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTkcwaXQ1bk9Qc3M0M2hnaFR5ZGx1SDV6TzIxTlBIaFZNc2RTQ0pGVVltQVhQczd6a0c2UnRGN2VDdDNYS1cyakEtbE9ZUUNyenNrQTNBYVY0RnhxOWF0bVplM3hKZkk5X3lxYTkyVGFoVlVqOUlONHQ4bFF2NVhBVHp6UjZoZ1hUOFBEVEVWWVLSAZYBQVVfeXFMT2VqWU5mdFp0a2lFdGNXZ2lqTFo4RWltczhyZXNvbFVjcVRYT0dUTVJxT0lCbVBFeUNqUFdVRjJyQVA3UHZHTk9aa2lIM0lWUk9WMWFwRmpPOVUyUWV2S0x6b0lSQlFuWnhHbE16YXl2VDRwdmJVMlROY3dISXkxa19IeXBJWXFYV3BoVmVtX18zd2dJdm1B?oc=5",
      "tier": 50
     }
    ]
@@ -6588,14 +6598,14 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 55,
-   "kept": 43
+   "read": 57,
+   "kept": 44
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 96
+   "kept": 97
   },
   {
    "name": "r/marvelstudios",
