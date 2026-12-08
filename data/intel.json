@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-12-08T20:58:56.032Z",
+ "generatedAt": "2026-12-08T22:00:25.673Z",
  "items": [
+  {
+   "id": "b59b196f9211",
+   "title": "Spider-Man Is Officially an Apple TV Favorite Ahead of ‘Avengers: Doomsday’",
+   "summary": "Tom Holland's Spider-Man: Far From Home becomes an Apple TV streaming favorite ahead of Avengers: Doomsday. Read on for more.",
+   "published": "2026-12-08T21:15:12.000Z",
+   "updated": "2026-12-08T21:15:12.000Z",
+   "firstSeen": "2026-12-08T22:00:25.673Z",
+   "source": "Collider",
+   "link": "https://collider.com/spider-man-far-from-home-streaming-hit-apple-tv-december-2026/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/spider-man-far-from-home-streaming-hit-apple-tv-december-2026/"
+    }
+   ],
+   "_k": [
+    "b59b196f9211"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": true,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/spider-man-far-from-home-streaming-hit-apple-tv-december-2026/",
+     "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "06d45f4c754b",
+   "title": "Fortnite Leak Shows Avengers Doomsday Backbling and Spray Rewards",
+   "summary": "",
+   "published": "2026-12-08T21:02:55.000Z",
+   "updated": "2026-12-08T21:02:55.000Z",
+   "firstSeen": "2026-12-08T22:00:25.673Z",
+   "source": "Happy Gamer",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc2VSQ05OSnd1NnltWlJOSkVGeTA1dVFDMzBqcHE5aUluOVIyejFtVUt0d1R6aWhLYjdKbV9CdWluSmFzNkFqQkpDeTd0MXFteHRwZURpWWtydEt2UmVhZ1BJbFl3V0ZhQnNubTU2UUladE5KQ0RtaFVoZEtRS0Nrd1pQVkU?oc=5",
+   "label": "LEAK",
+   "score": 31,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Happy Gamer",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc2VSQ05OSnd1NnltWlJOSkVGeTA1dVFDMzBqcHE5aUluOVIyejFtVUt0d1R6aWhLYjdKbV9CdWluSmFzNkFqQkpDeTd0MXFteHRwZURpWWtydEt2UmVhZ1BJbFl3V0ZhQnNubTU2UUladE5KQ0RtaFVoZEtRS0Nrd1pQVkU?oc=5"
+    }
+   ],
+   "_k": [
+    "06d45f4c754b"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": true,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Happy Gamer",
+     "domain": "happygamer.com",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc2VSQ05OSnd1NnltWlJOSkVGeTA1dVFDMzBqcHE5aUluOVIyejFtVUt0d1R6aWhLYjdKbV9CdWluSmFzNkFqQkpDeTd0MXFteHRwZURpWWtydEt2UmVhZ1BJbFl3V0ZhQnNubTU2UUladE5KQ0RtaFVoZEtRS0Nrd1pQVkU?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "b898322a53c3",
    "title": "Sue Storm’s Ruthless Avengers: Doomsday Transformation Teased By Vanessa Kirby",
@@ -44,18 +122,22 @@
    "id": "3f2d9dd27296",
    "title": "Robert Downey Jr., Chris Evans, Pedro Pascal and more celebrate 'Avengers: Doomsday' across the world",
    "summary": "",
-   "published": "2026-12-08T20:27:05.000Z",
+   "published": "2026-12-08T20:26:10.000Z",
    "updated": "2026-12-08T20:27:05.000Z",
    "firstSeen": "2026-12-08T20:58:56.032Z",
-   "source": "ABC7 Los Angeles",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOG5YVDlPYU5YQjdtWG41X19OYS16MHhUU1ZtT014R3ZlMndVcENzaG5VM1hnVHdxVmlfd2l0YkJQZ0d2TTZ4d2FMZnFSck9GNTlFdkxGV3o2bHI3dEFQbGdxRTFlWFJPRUtIcXZNN3h4bFFPSUs2TF9ocGZzcTNrcmNET2ZKTVBMX1lOb1czYmlwVnpLeVZRUmdqQmM3Y2RnUUV5SDhjMnktLTVfOV9nd3Rn0gG3AUFVX3lxTE51QjBHNEhWaDFMbFphZ0phNEtKZkNpMV95NW04bWo4SFE3VzRmZ3E4dWJtLXJVRU4zS1ZHSjZPOWwtMFhZM3kzemtrd3F6Z29BbGlLOHFXRzdLYUlKemlGU015cURlZHVORFVsbkVqSGMtWGZhUFBsOFY0YW8yN2pJdkxhZEx2OTluQ3VVUTg3WjRoTGMxSWRvYWw0bkRHS3A5QWZVaUU4UzRpbzJQM0FtY2laODQ2RQ?oc=5",
+   "source": "ABC7 Chicago",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMzRLRmljcmlpN3QyM1Iya2F2VVM3V3A0Zk1fRVNIcjltUGsyVVBwU1otZnJSRmFqbTZqT3drb3EzZGpMSzlZRGh6OXV4WWxfNldnTEo4QWdqVFRDTEs1OUlLY1NsZi1OS1RHVWN2c3ZvZ2FvbVp1VXVsMlNTTHJ1Y0tCblRXWUZZMEhLcFBtVHVnVDB3d29GaWlRWEFQclo4ZTB6ZVhpUWtsV2V2SXVqYXdmTzZLYm0tSG440gHAAUFVX3lxTFBqOHJ4REVzUDdnVjhsaFUwaW96M1JUTGxvX3BMSjUxMVItOWxlUlVXRTVWR3hzZXIxRkVVOHBZSmxVWklJSmJzX2k5RlljbzlTR00tWFY1Q2ZoMHlhWjRGdGNkQ1UtYUs2MXk4NHJub0xMMzJsVm1md2lqOXBjOUdmdkt3TDRSWE1kTVJDNk1DbXJTa2hQbGdDaHNOdlB5ZVJQN1hzYjE4cUJWclpHQWozMUpGSEpJLWZKdEdVd0ZHLQ?oc=5",
    "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
+   "score": 45,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "ABC7 Los Angeles",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOG5YVDlPYU5YQjdtWG41X19OYS16MHhUU1ZtT014R3ZlMndVcENzaG5VM1hnVHdxVmlfd2l0YkJQZ0d2TTZ4d2FMZnFSck9GNTlFdkxGV3o2bHI3dEFQbGdxRTFlWFJPRUtIcXZNN3h4bFFPSUs2TF9ocGZzcTNrcmNET2ZKTVBMX1lOb1czYmlwVnpLeVZRUmdqQmM3Y2RnUUV5SDhjMnktLTVfOV9nd3Rn0gG3AUFVX3lxTE51QjBHNEhWaDFMbFphZ0phNEtKZkNpMV95NW04bWo4SFE3VzRmZ3E4dWJtLXJVRU4zS1ZHSjZPOWwtMFhZM3kzemtrd3F6Z29BbGlLOHFXRzdLYUlKemlGU015cURlZHVORFVsbkVqSGMtWGZhUFBsOFY0YW8yN2pJdkxhZEx2OTluQ3VVUTg3WjRoTGMxSWRvYWw0bkRHS3A5QWZVaUU4UzRpbzJQM0FtY2laODQ2RQ?oc=5"
+    },
+    {
+     "name": "ABC7 Chicago",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMzRLRmljcmlpN3QyM1Iya2F2VVM3V3A0Zk1fRVNIcjltUGsyVVBwU1otZnJSRmFqbTZqT3drb3EzZGpMSzlZRGh6OXV4WWxfNldnTEo4QWdqVFRDTEs1OUlLY1NsZi1OS1RHVWN2c3ZvZ2FvbVp1VXVsMlNTTHJ1Y0tCblRXWUZZMEhLcFBtVHVnVDB3d29GaWlRWEFQclo4ZTB6ZVhpUWtsV2V2SXVqYXdmTzZLYm0tSG440gHAAUFVX3lxTFBqOHJ4REVzUDdnVjhsaFUwaW96M1JUTGxvX3BMSjUxMVItOWxlUlVXRTVWR3hzZXIxRkVVOHBZSmxVWklJSmJzX2k5RlljbzlTR00tWFY1Q2ZoMHlhWjRGdGNkQ1UtYUs2MXk4NHJub0xMMzJsVm1md2lqOXBjOUdmdkt3TDRSWE1kTVJDNk1DbXJTa2hQbGdDaHNOdlB5ZVJQN1hzYjE4cUJWclpHQWozMUpGSEpJLWZKdEdVd0ZHLQ?oc=5"
     }
    ],
    "_k": [
@@ -75,6 +157,12 @@
      "name": "ABC7 Los Angeles",
      "domain": "abc7.com",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOG5YVDlPYU5YQjdtWG41X19OYS16MHhUU1ZtT014R3ZlMndVcENzaG5VM1hnVHdxVmlfd2l0YkJQZ0d2TTZ4d2FMZnFSck9GNTlFdkxGV3o2bHI3dEFQbGdxRTFlWFJPRUtIcXZNN3h4bFFPSUs2TF9ocGZzcTNrcmNET2ZKTVBMX1lOb1czYmlwVnpLeVZRUmdqQmM3Y2RnUUV5SDhjMnktLTVfOV9nd3Rn0gG3AUFVX3lxTE51QjBHNEhWaDFMbFphZ0phNEtKZkNpMV95NW04bWo4SFE3VzRmZ3E4dWJtLXJVRU4zS1ZHSjZPOWwtMFhZM3kzemtrd3F6Z29BbGlLOHFXRzdLYUlKemlGU015cURlZHVORFVsbkVqSGMtWGZhUFBsOFY0YW8yN2pJdkxhZEx2OTluQ3VVUTg3WjRoTGMxSWRvYWw0bkRHS3A5QWZVaUU4UzRpbzJQM0FtY2laODQ2RQ?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "ABC7 Chicago",
+     "domain": "abc7chicago.com",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMzRLRmljcmlpN3QyM1Iya2F2VVM3V3A0Zk1fRVNIcjltUGsyVVBwU1otZnJSRmFqbTZqT3drb3EzZGpMSzlZRGh6OXV4WWxfNldnTEo4QWdqVFRDTEs1OUlLY1NsZi1OS1RHVWN2c3ZvZ2FvbVp1VXVsMlNTTHJ1Y0tCblRXWUZZMEhLcFBtVHVnVDB3d29GaWlRWEFQclo4ZTB6ZVhpUWtsV2V2SXVqYXdmTzZLYm0tSG440gHAAUFVX3lxTFBqOHJ4REVzUDdnVjhsaFUwaW96M1JUTGxvX3BMSjUxMVItOWxlUlVXRTVWR3hzZXIxRkVVOHBZSmxVWklJSmJzX2k5RlljbzlTR00tWFY1Q2ZoMHlhWjRGdGNkQ1UtYUs2MXk4NHJub0xMMzJsVm1md2lqOXBjOUdmdkt3TDRSWE1kTVJDNk1DbXJTa2hQbGdDaHNOdlB5ZVJQN1hzYjE4cUJWclpHQWozMUpGSEpJLWZKdEdVd0ZHLQ?oc=5",
      "tier": 50
     }
    ]
@@ -158,6 +246,45 @@
    ]
   },
   {
+   "id": "1aced9811ff5",
+   "title": "Il Dottor Destino di \"Avengers: Doomsday\" minaccia Napoli nell'illustrazione di Lorenzo Ruggiero",
+   "summary": "",
+   "published": "2026-12-08T18:54:51.000Z",
+   "updated": "2026-12-08T18:54:51.000Z",
+   "firstSeen": "2026-12-08T22:00:25.673Z",
+   "source": "la Repubblica",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUE9ZaWJqaDhUekdBd1NES2k1R0FCX2EyQS15UlFpWm9KWUtlQlVZSWZCTzZ5aTFoZU9JQnRQSW93M2F2R3B1VHNhTG1kdHE5WXJZcTJoZHZBbDQyeUJzNVJfcm5hdTNSRlVWWHkyUElOVFktUUtTNktrcDZEOWU0cXJYV1hVaEFnZk0ydVZzalcwMW1KQXktRHdMaXFWdS1IVExiRFprNjBqZHAzQ1FHVktpbmpjSXNNSXREU2E4cDAyUnF6Y0hLU0g0LWstblEyY0gyd0d6dlk3NkRKUXVVZE1semUzSENqQmUya0t3?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "la Repubblica",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUE9ZaWJqaDhUekdBd1NES2k1R0FCX2EyQS15UlFpWm9KWUtlQlVZSWZCTzZ5aTFoZU9JQnRQSW93M2F2R3B1VHNhTG1kdHE5WXJZcTJoZHZBbDQyeUJzNVJfcm5hdTNSRlVWWHkyUElOVFktUUtTNktrcDZEOWU0cXJYV1hVaEFnZk0ydVZzalcwMW1KQXktRHdMaXFWdS1IVExiRFprNjBqZHAzQ1FHVktpbmpjSXNNSXREU2E4cDAyUnF6Y0hLU0g0LWstblEyY0gyd0d6dlk3NkRKUXVVZE1semUzSENqQmUya0t3?oc=5"
+    }
+   ],
+   "_k": [
+    "1aced9811ff5"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "la Repubblica",
+     "domain": "napoli.repubblica.it",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUE9ZaWJqaDhUekdBd1NES2k1R0FCX2EyQS15UlFpWm9KWUtlQlVZSWZCTzZ5aTFoZU9JQnRQSW93M2F2R3B1VHNhTG1kdHE5WXJZcTJoZHZBbDQyeUJzNVJfcm5hdTNSRlVWWHkyUElOVFktUUtTNktrcDZEOWU0cXJYV1hVaEFnZk0ydVZzalcwMW1KQXktRHdMaXFWdS1IVExiRFprNjBqZHAzQ1FHVktpbmpjSXNNSXREU2E4cDAyUnF6Y0hLU0g0LWstblEyY0gyd0d6dlk3NkRKUXVVZE1semUzSENqQmUya0t3?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "87bfc70e2671",
    "title": "Avengers: Doomsday Unveils Doctor Doom's First Latverian Witch's Name",
    "summary": "With the mysterious Latverian Witches being introduced in Avengers: Doomsday, the name for one of them has officially been revealed at last.",
@@ -193,6 +320,45 @@
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-doomsday-latverian-witch-haazareth-emerald-hot-toys-collectible/",
      "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "42f25f6f0622",
+   "title": "Everything to Know About ‘Avengers: Doomsday’",
+   "summary": "",
+   "published": "2026-12-08T18:26:30.000Z",
+   "updated": "2026-12-08T18:26:30.000Z",
+   "firstSeen": "2026-12-08T22:00:25.673Z",
+   "source": "Marvel.com",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMTNNaXFkMzFaRnBYRFZDWGF5UGQtMmMyd0hKNTlXOWxxOHotQ1paZkJSNUJCV3EtTFIzVDcwdXVLWWl0UWRHYmhybTUzOXdQR2J6NDhQV1lLaWFiX25FdW5mRk5fdjRfT1F0RzN5b2N3U1lWM2daSDUwMFF3QktRNQ?oc=5",
+   "label": "CONFERMATO",
+   "score": 90,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Marvel.com",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMTNNaXFkMzFaRnBYRFZDWGF5UGQtMmMyd0hKNTlXOWxxOHotQ1paZkJSNUJCV3EtTFIzVDcwdXVLWWl0UWRHYmhybTUzOXdQR2J6NDhQV1lLaWFiX25FdW5mRk5fdjRfT1F0RzN5b2N3U1lWM2daSDUwMFF3QktRNQ?oc=5"
+    }
+   ],
+   "_k": [
+    "42f25f6f0622"
+   ],
+   "_t": 95,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": true,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Marvel.com",
+     "domain": "marvel.com",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMTNNaXFkMzFaRnBYRFZDWGF5UGQtMmMyd0hKNTlXOWxxOHotQ1paZkJSNUJCV3EtTFIzVDcwdXVLWWl0UWRHYmhybTUzOXdQR2J6NDhQV1lLaWFiX25FdW5mRk5fdjRfT1F0RzN5b2N3U1lWM2daSDUwMFF3QktRNQ?oc=5",
+     "tier": 95
     }
    ]
   },
@@ -6400,162 +6566,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "911949f5eda8",
-   "title": "Avengers: Doomsday, tornano Moon Knight e Tempesta? Un indizio nei crediti accende le speranze",
-   "summary": "",
-   "published": "2026-12-06T14:44:00.000Z",
-   "updated": "2026-12-06T14:44:00.000Z",
-   "firstSeen": "2026-12-06T15:30:06.282Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM1lBZ1VXcnVwdnJqeVpFdDdkWWh6YkVmT0RGRGZpRzVma2JaVHQ0UHl4dVkyeHZxR0ZYR2xLX2FxNnRWYV8tM2xSUWw1T09meTNXaEZKY1UweTFVVzl4bm1hLWRMQllpOFA3azJVVlhfb0F4UkNZNjRyUUNkSmVzN2hITWZoZ3FaWE5zblliejZtSEVrNVF2UHVxMWxjSGdXVFNlYzR6dU56R3hCTC1qdmRNWnNJLThGbkNtRWNXanRsLUVo?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM1lBZ1VXcnVwdnJqeVpFdDdkWWh6YkVmT0RGRGZpRzVma2JaVHQ0UHl4dVkyeHZxR0ZYR2xLX2FxNnRWYV8tM2xSUWw1T09meTNXaEZKY1UweTFVVzl4bm1hLWRMQllpOFA3azJVVlhfb0F4UkNZNjRyUUNkSmVzN2hITWZoZ3FaWE5zblliejZtSEVrNVF2UHVxMWxjSGdXVFNlYzR6dU56R3hCTC1qdmRNWnNJLThGbkNtRWNXanRsLUVo?oc=5"
-    }
-   ],
-   "_k": [
-    "911949f5eda8"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM1lBZ1VXcnVwdnJqeVpFdDdkWWh6YkVmT0RGRGZpRzVma2JaVHQ0UHl4dVkyeHZxR0ZYR2xLX2FxNnRWYV8tM2xSUWw1T09meTNXaEZKY1UweTFVVzl4bm1hLWRMQllpOFA3azJVVlhfb0F4UkNZNjRyUUNkSmVzN2hITWZoZ3FaWE5zblliejZtSEVrNVF2UHVxMWxjSGdXVFNlYzR6dU56R3hCTC1qdmRNWnNJLThGbkNtRWNXanRsLUVo?oc=5",
-     "tier": 55
-    }
-   ]
-  },
-  {
-   "id": "11649f05c74f",
-   "title": "I fratelli Russo: \"'Avengers: Doomsday' è lo specchio di un mondo sempre più complesso\"",
-   "summary": "",
-   "published": "2026-12-06T14:43:02.000Z",
-   "updated": "2026-12-06T14:43:02.000Z",
-   "firstSeen": "2026-12-06T15:30:06.282Z",
-   "source": "Adnkronos",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOFVER2toeDVoS05ud0xTVW1kX1dSVlJ0TWV1d2hnb2J3S3lDRGNjNUhUYVltX1NRQ0tRVGlqY0lIM1BJUUU5cTk0bzdGOXFUeWhJYXlqSWp0S0ZnS0d4Ui0yWWZVeEtEMVpuQlZKejlCVDVYTng4cWM3VEttWHFUUnNBMTd5M1J3dVduYWk2SWJCYV9mdDFuMWpMYmF1LVBYUGRPRnVkOWdIelNwNFJOSnpKWDR5LXczSVpWaFZYMzdIY2NLTE1nNjB5cnRpQ0sxUFA5TQ?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Adnkronos",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOFVER2toeDVoS05ud0xTVW1kX1dSVlJ0TWV1d2hnb2J3S3lDRGNjNUhUYVltX1NRQ0tRVGlqY0lIM1BJUUU5cTk0bzdGOXFUeWhJYXlqSWp0S0ZnS0d4Ui0yWWZVeEtEMVpuQlZKejlCVDVYTng4cWM3VEttWHFUUnNBMTd5M1J3dVduYWk2SWJCYV9mdDFuMWpMYmF1LVBYUGRPRnVkOWdIelNwNFJOSnpKWDR5LXczSVpWaFZYMzdIY2NLTE1nNjB5cnRpQ0sxUFA5TQ?oc=5"
-    }
-   ],
-   "_k": [
-    "11649f05c74f"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Adnkronos",
-     "domain": "adnkronos.com",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOFVER2toeDVoS05ud0xTVW1kX1dSVlJ0TWV1d2hnb2J3S3lDRGNjNUhUYVltX1NRQ0tRVGlqY0lIM1BJUUU5cTk0bzdGOXFUeWhJYXlqSWp0S0ZnS0d4Ui0yWWZVeEtEMVpuQlZKejlCVDVYTng4cWM3VEttWHFUUnNBMTd5M1J3dVduYWk2SWJCYV9mdDFuMWpMYmF1LVBYUGRPRnVkOWdIelNwNFJOSnpKWDR5LXczSVpWaFZYMzdIY2NLTE1nNjB5cnRpQ0sxUFA5TQ?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "b0f94659a798",
-   "title": "Denis Villeneuve 'Deeply Disappointed' Over Dune: Part Three And Avengers: Doomsday Clash",
-   "summary": "",
-   "published": "2026-12-06T14:39:38.000Z",
-   "updated": "2026-12-06T14:39:38.000Z",
-   "firstSeen": "2026-12-06T16:29:49.879Z",
-   "source": "IMDb",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PWW1rY2NVLVc1Rm03Vnd1SXRQb0pCaUt5LTl2dktQM3F5Mkk3WDlHWFlSenJDT1QwdVZKUjN3S0VXMnVRTHI0U0J3TGg5bU5uTTdLVFpEdm9mZlFfT0RUdEtuX1I?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PWW1rY2NVLVc1Rm03Vnd1SXRQb0pCaUt5LTl2dktQM3F5Mkk3WDlHWFlSenJDT1QwdVZKUjN3S0VXMnVRTHI0U0J3TGg5bU5uTTdLVFpEdm9mZlFfT0RUdEtuX1I?oc=5"
-    }
-   ],
-   "_k": [
-    "b0f94659a798"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PWW1rY2NVLVc1Rm03Vnd1SXRQb0pCaUt5LTl2dktQM3F5Mkk3WDlHWFlSenJDT1QwdVZKUjN3S0VXMnVRTHI0U0J3TGg5bU5uTTdLVFpEdm9mZlFfT0RUdEtuX1I?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "3d1e99a28842",
-   "title": "Tutte le armi di Fortnite Infinite, ci sono anche quelle di Avengers Doomsday",
-   "summary": "",
-   "published": "2026-12-06T14:36:00.000Z",
-   "updated": "2026-12-06T14:36:00.000Z",
-   "firstSeen": "2026-12-06T15:30:06.282Z",
-   "source": "Everyeye.it",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTFdUVkhXYjd0T2JiNGhBZ2tLVXhKakNQNUZ4dEc0bkhkSE50dlEwdFJ2N2xVamo0emR0dkJyYXhhVGRnZXZWMW44dFRMR3VGMGhtV0pYTmN6R0NmM0JFUlV4YmxIekZIejQ5R1NVRnUzTWwzZ0FNU0dfRkd4LTlvdkNneWk1N1lTMDhsUg?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTFdUVkhXYjd0T2JiNGhBZ2tLVXhKakNQNUZ4dEc0bkhkSE50dlEwdFJ2N2xVamo0emR0dkJyYXhhVGRnZXZWMW44dFRMR3VGMGhtV0pYTmN6R0NmM0JFUlV4YmxIekZIejQ5R1NVRnUzTWwzZ0FNU0dfRkd4LTlvdkNneWk1N1lTMDhsUg?oc=5"
-    }
-   ],
-   "_k": [
-    "3d1e99a28842"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye.it",
-     "domain": "everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTFdUVkhXYjd0T2JiNGhBZ2tLVXhKakNQNUZ4dEc0bkhkSE50dlEwdFJ2N2xVamo0emR0dkJyYXhhVGRnZXZWMW44dFRMR3VGMGhtV0pYTmN6R0NmM0JFUlV4YmxIekZIejQ5R1NVRnUzTWwzZ0FNU0dfRkd4LTlvdkNneWk1N1lTMDhsUg?oc=5",
-     "tier": 55
-    }
-   ]
   }
  ],
  "status": [
@@ -6568,7 +6578,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Deadline",
@@ -6585,23 +6595,24 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 56,
+   "read": 57,
    "kept": 37
   },
   {
    "name": "Google News IT",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "read": 100,
+   "kept": 96
   },
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
