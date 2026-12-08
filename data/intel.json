@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T18:39:24.314Z",
+ "generatedAt": "2026-12-08T19:52:33.207Z",
  "items": [
   {
    "id": "87bfc70e2671",
@@ -314,6 +314,45 @@
    ]
   },
   {
+   "id": "f7bc9c4c9849",
+   "title": "Marvel Officially Shares Patrick Stewart’s Final Day on Avengers: Doomsday Set",
+   "summary": "",
+   "published": "2026-12-08T16:16:32.000Z",
+   "updated": "2026-12-08T16:16:32.000Z",
+   "firstSeen": "2026-12-08T19:52:33.207Z",
+   "source": "Polygon.com",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd1RCV0d0dkIySzJoRG1SYWQyS296elBsSi1wWmJaNzJWQVRrZjh6Ni11Nl9sRWZXdFhBQ2lwVVk2Yzhad3BlQUQxSTJndlk1NnFzVTlnTVpVQVN6NW1Zd2hGdUdnTnNJLXh2a2RqY3A0YTNheHl3WEFsV2pqZTBUWkFYNDJmWVBjZ3NrUENSRQ?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Polygon.com",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd1RCV0d0dkIySzJoRG1SYWQyS296elBsSi1wWmJaNzJWQVRrZjh6Ni11Nl9sRWZXdFhBQ2lwVVk2Yzhad3BlQUQxSTJndlk1NnFzVTlnTVpVQVN6NW1Zd2hGdUdnTnNJLXh2a2RqY3A0YTNheHl3WEFsV2pqZTBUWkFYNDJmWVBjZ3NrUENSRQ?oc=5"
+    }
+   ],
+   "_k": [
+    "f7bc9c4c9849"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Polygon.com",
+     "domain": "polygon.com",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd1RCV0d0dkIySzJoRG1SYWQyS296elBsSi1wWmJaNzJWQVRrZjh6Ni11Nl9sRWZXdFhBQ2lwVVk2Yzhad3BlQUQxSTJndlk1NnFzVTlnTVpVQVN6NW1Zd2hGdUdnTnNJLXh2a2RqY3A0YTNheHl3WEFsV2pqZTBUWkFYNDJmWVBjZ3NrUENSRQ?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "66640e18a1d1",
    "title": "New 'Avengers: Doomsday' Trailer Finally Assembles The Entire MCU",
    "summary": "",
@@ -621,6 +660,45 @@
      "name": "Uagna",
      "domain": "uagna.it",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDc1Vlk1LTdjcE12N2tIM3FRSkh6a1JKVUFSYVN4ZWIxVUtQSGpnb0VmS2xwNW9wT0w2TG9hR1BERHF3ZE9jYmRQUkRWenU0UzNidFY1a0phRTR5WDFVUDh0VjN4Ry1vbnAtLXRva2hvVGhCWDVQVU4tOVNjX0RSUUFCVk10a296b1RIMF84OG5jdThERGtRRjJwTExiX01hbGlYaV90NkFkSmtLWkE?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "2fef1680c08e",
+   "title": "Avengers: Doomsday, 10 cose da sapere prima di vedere il film (senza spoiler)",
+   "summary": "",
+   "published": "2026-12-08T13:39:36.000Z",
+   "updated": "2026-12-08T13:39:36.000Z",
+   "firstSeen": "2026-12-08T19:52:33.207Z",
+   "source": "UniversiNet Magazine",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOUM4d2ZGTi1ibkxCN1ZyakFWZHZnMXdxMHJNdzZrYTVDUWYzNDFIV0dDeFI3Tndfc0JRVlFPTklaNWxOeTJLSFJLTk8teWFjcGpzdjVOWjRtVDNXUjJ2MkdCVC0xT3FpT19qdEw4ZFg3T2dfTnRHckxDUzk4Y19UV1I5S3k?oc=5",
+   "label": "LEAK",
+   "score": 31,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "UniversiNet Magazine",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOUM4d2ZGTi1ibkxCN1ZyakFWZHZnMXdxMHJNdzZrYTVDUWYzNDFIV0dDeFI3Tndfc0JRVlFPTklaNWxOeTJLSFJLTk8teWFjcGpzdjVOWjRtVDNXUjJ2MkdCVC0xT3FpT19qdEw4ZFg3T2dfTnRHckxDUzk4Y19UV1I5S3k?oc=5"
+    }
+   ],
+   "_k": [
+    "2fef1680c08e"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": true,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "UniversiNet Magazine",
+     "domain": "universinet.it",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOUM4d2ZGTi1ibkxCN1ZyakFWZHZnMXdxMHJNdzZrYTVDUWYzNDFIV0dDeFI3Tndfc0JRVlFPTklaNWxOeTJLSFJLTk8teWFjcGpzdjVOWjRtVDNXUjJ2MkdCVC0xT3FpT19qdEw4ZFg3T2dfTnRHckxDUzk4Y19UV1I5S3k?oc=5",
      "tier": 50
     }
    ]
@@ -6478,95 +6556,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "2c5d5307b590",
-   "title": "What Is Infinity Vision? Disney's New Avengers Doomsday Movie Format Vs. IMAX Explained",
-   "summary": "Avengers: Doomsday releases in under two weeks, and the new film will premiere in Disney's new Infinity Vision.",
-   "published": "2026-12-06T13:55:18.000Z",
-   "updated": "2026-12-06T13:55:18.000Z",
-   "firstSeen": "2026-12-06T14:30:35.675Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/infinity-vision-avengers-doomsday-format-imax-comparison/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/infinity-vision-avengers-doomsday-format-imax-comparison/"
-    },
-    {
-     "name": "ScreenRant",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWFpKTmZPR1JLUEw1TDR4ZExUek1BdmZTMnNvcGlRNXpZb2J2cjU4Ui1SdkI3azYzS0ZpSHhKY29zd1JWY0dDZ0JFenFhQTAtdnc2Sk9kOUg3cGZDTURrdDgxRHpXbUxuY0RPakc0WW1YVzBJSUI4V1NFYkNzQkNoMUd5T3lkRHc?oc=5"
-    }
-   ],
-   "_k": [
-    "2c5d5307b590",
-    "17f0e7918342"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/infinity-vision-avengers-doomsday-format-imax-comparison/",
-     "tier": 60
-    },
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWFpKTmZPR1JLUEw1TDR4ZExUek1BdmZTMnNvcGlRNXpZb2J2cjU4Ui1SdkI3azYzS0ZpSHhKY29zd1JWY0dDZ0JFenFhQTAtdnc2Sk9kOUg3cGZDTURrdDgxRHpXbUxuY0RPakc0WW1YVzBJSUI4V1NFYkNzQkNoMUd5T3lkRHc?oc=5",
-     "tier": 60
-    }
-   ]
-  },
-  {
-   "id": "346c788168ef",
-   "title": "Questi 5 film sono fondamentali per Avengers: Doomsday, ma Disney+ non li segnala",
-   "summary": "",
-   "published": "2026-12-06T11:48:00.000Z",
-   "updated": "2026-12-06T11:48:00.000Z",
-   "firstSeen": "2026-12-06T12:19:22.674Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMTNMV0x6M3M2aG01WV9vbjZsNjA5dkYzTXdqZGU2NWVvdkc0LURBQXpCUF9iaUlobHg0U2gyRHR4TTc4aW1mdkdDRmFJeFNEeEFuTVlnNFhQeENreHV2allpdWNzaWxFSHdrNFhWV0wxVUphM2JjSEEtdDloSk01TWlIWDB6VGIwbEthRFJhQmUwVFhNTU81NmRlczZXcWFBbFZvc3FB?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMTNMV0x6M3M2aG01WV9vbjZsNjA5dkYzTXdqZGU2NWVvdkc0LURBQXpCUF9iaUlobHg0U2gyRHR4TTc4aW1mdkdDRmFJeFNEeEFuTVlnNFhQeENreHV2allpdWNzaWxFSHdrNFhWV0wxVUphM2JjSEEtdDloSk01TWlIWDB6VGIwbEthRFJhQmUwVFhNTU81NmRlczZXcWFBbFZvc3FB?oc=5"
-    }
-   ],
-   "_k": [
-    "346c788168ef"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMTNMV0x6M3M2aG01WV9vbjZsNjA5dkYzTXdqZGU2NWVvdkc0LURBQXpCUF9iaUlobHg0U2gyRHR4TTc4aW1mdkdDRmFJeFNEeEFuTVlnNFhQeENreHV2allpdWNzaWxFSHdrNFhWV0wxVUphM2JjSEEtdDloSk01TWlIWDB6VGIwbEthRFJhQmUwVFhNTU81NmRlczZXcWFBbFZvc3FB?oc=5",
-     "tier": 55
-    }
-   ]
   }
  ],
  "status": [
@@ -6596,8 +6585,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 56,
-   "kept": 38
+   "read": 55,
+   "kept": 37
   },
   {
    "name": "Google News IT",
@@ -6619,7 +6608,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
