@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T00:07:06.437Z",
+ "generatedAt": "2026-12-09T01:30:24.328Z",
  "items": [
   {
    "id": "3f2d9dd27296",
@@ -12,7 +12,7 @@
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZWhjSUd5dHFtTEtHbWVGa1U2dXVFWW1sekdaWnVmcWUxV2s0M1NYMnZsaXl0b0tJeTI5eHVrekk0NFNyVU5yelNzaVFabVg1ZThhMXloUHphVVF4ME1seFZGNzV4U2lhUW1NaGFmbzdQRkw3LVFvY1NwRlRwa3RPZkE4dmFyNEhwOE42QW5WWW9xYmNaTlR0THQydkF5NWYxdXdKcEZfaw?oc=5",
    "label": "RUMOR",
    "score": 65,
-   "sourcesCount": 5,
+   "sourcesCount": 6,
    "sources": [
     {
      "name": "ABC7 Los Angeles",
@@ -33,6 +33,10 @@
     {
      "name": "ABC7 New York",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNemRmVEU0QmszWGtVQ2pMTmR0MWYxNUlfVVQ5dG5mQzNyVUdMWGstNUo5eFBJVW5hcG16OGxvbTNhSjRIeF93QTBBaURRS3QySHQ3LWNtSllwdEpLZ1Z2WDNIMlFic0RDWkw2bk9GX3hLalRNNjZmMUo3alljR2pseHl2b05tek5ZQUpYektENkhmUVpxN3hoTi1NUDlhUW9TUjRaREZ4YTlOZ01UdmQxRm4xVDfSAboBQVVfeXFMUE1QMmlrN3AzYTYzNEtqNUFVRFZlRkVicmVFXzNhQzZ1UnlzT2hoYzZadm1ocTNDeFJVNGdQb2pvc3h5Ymc5N3ZJeS1XalhpLXFoLWlDUXhCbVhTNmlHU1VSZWk2UHJMY2p5Y291MFNNcEtvUEc4ZEhvT3pycjZQN1VCcFI3UDh3NTlaMlhLM1hFVjZNU1VzdldWVkFONEJiTVlJclZpZnhnWFNZdkhBM3BqNWo1Rl9YV3dB?oc=5"
+    },
+    {
+     "name": "ABC7 Bay Area",
+     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBBSk0yUThmd0p3cDc5VC05c3VXdEVGVGRsano0R3VONWxHTmc3QzhxN08xdEVidFFPdkNzTXF2S0Q3Zkd0?oc=5"
     }
    ],
    "_k": [
@@ -77,6 +81,12 @@
      "domain": "abc7ny.com",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNemRmVEU0QmszWGtVQ2pMTmR0MWYxNUlfVVQ5dG5mQzNyVUdMWGstNUo5eFBJVW5hcG16OGxvbTNhSjRIeF93QTBBaURRS3QySHQ3LWNtSllwdEpLZ1Z2WDNIMlFic0RDWkw2bk9GX3hLalRNNjZmMUo3alljR2pseHl2b05tek5ZQUpYektENkhmUVpxN3hoTi1NUDlhUW9TUjRaREZ4YTlOZ01UdmQxRm4xVDfSAboBQVVfeXFMUE1QMmlrN3AzYTYzNEtqNUFVRFZlRkVicmVFXzNhQzZ1UnlzT2hoYzZadm1ocTNDeFJVNGdQb2pvc3h5Ymc5N3ZJeS1XalhpLXFoLWlDUXhCbVhTNmlHU1VSZWk2UHJMY2p5Y291MFNNcEtvUEc4ZEhvT3pycjZQN1VCcFI3UDh3NTlaMlhLM1hFVjZNU1VzdldWVkFONEJiTVlJclZpZnhnWFNZdkhBM3BqNWo1Rl9YV3dB?oc=5",
      "tier": 50
+    },
+    {
+     "name": "ABC7 Bay Area",
+     "domain": "abc7news.com",
+     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBBSk0yUThmd0p3cDc5VC05c3VXdEVGVGRsano0R3VONWxHTmc3QzhxN08xdEVidFFPdkNzTXF2S0Q3Zkd0?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -85,7 +95,7 @@
    "title": "Everything to Know About ‘Avengers: Doomsday’",
    "summary": "",
    "published": "2026-12-08T18:26:30.000Z",
-   "updated": "2026-12-08T21:29:06.000Z",
+   "updated": "2026-12-08T21:54:00.000Z",
    "firstSeen": "2026-12-08T22:00:25.673Z",
    "source": "Marvel.com",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMTNNaXFkMzFaRnBYRFZDWGF5UGQtMmMyd0hKNTlXOWxxOHotQ1paZkJSNUJCV3EtTFIzVDcwdXVLWWl0UWRHYmhybTUzOXdQR2J6NDhQV1lLaWFiX25FdW5mRk5fdjRfT1F0RzN5b2N3U1lWM2daSDUwMFF3QktRNQ?oc=5",
@@ -276,6 +286,45 @@
    ]
   },
   {
+   "id": "26728ca21268",
+   "title": "Dune 3, Denis Villeneuve rompe il silenzio sulla sfida al botteghino con Avengers: Doomsday",
+   "summary": "",
+   "published": "2026-12-08T18:05:55.000Z",
+   "updated": "2026-12-08T19:35:29.000Z",
+   "firstSeen": "2026-12-08T18:39:24.314Z",
+   "source": "Cosmopolitan",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdXJ0TFhQdjdDdzZEOHpIQUptRmRFRF9xZlEzWFFJQnNiR3VHdWRFcE5TY2pTbkhSdnBfYVZUbG1GamlTenR6RDFwakFMRjh2ZmNORWx1bGVrTWZod0duVlo3dUp2RlZTd08tcG9KbVBIQkROTDJQZ0Rid1JRdFdsNEJvTlhpZXpDd1A2dlZIblU1dU92SUQ0R3NtWHNBR1VTdGJERG44ZnZ5cEZ3RTlBQWhla21oM2FTYmM3cTFaU1BaNWFTZURCZ2MyUW9FZFNoTXFvNw?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Cosmopolitan",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdXJ0TFhQdjdDdzZEOHpIQUptRmRFRF9xZlEzWFFJQnNiR3VHdWRFcE5TY2pTbkhSdnBfYVZUbG1GamlTenR6RDFwakFMRjh2ZmNORWx1bGVrTWZod0duVlo3dUp2RlZTd08tcG9KbVBIQkROTDJQZ0Rid1JRdFdsNEJvTlhpZXpDd1A2dlZIblU1dU92SUQ0R3NtWHNBR1VTdGJERG44ZnZ5cEZ3RTlBQWhla21oM2FTYmM3cTFaU1BaNWFTZURCZ2MyUW9FZFNoTXFvNw?oc=5"
+    }
+   ],
+   "_k": [
+    "26728ca21268"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Cosmopolitan",
+     "domain": "cosmopolitan.com",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdXJ0TFhQdjdDdzZEOHpIQUptRmRFRF9xZlEzWFFJQnNiR3VHdWRFcE5TY2pTbkhSdnBfYVZUbG1GamlTenR6RDFwakFMRjh2ZmNORWx1bGVrTWZod0duVlo3dUp2RlZTd08tcG9KbVBIQkROTDJQZ0Rid1JRdFdsNEJvTlhpZXpDd1A2dlZIblU1dU92SUQ0R3NtWHNBR1VTdGJERG44ZnZ5cEZ3RTlBQWhla21oM2FTYmM3cTFaU1BaNWFTZURCZ2MyUW9FZFNoTXFvNw?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "fbcf009ad118",
    "title": "Doctor Doom Oreos Are Back: New Avengers: Doomsday Oreo Cookies Arrive Only at Walmart",
    "summary": "",
@@ -389,45 +438,6 @@
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-doomsday-latverian-witch-haazareth-emerald-hot-toys-collectible/",
      "tier": 60
-    }
-   ]
-  },
-  {
-   "id": "26728ca21268",
-   "title": "Dune 3, Denis Villeneuve rompe il silenzio sulla sfida al botteghino con Avengers: Doomsday",
-   "summary": "",
-   "published": "2026-12-08T18:05:55.000Z",
-   "updated": "2026-12-08T18:05:55.000Z",
-   "firstSeen": "2026-12-08T18:39:24.314Z",
-   "source": "Cosmopolitan",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdXJ0TFhQdjdDdzZEOHpIQUptRmRFRF9xZlEzWFFJQnNiR3VHdWRFcE5TY2pTbkhSdnBfYVZUbG1GamlTenR6RDFwakFMRjh2ZmNORWx1bGVrTWZod0duVlo3dUp2RlZTd08tcG9KbVBIQkROTDJQZ0Rid1JRdFdsNEJvTlhpZXpDd1A2dlZIblU1dU92SUQ0R3NtWHNBR1VTdGJERG44ZnZ5cEZ3RTlBQWhla21oM2FTYmM3cTFaU1BaNWFTZURCZ2MyUW9FZFNoTXFvNw?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Cosmopolitan",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdXJ0TFhQdjdDdzZEOHpIQUptRmRFRF9xZlEzWFFJQnNiR3VHdWRFcE5TY2pTbkhSdnBfYVZUbG1GamlTenR6RDFwakFMRjh2ZmNORWx1bGVrTWZod0duVlo3dUp2RlZTd08tcG9KbVBIQkROTDJQZ0Rid1JRdFdsNEJvTlhpZXpDd1A2dlZIblU1dU92SUQ0R3NtWHNBR1VTdGJERG44ZnZ5cEZ3RTlBQWhla21oM2FTYmM3cTFaU1BaNWFTZURCZ2MyUW9FZFNoTXFvNw?oc=5"
-    }
-   ],
-   "_k": [
-    "26728ca21268"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Cosmopolitan",
-     "domain": "cosmopolitan.com",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdXJ0TFhQdjdDdzZEOHpIQUptRmRFRF9xZlEzWFFJQnNiR3VHdWRFcE5TY2pTbkhSdnBfYVZUbG1GamlTenR6RDFwakFMRjh2ZmNORWx1bGVrTWZod0duVlo3dUp2RlZTd08tcG9KbVBIQkROTDJQZ0Rid1JRdFdsNEJvTlhpZXpDd1A2dlZIblU1dU92SUQ0R3NtWHNBR1VTdGJERG44ZnZ5cEZ3RTlBQWhla21oM2FTYmM3cTFaU1BaNWFTZURCZ2MyUW9FZFNoTXFvNw?oc=5",
-     "tier": 50
     }
    ]
   },
@@ -6637,13 +6647,13 @@
    "name": "Google News EN leak",
    "ok": true,
    "read": 57,
-   "kept": 37
+   "kept": 36
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 96
+   "kept": 97
   },
   {
    "name": "r/marvelstudios",
