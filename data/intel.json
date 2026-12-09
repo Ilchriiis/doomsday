@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-09T02:52:42.657Z",
+ "generatedAt": "2026-12-09T04:35:43.641Z",
  "items": [
+  {
+   "id": "66505e565ea7",
+   "title": "Marvel Officially Confirms The 11 Most Important Comics To Read Before Doomsday",
+   "summary": "Avengers: Doomsday is the final big cinema event of 2026, with Marvel Comics and WEBTOON's new platform wanting to prep fans early.",
+   "published": "2026-12-09T03:00:28.000Z",
+   "updated": "2026-12-09T03:00:28.000Z",
+   "firstSeen": "2026-12-09T04:35:43.641Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/marvel-avengers-doomsday-comic-reading-list/",
+   "label": "RUMOR",
+   "score": 52,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/marvel-avengers-doomsday-comic-reading-list/"
+    }
+   ],
+   "_k": [
+    "66505e565ea7"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": true,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/marvel-avengers-doomsday-comic-reading-list/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "42f25f6f0622",
    "title": "Everything to Know About ‘Avengers: Doomsday’",
@@ -37,6 +76,45 @@
      "domain": "marvel.com",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMTNNaXFkMzFaRnBYRFZDWGF5UGQtMmMyd0hKNTlXOWxxOHotQ1paZkJSNUJCV3EtTFIzVDcwdXVLWWl0UWRHYmhybTUzOXdQR2J6NDhQV1lLaWFiX25FdW5mRk5fdjRfT1F0RzN5b2N3U1lWM2daSDUwMFF3QktRNQ?oc=5",
      "tier": 95
+    }
+   ]
+  },
+  {
+   "id": "0b4610ed3954",
+   "title": "'Avengers: Doomsday' Cast In London Photos: Pedro Pascal, Vanessa Kirby, Anthony Mackie & More",
+   "summary": "",
+   "published": "2026-12-08T23:09:00.000Z",
+   "updated": "2026-12-08T23:09:00.000Z",
+   "firstSeen": "2026-12-09T04:35:43.641Z",
+   "source": "Deadline",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44TFJ3RS11bmRITjN5ZWhqeS1WUWJQNGwxN180RHh5VHZmV0VDZkFUalNaWjdLclVnNm1TbndqM0lyNnMxZVhUcUNmdExXeGQ4dEpWb2RZSFRXdkQ1bjZBRklVVFBHckpBeUs3SFJkSWpNdHp2VFZiSENNV2Zwdw?oc=5",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Deadline",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44TFJ3RS11bmRITjN5ZWhqeS1WUWJQNGwxN180RHh5VHZmV0VDZkFUalNaWjdLclVnNm1TbndqM0lyNnMxZVhUcUNmdExXeGQ4dEpWb2RZSFRXdkQ1bjZBRklVVFBHckpBeUs3SFJkSWpNdHp2VFZiSENNV2Zwdw?oc=5"
+    }
+   ],
+   "_k": [
+    "0b4610ed3954"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44TFJ3RS11bmRITjN5ZWhqeS1WUWJQNGwxN180RHh5VHZmV0VDZkFUalNaWjdLclVnNm1TbndqM0lyNnMxZVhUcUNmdExXeGQ4dEpWb2RZSFRXdkQ1bjZBRklVVFBHckpBeUs3SFJkSWpNdHp2VFZiSENNV2Zwdw?oc=5",
+     "tier": 80
     }
    ]
   },
@@ -452,15 +530,20 @@
    "link": "https://screenrant.com/avengers-doomsday-latverian-witch-haazareth-emerald-hot-toys-collectible/",
    "label": "RUMOR",
    "score": 52,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "ScreenRant",
      "link": "https://screenrant.com/avengers-doomsday-latverian-witch-haazareth-emerald-hot-toys-collectible/"
+    },
+    {
+     "name": "ScreenRant",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPajcwYmhkNWVwcUg2WkUzZUZjMEpXMnBRRWV1czdZVjJySWctS0dJWk41Q2pIYmY3WG4wX3czY2VTZGlReUtILXdzYUZrSHRjcllJNHlscy1oSTRCa1loRDJfSHAxWS1jcFNHV0lOeHd3LW1oUmo3T29iVlppUm9aa0dyclQ1aFBCR3dpZTdwZGVPek53a0FiSGtzZHo?oc=5"
     }
    ],
    "_k": [
-    "87bfc70e2671"
+    "87bfc70e2671",
+    "d3c156b30a03"
    ],
    "_t": 60,
    "_f": {
@@ -476,6 +559,12 @@
      "name": "ScreenRant",
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-doomsday-latverian-witch-haazareth-emerald-hot-toys-collectible/",
+     "tier": 60
+    },
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPajcwYmhkNWVwcUg2WkUzZUZjMEpXMnBRRWV1czdZVjJySWctS0dJWk41Q2pIYmY3WG4wX3czY2VTZGlReUtILXdzYUZrSHRjcllJNHlscy1oSTRCa1loRDJfSHAxWS1jcFNHV0lOeHd3LW1oUmo3T29iVlppUm9aa0dyclQ1aFBCR3dpZTdwZGVPek53a0FiSGtzZHo?oc=5",
      "tier": 60
     }
    ]
@@ -6529,84 +6618,6 @@
      "tier": 60
     }
    ]
-  },
-  {
-   "id": "857627df5a85",
-   "title": "Avengers: Doomsday svelerà le origini di Destino? Rispondono i fratelli Russo",
-   "summary": "",
-   "published": "2026-12-06T17:00:00.000Z",
-   "updated": "2026-12-06T17:00:00.000Z",
-   "firstSeen": "2026-12-06T17:30:22.256Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN2s5SDJfUUVwQnNVTmY4Q1ZJYWt0OEpyUDJ1NG90SDdyVkxCdGF5c0F6RG1ZX3RXYS1aMjEwTU14bDBiZC1qYUNLaTAwNmZBRzRuU201ZmotaWRyaW84c0hhcFRMNzZZSXBkdnBIZl92S0tvdUhOUXk4VjBLbkl6b05IbkpHb0pWV1JtU2Z5WmRjMGJQQU1mYTlraVQtYVd5b1d6WlRaS2tUcXFkV1I4WS1HUnE?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN2s5SDJfUUVwQnNVTmY4Q1ZJYWt0OEpyUDJ1NG90SDdyVkxCdGF5c0F6RG1ZX3RXYS1aMjEwTU14bDBiZC1qYUNLaTAwNmZBRzRuU201ZmotaWRyaW84c0hhcFRMNzZZSXBkdnBIZl92S0tvdUhOUXk4VjBLbkl6b05IbkpHb0pWV1JtU2Z5WmRjMGJQQU1mYTlraVQtYVd5b1d6WlRaS2tUcXFkV1I4WS1HUnE?oc=5"
-    }
-   ],
-   "_k": [
-    "857627df5a85"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN2s5SDJfUUVwQnNVTmY4Q1ZJYWt0OEpyUDJ1NG90SDdyVkxCdGF5c0F6RG1ZX3RXYS1aMjEwTU14bDBiZC1qYUNLaTAwNmZBRzRuU201ZmotaWRyaW84c0hhcFRMNzZZSXBkdnBIZl92S0tvdUhOUXk4VjBLbkl6b05IbkpHb0pWV1JtU2Z5WmRjMGJQQU1mYTlraVQtYVd5b1d6WlRaS2tUcXFkV1I4WS1HUnE?oc=5",
-     "tier": 55
-    }
-   ]
-  },
-  {
-   "id": "635df157ad6d",
-   "title": "Il regista di Avengers: Doomsday raccomanda gli unici due titoli da vedere prima del nuovo film",
-   "summary": "",
-   "published": "2026-12-06T16:58:29.000Z",
-   "updated": "2026-12-06T16:58:29.000Z",
-   "firstSeen": "2026-12-06T17:30:22.256Z",
-   "source": "Multiplayer",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWlB3SUxEazl3OXZyTVlFdThMZ1p3a08tZGc5QTdSSlUwUGpId1VlWTZqRHpTTlRISkZzOEFEVXVJR3d5RlVsTTJ6bVlsVjJqSU4tVGJjZ19CdlJiMDdHUHk5ZFFQaEpYWmFpb3ItUVdBTTEyZEg1TkFVN0h1WDdlaGNoaHU2OVFXUlJfWERubzBUYnNxeVF2VEhfSHhJT1JjaHdpeTU0WmVGeXFJQzJ0WXpSYk53TThiTUhLQmRvNlhfNFhnR1h1THBB?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Multiplayer",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWlB3SUxEazl3OXZyTVlFdThMZ1p3a08tZGc5QTdSSlUwUGpId1VlWTZqRHpTTlRISkZzOEFEVXVJR3d5RlVsTTJ6bVlsVjJqSU4tVGJjZ19CdlJiMDdHUHk5ZFFQaEpYWmFpb3ItUVdBTTEyZEg1TkFVN0h1WDdlaGNoaHU2OVFXUlJfWERubzBUYnNxeVF2VEhfSHhJT1JjaHdpeTU0WmVGeXFJQzJ0WXpSYk53TThiTUhLQmRvNlhfNFhnR1h1THBB?oc=5"
-    }
-   ],
-   "_k": [
-    "635df157ad6d"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Multiplayer",
-     "domain": "multiplayer.it",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWlB3SUxEazl3OXZyTVlFdThMZ1p3a08tZGc5QTdSSlUwUGpId1VlWTZqRHpTTlRISkZzOEFEVXVJR3d5RlVsTTJ6bVlsVjJqSU4tVGJjZ19CdlJiMDdHUHk5ZFFQaEpYWmFpb3ItUVdBTTEyZEg1TkFVN0h1WDdlaGNoaHU2OVFXUlJfWERubzBUYnNxeVF2VEhfSHhJT1JjaHdpeTU0WmVGeXFJQzJ0WXpSYk53TThiTUhLQmRvNlhfNFhnR1h1THBB?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6659,7 +6670,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
