@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-09T01:30:24.328Z",
+ "generatedAt": "2026-12-09T02:52:42.657Z",
  "items": [
+  {
+   "id": "42f25f6f0622",
+   "title": "Everything to Know About ‘Avengers: Doomsday’",
+   "summary": "",
+   "published": "2026-12-08T18:26:30.000Z",
+   "updated": "2026-12-09T00:29:41.000Z",
+   "firstSeen": "2026-12-08T22:00:25.673Z",
+   "source": "Marvel.com",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMTNNaXFkMzFaRnBYRFZDWGF5UGQtMmMyd0hKNTlXOWxxOHotQ1paZkJSNUJCV3EtTFIzVDcwdXVLWWl0UWRHYmhybTUzOXdQR2J6NDhQV1lLaWFiX25FdW5mRk5fdjRfT1F0RzN5b2N3U1lWM2daSDUwMFF3QktRNQ?oc=5",
+   "label": "CONFERMATO",
+   "score": 90,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Marvel.com",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMTNNaXFkMzFaRnBYRFZDWGF5UGQtMmMyd0hKNTlXOWxxOHotQ1paZkJSNUJCV3EtTFIzVDcwdXVLWWl0UWRHYmhybTUzOXdQR2J6NDhQV1lLaWFiX25FdW5mRk5fdjRfT1F0RzN5b2N3U1lWM2daSDUwMFF3QktRNQ?oc=5"
+    }
+   ],
+   "_k": [
+    "42f25f6f0622"
+   ],
+   "_t": 95,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": true,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Marvel.com",
+     "domain": "marvel.com",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMTNNaXFkMzFaRnBYRFZDWGF5UGQtMmMyd0hKNTlXOWxxOHotQ1paZkJSNUJCV3EtTFIzVDcwdXVLWWl0UWRHYmhybTUzOXdQR2J6NDhQV1lLaWFiX25FdW5mRk5fdjRfT1F0RzN5b2N3U1lWM2daSDUwMFF3QktRNQ?oc=5",
+     "tier": 95
+    }
+   ]
+  },
   {
    "id": "3f2d9dd27296",
    "title": "Robert Downey Jr., Chris Evans, Pedro Pascal, more celebrate 'Avengers: Doomsday' across the world",
@@ -91,45 +130,6 @@
    ]
   },
   {
-   "id": "42f25f6f0622",
-   "title": "Everything to Know About ‘Avengers: Doomsday’",
-   "summary": "",
-   "published": "2026-12-08T18:26:30.000Z",
-   "updated": "2026-12-08T21:54:00.000Z",
-   "firstSeen": "2026-12-08T22:00:25.673Z",
-   "source": "Marvel.com",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMTNNaXFkMzFaRnBYRFZDWGF5UGQtMmMyd0hKNTlXOWxxOHotQ1paZkJSNUJCV3EtTFIzVDcwdXVLWWl0UWRHYmhybTUzOXdQR2J6NDhQV1lLaWFiX25FdW5mRk5fdjRfT1F0RzN5b2N3U1lWM2daSDUwMFF3QktRNQ?oc=5",
-   "label": "CONFERMATO",
-   "score": 90,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Marvel.com",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMTNNaXFkMzFaRnBYRFZDWGF5UGQtMmMyd0hKNTlXOWxxOHotQ1paZkJSNUJCV3EtTFIzVDcwdXVLWWl0UWRHYmhybTUzOXdQR2J6NDhQV1lLaWFiX25FdW5mRk5fdjRfT1F0RzN5b2N3U1lWM2daSDUwMFF3QktRNQ?oc=5"
-    }
-   ],
-   "_k": [
-    "42f25f6f0622"
-   ],
-   "_t": 95,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": true,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Marvel.com",
-     "domain": "marvel.com",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMTNNaXFkMzFaRnBYRFZDWGF5UGQtMmMyd0hKNTlXOWxxOHotQ1paZkJSNUJCV3EtTFIzVDcwdXVLWWl0UWRHYmhybTUzOXdQR2J6NDhQV1lLaWFiX25FdW5mRk5fdjRfT1F0RzN5b2N3U1lWM2daSDUwMFF3QktRNQ?oc=5",
-     "tier": 95
-    }
-   ]
-  },
-  {
    "id": "b59b196f9211",
    "title": "Spider-Man Is Officially an Apple TV Favorite Ahead of ‘Avengers: Doomsday’",
    "summary": "Tom Holland's Spider-Man: Far From Home becomes an Apple TV streaming favorite ahead of Avengers: Doomsday. Read on for more.",
@@ -165,6 +165,45 @@
      "domain": "collider.com",
      "link": "https://collider.com/spider-man-far-from-home-streaming-hit-apple-tv-december-2026/",
      "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "633fccf554ee",
+   "title": "Avengers: Doomsday Puts Steve Rogers' Best Friends In An 'Identity Crisis'",
+   "summary": "",
+   "published": "2026-12-08T21:08:23.000Z",
+   "updated": "2026-12-08T21:08:23.000Z",
+   "firstSeen": "2026-12-09T02:52:42.657Z",
+   "source": "IMDb",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ab3k3M1ZmcEY1VzlCdUNXRnVHeHQ3UEtjWndTX1pIN2xQSUpGOVJnbUJJdW1YT0FYUVNYLTBSUDcxdXMxUnRCaUZNQzJGUUNCMlJEekRtbWV3T3ZoeVBfTkU2dG00TG5sVlE?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ab3k3M1ZmcEY1VzlCdUNXRnVHeHQ3UEtjWndTX1pIN2xQSUpGOVJnbUJJdW1YT0FYUVNYLTBSUDcxdXMxUnRCaUZNQzJGUUNCMlJEekRtbWV3T3ZoeVBfTkU2dG00TG5sVlE?oc=5"
+    }
+   ],
+   "_k": [
+    "633fccf554ee"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ab3k3M1ZmcEY1VzlCdUNXRnVHeHQ3UEtjWndTX1pIN2xQSUpGOVJnbUJJdW1YT0FYUVNYLTBSUDcxdXMxUnRCaUZNQzJGUUNCMlJEekRtbWV3T3ZoeVBfTkU2dG00TG5sVlE?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -1073,6 +1112,45 @@
      "domain": "polygon.com",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sT1ZNMWs0VG1ObGpwS0ZrM0JHZmpWdEVvMmotQ0JUVGhYamhRRHBQdzd6UEZLNTJ6NVVRdzVMMEpVTjJIeG1SUlp5ajhPV1otZU5kMTNGSExhU2JyY1VWNUV3ZVhtai1yRjU0QWc1elhaY21FUmVPSjM3VVE?oc=5",
      "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "45a04482beeb",
+   "title": "Robert Downey Jr aveva paura di rovinare Endgame: ecco perché ha deciso di tornare in Avengers: Doomsday",
+   "summary": "",
+   "published": "2026-12-08T14:03:00.000Z",
+   "updated": "2026-12-08T14:03:00.000Z",
+   "firstSeen": "2026-12-09T02:52:42.657Z",
+   "source": "Everyeye Cinema",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX0lqMDFZREptOVZjdnlrWGF2ZFo1QUd0d2JNUGliRjRsZEk5T1RiZ09IMVBVRktIbDZieEd6S3FnSXNnOUV5WDhnSHp2V2dtc1l1NEx6OVRWX01aOUtqX09ubkp3Vi14d08xdHlES1lFSS0xMTQ5aU1BcV9LQzdvY0ZJMjREWVVfVHVtRDFHRnllbG1kMjdZY2VCc1lmN3htSkNWeGFMbDZleWlyM3JJY1VDbzJuQXRkWUZfeGloOE95Sm90?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Everyeye Cinema",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX0lqMDFZREptOVZjdnlrWGF2ZFo1QUd0d2JNUGliRjRsZEk5T1RiZ09IMVBVRktIbDZieEd6S3FnSXNnOUV5WDhnSHp2V2dtc1l1NEx6OVRWX01aOUtqX09ubkp3Vi14d08xdHlES1lFSS0xMTQ5aU1BcV9LQzdvY0ZJMjREWVVfVHVtRDFHRnllbG1kMjdZY2VCc1lmN3htSkNWeGFMbDZleWlyM3JJY1VDbzJuQXRkWUZfeGloOE95Sm90?oc=5"
+    }
+   ],
+   "_k": [
+    "45a04482beeb"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Everyeye Cinema",
+     "domain": "cinema.everyeye.it",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX0lqMDFZREptOVZjdnlrWGF2ZFo1QUd0d2JNUGliRjRsZEk5T1RiZ09IMVBVRktIbDZieEd6S3FnSXNnOUV5WDhnSHp2V2dtc1l1NEx6OVRWX01aOUtqX09ubkp3Vi14d08xdHlES1lFSS0xMTQ5aU1BcV9LQzdvY0ZJMjREWVVfVHVtRDFHRnllbG1kMjdZY2VCc1lmN3htSkNWeGFMbDZleWlyM3JJY1VDbzJuQXRkWUZfeGloOE95Sm90?oc=5",
+     "tier": 55
     }
    ]
   },
@@ -6529,94 +6607,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "e2b64f6861dc",
-   "title": "Avengers: Doomsday, mostrati a Roma i primi 15 minuti! Evento sold out in pochissimo tempo",
-   "summary": "",
-   "published": "2026-12-06T16:43:00.000Z",
-   "updated": "2026-12-06T16:43:00.000Z",
-   "firstSeen": "2026-12-06T17:30:22.256Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONjlqd2dzX0ZzR1pjNF9NUWhCUExVLTBhSWlJOEFtX1BwMWh1cms2Z21ma3FlU3hxQnl0OXdqYnJtajV2TUdNTHcxTmc5UmpVY2RhSVlQdFVBRjhkQWhhakpNcW5JckdoRHVKbjQzSDkzSkU0c1lrbkk3OVdIc3NzTkhNbDFFeVlIWEFPTDVfTGMyNlVMaURxX1QxRWFNa2hja0xuamtVOE54bm9SanJOMFhzUUZSSnc?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONjlqd2dzX0ZzR1pjNF9NUWhCUExVLTBhSWlJOEFtX1BwMWh1cms2Z21ma3FlU3hxQnl0OXdqYnJtajV2TUdNTHcxTmc5UmpVY2RhSVlQdFVBRjhkQWhhakpNcW5JckdoRHVKbjQzSDkzSkU0c1lrbkk3OVdIc3NzTkhNbDFFeVlIWEFPTDVfTGMyNlVMaURxX1QxRWFNa2hja0xuamtVOE54bm9SanJOMFhzUUZSSnc?oc=5"
-    }
-   ],
-   "_k": [
-    "e2b64f6861dc"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONjlqd2dzX0ZzR1pjNF9NUWhCUExVLTBhSWlJOEFtX1BwMWh1cms2Z21ma3FlU3hxQnl0OXdqYnJtajV2TUdNTHcxTmc5UmpVY2RhSVlQdFVBRjhkQWhhakpNcW5JckdoRHVKbjQzSDkzSkU0c1lrbkk3OVdIc3NzTkhNbDFFeVlIWEFPTDVfTGMyNlVMaURxX1QxRWFNa2hja0xuamtVOE54bm9SanJOMFhzUUZSSnc?oc=5",
-     "tier": 55
-    }
-   ]
-  },
-  {
-   "id": "0ee7695fb14b",
-   "title": "«Avengers Doomsday», i Russo: «Anche per i supereroi sempre più difficile capire chi sono i cattivi»",
-   "summary": "",
-   "published": "2026-12-06T16:19:27.000Z",
-   "updated": "2026-12-06T16:19:27.000Z",
-   "firstSeen": "2026-12-06T16:29:49.879Z",
-   "source": "Corriere della Sera",
-   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOVmR1V2x0S09kMmRSTms0Yy1MaGd4dGhyWDN0Ujg5T0N5UkNlXy00Z2pyQTFtc3hKLVZCTjYxNXdxc2ZhUFhxLVlBclktWnZDbnJuaFU0aUprZlJjS1NSSU1nejczbVFMNFpRUlljbFBiNmg2U1JSdkNaRWkwTDczWWU3eWxaVHF6ZGFpNlIyQjM5ZENNa0o1SVI2S04tY2phWV9zc3VNTEc0elI1b3RHZk91RnduQldZQ1F0MWhkUWxUZEpZX09tQnp3elhDSzV3T2F4QVROUVNLN2JpcElDc1BsdWZTdmhVLU4ybGpnSGpHbFlJNjI5TmhMa0R5QThHbjdsbG94VTN6NFdsNDFDVkdSWGFsRDQ4VV9PMVZ2a1ZUUS1kNDkyaUt3ONIBsAJBVV95cUxOU1hyYTFzMjRFbE5DdkpIMmV4a3dpTDdtZG9BcUtNX3VydXJlM3lhUVFOZm9rY01ubjFwVzY3ZE01clJXLWRQa0tDa2FxcS02LU9SLUtBRWRXQUV2LVZKeXZOaS1KbHRlT003NjFlaFNJOGZUenNHUlJlTm1mNG5WTVN6UDZPV25iYndlTmFTVjFXWHpBY3otOHIxeTlOYW9LaG1OWklnRFZtNlpTSUtFNGxQbUFvOHZZZmJJVDdqVkwtcHRMVjI2TkphbXBNNmtYRGZaeVNsS1Y5Z1N3cmR1WThOTTZPM0pucXdCdVBjaVh2aFYtUTlPbG83R2xqOThLNEYwYVdVRFBfQ2Uyd1JiSGhnT0xNU2RxeUFUZ2ZOUnMwbDZSUExwNGsyM2FPSEVF?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "Corriere della Sera",
-     "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOVmR1V2x0S09kMmRSTms0Yy1MaGd4dGhyWDN0Ujg5T0N5UkNlXy00Z2pyQTFtc3hKLVZCTjYxNXdxc2ZhUFhxLVlBclktWnZDbnJuaFU0aUprZlJjS1NSSU1nejczbVFMNFpRUlljbFBiNmg2U1JSdkNaRWkwTDczWWU3eWxaVHF6ZGFpNlIyQjM5ZENNa0o1SVI2S04tY2phWV9zc3VNTEc0elI1b3RHZk91RnduQldZQ1F0MWhkUWxUZEpZX09tQnp3elhDSzV3T2F4QVROUVNLN2JpcElDc1BsdWZTdmhVLU4ybGpnSGpHbFlJNjI5TmhMa0R5QThHbjdsbG94VTN6NFdsNDFDVkdSWGFsRDQ4VV9PMVZ2a1ZUUS1kNDkyaUt3ONIBsAJBVV95cUxOU1hyYTFzMjRFbE5DdkpIMmV4a3dpTDdtZG9BcUtNX3VydXJlM3lhUVFOZm9rY01ubjFwVzY3ZE01clJXLWRQa0tDa2FxcS02LU9SLUtBRWRXQUV2LVZKeXZOaS1KbHRlT003NjFlaFNJOGZUenNHUlJlTm1mNG5WTVN6UDZPV25iYndlTmFTVjFXWHpBY3otOHIxeTlOYW9LaG1OWklnRFZtNlpTSUtFNGxQbUFvOHZZZmJJVDdqVkwtcHRMVjI2TkphbXBNNmtYRGZaeVNsS1Y5Z1N3cmR1WThOTTZPM0pucXdCdVBjaVh2aFYtUTlPbG83R2xqOThLNEYwYVdVRFBfQ2Uyd1JiSGhnT0xNU2RxeUFUZ2ZOUnMwbDZSUExwNGsyM2FPSEVF?oc=5"
-    },
-    {
-     "name": "Corriere della Sera",
-     "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOU1hyYTFzMjRFbE5DdkpIMmV4a3dpTDdtZG9BcUtNX3VydXJlM3lhUVFOZm9rY01ubjFwVzY3ZE01clJXLWRQa0tDa2FxcS02LU9SLUtBRWRXQUV2LVZKeXZOaS1KbHRlT003NjFlaFNJOGZUenNHUlJlTm1mNG5WTVN6UDZPV25iYndlTmFTVjFXWHpBY3otOHIxeTlOYW9LaG1OWklnRFZtNlpTSUtFNGxQbUFvOHZZZmJJVDdqVkwtcHRMVjI2TkphbXBNNmtYRGZaeVNsS1Y5Z1N3cmR1WThOTTZPM0pucXdCdVBjaVh2aFYtUTlPbG83R2xqOThLNEYwYVdVRFBfQ2Uyd1JiSGhnT0xNU2RxeUFUZ2ZOUnMwbDZSUExwNGsyM2FPSEVF0gGwAkFVX3lxTE5TWHJhMXMyNEVsTkN2SkgyZXhrd2lMN21kb0FxS01fdXJ1cmUzeWFRUU5mb2tjTW5uMXBXNjdkTTVyUlctZFBrS0NrYXFxLTYtT1ItS0FFZFdBRXYtVkp5dk5pLUpsdGVPTTc2MWVoU0k4ZlR6c0dSUmVObWY0blZNU3pQNk9XbmJid2VOYVNWMVdYekFjei04cjF5OU5hb0tobU5aSWdEVm02WlNJS0U0bFBtQW84dllmYklUN2pWTC1wdExWMjZOSmFtcE02a1hEZlp5U2xLVjlnU3dyZHVZOE5NNk8zSm5xd0J1UGNpWHZoVi1ROU9sbzdHbGo5OEs0RjBhV1VEUF9DZTJ3UmJIaGdPTE1TZHF5QVRnZk5SczBsNlJQTHA0azIzYU9IRUU?oc=5"
-    }
-   ],
-   "_k": [
-    "0ee7695fb14b"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Corriere della Sera",
-     "domain": "corriere.it",
-     "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOVmR1V2x0S09kMmRSTms0Yy1MaGd4dGhyWDN0Ujg5T0N5UkNlXy00Z2pyQTFtc3hKLVZCTjYxNXdxc2ZhUFhxLVlBclktWnZDbnJuaFU0aUprZlJjS1NSSU1nejczbVFMNFpRUlljbFBiNmg2U1JSdkNaRWkwTDczWWU3eWxaVHF6ZGFpNlIyQjM5ZENNa0o1SVI2S04tY2phWV9zc3VNTEc0elI1b3RHZk91RnduQldZQ1F0MWhkUWxUZEpZX09tQnp3elhDSzV3T2F4QVROUVNLN2JpcElDc1BsdWZTdmhVLU4ybGpnSGpHbFlJNjI5TmhMa0R5QThHbjdsbG94VTN6NFdsNDFDVkdSWGFsRDQ4VV9PMVZ2a1ZUUS1kNDkyaUt3ONIBsAJBVV95cUxOU1hyYTFzMjRFbE5DdkpIMmV4a3dpTDdtZG9BcUtNX3VydXJlM3lhUVFOZm9rY01ubjFwVzY3ZE01clJXLWRQa0tDa2FxcS02LU9SLUtBRWRXQUV2LVZKeXZOaS1KbHRlT003NjFlaFNJOGZUenNHUlJlTm1mNG5WTVN6UDZPV25iYndlTmFTVjFXWHpBY3otOHIxeTlOYW9LaG1OWklnRFZtNlpTSUtFNGxQbUFvOHZZZmJJVDdqVkwtcHRMVjI2TkphbXBNNmtYRGZaeVNsS1Y5Z1N3cmR1WThOTTZPM0pucXdCdVBjaVh2aFYtUTlPbG83R2xqOThLNEYwYVdVRFBfQ2Uyd1JiSGhnT0xNU2RxeUFUZ2ZOUnMwbDZSUExwNGsyM2FPSEVF?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Corriere della Sera",
-     "domain": "corriere.it",
-     "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOU1hyYTFzMjRFbE5DdkpIMmV4a3dpTDdtZG9BcUtNX3VydXJlM3lhUVFOZm9rY01ubjFwVzY3ZE01clJXLWRQa0tDa2FxcS02LU9SLUtBRWRXQUV2LVZKeXZOaS1KbHRlT003NjFlaFNJOGZUenNHUlJlTm1mNG5WTVN6UDZPV25iYndlTmFTVjFXWHpBY3otOHIxeTlOYW9LaG1OWklnRFZtNlpTSUtFNGxQbUFvOHZZZmJJVDdqVkwtcHRMVjI2TkphbXBNNmtYRGZaeVNsS1Y5Z1N3cmR1WThOTTZPM0pucXdCdVBjaVh2aFYtUTlPbG83R2xqOThLNEYwYVdVRFBfQ2Uyd1JiSGhnT0xNU2RxeUFUZ2ZOUnMwbDZSUExwNGsyM2FPSEVF0gGwAkFVX3lxTE5TWHJhMXMyNEVsTkN2SkgyZXhrd2lMN21kb0FxS01fdXJ1cmUzeWFRUU5mb2tjTW5uMXBXNjdkTTVyUlctZFBrS0NrYXFxLTYtT1ItS0FFZFdBRXYtVkp5dk5pLUpsdGVPTTc2MWVoU0k4ZlR6c0dSUmVObWY0blZNU3pQNk9XbmJid2VOYVNWMVdYekFjei04cjF5OU5hb0tobU5aSWdEVm02WlNJS0U0bFBtQW84dllmYklUN2pWTC1wdExWMjZOSmFtcE02a1hEZlp5U2xLVjlnU3dyZHVZOE5NNk8zSm5xd0J1UGNpWHZoVi1ROU9sbzdHbGo5OEs0RjBhV1VEUF9DZTJ3UmJIaGdPTE1TZHF5QVRnZk5SczBsNlJQTHA0azIzYU9IRUU?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6647,13 +6637,13 @@
    "name": "Google News EN leak",
    "ok": true,
    "read": 57,
-   "kept": 36
+   "kept": 37
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 97
+   "kept": 95
   },
   {
    "name": "r/marvelstudios",
