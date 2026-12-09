@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-12-09T08:31:52.533Z",
+ "generatedAt": "2026-12-09T10:29:18.641Z",
  "items": [
+  {
+   "id": "2c681f9ed6e5",
+   "title": "Avengers: Doomsday, i registi pubblicano una lettera rivolta al pubblico: ‘Non fate spoiler e godetevi lo spettacolo’",
+   "summary": "",
+   "published": "2026-12-09T10:05:08.000Z",
+   "updated": "2026-12-09T10:05:08.000Z",
+   "firstSeen": "2026-12-09T10:29:18.641Z",
+   "source": "Comics Universe",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYi1uNTJITERmV0RsWXpnQTlzNGFjbWtMWi1fYl8xdWh3Nm1WZ0tjcUcyZDd3ZF9RNEQ2T3NxUS1aX1psNmFwb3hVWm5vV0t4b0kwZUNCc0FNci1icUpBUmpyZlpmaW1IZ1ROYkxkSW80SlZSVHlWemFHZlhDN2NKUERFQW1rbUpRaEd6ZEo3ZEFnZHMzNDY0UlJGdU1UeVFHNVN1OUxKM3BBLTFvSXJvcGRFYnIyN2M2dkk2MlV0RHN2WlRyQTlBaFlab0tzci1JYmFNMmp1N0RodzA?oc=5",
+   "label": "LEAK",
+   "score": 31,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Comics Universe",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYi1uNTJITERmV0RsWXpnQTlzNGFjbWtMWi1fYl8xdWh3Nm1WZ0tjcUcyZDd3ZF9RNEQ2T3NxUS1aX1psNmFwb3hVWm5vV0t4b0kwZUNCc0FNci1icUpBUmpyZlpmaW1IZ1ROYkxkSW80SlZSVHlWemFHZlhDN2NKUERFQW1rbUpRaEd6ZEo3ZEFnZHMzNDY0UlJGdU1UeVFHNVN1OUxKM3BBLTFvSXJvcGRFYnIyN2M2dkk2MlV0RHN2WlRyQTlBaFlab0tzci1JYmFNMmp1N0RodzA?oc=5"
+    }
+   ],
+   "_k": [
+    "2c681f9ed6e5"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": true,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Comics Universe",
+     "domain": "comicsuniverse.it",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYi1uNTJITERmV0RsWXpnQTlzNGFjbWtMWi1fYl8xdWh3Nm1WZ0tjcUcyZDd3ZF9RNEQ2T3NxUS1aX1psNmFwb3hVWm5vV0t4b0kwZUNCc0FNci1icUpBUmpyZlpmaW1IZ1ROYkxkSW80SlZSVHlWemFHZlhDN2NKUERFQW1rbUpRaEd6ZEo3ZEFnZHMzNDY0UlJGdU1UeVFHNVN1OUxKM3BBLTFvSXJvcGRFYnIyN2M2dkk2MlV0RHN2WlRyQTlBaFlab0tzci1JYmFNMmp1N0RodzA?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "dd9def2fd668",
+   "title": "Avengers: Doomsday PSA Request “Demand Your Silence” With Just 1 Week Before Release",
+   "summary": "With only one more week to go before Avengers: Doomsday is out, the Russo brothers share a PSA ahead of the MCU movie's major theatrical release.",
+   "published": "2026-12-09T09:16:26.000Z",
+   "updated": "2026-12-09T09:16:26.000Z",
+   "firstSeen": "2026-12-09T10:29:18.641Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-doom-demand-your-silence-psa-russo-bros/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-doom-demand-your-silence-psa-russo-bros/"
+    }
+   ],
+   "_k": [
+    "dd9def2fd668"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-doom-demand-your-silence-psa-russo-bros/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "c03ca2d6881c",
    "title": "Avengers: Doomsday, Avengers e X-Men finalmente alleati: guardate la nuova clip ufficiale",
@@ -791,6 +869,45 @@
      "domain": "screenrant.com",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPajcwYmhkNWVwcUg2WkUzZUZjMEpXMnBRRWV1czdZVjJySWctS0dJWk41Q2pIYmY3WG4wX3czY2VTZGlReUtILXdzYUZrSHRjcllJNHlscy1oSTRCa1loRDJfSHAxWS1jcFNHV0lOeHd3LW1oUmo3T29iVlppUm9aa0dyclQ1aFBCR3dpZTdwZGVPek53a0FiSGtzZHo?oc=5",
      "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "d9b40e7bdacb",
+   "title": "Avengers: Doomsday, Robert Downey Jr. anticipa un possibile triangolo tra Dottor Destino, Sue Storm e Reed Richards",
+   "summary": "",
+   "published": "2026-12-08T17:44:34.000Z",
+   "updated": "2026-12-08T17:44:34.000Z",
+   "firstSeen": "2026-12-09T10:29:18.641Z",
+   "source": "Thinkmovies",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSWxUX2R2N05oYnFrUTJhWnFuR193ZlJybG9kZDV6eUotYjZ6N2Y4TThvVzJod0VteU1DWUR3Yk93Y21VT3FLSG9RV3VvZ0xYNnB4VVlVRURpQTBzREtnQWZiYVZFRU1lNXJWWlFFVXpZZUZtaE1NV2FkdzBMNF9Dd3dBV2hfSWc5WlFPRDd1QXNjNi0xMkMyZEpjc3dqMTM4aGdyY1QxbXVVWE5UOGpIOFBQWG5UTmtqRGxwdWxNb01FYnBQUmNNc1p5VHBmTE9jMHA1RXVB?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Thinkmovies",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSWxUX2R2N05oYnFrUTJhWnFuR193ZlJybG9kZDV6eUotYjZ6N2Y4TThvVzJod0VteU1DWUR3Yk93Y21VT3FLSG9RV3VvZ0xYNnB4VVlVRURpQTBzREtnQWZiYVZFRU1lNXJWWlFFVXpZZUZtaE1NV2FkdzBMNF9Dd3dBV2hfSWc5WlFPRDd1QXNjNi0xMkMyZEpjc3dqMTM4aGdyY1QxbXVVWE5UOGpIOFBQWG5UTmtqRGxwdWxNb01FYnBQUmNNc1p5VHBmTE9jMHA1RXVB?oc=5"
+    }
+   ],
+   "_k": [
+    "d9b40e7bdacb"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Thinkmovies",
+     "domain": "thinkmovies.it",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSWxUX2R2N05oYnFrUTJhWnFuR193ZlJybG9kZDV6eUotYjZ6N2Y4TThvVzJod0VteU1DWUR3Yk93Y21VT3FLSG9RV3VvZ0xYNnB4VVlVRURpQTBzREtnQWZiYVZFRU1lNXJWWlFFVXpZZUZtaE1NV2FkdzBMNF9Dd3dBV2hfSWc5WlFPRDd1QXNjNi0xMkMyZEpjc3dqMTM4aGdyY1QxbXVVWE5UOGpIOFBQWG5UTmtqRGxwdWxNb01FYnBQUmNNc1p5VHBmTE9jMHA1RXVB?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -6428,185 +6545,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "da28b0be7d7c",
-   "title": "Chris Hemsworth Officially Addresses Cillian Murphy’s Doctor Doom Casting Rumor In Avengers: Doomsday",
-   "summary": "With Avengers: Doomsday rumors suggesting that Robert Downey Jr. isn't the only one playing Doctor Doom, Chris Hemsworth responds to the theories.",
-   "published": "2026-12-06T20:27:18.000Z",
-   "updated": "2026-12-06T22:35:48.000Z",
-   "firstSeen": "2026-12-06T20:33:37.357Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-cillian-murphy-doctor-doom-theory-chris-hemsworth-response/",
-   "label": "RUMOR",
-   "score": 54,
-   "sourcesCount": 3,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-cillian-murphy-doctor-doom-theory-chris-hemsworth-response/"
-    },
-    {
-     "name": "ScreenRant",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLXFIWjhsSE1hYV9VeEt3RXk1S0tnRG54WVdDRjd5bVFEQ25TU3FXaGJMOXNGenMwMUtOX2M1WldzYWZZcmZmSV9LR3BpWTUtblhqLThCVmUwdFlmNG9lUXh3VWdCcThwR3VlV1A4U0o1cnVuRlJtVkVobmd1VXAzMmNDcWVFaE00cDlKY0tHbHpyWXZCbTF0TGhvdVdZQjZNSFE?oc=5"
-    },
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aUEljazFtUEhVZ1NuVTVNYVVxR1Z5ZzgxeU5tWmwxNUotaFNyWjJMSUNZWng5S2FvSmk3c1ktYk1Rb1lFeXplSXAwX2dlRmxoOF9ZaF9vSWNCejUtWjJqQg?oc=5"
-    }
-   ],
-   "_k": [
-    "da28b0be7d7c",
-    "216d68411b16"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": true,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": true,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-cillian-murphy-doctor-doom-theory-chris-hemsworth-response/",
-     "tier": 60
-    },
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLXFIWjhsSE1hYV9VeEt3RXk1S0tnRG54WVdDRjd5bVFEQ25TU3FXaGJMOXNGenMwMUtOX2M1WldzYWZZcmZmSV9LR3BpWTUtblhqLThCVmUwdFlmNG9lUXh3VWdCcThwR3VlV1A4U0o1cnVuRlJtVkVobmd1VXAzMmNDcWVFaE00cDlKY0tHbHpyWXZCbTF0TGhvdVdZQjZNSFE?oc=5",
-     "tier": 60
-    },
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aUEljazFtUEhVZ1NuVTVNYVVxR1Z5ZzgxeU5tWmwxNUotaFNyWjJMSUNZWng5S2FvSmk3c1ktYk1Rb1lFeXplSXAwX2dlRmxoOF9ZaF9vSWNCejUtWjJqQg?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "02615190c3f4",
-   "title": "Chris Hemsworth Officially Addresses Doctor Doom Theory With Less Than 2 Weeks Until 'Avengers: Doomsday'",
-   "summary": "",
-   "published": "2026-12-06T22:30:17.000Z",
-   "updated": "2026-12-06T22:30:17.000Z",
-   "firstSeen": "2026-12-07T05:45:09.712Z",
-   "source": "MovieWeb",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FeHBOd0gtdDRqOW5SaFdwd283bHFtNDd2T29XM0NiQS1LeU95NldvQkVOR1lJN0NxZlo3U0FsMnRrTU5mcG1iMXRFYXdfbEdUaGszbHZNX1RWR2pKMlpaUmdNM3BCbl9IVDAzVmhQOUViYWZB?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "MovieWeb",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FeHBOd0gtdDRqOW5SaFdwd283bHFtNDd2T29XM0NiQS1LeU95NldvQkVOR1lJN0NxZlo3U0FsMnRrTU5mcG1iMXRFYXdfbEdUaGszbHZNX1RWR2pKMlpaUmdNM3BCbl9IVDAzVmhQOUViYWZB?oc=5"
-    }
-   ],
-   "_k": [
-    "02615190c3f4"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "MovieWeb",
-     "domain": "movieweb.com",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FeHBOd0gtdDRqOW5SaFdwd283bHFtNDd2T29XM0NiQS1LeU95NldvQkVOR1lJN0NxZlo3U0FsMnRrTU5mcG1iMXRFYXdfbEdUaGszbHZNX1RWR2pKMlpaUmdNM3BCbl9IVDAzVmhQOUViYWZB?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "70b72ad3829d",
-   "title": "Avengers: Doomsday: Marvel Fans Are Convinced They've Spotted A Telltale Sign Of Reshoots",
-   "summary": "",
-   "published": "2026-12-06T09:24:05.000Z",
-   "updated": "2026-12-06T21:41:38.000Z",
-   "firstSeen": "2026-12-06T10:26:43.987Z",
-   "source": "IMDb",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NQlBuMU9Da1pqdUpQOXdBOG1hSEpHT3Q4MzhUaDlvNDBHbDA1aEs2TTZ1QWhiY1BvVnBCWEZjakVuelB5VkZwb3JBMFcwc3JUSFNVV05fbkZYWnZScUZEZl9YT24?oc=5",
-   "label": "RUMOR",
-   "score": 45,
-   "sourcesCount": 5,
-   "sources": [
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NQlBuMU9Da1pqdUpQOXdBOG1hSEpHT3Q4MzhUaDlvNDBHbDA1aEs2TTZ1QWhiY1BvVnBCWEZjakVuelB5VkZwb3JBMFcwc3JUSFNVV05fbkZYWnZScUZEZl9YT24?oc=5"
-    },
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBVkxyNjBQVUVneHVqcmhUb2NSWUlxbHNDNFlLeTB5RnVkZG5iOG9hR3Noa3pvTzJmZ2JYSzgzZGdFLU5GTS1MQkxIaXNGel9Qcnc?oc=5"
-    },
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BNzFINmw0N2sxMl9CRGVfM3RnMWtkV0x4NGdDano2WjBqRG44MExOcC12OGtpY2hTVVBxWjZqOGxDcV9fT1hndENJc3cwdXZXb3owX3VxbHVUSGxmdGZvNzFKcXJvUXM?oc=5"
-    },
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiQXl1TU5TSi1nU3FJbloxUVJBalNUOGh4VTdpSkVZcnJPNG5GVFJ0YzBuYlJOZ25KdDZlcHNQTXMxTXFvREZGdGxmYnNhNHhnVGc?oc=5"
-    },
-    {
-     "name": "ComicBookMovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUXRvQXBZZklWR2xwRURsQXdlYXVHSUFUaF82Uk5vc2NTekhDRnpLbVBGU21mYmU3YndWM2c5TDhnbjI5cXZHQlFMN25PaGlYVUotc0FfS09EWVFlRjZYakpwTTdCWmZ1bnh2X05tRTg2TnRTS2VpRW41UFFYMkF5Q1c1Mk9hVV9idXduOW5jOVA5TVlPR2RVUEs0U28zaFE4cmdweTNHRWo2Q3N0dC1xMVgyWkp3MWJQN0JkQVY2SkR3ajlLbFY0dmUyejRHTV9kZDE4Q1RPVVZFbnQ3X1ltYkdlRkdFZW8zT1VR?oc=5"
-    }
-   ],
-   "_k": [
-    "70b72ad3829d",
-    "9d66cb4d9d98"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NQlBuMU9Da1pqdUpQOXdBOG1hSEpHT3Q4MzhUaDlvNDBHbDA1aEs2TTZ1QWhiY1BvVnBCWEZjakVuelB5VkZwb3JBMFcwc3JUSFNVV05fbkZYWnZScUZEZl9YT24?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBVkxyNjBQVUVneHVqcmhUb2NSWUlxbHNDNFlLeTB5RnVkZG5iOG9hR3Noa3pvTzJmZ2JYSzgzZGdFLU5GTS1MQkxIaXNGel9Qcnc?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BNzFINmw0N2sxMl9CRGVfM3RnMWtkV0x4NGdDano2WjBqRG44MExOcC12OGtpY2hTVVBxWjZqOGxDcV9fT1hndENJc3cwdXZXb3owX3VxbHVUSGxmdGZvNzFKcXJvUXM?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiQXl1TU5TSi1nU3FJbloxUVJBalNUOGh4VTdpSkVZcnJPNG5GVFJ0YzBuYlJOZ25KdDZlcHNQTXMxTXFvREZGdGxmYnNhNHhnVGc?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "ComicBookMovie.com",
-     "domain": "comicbookmovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUXRvQXBZZklWR2xwRURsQXdlYXVHSUFUaF82Uk5vc2NTekhDRnpLbVBGU21mYmU3YndWM2c5TDhnbjI5cXZHQlFMN25PaGlYVUotc0FfS09EWVFlRjZYakpwTTdCWmZ1bnh2X05tRTg2TnRTS2VpRW41UFFYMkF5Q1c1Mk9hVV9idXduOW5jOVA5TVlPR2RVUEs0U28zaFE4cmdweTNHRWo2Q3N0dC1xMVgyWkp3MWJQN0JkQVY2SkR3ajlLbFY0dmUyejRHTV9kZDE4Q1RPVVZFbnQ3X1ltYkdlRkdFZW8zT1VR?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6635,8 +6573,9 @@
   },
   {
    "name": "Google News EN leak",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "read": 56,
+   "kept": 36
   },
   {
    "name": "Google News IT",
@@ -6658,7 +6597,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
