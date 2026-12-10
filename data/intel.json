@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T22:22:11.902Z",
+ "generatedAt": "2026-12-10T23:46:29.678Z",
  "items": [
   {
    "id": "493f7f133e34",
@@ -45,7 +45,7 @@
    "title": "Avengers: Doomsday Officially Confirms Another MCU Hero's Return 8 Days Before Release",
    "summary": "",
    "published": "2026-12-10T21:17:18.000Z",
-   "updated": "2026-12-10T21:17:18.000Z",
+   "updated": "2026-12-10T21:48:04.000Z",
    "firstSeen": "2026-12-10T22:22:11.902Z",
    "source": "Comic Book Resources",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQi1Sb29UTXNvMFpYSThOdy1xcWdqT0htekNaTDltUXQ3VktaTE83S0xxVUsydzc3Z01SczR4N2dnSVZOTldUd1FvSVZGemp0dzMwTGJZQ0pmZ3dzSk9WWjZFMzRudEhqQmptLWMwMWhiT1V0ZmdVcl9TeTRpNEtxUzhrZ2g0UHBSb2c?oc=5",
@@ -2454,15 +2454,20 @@
    "link": "https://screenrant.com/avengers-doomsday-elizabeth-olsen-scarlet-witch-return-kevin-feige-response/",
    "label": "RUMOR",
    "score": 52,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "ScreenRant",
      "link": "https://screenrant.com/avengers-doomsday-elizabeth-olsen-scarlet-witch-return-kevin-feige-response/"
+    },
+    {
+     "name": "ScreenRant",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTXhMSk9fdDhISm1oeHgtZ0ZkY0VTVktrT0dNbUZObmJMRkxHZGlzNWNndVZsX1ZfTW1DNTE5NUJ1YjFGdmIxTVJObFk5UXc2eVpKZi04WDFmR0Nmb3lsS2xiMW8xTUJoSmtBaVphQk0zVllPd1h4OU55cEpGM3hETUR5RGpxZWZzVDdXcnVCaUF0c3hXRUIyRDBSU1VqV0k4?oc=5"
     }
    ],
    "_k": [
-    "2849ec4a4ec5"
+    "2849ec4a4ec5",
+    "241da5239115"
    ],
    "_t": 60,
    "_f": {
@@ -2478,6 +2483,12 @@
      "name": "ScreenRant",
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-doomsday-elizabeth-olsen-scarlet-witch-return-kevin-feige-response/",
+     "tier": 60
+    },
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTXhMSk9fdDhISm1oeHgtZ0ZkY0VTVktrT0dNbUZObmJMRkxHZGlzNWNndVZsX1ZfTW1DNTE5NUJ1YjFGdmIxTVJObFk5UXc2eVpKZi04WDFmR0Nmb3lsS2xiMW8xTUJoSmtBaVphQk0zVllPd1h4OU55cEpGM3hETUR5RGpxZWZzVDdXcnVCaUF0c3hXRUIyRDBSU1VqV0k4?oc=5",
      "tier": 60
     }
    ]
@@ -3662,18 +3673,22 @@
    "id": "21717d80b436",
    "title": "Even Avengers: Doomsday cast and crew don't know its secrets; Russo Brothers issue direct appeal to fans:",
    "summary": "",
-   "published": "2026-12-09T12:50:11.000Z",
+   "published": "2026-12-09T12:50:00.000Z",
    "updated": "2026-12-09T12:50:11.000Z",
    "firstSeen": "2026-12-09T14:18:55.444Z",
    "source": "The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOV3FQRTk5QzBXM2hxSzRNYllHNWlId2E2ZHJWRklKeGtvZ3NzeHIxQ0VLZkZSYzJLdDZnbnJzVXlxX3ZZVGt4QlRNRlQ1aGZ2WS1GU2VQM0ktME9ETHQ3cjgzZFNjNjc2b0JsYUEteUViZ3VRR1AzNlc5d2hteWZSWm1QdzJIWkw0ZXJfZ1pYUEo0Y1NFQmdYTDlTc2N3aXBZLTZLTHhreWhKWnNfSG5rcl9Pc1U3Wkw0c0JFVWN6dVV0bC11VXUweFpvTWJqN3A4YVJjWnFrNXNwdUF5clRhZlcxcmtkMDZMbVR2WTVvSG1wdklPSXBQcXZWYnJxd1JqdE5oYWtuY091cmp1ZF9wTW1GUFQtRjDSAZwCQVVfeXFMUGgyNkwtQWpJbjFSZ0w5NUxxMWlMMk9EYmItTVNlSW9oa3dTV2YxMXN0dUNua2RTZXJqRDBGZDZZMzVpNmVrY2RRclBXRG1YWlRoTGRBSExXNEVTV0RSOHR1NG5yZkZwSldtVktPekFMNDA0Ylk5eFB5bVlNX2pfQkJPRnZpeGhQOWFHRE9hZ1h2U21xMnIyVERodzNJSHI3MGVrVVQ3Qmh6Z01GYjBQeFlzcE1BLUFabmQ5dTFCUU5pUEk5c0laVFR3RkxMV21Oa2pabWl2a0FNNDJKcWJwYkgwTnFZczJsX3JQZ09wdkdBZldrbEpGbFloeUdVUUU4c3VMRExMN2lSVG5UaXVRb0ZFLUJQYXU4N0RCaDA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQaDI2TC1BakluMVJnTDk1THExaUwyT0RiYi1NU2VJb2hrd1NXZjExc3R1Q25rZFNlcmpEMEZkNlkzNWk2ZWtjZFFyUFdEbVhaVGhMZEFITFc0RVNXRFI4dHU0bnJmRnBKV21WS096QUw0MDRiWTl4UHltWU1fal9CQk9Gdml4aFA5YUdET2FnWHZTbXEycjJURGh3M0lIcjcwZWtVVDdCaHpnTUZiMFB4WXNwTUEtQVpuZDl1MUJRTmlQSTlzSVpUVHdGTExXbU5ralptaXZrQU00MkpxYnBiSDBOcVlzMmxfclBnT3B2R0FmV2tsSkZsWWh5R1VRRThzdUxETEw3aVJUblRpdVFvRkUtQlBhdTg3REJoMNIBnAJBVV95cUxQaDI2TC1BakluMVJnTDk1THExaUwyT0RiYi1NU2VJb2hrd1NXZjExc3R1Q25rZFNlcmpEMEZkNlkzNWk2ZWtjZFFyUFdEbVhaVGhMZEFITFc0RVNXRFI4dHU0bnJmRnBKV21WS096QUw0MDRiWTl4UHltWU1fal9CQk9Gdml4aFA5YUdET2FnWHZTbXEycjJURGh3M0lIcjcwZWtVVDdCaHpnTUZiMFB4WXNwTUEtQVpuZDl1MUJRTmlQSTlzSVpUVHdGTExXbU5ralptaXZrQU00MkpxYnBiSDBOcVlzMmxfclBnT3B2R0FmV2tsSkZsWWh5R1VRRThzdUxETEw3aVJUblRpdVFvRkUtQlBhdTg3REJoMA?oc=5",
    "label": "RUMOR",
    "score": 35,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "The Economic Times",
      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOV3FQRTk5QzBXM2hxSzRNYllHNWlId2E2ZHJWRklKeGtvZ3NzeHIxQ0VLZkZSYzJLdDZnbnJzVXlxX3ZZVGt4QlRNRlQ1aGZ2WS1GU2VQM0ktME9ETHQ3cjgzZFNjNjc2b0JsYUEteUViZ3VRR1AzNlc5d2hteWZSWm1QdzJIWkw0ZXJfZ1pYUEo0Y1NFQmdYTDlTc2N3aXBZLTZLTHhreWhKWnNfSG5rcl9Pc1U3Wkw0c0JFVWN6dVV0bC11VXUweFpvTWJqN3A4YVJjWnFrNXNwdUF5clRhZlcxcmtkMDZMbVR2WTVvSG1wdklPSXBQcXZWYnJxd1JqdE5oYWtuY091cmp1ZF9wTW1GUFQtRjDSAZwCQVVfeXFMUGgyNkwtQWpJbjFSZ0w5NUxxMWlMMk9EYmItTVNlSW9oa3dTV2YxMXN0dUNua2RTZXJqRDBGZDZZMzVpNmVrY2RRclBXRG1YWlRoTGRBSExXNEVTV0RSOHR1NG5yZkZwSldtVktPekFMNDA0Ylk5eFB5bVlNX2pfQkJPRnZpeGhQOWFHRE9hZ1h2U21xMnIyVERodzNJSHI3MGVrVVQ3Qmh6Z01GYjBQeFlzcE1BLUFabmQ5dTFCUU5pUEk5c0laVFR3RkxMV21Oa2pabWl2a0FNNDJKcWJwYkgwTnFZczJsX3JQZ09wdkdBZldrbEpGbFloeUdVUUU4c3VMRExMN2lSVG5UaXVRb0ZFLUJQYXU4N0RCaDA?oc=5"
+    },
+    {
+     "name": "The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQaDI2TC1BakluMVJnTDk1THExaUwyT0RiYi1NU2VJb2hrd1NXZjExc3R1Q25rZFNlcmpEMEZkNlkzNWk2ZWtjZFFyUFdEbVhaVGhMZEFITFc0RVNXRFI4dHU0bnJmRnBKV21WS096QUw0MDRiWTl4UHltWU1fal9CQk9Gdml4aFA5YUdET2FnWHZTbXEycjJURGh3M0lIcjcwZWtVVDdCaHpnTUZiMFB4WXNwTUEtQVpuZDl1MUJRTmlQSTlzSVpUVHdGTExXbU5ralptaXZrQU00MkpxYnBiSDBOcVlzMmxfclBnT3B2R0FmV2tsSkZsWWh5R1VRRThzdUxETEw3aVJUblRpdVFvRkUtQlBhdTg3REJoMNIBnAJBVV95cUxQaDI2TC1BakluMVJnTDk1THExaUwyT0RiYi1NU2VJb2hrd1NXZjExc3R1Q25rZFNlcmpEMEZkNlkzNWk2ZWtjZFFyUFdEbVhaVGhMZEFITFc0RVNXRFI4dHU0bnJmRnBKV21WS096QUw0MDRiWTl4UHltWU1fal9CQk9Gdml4aFA5YUdET2FnWHZTbXEycjJURGh3M0lIcjcwZWtVVDdCaHpnTUZiMFB4WXNwTUEtQVpuZDl1MUJRTmlQSTlzSVpUVHdGTExXbU5ralptaXZrQU00MkpxYnBiSDBOcVlzMmxfclBnT3B2R0FmV2tsSkZsWWh5R1VRRThzdUxETEw3aVJUblRpdVFvRkUtQlBhdTg3REJoMA?oc=5"
     }
    ],
    "_k": [
@@ -3693,6 +3708,12 @@
      "name": "The Economic Times",
      "domain": "m.economictimes.com",
      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOV3FQRTk5QzBXM2hxSzRNYllHNWlId2E2ZHJWRklKeGtvZ3NzeHIxQ0VLZkZSYzJLdDZnbnJzVXlxX3ZZVGt4QlRNRlQ1aGZ2WS1GU2VQM0ktME9ETHQ3cjgzZFNjNjc2b0JsYUEteUViZ3VRR1AzNlc5d2hteWZSWm1QdzJIWkw0ZXJfZ1pYUEo0Y1NFQmdYTDlTc2N3aXBZLTZLTHhreWhKWnNfSG5rcl9Pc1U3Wkw0c0JFVWN6dVV0bC11VXUweFpvTWJqN3A4YVJjWnFrNXNwdUF5clRhZlcxcmtkMDZMbVR2WTVvSG1wdklPSXBQcXZWYnJxd1JqdE5oYWtuY091cmp1ZF9wTW1GUFQtRjDSAZwCQVVfeXFMUGgyNkwtQWpJbjFSZ0w5NUxxMWlMMk9EYmItTVNlSW9oa3dTV2YxMXN0dUNua2RTZXJqRDBGZDZZMzVpNmVrY2RRclBXRG1YWlRoTGRBSExXNEVTV0RSOHR1NG5yZkZwSldtVktPekFMNDA0Ylk5eFB5bVlNX2pfQkJPRnZpeGhQOWFHRE9hZ1h2U21xMnIyVERodzNJSHI3MGVrVVQ3Qmh6Z01GYjBQeFlzcE1BLUFabmQ5dTFCUU5pUEk5c0laVFR3RkxMV21Oa2pabWl2a0FNNDJKcWJwYkgwTnFZczJsX3JQZ09wdkdBZldrbEpGbFloeUdVUUU4c3VMRExMN2lSVG5UaXVRb0ZFLUJQYXU4N0RCaDA?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "The Economic Times",
+     "domain": "m.economictimes.com",
+     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQaDI2TC1BakluMVJnTDk1THExaUwyT0RiYi1NU2VJb2hrd1NXZjExc3R1Q25rZFNlcmpEMEZkNlkzNWk2ZWtjZFFyUFdEbVhaVGhMZEFITFc0RVNXRFI4dHU0bnJmRnBKV21WS096QUw0MDRiWTl4UHltWU1fal9CQk9Gdml4aFA5YUdET2FnWHZTbXEycjJURGh3M0lIcjcwZWtVVDdCaHpnTUZiMFB4WXNwTUEtQVpuZDl1MUJRTmlQSTlzSVpUVHdGTExXbU5ralptaXZrQU00MkpxYnBiSDBOcVlzMmxfclBnT3B2R0FmV2tsSkZsWWh5R1VRRThzdUxETEw3aVJUblRpdVFvRkUtQlBhdTg3REJoMNIBnAJBVV95cUxQaDI2TC1BakluMVJnTDk1THExaUwyT0RiYi1NU2VJb2hrd1NXZjExc3R1Q25rZFNlcmpEMEZkNlkzNWk2ZWtjZFFyUFdEbVhaVGhMZEFITFc0RVNXRFI4dHU0bnJmRnBKV21WS096QUw0MDRiWTl4UHltWU1fal9CQk9Gdml4aFA5YUdET2FnWHZTbXEycjJURGh3M0lIcjcwZWtVVDdCaHpnTUZiMFB4WXNwTUEtQVpuZDl1MUJRTmlQSTlzSVpUVHdGTExXbU5ralptaXZrQU00MkpxYnBiSDBOcVlzMmxfclBnT3B2R0FmV2tsSkZsWWh5R1VRRThzdUxETEw3aVJUblRpdVFvRkUtQlBhdTg3REJoMA?oc=5",
      "tier": 50
     }
    ]
@@ -6276,19 +6297,19 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 99
+   "kept": 100
   },
   {
    "name": "Google News EN leak",
    "ok": true,
    "read": 41,
-   "kept": 32
+   "kept": 33
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 97
+   "kept": 98
   },
   {
    "name": "r/marvelstudios",
