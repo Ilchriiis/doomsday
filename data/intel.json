@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T04:53:33.984Z",
+ "generatedAt": "2026-12-10T06:52:15.039Z",
  "items": [
   {
    "id": "3cb19f8eb73b",
@@ -124,6 +124,45 @@
      "name": "El-Balad.com",
      "domain": "el-balad.com",
      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9yMmhzbmgwaXdSSmNLd0d6NWZFeXhSM3NCdTF0d3lrVTVMa3JnWWwtUXByeEZOQnpyclhGYzV2b0lRTm5zekdGQw?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "5ebdbc52d447",
+   "title": "Marvel Is Celebrating AVENGERS: DOOMSDAY Across Europe",
+   "summary": "",
+   "published": "2026-12-09T22:43:00.000Z",
+   "updated": "2026-12-09T22:43:00.000Z",
+   "firstSeen": "2026-12-10T06:52:15.039Z",
+   "source": "Nerdist",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSHhfR25HSmZjRTJUN3JxNzBCYVdOakhZNlNPeHZMV0NLdy1uRHcxZkFvVFR5enoxS0RNNGIybF93UGpKWTRTVmQ0Vm5aVTJvQTZITlV2aGxqNktUOVlxYlhfVGNmbkppSnlMUF9tVDJkTHJUUXlqQzR6TlRQWEZNdm1kMzF1bU9OSzRjQ21UeDc?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Nerdist",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSHhfR25HSmZjRTJUN3JxNzBCYVdOakhZNlNPeHZMV0NLdy1uRHcxZkFvVFR5enoxS0RNNGIybF93UGpKWTRTVmQ0Vm5aVTJvQTZITlV2aGxqNktUOVlxYlhfVGNmbkppSnlMUF9tVDJkTHJUUXlqQzR6TlRQWEZNdm1kMzF1bU9OSzRjQ21UeDc?oc=5"
+    }
+   ],
+   "_k": [
+    "5ebdbc52d447"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Nerdist",
+     "domain": "nerdist.com",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSHhfR25HSmZjRTJUN3JxNzBCYVdOakhZNlNPeHZMV0NLdy1uRHcxZkFvVFR5enoxS0RNNGIybF93UGpKWTRTVmQ0Vm5aVTJvQTZITlV2aGxqNktUOVlxYlhfVGNmbkppSnlMUF9tVDJkTHJUUXlqQzR6TlRQWEZNdm1kMzF1bU9OSzRjQ21UeDc?oc=5",
      "tier": 50
     }
    ]
@@ -389,6 +428,45 @@
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-doomsday-elizabeth-olsen-scarlet-witch-return-kevin-feige-response/",
      "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "266604dd2fa5",
+   "title": "Avengers: Doomsday Directors Urge Fans to Stay Quiet",
+   "summary": "",
+   "published": "2026-12-09T20:50:00.000Z",
+   "updated": "2026-12-09T20:50:00.000Z",
+   "firstSeen": "2026-12-10T06:52:15.039Z",
+   "source": "Newser",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNENBUDlfY282VTJXT3Q0bGhnSTBXQlEwQ05PV255bTV2Zl9sb1pMZS1sT2pDT2xoMHVnNGRFcEVJd1JkOHhJQ1FabjF2ekVSNGtCNHVGclhqeUZqQ19kU1JHOTNOMzVldEtYa2lUMVVNRkNRZl91OUt1YzVFd0JWUEZReXBVU0ozdkdKOTJmbGhUU3FUZTBiZnd3?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Newser",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNENBUDlfY282VTJXT3Q0bGhnSTBXQlEwQ05PV255bTV2Zl9sb1pMZS1sT2pDT2xoMHVnNGRFcEVJd1JkOHhJQ1FabjF2ekVSNGtCNHVGclhqeUZqQ19kU1JHOTNOMzVldEtYa2lUMVVNRkNRZl91OUt1YzVFd0JWUEZReXBVU0ozdkdKOTJmbGhUU3FUZTBiZnd3?oc=5"
+    }
+   ],
+   "_k": [
+    "266604dd2fa5"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Newser",
+     "domain": "newser.com",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNENBUDlfY282VTJXT3Q0bGhnSTBXQlEwQ05PV255bTV2Zl9sb1pMZS1sT2pDT2xoMHVnNGRFcEVJd1JkOHhJQ1FabjF2ekVSNGtCNHVGclhqeUZqQ19kU1JHOTNOMzVldEtYa2lUMVVNRkNRZl91OUt1YzVFd0JWUEZReXBVU0ozdkdKOTJmbGhUU3FUZTBiZnd3?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -6284,84 +6362,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "aab25afbf0b6",
-   "title": "Avengers: Doomsday, Steve Rogers sorprende con un nuovo potere: il teaser conferma uno spoiler",
-   "summary": "",
-   "published": "2026-12-07T19:32:00.000Z",
-   "updated": "2026-12-07T19:32:00.000Z",
-   "firstSeen": "2026-12-07T20:41:30.908Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNUd6SGdQdWlZd1Y1aEhzdEVVQTRBLXRxT2swdVc2ekVBNHJyWVlpdjM0UTBQU0g5bDg3RmpqaWZyMEthRTJ4a2RNbDl4aFNCUTlyS05RQjJlbDVqRTVnY3p2RmJHWGMwSWNNQTB1UjNJWG40SmVHcUFQX0RBY3FEalU3b2FzZXBLam15cEV4MnR3VmxjQWthWVN3aFVQbEF5RVNsbUJfT0U5R0dMcUxzcGNqYVpWYWtFeGc?oc=5",
-   "label": "LEAK",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNUd6SGdQdWlZd1Y1aEhzdEVVQTRBLXRxT2swdVc2ekVBNHJyWVlpdjM0UTBQU0g5bDg3RmpqaWZyMEthRTJ4a2RNbDl4aFNCUTlyS05RQjJlbDVqRTVnY3p2RmJHWGMwSWNNQTB1UjNJWG40SmVHcUFQX0RBY3FEalU3b2FzZXBLam15cEV4MnR3VmxjQWthWVN3aFVQbEF5RVNsbUJfT0U5R0dMcUxzcGNqYVpWYWtFeGc?oc=5"
-    }
-   ],
-   "_k": [
-    "aab25afbf0b6"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNUd6SGdQdWlZd1Y1aEhzdEVVQTRBLXRxT2swdVc2ekVBNHJyWVlpdjM0UTBQU0g5bDg3RmpqaWZyMEthRTJ4a2RNbDl4aFNCUTlyS05RQjJlbDVqRTVnY3p2RmJHWGMwSWNNQTB1UjNJWG40SmVHcUFQX0RBY3FEalU3b2FzZXBLam15cEV4MnR3VmxjQWthWVN3aFVQbEF5RVNsbUJfT0U5R0dMcUxzcGNqYVpWYWtFeGc?oc=5",
-     "tier": 55
-    }
-   ]
-  },
-  {
-   "id": "b7d5409c34cb",
-   "title": "Marvel Officially Announces New Iron Man Release Ahead of ‘Avengers: Doomsday’",
-   "summary": "Marvel has released the first official trailer for a new Iron Man project that's set to be released in 2027. Watch it here.",
-   "published": "2026-12-07T19:15:12.000Z",
-   "updated": "2026-12-07T19:15:12.000Z",
-   "firstSeen": "2026-12-07T20:41:30.908Z",
-   "source": "Collider",
-   "link": "https://collider.com/marvel-new-iron-man-game-first-trailer-2027-release-window/",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/marvel-new-iron-man-game-first-trailer-2027-release-window/"
-    }
-   ],
-   "_k": [
-    "b7d5409c34cb"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": true,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/marvel-new-iron-man-game-first-trailer-2027-release-window/",
-     "tier": 65
-    }
-   ]
   }
  ],
  "status": [
@@ -6386,19 +6386,19 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 98
+   "kept": 99
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 44,
-   "kept": 33
+   "read": 45,
+   "kept": 35
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 96
+   "kept": 98
   },
   {
    "name": "r/marvelstudios",
