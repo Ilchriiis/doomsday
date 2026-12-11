@@ -1,6 +1,95 @@
 {
- "generatedAt": "2026-12-11T04:44:42.237Z",
+ "generatedAt": "2026-12-11T06:24:12.999Z",
  "items": [
+  {
+   "id": "b898322a53c3",
+   "title": "Sue Storm’s Ruthless Avengers: Doomsday Transformation Teased By Vanessa Kirby",
+   "summary": "Avenger’s Doomsday may introduce Sue Storm’s dangerous and ruthless alter ego, as Vanessa Kirby details shocking transformation for her character.",
+   "published": "2026-12-08T20:41:57.000Z",
+   "updated": "2026-12-11T05:12:52.000Z",
+   "firstSeen": "2026-12-08T20:58:56.032Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-sue-storm-malice-transformation-vanessa-kirby/",
+   "label": "RUMOR",
+   "score": 52,
+   "sourcesCount": 2,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-sue-storm-malice-transformation-vanessa-kirby/"
+    },
+    {
+     "name": "cwibc.co.id",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uS3JWNzFkNndYRTE1OVdHZEt0ZGFwZnV6bWs4N1djTG5xOWJEZmxacjNzcGZFZnhPRnBsZjJmZ2dTenJxRmxFQm1NVXdRNlRLOVh2aFQtSzg0bnMyc1hZbkpGazY?oc=5"
+    }
+   ],
+   "_k": [
+    "b898322a53c3",
+    "d562089435e7"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-sue-storm-malice-transformation-vanessa-kirby/",
+     "tier": 60
+    },
+    {
+     "name": "cwibc.co.id",
+     "domain": "cwibc.co.id",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uS3JWNzFkNndYRTE1OVdHZEt0ZGFwZnV6bWs4N1djTG5xOWJEZmxacjNzcGZFZnhPRnBsZjJmZ2dTenJxRmxFQm1NVXdRNlRLOVh2aFQtSzg0bnMyc1hZbkpGazY?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "f13cb2d2e428",
+   "title": "Mackie Romance Pitch Sparks Avengers Doomsday Set Rumor",
+   "summary": "",
+   "published": "2026-12-11T04:40:55.000Z",
+   "updated": "2026-12-11T04:40:55.000Z",
+   "firstSeen": "2026-12-11T06:24:12.999Z",
+   "source": "cwibc.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZUmxWbGRVdkMzUTZCc2JXMU81dWplRUNMSDBRZENpYng1T3c2Zi1EYlZ6T0NDWHpQUXVIczBQcEV1QjNDZ0JjZDRHRmw4RGUwQWVULXY0UERsLThhRndfblpkR3Q?oc=5",
+   "label": "RUMOR",
+   "score": 27,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "cwibc.co.id",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZUmxWbGRVdkMzUTZCc2JXMU81dWplRUNMSDBRZENpYng1T3c2Zi1EYlZ6T0NDWHpQUXVIczBQcEV1QjNDZ0JjZDRHRmw4RGUwQWVULXY0UERsLThhRndfblpkR3Q?oc=5"
+    }
+   ],
+   "_k": [
+    "f13cb2d2e428"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": true,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "cwibc.co.id",
+     "domain": "cwibc.co.id",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZUmxWbGRVdkMzUTZCc2JXMU81dWplRUNMSDBRZENpYng1T3c2Zi1EYlZ6T0NDWHpQUXVIczBQcEV1QjNDZ0JjZDRHRmw4RGUwQWVULXY0UERsLThhRndfblpkR3Q?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "c099cfe089ef",
    "title": "The Avengers Joins The National Film Registry Ahead Of Avengers: Doomsday",
@@ -246,16 +335,21 @@
    "source": "Comic Book Resources",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQi1Sb29UTXNvMFpYSThOdy1xcWdqT0htekNaTDltUXQ3VktaTE83S0xxVUsydzc3Z01SczR4N2dnSVZOTldUd1FvSVZGemp0dzMwTGJZQ0pmZ3dzSk9WWjZFMzRudEhqQmptLWMwMWhiT1V0ZmdVcl9TeTRpNEtxUzhrZ2g0UHBSb2c?oc=5",
    "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
+   "score": 49,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "Comic Book Resources",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQi1Sb29UTXNvMFpYSThOdy1xcWdqT0htekNaTDltUXQ3VktaTE83S0xxVUsydzc3Z01SczR4N2dnSVZOTldUd1FvSVZGemp0dzMwTGJZQ0pmZ3dzSk9WWjZFMzRudEhqQmptLWMwMWhiT1V0ZmdVcl9TeTRpNEtxUzhrZ2g0UHBSb2c?oc=5"
+    },
+    {
+     "name": "Polygon.com",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12ODEtdGl0d25nZ01LYy01dEh1djBDQzM4MGZKOXU4dDBPTWZ3Z24weGdXSkVGaDJqLVNWRmFSMi1uOFc4S0tWZkRVY1FyeVRIWmVESTRUaTEyZW93b0dpOWU3WGNGUEhOOXN1VkVBdEp6amp5LS1oXw?oc=5"
     }
    ],
    "_k": [
-    "d67bbaaf68ba"
+    "d67bbaaf68ba",
+    "3215637baf92"
    ],
    "_t": 55,
    "_f": {
@@ -272,6 +366,12 @@
      "domain": "cbr.com",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQi1Sb29UTXNvMFpYSThOdy1xcWdqT0htekNaTDltUXQ3VktaTE83S0xxVUsydzc3Z01SczR4N2dnSVZOTldUd1FvSVZGemp0dzMwTGJZQ0pmZ3dzSk9WWjZFMzRudEhqQmptLWMwMWhiT1V0ZmdVcl9TeTRpNEtxUzhrZ2g0UHBSb2c?oc=5",
      "tier": 55
+    },
+    {
+     "name": "Polygon.com",
+     "domain": "polygon.com",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12ODEtdGl0d25nZ01LYy01dEh1djBDQzM4MGZKOXU4dDBPTWZ3Z24weGdXSkVGaDJqLVNWRmFSMi1uOFc4S0tWZkRVY1FyeVRIWmVESTRUaTEyZW93b0dpOWU3WGNGUEhOOXN1VkVBdEp6amp5LS1oXw?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -761,6 +861,45 @@
      "name": "Cosmopolitan",
      "domain": "cosmopolitan.com",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSzAxOGVwMGh3dEo5WDhrNGdLZi1UVXFVVlR5TTZfRTFMcFpwWkx1eHVaQUNKSDhuYURVWDhvdVdobFlETGVhYXExaGF2b3NLV3V3UC1ybEFkRHo1NTRET2x3cFE1TXpqN1pwNzFPQ0Z6YmJqVXlSczRWcG1sMDM4X1I3dmVYSGFqVmtQeF93SkI0ZkdPTV9sT29HZVRsWUFuby12WXJNMA?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "f7b487703837",
+   "title": "Who's the 'Avengers: Doomsday' actor cast members are complaining about?",
+   "summary": "",
+   "published": "2026-12-10T17:40:29.000Z",
+   "updated": "2026-12-10T17:40:29.000Z",
+   "firstSeen": "2026-12-11T06:24:12.999Z",
+   "source": "Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWFkT2tWeW0xYXNJOXoxdEFRNGtXcC1ZdU15cFU0VWI1S2lrYjctNDBFQUYyTTQydnNTWGJPQlZMZDAwX2wtSllmOHI0TXl6dVY2R21yY3F5aDZTMUxNSkFDcjk3OVQycnN2R0FDbFRCa0haaEptQ0FwUEFnWi1ac3ZXSlVLbU5ncVNFMnlpR0xZUGxhOTZuSnB6UTdGSloxTGc?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWFkT2tWeW0xYXNJOXoxdEFRNGtXcC1ZdU15cFU0VWI1S2lrYjctNDBFQUYyTTQydnNTWGJPQlZMZDAwX2wtSllmOHI0TXl6dVY2R21yY3F5aDZTMUxNSkFDcjk3OVQycnN2R0FDbFRCa0haaEptQ0FwUEFnWi1ac3ZXSlVLbU5ncVNFMnlpR0xZUGxhOTZuSnB6UTdGSloxTGc?oc=5"
+    }
+   ],
+   "_k": [
+    "f7b487703837"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Yahoo",
+     "domain": "yahoo.com",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWFkT2tWeW0xYXNJOXoxdEFRNGtXcC1ZdU15cFU0VWI1S2lrYjctNDBFQUYyTTQydnNTWGJPQlZMZDAwX2wtSllmOHI0TXl6dVY2R21yY3F5aDZTMUxNSkFDcjk3OVQycnN2R0FDbFRCa0haaEptQ0FwUEFnWi1ac3ZXSlVLbU5ncVNFMnlpR0xZUGxhOTZuSnB6UTdGSloxTGc?oc=5",
      "tier": 50
     }
    ]
@@ -1685,6 +1824,45 @@
      "domain": "comicbook.com",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV1NGQzJJUmY5R2xDdzFjNVNicDJyQ29ZU29JMGgzRk9xZG9lQi0ybEpWOHJmVHVZUHlEN1BpODRqdXlfYUlRV05EMGlqOW5RWjlVNFNDOGgwME5wZDZjVnVEbVByMUdSMHBrcW5SVkItTHBqRWNhRFhrVDRhWi1faVBib2o0RE4zVXluZEx3R3lreEpvWWZMX2Zmc1lpLWhBeG93?oc=5",
      "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "212224831e93",
+   "title": "'Avengers: Doomsday': Trailers, tickets, release date and 'Endgame: Encore' details - ABC News",
+   "summary": "",
+   "published": "2026-12-10T13:49:43.000Z",
+   "updated": "2026-12-10T13:49:43.000Z",
+   "firstSeen": "2026-12-11T06:24:12.999Z",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeUJPTUJSM1pkb3pQWmNBUURxeGo3Wk5mVS1rNTFWUnRIWXdPZVJ4aUVTNjhZaTFYWDYzYzl6ZGg0SXJXNUJHMlJfSUtFaEMwLXZWbjVidUljTXNmeXZZVndFNVFEbnFkcV9RQ05OZ2JnaE5GekN3QnphbVRpYVExamRqZUhpUHNNNFpNNVJSNVd1UFE3ak1Icy1wLV9FVXo0aFhDQ9IBqgFBVV95cUxPQndXRXlhRzdqb0FFbUxpeHZiSmRIU3g3cGlFdkdwYmFRR1VqV1J0bUlNa2JPaXBoc1dSd1FRSExENU9fdHBmNC1VOWpBY1pKRjNxY3p5aUwyWWV0RDVXS25BeHh4cVdaOGRZQ2xDZVpBZkFSU29PYjVvaWtaVmI1bjlVc2xvTFlSNUdWd281MEZETmNKWkJpOXlBMVQxUTZtcW4xVkxSaEVTUQ?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ABC News - Breaking News, Latest News and Videos",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeUJPTUJSM1pkb3pQWmNBUURxeGo3Wk5mVS1rNTFWUnRIWXdPZVJ4aUVTNjhZaTFYWDYzYzl6ZGg0SXJXNUJHMlJfSUtFaEMwLXZWbjVidUljTXNmeXZZVndFNVFEbnFkcV9RQ05OZ2JnaE5GekN3QnphbVRpYVExamRqZUhpUHNNNFpNNVJSNVd1UFE3ak1Icy1wLV9FVXo0aFhDQ9IBqgFBVV95cUxPQndXRXlhRzdqb0FFbUxpeHZiSmRIU3g3cGlFdkdwYmFRR1VqV1J0bUlNa2JPaXBoc1dSd1FRSExENU9fdHBmNC1VOWpBY1pKRjNxY3p5aUwyWWV0RDVXS25BeHh4cVdaOGRZQ2xDZVpBZkFSU29PYjVvaWtaVmI1bjlVc2xvTFlSNUdWd281MEZETmNKWkJpOXlBMVQxUTZtcW4xVkxSaEVTUQ?oc=5"
+    }
+   ],
+   "_k": [
+    "212224831e93"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ABC News - Breaking News, Latest News and Videos",
+     "domain": "abcnews.com",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeUJPTUJSM1pkb3pQWmNBUURxeGo3Wk5mVS1rNTFWUnRIWXdPZVJ4aUVTNjhZaTFYWDYzYzl6ZGg0SXJXNUJHMlJfSUtFaEMwLXZWbjVidUljTXNmeXZZVndFNVFEbnFkcV9RQ05OZ2JnaE5GekN3QnphbVRpYVExamRqZUhpUHNNNFpNNVJSNVd1UFE3ak1Icy1wLV9FVXo0aFhDQ9IBqgFBVV95cUxPQndXRXlhRzdqb0FFbUxpeHZiSmRIU3g3cGlFdkdwYmFRR1VqV1J0bUlNa2JPaXBoc1dSd1FRSExENU9fdHBmNC1VOWpBY1pKRjNxY3p5aUwyWWV0RDVXS25BeHh4cVdaOGRZQ2xDZVpBZkFSU29PYjVvaWtaVmI1bjlVc2xvTFlSNUdWd281MEZETmNKWkJpOXlBMVQxUTZtcW4xVkxSaEVTUQ?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -5599,45 +5777,6 @@
    ]
   },
   {
-   "id": "b898322a53c3",
-   "title": "Sue Storm’s Ruthless Avengers: Doomsday Transformation Teased By Vanessa Kirby",
-   "summary": "Avenger’s Doomsday may introduce Sue Storm’s dangerous and ruthless alter ego, as Vanessa Kirby details shocking transformation for her character.",
-   "published": "2026-12-08T20:41:57.000Z",
-   "updated": "2026-12-08T20:41:57.000Z",
-   "firstSeen": "2026-12-08T20:58:56.032Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-sue-storm-malice-transformation-vanessa-kirby/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-sue-storm-malice-transformation-vanessa-kirby/"
-    }
-   ],
-   "_k": [
-    "b898322a53c3"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-sue-storm-malice-transformation-vanessa-kirby/",
-     "tier": 60
-    }
-   ]
-  },
-  {
    "id": "0ea2a07c3745",
    "title": "Did Chris Hemsworth Just Confirm the Biggest 'Avengers: Doomsday' Theory?",
    "summary": "",
@@ -6175,123 +6314,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "0a2e81efca5c",
-   "title": "Why it made \"sense\" for Chris Evans to return for \"Avengers: Doomsday\"",
-   "summary": "",
-   "published": "2026-12-08T16:30:10.000Z",
-   "updated": "2026-12-08T16:30:10.000Z",
-   "firstSeen": "2026-12-08T17:41:02.501Z",
-   "source": "ABC7 Los Angeles",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01RURUQjZ0SlZLNEFOdko4S0tsM1FQWldhdHNuN1VpRnlRcGl3bk8wZ190UEVEc1U1LU5jNnE5Z3JWbVlBYlJ2dDFhRUI?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ABC7 Los Angeles",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01RURUQjZ0SlZLNEFOdko4S0tsM1FQWldhdHNuN1VpRnlRcGl3bk8wZ190UEVEc1U1LU5jNnE5Z3JWbVlBYlJ2dDFhRUI?oc=5"
-    }
-   ],
-   "_k": [
-    "0a2e81efca5c"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ABC7 Los Angeles",
-     "domain": "abc7.com",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01RURUQjZ0SlZLNEFOdko4S0tsM1FQWldhdHNuN1VpRnlRcGl3bk8wZ190UEVEc1U1LU5jNnE5Z3JWbVlBYlJ2dDFhRUI?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "a4b4addc3428",
-   "title": "Avengers: Doomsday, la conferenza stampa con Robert Downey Jr. e il cast",
-   "summary": "",
-   "published": "2026-12-08T16:24:33.000Z",
-   "updated": "2026-12-08T16:24:33.000Z",
-   "firstSeen": "2026-12-08T17:41:02.501Z",
-   "source": "My Red Carpet",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFIzNDFhRGYwbk1yU3dHUGNMUHlkUEFvd0M4cm9TaHE0cTVwZGJid3hZUS1Gd04zYUxuRmhjekV4ekhwakplclFVN293WEV1VTdOSW1jRm5reW5TVTBtcTlYQmlOXzh2OEpaOFg0bXhGY0ZBUVNSa01TUm9sZG1OSXFiT0RVTEE5?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "My Red Carpet",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFIzNDFhRGYwbk1yU3dHUGNMUHlkUEFvd0M4cm9TaHE0cTVwZGJid3hZUS1Gd04zYUxuRmhjekV4ekhwakplclFVN293WEV1VTdOSW1jRm5reW5TVTBtcTlYQmlOXzh2OEpaOFg0bXhGY0ZBUVNSa01TUm9sZG1OSXFiT0RVTEE5?oc=5"
-    }
-   ],
-   "_k": [
-    "a4b4addc3428"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "My Red Carpet",
-     "domain": "myredcarpet.eu",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFIzNDFhRGYwbk1yU3dHUGNMUHlkUEFvd0M4cm9TaHE0cTVwZGJid3hZUS1Gd04zYUxuRmhjekV4ekhwakplclFVN293WEV1VTdOSW1jRm5reW5TVTBtcTlYQmlOXzh2OEpaOFg0bXhGY0ZBUVNSa01TUm9sZG1OSXFiT0RVTEE5?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "f7bc9c4c9849",
-   "title": "Marvel Officially Shares Patrick Stewart’s Final Day on Avengers: Doomsday Set",
-   "summary": "",
-   "published": "2026-12-08T16:16:32.000Z",
-   "updated": "2026-12-08T16:16:32.000Z",
-   "firstSeen": "2026-12-08T19:52:33.207Z",
-   "source": "Polygon.com",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd1RCV0d0dkIySzJoRG1SYWQyS296elBsSi1wWmJaNzJWQVRrZjh6Ni11Nl9sRWZXdFhBQ2lwVVk2Yzhad3BlQUQxSTJndlk1NnFzVTlnTVpVQVN6NW1Zd2hGdUdnTnNJLXh2a2RqY3A0YTNheHl3WEFsV2pqZTBUWkFYNDJmWVBjZ3NrUENSRQ?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Polygon.com",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd1RCV0d0dkIySzJoRG1SYWQyS296elBsSi1wWmJaNzJWQVRrZjh6Ni11Nl9sRWZXdFhBQ2lwVVk2Yzhad3BlQUQxSTJndlk1NnFzVTlnTVpVQVN6NW1Zd2hGdUdnTnNJLXh2a2RqY3A0YTNheHl3WEFsV2pqZTBUWkFYNDJmWVBjZ3NrUENSRQ?oc=5"
-    }
-   ],
-   "_k": [
-    "f7bc9c4c9849"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Polygon.com",
-     "domain": "polygon.com",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd1RCV0d0dkIySzJoRG1SYWQyS296elBsSi1wWmJaNzJWQVRrZjh6Ni11Nl9sRWZXdFhBQ2lwVVk2Yzhad3BlQUQxSTJndlk1NnFzVTlnTVpVQVN6NW1Zd2hGdUdnTnNJLXh2a2RqY3A0YTNheHl3WEFsV2pqZTBUWkFYNDJmWVBjZ3NrUENSRQ?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6321,8 +6343,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 39,
-   "kept": 32
+   "read": 40,
+   "kept": 33
   },
   {
    "name": "Google News IT",
@@ -6333,12 +6355,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
