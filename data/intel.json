@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T02:54:28.675Z",
+ "generatedAt": "2026-12-11T04:44:42.237Z",
  "items": [
   {
    "id": "c099cfe089ef",
@@ -51,7 +51,7 @@
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc2xvSjVEdkF1NTVfZkR1QkdId0dUZUlWNFpuSXVSaTExdnZOZnlLMVZRVTdxbDZRNGlPVjVoalFGZkg1S3ZWdENYTFBjaGk2YjNMcE5VUExzZjRjWlFteGdmdmZVZ0l2ZkRvMVR6UzAwd2Rtc0dtdmdRRU9MVkJkcGpYX0MydGJadFQ4?oc=5",
    "label": "RUMOR",
    "score": 47,
-   "sourcesCount": 3,
+   "sourcesCount": 4,
    "sources": [
     {
      "name": "AOL.com",
@@ -64,6 +64,10 @@
     {
      "name": "SuperHeroHype",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMGJrMWk5X1dvdWZSN01lWlNQRzhrcTF0aWRMYVgxODRVUTlBeTRNbkFEb3hmYVg0amh5SUJjV2tOWmdSOWRfSmRPRnhMTDlmU1IzRnJseDg2SFZ6VlUyX0M1YThjeDl3bmFhUEtDZnVjbDZqb2Jmd3JSbTJsakdpZEdPVDJDSExnaVRfVm0wRDVMb3A5V3k3SDUxN2dQWXhJTW8tZkZuWFJteGhwZlHSAbMBQVVfeXFMTkNzMko5d192MlVIa0RrWlRFajdYWllEZ1ZBT2hEem0tS0FCODhTRklOTEhIODNxWE1XMGx4UTN6QjA1YURCSzBqZW45NTB4b3o2OHhWYWUtZ0h0UzJCWkhBS01KSFE2VC1uUDR2NmtSYWtsbmNaUXV2cWRiaUsxSVlRTXl3ejlqN2VrNVRzOF9IV2l4SWhQYy1VcTVvSHEzUk9jR3ZMNldtTGp1WWphRnBtM2s?oc=5"
+    },
+    {
+     "name": "AOL.com",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2VsUF9lVmNYTU1BMF9EU2pFdmtRT0xVS3RVM05iTlo0ZExveDd5RFlFSU5IVldVa3NiU3lCNGg5aUdyS1JjWkdDVVBUZFJsaXNGM1pIdDZHU2xnMlozeEkwRTFiOUNwZ0tMM25XdEJkeUo3eFEzRm9rMFlxNDQ1M2trdVV6QkxVbVo4?oc=5"
     }
    ],
    "_k": [
@@ -95,6 +99,12 @@
      "name": "SuperHeroHype",
      "domain": "superherohype.com",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMGJrMWk5X1dvdWZSN01lWlNQRzhrcTF0aWRMYVgxODRVUTlBeTRNbkFEb3hmYVg0amh5SUJjV2tOWmdSOWRfSmRPRnhMTDlmU1IzRnJseDg2SFZ6VlUyX0M1YThjeDl3bmFhUEtDZnVjbDZqb2Jmd3JSbTJsakdpZEdPVDJDSExnaVRfVm0wRDVMb3A5V3k3SDUxN2dQWXhJTW8tZkZuWFJteGhwZlHSAbMBQVVfeXFMTkNzMko5d192MlVIa0RrWlRFajdYWllEZ1ZBT2hEem0tS0FCODhTRklOTEhIODNxWE1XMGx4UTN6QjA1YURCSzBqZW45NTB4b3o2OHhWYWUtZ0h0UzJCWkhBS01KSFE2VC1uUDR2NmtSYWtsbmNaUXV2cWRiaUsxSVlRTXl3ejlqN2VrNVRzOF9IV2l4SWhQYy1VcTVvSHEzUk9jR3ZMNldtTGp1WWphRnBtM2s?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "AOL.com",
+     "domain": "aol.com",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2VsUF9lVmNYTU1BMF9EU2pFdmtRT0xVS3RVM05iTlo0ZExveDd5RFlFSU5IVldVa3NiU3lCNGg5aUdyS1JjWkdDVVBUZFJsaXNGM1pIdDZHU2xnMlozeEkwRTFiOUNwZ0tMM25XdEJkeUo3eFEzRm9rMFlxNDQ1M2trdVV6QkxVbVo4?oc=5",
      "tier": 50
     }
    ]
@@ -145,6 +155,45 @@
      "domain": "superherohype.com",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeUFHOU1WTUd5RkhVeXoyQUhWUFpoUGtvMVVwVXRjWURHZ1hvMUUxdk01VVJrUnoxQTdtV05QOTFqdlRnYmM0YW9RSVNGTEU3MG9HdjF1OTBkOEM4OGVTOXZxYkNYWE9qelFvZFg2UklHYVRuZkZEbmV0MmdKRGJURGZiaHA4STUzc0lpVzZYUXZ3c1V5LVpWUC14ZUw4LVVydk1jNG9R0gGrAUFVX3lxTE1vUmlrR1hpcFlwOGI0Z1RHa2drZHF3by0zRlVsdE9oYUl4bDRCRmxqT21XOE5qUVJaTmttdGg0NnI4Q3ZJRTVySkV5UWRDQUdhYS0tMFd0LW1vZ3B6dGFoU1BZRTNYOEM2YmJjRHBBdnBsZ2RiVmdyWDB3czB6TzIwdTJkcXRRRXFtVGNsUHZReWdnbTgzYnBueGE4T2tiNVY4czFJalVNbVBRYw?oc=5",
      "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "c56dae09f00d",
+   "title": "Avengers: Doomsday Directors Tease 'More Than One' MF Doom Reference in the Film",
+   "summary": "",
+   "published": "2026-12-10T22:22:51.000Z",
+   "updated": "2026-12-10T22:22:51.000Z",
+   "firstSeen": "2026-12-11T04:44:42.237Z",
+   "source": "IGN",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWkZBTTBWUWRteHFWbXgzZW5NLV9aYlFJQm84dFhUM2RIVzlHVWxHTXRfaWY4ejV2cWF5QzlEVXc3bjRuRFJQWHBZanFwcXRDc2Z3WlVPQ2M2T0sxWTFoYThtY0ZsT2NneHJTMG5iNjBWMkJlNlc3YjltMlpScmpfMmNFMXlOamxZSXlsakJjSEw5ZEMwV3RxQml0cmVPQ0FQWWh5V1YyXzNodw?oc=5",
+   "label": "RUMOR",
+   "score": 49,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "IGN",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWkZBTTBWUWRteHFWbXgzZW5NLV9aYlFJQm84dFhUM2RIVzlHVWxHTXRfaWY4ejV2cWF5QzlEVXc3bjRuRFJQWHBZanFwcXRDc2Z3WlVPQ2M2T0sxWTFoYThtY0ZsT2NneHJTMG5iNjBWMkJlNlc3YjltMlpScmpfMmNFMXlOamxZSXlsakJjSEw5ZEMwV3RxQml0cmVPQ0FQWWh5V1YyXzNodw?oc=5"
+    }
+   ],
+   "_k": [
+    "c56dae09f00d"
+   ],
+   "_t": 70,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "IGN",
+     "domain": "ign.com",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWkZBTTBWUWRteHFWbXgzZW5NLV9aYlFJQm84dFhUM2RIVzlHVWxHTXRfaWY4ejV2cWF5QzlEVXc3bjRuRFJQWHBZanFwcXRDc2Z3WlVPQ2M2T0sxWTFoYThtY0ZsT2NneHJTMG5iNjBWMkJlNlc3YjltMlpScmpfMmNFMXlOamxZSXlsakJjSEw5ZEMwV3RxQml0cmVPQ0FQWWh5V1YyXzNodw?oc=5",
+     "tier": 70
     }
    ]
   },
@@ -2203,6 +2252,45 @@
      "name": "ComingSoon.it",
      "domain": "comingsoon.it",
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeVNka2duZmhVRlN6YUlrNlBWQ2R6U0dCRDg1TjR5ZU9CRmdoSGt1QzVFbDRyZmdlWGplVDI3QUV1LUpad0hlR1BsWXRoS0RDd25fdjJSNnBRRlRxb2wzbnM4ZEdjdXlXV0diZzZMaTFkLV9RdVN0YU1MNUFTYWpJQ2ZXMXV4dXk3TUFMTTBYY1ZqS3gyQ0kteVFzSE5pQ0JFNURkamFPck9Cblp5NHlYcWdsY3FrWUpqcUxLbw?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "1183fff431c0",
+   "title": "Two Marvel actors visit Grand Rapids ahead of 'Avengers: Doomsday' release",
+   "summary": "",
+   "published": "2026-12-10T04:57:00.000Z",
+   "updated": "2026-12-10T04:57:00.000Z",
+   "firstSeen": "2026-12-11T04:44:42.237Z",
+   "source": "WZZM13.com",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVHdLRkpTV09TcDNveTFLWFp2YnVrejZjMkdFWnI1a0M0NUxTdndOSWFYd3NxbFl6S2d0bldaWjQ1Tkh0dWhtWGRUVWNOd1J2QUh6U0ZncURxZDVzU3YweXJvd2pXQnc4S3ZhYWp6QWhLNlRpLXpVUndCaTNsZjFqV21nNkltbUxzR1JFU2htTHc0MkpUcXBLcEloTUw3RHdoc21PVWxsS192QVhDQy02elFvRU9wMjJDZ3IzVzdZMkM5RWdrdmVkQTZ6QmkxODRrdGlqRmpWZlAtZEVNMmxpN0JDODc1OFNfdVZTQ0Y1SGVQZFM0dC1LOWJn?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "WZZM13.com",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVHdLRkpTV09TcDNveTFLWFp2YnVrejZjMkdFWnI1a0M0NUxTdndOSWFYd3NxbFl6S2d0bldaWjQ1Tkh0dWhtWGRUVWNOd1J2QUh6U0ZncURxZDVzU3YweXJvd2pXQnc4S3ZhYWp6QWhLNlRpLXpVUndCaTNsZjFqV21nNkltbUxzR1JFU2htTHc0MkpUcXBLcEloTUw3RHdoc21PVWxsS192QVhDQy02elFvRU9wMjJDZ3IzVzdZMkM5RWdrdmVkQTZ6QmkxODRrdGlqRmpWZlAtZEVNMmxpN0JDODc1OFNfdVZTQ0Y1SGVQZFM0dC1LOWJn?oc=5"
+    }
+   ],
+   "_k": [
+    "1183fff431c0"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "WZZM13.com",
+     "domain": "wzzm13.com",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVHdLRkpTV09TcDNveTFLWFp2YnVrejZjMkdFWnI1a0M0NUxTdndOSWFYd3NxbFl6S2d0bldaWjQ1Tkh0dWhtWGRUVWNOd1J2QUh6U0ZncURxZDVzU3YweXJvd2pXQnc4S3ZhYWp6QWhLNlRpLXpVUndCaTNsZjFqV21nNkltbUxzR1JFU2htTHc0MkpUcXBLcEloTUw3RHdoc21PVWxsS192QVhDQy02elFvRU9wMjJDZ3IzVzdZMkM5RWdrdmVkQTZ6QmkxODRrdGlqRmpWZlAtZEVNMmxpN0JDODc1OFNfdVZTQ0Y1SGVQZFM0dC1LOWJn?oc=5",
      "tier": 50
     }
    ]
@@ -6204,95 +6292,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "66640e18a1d1",
-   "title": "New 'Avengers: Doomsday' Trailer Finally Assembles The Entire MCU",
-   "summary": "",
-   "published": "2026-12-08T16:15:06.000Z",
-   "updated": "2026-12-08T16:15:06.000Z",
-   "firstSeen": "2026-12-08T18:39:24.314Z",
-   "source": "Inverse",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aRkhla0dRU095VERZczM1dDBwREhCWVVwU01pNHJJUHFIRm9HNVRSYXRBRnhSMWxxWHJ2OXVlUmNiYjBOSXFYUjBxS3NSV00wXzBvUklrMDM5dVBLMHN4N3JCSlNPYUIyNlpGS0RkX0JfYTNIaE91ZQ?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Inverse",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aRkhla0dRU095VERZczM1dDBwREhCWVVwU01pNHJJUHFIRm9HNVRSYXRBRnhSMWxxWHJ2OXVlUmNiYjBOSXFYUjBxS3NSV00wXzBvUklrMDM5dVBLMHN4N3JCSlNPYUIyNlpGS0RkX0JfYTNIaE91ZQ?oc=5"
-    }
-   ],
-   "_k": [
-    "66640e18a1d1"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Inverse",
-     "domain": "inverse.com",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aRkhla0dRU095VERZczM1dDBwREhCWVVwU01pNHJJUHFIRm9HNVRSYXRBRnhSMWxxWHJ2OXVlUmNiYjBOSXFYUjBxS3NSV00wXzBvUklrMDM5dVBLMHN4N3JCSlNPYUIyNlpGS0RkX0JfYTNIaE91ZQ?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "2c66163d7b4e",
-   "title": "Doctor Doom’s “Integral” Sue Storm Scene In Avengers: Doomsday Teased by Robert Downey Jr.",
-   "summary": "During a press conference for Avengers: Doomsday, Robert Downey Jr. teased his character Doctor Doom's relationship with Vanessa Kirby's Sue Storm.",
-   "published": "2026-12-08T12:12:49.000Z",
-   "updated": "2026-12-08T15:17:55.000Z",
-   "firstSeen": "2026-12-08T12:35:06.483Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-doctor-doom-sue-storm-dynamic-robert-downey-jr/",
-   "label": "RUMOR",
-   "score": 52,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-doctor-doom-sue-storm-dynamic-robert-downey-jr/"
-    },
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KVWpGN1h2MEFYclNONFM3S1BlNXNqYmlWUTZQd1ZsUjZyV01hT2k3Z3VaNHN5U2h3Z0NpYUsxblBwQ3M4WjlCcFZxX3I4Qnd4ZVE?oc=5"
-    }
-   ],
-   "_k": [
-    "2c66163d7b4e",
-    "15a3b546d71f"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-doctor-doom-sue-storm-dynamic-robert-downey-jr/",
-     "tier": 60
-    },
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KVWpGN1h2MEFYclNONFM3S1BlNXNqYmlWUTZQd1ZsUjZyV01hT2k3Z3VaNHN5U2h3Z0NpYUsxblBwQ3M4WjlCcFZxX3I4Qnd4ZVE?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6317,13 +6316,13 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 100
+   "kept": 99
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 40,
-   "kept": 33
+   "read": 39,
+   "kept": 32
   },
   {
    "name": "Google News IT",
@@ -6334,18 +6333,18 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
