@@ -1,6 +1,162 @@
 {
- "generatedAt": "2026-12-11T11:58:35.014Z",
+ "generatedAt": "2026-12-11T13:42:53.718Z",
  "items": [
+  {
+   "id": "cecf45a7fee2",
+   "title": "Marvel Officially Adds Another Disney+ Series To The Avengers: Doomsday Watchlist",
+   "summary": "The list of MCU shows and movies to watch before Avengers: Doomsday has grown yet again thanks to a last-minute casting of a Disney+ hero.",
+   "published": "2026-12-11T13:00:18.000Z",
+   "updated": "2026-12-11T13:00:18.000Z",
+   "firstSeen": "2026-12-11T13:42:53.718Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/ms-marvel-iman-vellani-avengers-doomsday/",
+   "label": "RUMOR",
+   "score": 52,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/ms-marvel-iman-vellani-avengers-doomsday/"
+    }
+   ],
+   "_k": [
+    "cecf45a7fee2"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": true,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/ms-marvel-iman-vellani-avengers-doomsday/",
+     "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "dcf77dc4ac5b",
+   "title": "Avengers: Doomsday Is Breaking A 14-Year Avengers Movie Tradition",
+   "summary": "",
+   "published": "2026-12-11T13:00:18.000Z",
+   "updated": "2026-12-11T13:00:18.000Z",
+   "firstSeen": "2026-12-11T13:42:53.718Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-breaks-14-year-mcu-movie-tradition/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-breaks-14-year-mcu-movie-tradition/"
+    }
+   ],
+   "_k": [
+    "dcf77dc4ac5b"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-breaks-14-year-mcu-movie-tradition/",
+     "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "c2b57b8a061b",
+   "title": "Avengers: Doomsday, lo Steve Rogers anziano sarà un buco di trama? I Russo rispondono alla domanda più spinosa",
+   "summary": "",
+   "published": "2026-12-11T13:00:00.000Z",
+   "updated": "2026-12-11T13:00:00.000Z",
+   "firstSeen": "2026-12-11T13:42:53.718Z",
+   "source": "Everyeye Cinema",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRS1GcVZFZ1A1ZFd6NjFPbk02OUNRMEItVnRuUll6ZGVxYWRYVXpFZkNJSDh6V3hFM3hpMEp1VGlINjdnOU5FcFBnWldLWWplamk4aWlDZkt5cmZ3TnQzYXA4VGhDZXg2ZEdrODZIR1RBZnR2bURFN3Roa1VYUmpQZE9VcldKU1dzNDUtR2pyWm8yd296VlJQRC14OUN3VE9iS0JQazB0OG1rc1dIM0VsM3lOTHZ5NW4wRlVGbVFzZlg2RndZMFhOVw?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Everyeye Cinema",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRS1GcVZFZ1A1ZFd6NjFPbk02OUNRMEItVnRuUll6ZGVxYWRYVXpFZkNJSDh6V3hFM3hpMEp1VGlINjdnOU5FcFBnWldLWWplamk4aWlDZkt5cmZ3TnQzYXA4VGhDZXg2ZEdrODZIR1RBZnR2bURFN3Roa1VYUmpQZE9VcldKU1dzNDUtR2pyWm8yd296VlJQRC14OUN3VE9iS0JQazB0OG1rc1dIM0VsM3lOTHZ5NW4wRlVGbVFzZlg2RndZMFhOVw?oc=5"
+    }
+   ],
+   "_k": [
+    "c2b57b8a061b"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Everyeye Cinema",
+     "domain": "cinema.everyeye.it",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRS1GcVZFZ1A1ZFd6NjFPbk02OUNRMEItVnRuUll6ZGVxYWRYVXpFZkNJSDh6V3hFM3hpMEp1VGlINjdnOU5FcFBnWldLWWplamk4aWlDZkt5cmZ3TnQzYXA4VGhDZXg2ZEdrODZIR1RBZnR2bURFN3Roa1VYUmpQZE9VcldKU1dzNDUtR2pyWm8yd296VlJQRC14OUN3VE9iS0JQazB0OG1rc1dIM0VsM3lOTHZ5NW4wRlVGbVFzZlg2RndZMFhOVw?oc=5",
+     "tier": 55
+    }
+   ]
+  },
+  {
+   "id": "2c74ebfe2a2f",
+   "title": "Avengers: Doomsday, i Russo finiscono film vicino l'uscita",
+   "summary": "",
+   "published": "2026-12-11T12:06:35.000Z",
+   "updated": "2026-12-11T12:06:35.000Z",
+   "firstSeen": "2026-12-11T13:42:53.718Z",
+   "source": "MegaNerd",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nd01FUHNXZEFlRVRIbVJoZndxMEgtNFVweUdIOG1jRU11Z0RYdHNlUncyWDkwX0NqS1hPMG5pdXdkWENsM0NGODBEMFJIUnFIM29iaTk1dGs4eDZvbHhUUXNmY3o3Q2NZLW55eGZENTNHUXpnZnRmZGd2MHJrUQ?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "MegaNerd",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nd01FUHNXZEFlRVRIbVJoZndxMEgtNFVweUdIOG1jRU11Z0RYdHNlUncyWDkwX0NqS1hPMG5pdXdkWENsM0NGODBEMFJIUnFIM29iaTk1dGs4eDZvbHhUUXNmY3o3Q2NZLW55eGZENTNHUXpnZnRmZGd2MHJrUQ?oc=5"
+    }
+   ],
+   "_k": [
+    "2c74ebfe2a2f"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "MegaNerd",
+     "domain": "meganerd.it",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nd01FUHNXZEFlRVRIbVJoZndxMEgtNFVweUdIOG1jRU11Z0RYdHNlUncyWDkwX0NqS1hPMG5pdXdkWENsM0NGODBEMFJIUnFIM29iaTk1dGs4eDZvbHhUUXNmY3o3Q2NZLW55eGZENTNHUXpnZnRmZGd2MHJrUQ?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "17a34fcaae4f",
    "title": "Avengers: Doomsday Officially Debuts On Disney+ With New Companion Piece",
@@ -12,15 +168,20 @@
    "link": "https://screenrant.com/avengers-doomsday-a-special-look-disney-plus-release/",
    "label": "RUMOR",
    "score": 52,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "ScreenRant",
      "link": "https://screenrant.com/avengers-doomsday-a-special-look-disney-plus-release/"
+    },
+    {
+     "name": "ScreenRant",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOXzVtMFN1U1ZqOTVDdlZWY0NKMG5ZZzhjUzVxbXI4M2hrR1VGYm5CdFp4TjNPdUppamlWS2FFZXlLbHRoOTZjdjJ2ajZ3RWZQN1J1dkhsTmtMMjE5bkhhY0tuenlwM3ZCYlluYnhjS3psZHRCMHBlZmdwZ25hckxtZXhB?oc=5"
     }
    ],
    "_k": [
-    "17a34fcaae4f"
+    "17a34fcaae4f",
+    "3d078cec39b7"
    ],
    "_t": 60,
    "_f": {
@@ -36,6 +197,12 @@
      "name": "ScreenRant",
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-doomsday-a-special-look-disney-plus-release/",
+     "tier": 60
+    },
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOXzVtMFN1U1ZqOTVDdlZWY0NKMG5ZZzhjUzVxbXI4M2hrR1VGYm5CdFp4TjNPdUppamlWS2FFZXlLbHRoOTZjdjJ2ajZ3RWZQN1J1dkhsTmtMMjE5bkhhY0tuenlwM3ZCYlluYnhjS3psZHRCMHBlZmdwZ25hckxtZXhB?oc=5",
      "tier": 60
     }
    ]
@@ -6137,173 +6304,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "921909fc6a45",
-   "title": "Chi è il figlio di Steve Rogers nel trailer di “Avengers: Doomsday”?",
-   "summary": "",
-   "published": "2026-12-08T17:22:43.000Z",
-   "updated": "2026-12-08T22:00:51.000Z",
-   "firstSeen": "2026-12-08T18:39:24.314Z",
-   "source": "JustWatch",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xcXpGUXJIWVJMNlVFUkFXRjkxcFJiS2EyamF5cWU4Tm1kT1Q0RmxIYlZNQ1ZrUVNvOGdCc1JoVnBPYUN4d0tqeUI2LVlDNW9wQnl2dGRtM2NxQlg4WlFvM0xoTkRSUE95U0dfRXVibkRsWDBCREVxUGZxVU4?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "JustWatch",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xcXpGUXJIWVJMNlVFUkFXRjkxcFJiS2EyamF5cWU4Tm1kT1Q0RmxIYlZNQ1ZrUVNvOGdCc1JoVnBPYUN4d0tqeUI2LVlDNW9wQnl2dGRtM2NxQlg4WlFvM0xoTkRSUE95U0dfRXVibkRsWDBCREVxUGZxVU4?oc=5"
-    }
-   ],
-   "_k": [
-    "921909fc6a45",
-    "a5aaa569ae0b"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "JustWatch",
-     "domain": "guides.justwatch.com",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xcXpGUXJIWVJMNlVFUkFXRjkxcFJiS2EyamF5cWU4Tm1kT1Q0RmxIYlZNQ1ZrUVNvOGdCc1JoVnBPYUN4d0tqeUI2LVlDNW9wQnl2dGRtM2NxQlg4WlFvM0xoTkRSUE95U0dfRXVibkRsWDBCREVxUGZxVU4?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "633fccf554ee",
-   "title": "Avengers: Doomsday Puts Steve Rogers' Best Friends In An 'Identity Crisis'",
-   "summary": "",
-   "published": "2026-12-08T21:08:23.000Z",
-   "updated": "2026-12-08T21:21:43.000Z",
-   "firstSeen": "2026-12-09T02:52:42.657Z",
-   "source": "IMDb",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ab3k3M1ZmcEY1VzlCdUNXRnVHeHQ3UEtjWndTX1pIN2xQSUpGOVJnbUJJdW1YT0FYUVNYLTBSUDcxdXMxUnRCaUZNQzJGUUNCMlJEekRtbWV3T3ZoeVBfTkU2dG00TG5sVlE?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ab3k3M1ZmcEY1VzlCdUNXRnVHeHQ3UEtjWndTX1pIN2xQSUpGOVJnbUJJdW1YT0FYUVNYLTBSUDcxdXMxUnRCaUZNQzJGUUNCMlJEekRtbWV3T3ZoeVBfTkU2dG00TG5sVlE?oc=5"
-    },
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YMGFFTHlkSDVDODN4RFNMVVRISUVLd0pKbjRCaTRmMlpRb1dLMzk2SjZTRkhVOGIyTEF4UHVteld3bGtvV1BqV0NqbDNyR25fV3c?oc=5"
-    }
-   ],
-   "_k": [
-    "633fccf554ee"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ab3k3M1ZmcEY1VzlCdUNXRnVHeHQ3UEtjWndTX1pIN2xQSUpGOVJnbUJJdW1YT0FYUVNYLTBSUDcxdXMxUnRCaUZNQzJGUUNCMlJEekRtbWV3T3ZoeVBfTkU2dG00TG5sVlE?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YMGFFTHlkSDVDODN4RFNMVVRISUVLd0pKbjRCaTRmMlpRb1dLMzk2SjZTRkhVOGIyTEF4UHVteld3bGtvV1BqV0NqbDNyR25fV3c?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "b59b196f9211",
-   "title": "Spider-Man Is Officially an Apple TV Favorite Ahead of ‘Avengers: Doomsday’",
-   "summary": "Tom Holland's Spider-Man: Far From Home becomes an Apple TV streaming favorite ahead of Avengers: Doomsday. Read on for more.",
-   "published": "2026-12-08T21:15:12.000Z",
-   "updated": "2026-12-08T21:15:12.000Z",
-   "firstSeen": "2026-12-08T22:00:25.673Z",
-   "source": "Collider",
-   "link": "https://collider.com/spider-man-far-from-home-streaming-hit-apple-tv-december-2026/",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/spider-man-far-from-home-streaming-hit-apple-tv-december-2026/"
-    }
-   ],
-   "_k": [
-    "b59b196f9211"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": true,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/spider-man-far-from-home-streaming-hit-apple-tv-december-2026/",
-     "tier": 65
-    }
-   ]
-  },
-  {
-   "id": "06d45f4c754b",
-   "title": "Fortnite Leak Shows Avengers Doomsday Backbling and Spray Rewards",
-   "summary": "",
-   "published": "2026-12-08T21:02:55.000Z",
-   "updated": "2026-12-08T21:02:55.000Z",
-   "firstSeen": "2026-12-08T22:00:25.673Z",
-   "source": "Happy Gamer",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc2VSQ05OSnd1NnltWlJOSkVGeTA1dVFDMzBqcHE5aUluOVIyejFtVUt0d1R6aWhLYjdKbV9CdWluSmFzNkFqQkpDeTd0MXFteHRwZURpWWtydEt2UmVhZ1BJbFl3V0ZhQnNubTU2UUladE5KQ0RtaFVoZEtRS0Nrd1pQVkU?oc=5",
-   "label": "LEAK",
-   "score": 31,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Happy Gamer",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc2VSQ05OSnd1NnltWlJOSkVGeTA1dVFDMzBqcHE5aUluOVIyejFtVUt0d1R6aWhLYjdKbV9CdWluSmFzNkFqQkpDeTd0MXFteHRwZURpWWtydEt2UmVhZ1BJbFl3V0ZhQnNubTU2UUladE5KQ0RtaFVoZEtRS0Nrd1pQVkU?oc=5"
-    }
-   ],
-   "_k": [
-    "06d45f4c754b"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Happy Gamer",
-     "domain": "happygamer.com",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc2VSQ05OSnd1NnltWlJOSkVGeTA1dVFDMzBqcHE5aUluOVIyejFtVUt0d1R6aWhLYjdKbV9CdWluSmFzNkFqQkpDeTd0MXFteHRwZURpWWtydEt2UmVhZ1BJbFl3V0ZhQnNubTU2UUladE5KQ0RtaFVoZEtRS0Nrd1pQVkU?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6333,7 +6333,7 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 43,
+   "read": 42,
    "kept": 36
   },
   {
@@ -6356,7 +6356,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "The Hollywood Reporter",
