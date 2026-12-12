@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T05:32:50.750Z",
+ "generatedAt": "2026-12-12T07:02:17.025Z",
  "items": [
   {
    "id": "84d790910710",
@@ -43,23 +43,28 @@
   {
    "id": "514cd2c2d382",
    "title": "Avengers: Doomsday Reveals New Story Details Surrounding Doctor Doom's Latverian Witches",
-   "summary": "Major story details have finally been revealed about Doctor Doom's mysterious Latverian Witches who are part of Marvel Studios' Avengers: Doomsday.",
-   "published": "2026-12-12T01:12:20.000Z",
+   "summary": "",
+   "published": "2026-12-12T01:12:00.000Z",
    "updated": "2026-12-12T01:12:20.000Z",
    "firstSeen": "2026-12-12T02:11:53.205Z",
    "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-latverian-witches-story-details/",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91ZG1xenA3Y3lucXNNemhxZjNFUTVFZXdUb1FIWFQ4X1JVTFpaZGVzRlR1RFBySHRNanNkTFNYbzFmcXdfYVI3ZVNjajhUaHlnRmJBX2EzWVh0VHJsNkVZM0JMME15WmI2YktVZE5IcE9rM0lSc3JBSUNDQ3UxUQ?oc=5",
    "label": "RUMOR",
    "score": 42,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "ScreenRant",
      "link": "https://screenrant.com/avengers-doomsday-latverian-witches-story-details/"
+    },
+    {
+     "name": "ScreenRant",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91ZG1xenA3Y3lucXNNemhxZjNFUTVFZXdUb1FIWFQ4X1JVTFpaZGVzRlR1RFBySHRNanNkTFNYbzFmcXdfYVI3ZVNjajhUaHlnRmJBX2EzWVh0VHJsNkVZM0JMME15WmI2YktVZE5IcE9rM0lSc3JBSUNDQ3UxUQ?oc=5"
     }
    ],
    "_k": [
-    "514cd2c2d382"
+    "514cd2c2d382",
+    "8202edffcdb2"
    ],
    "_t": 60,
    "_f": {
@@ -76,6 +81,12 @@
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-doomsday-latverian-witches-story-details/",
      "tier": 60
+    },
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91ZG1xenA3Y3lucXNNemhxZjNFUTVFZXdUb1FIWFQ4X1JVTFpaZGVzRlR1RFBySHRNanNkTFNYbzFmcXdfYVI3ZVNjajhUaHlnRmJBX2EzWVh0VHJsNkVZM0JMME15WmI2YktVZE5IcE9rM0lSc3JBSUNDQ3UxUQ?oc=5",
+     "tier": 60
     }
    ]
   },
@@ -83,7 +94,7 @@
    "id": "33400568aec7",
    "title": "The Russos are begging fans not to give away spoilers for Avengers: Doomsday. But it’s Marvel who are really to blame",
    "summary": "",
-   "published": "2026-12-11T13:07:00.000Z",
+   "published": "2026-12-11T12:41:00.000Z",
    "updated": "2026-12-11T23:36:00.000Z",
    "firstSeen": "2026-12-11T15:19:10.949Z",
    "source": "The Guardian",
@@ -114,6 +125,45 @@
      "name": "The Guardian",
      "domain": "theguardian.com",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON3pjeEloaTQycUVwQmppTzdmelVvUUhWWS0zOXFRMWxBSVJWd3ZLcnJ3UERKdi1zNzhUNE0tYUVmaGtsOHRPaHJZalR5NEJLdlBCbmRFdW1XbmpqNTdubF9aWW5yYkZteEtmT25sTTZlNU1oNF80dm9fTVRMcXlCbXFXOGRXejdmNlZxTVlnNA?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "5ce2ff1d5548",
+   "title": "Avengers: Doomsday: We've Got Trust Issues",
+   "summary": "",
+   "published": "2026-12-11T22:55:36.000Z",
+   "updated": "2026-12-11T22:55:36.000Z",
+   "firstSeen": "2026-12-12T07:02:17.025Z",
+   "source": "IMDb",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzMjJiX1pmYmlkYlV3a1ZTSE5HSVAzNFhmaU0zQjlwR2hUNWZNanUwU09FWXRVeTdEN2d2UWhoT1RPQmNBQnlpUTNFTE5XU1hnWHc?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzMjJiX1pmYmlkYlV3a1ZTSE5HSVAzNFhmaU0zQjlwR2hUNWZNanUwU09FWXRVeTdEN2d2UWhoT1RPQmNBQnlpUTNFTE5XU1hnWHc?oc=5"
+    }
+   ],
+   "_k": [
+    "5ce2ff1d5548"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzMjJiX1pmYmlkYlV3a1ZTSE5HSVAzNFhmaU0zQjlwR2hUNWZNanUwU09FWXRVeTdEN2d2UWhoT1RPQmNBQnlpUTNFTE5XU1hnWHc?oc=5",
      "tier": 50
     }
    ]
@@ -3124,6 +3174,67 @@
    ]
   },
   {
+   "id": "5e8b18565ffc",
+   "title": "‘Avengers: Doomsday’ Co-Director Says Work On Marvel Movie Was Completed “Maybe A Week And A Half Ago”",
+   "summary": "Avengers: Doomsday co-director Anthony Russo recently revealed that work on the Marvel Studios film has officially been completed. With a little over a week until its theatrical release, the superhero film is set to open on December 18, and work on it came down to the wire. “It’s",
+   "published": "2026-12-10T17:30:00.000Z",
+   "updated": "2026-12-10T19:51:07.000Z",
+   "firstSeen": "2026-12-10T18:02:15.454Z",
+   "source": "Deadline",
+   "link": "https://deadline.com/2026/12/avengers-doomsday-director-work-marvel-movie-completed-1237246776/",
+   "label": "CONFERMATO",
+   "score": 76,
+   "sourcesCount": 3,
+   "sources": [
+    {
+     "name": "Deadline",
+     "link": "https://deadline.com/2026/12/avengers-doomsday-director-work-marvel-movie-completed-1237246776/"
+    },
+    {
+     "name": "Deadline",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaGVSd0VTYmZjRVp5dnpoOVZMX2FsMXc3WW5fQUhUNGFPMWxfYXBvNHE2b2lzOFRWQXFGVXV2bkwxRGFBT19Kd1BNSlFhcVlvb0daLUVvVG91TG9qQmdBR0hKLUFjd3kySEtnbkRjbFhCcm12NzZrb3F0NkJ2ZGdfdjM2NlFLX01pTktzVDRXMWd4NVdMRGFmYVlSRQ?oc=5"
+    },
+    {
+     "name": "IGN",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaDZ3UTVoTzlxeHVtaW5FYWxkcWZBcUJVWElPMmxxRTdfbTN1X2R2RmxKUXEwX1FxOFZHNDR5X2NTY1l6MzVNT3JyZnFOa1RhWGd1QjF4WDUzaVI0am1iYlVtTjcweGpqYXVQZjFTN3Q1SHpHQ1M2c1dGVm5Hel9ab3oyUEtMdWhZUUlHMkx5QmVtVGpsQmEyMFVwNlRiUFI2RXp5N2w0Y3VlQ0hIZEJlM2RsejVRQQ?oc=5"
+    }
+   ],
+   "_k": [
+    "5e8b18565ffc",
+    "4825bd38f266",
+    "c74715bc3d8a"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": true,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://deadline.com/2026/12/avengers-doomsday-director-work-marvel-movie-completed-1237246776/",
+     "tier": 80
+    },
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaGVSd0VTYmZjRVp5dnpoOVZMX2FsMXc3WW5fQUhUNGFPMWxfYXBvNHE2b2lzOFRWQXFGVXV2bkwxRGFBT19Kd1BNSlFhcVlvb0daLUVvVG91TG9qQmdBR0hKLUFjd3kySEtnbkRjbFhCcm12NzZrb3F0NkJ2ZGdfdjM2NlFLX01pTktzVDRXMWd4NVdMRGFmYVlSRQ?oc=5",
+     "tier": 80
+    },
+    {
+     "name": "IGN",
+     "domain": "ign.com",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaDZ3UTVoTzlxeHVtaW5FYWxkcWZBcUJVWElPMmxxRTdfbTN1X2R2RmxKUXEwX1FxOFZHNDR5X2NTY1l6MzVNT3JyZnFOa1RhWGd1QjF4WDUzaVI0am1iYlVtTjcweGpqYXVQZjFTN3Q1SHpHQ1M2c1dGVm5Hel9ab3oyUEtMdWhZUUlHMkx5QmVtVGpsQmEyMFVwNlRiUFI2RXp5N2w0Y3VlQ0hIZEJlM2RsejVRQQ?oc=5",
+     "tier": 70
+    }
+   ]
+  },
+  {
    "id": "7520e7f59cb0",
    "title": "'Aspettando Avengers: Doomsday' al Centro Sicilia",
    "summary": "",
@@ -3599,56 +3710,6 @@
      "domain": "ladbible.com",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMUd5end4VGFVRW9pcnBsMjFWWlZtYWU3aFdrcDBHTDdydGo4Ri1ZeHJMZXlXdWhfcWEycmR4NVI0bWUwelQ3Zk0wd2NYMU1ZVXIxbXVyeW03WlhrQXBZdDJMRmN6d3hWNzdFX1pDbnh0TDljUmhkb3N0bzY2aXh6V3dIV0FfTktiU29CN1oyVnEyMTVndDBPYjh6anMyUW5PMW1lODNvT1dxMmpfdEE?oc=5",
      "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "5e8b18565ffc",
-   "title": "‘Avengers: Doomsday’ Co-Director Says Work On Marvel Movie Was Completed “Maybe A Week And A Half Ago”",
-   "summary": "Avengers: Doomsday co-director Anthony Russo recently revealed that work on the Marvel Studios film has officially been completed. With a little over a week until its theatrical release, the superhero film is set to open on December 18, and work on it came down to the wire. “It’s",
-   "published": "2026-12-10T17:30:00.000Z",
-   "updated": "2026-12-10T17:30:00.000Z",
-   "firstSeen": "2026-12-10T18:02:15.454Z",
-   "source": "Deadline",
-   "link": "https://deadline.com/2026/12/avengers-doomsday-director-work-marvel-movie-completed-1237246776/",
-   "label": "CONFERMATO",
-   "score": 75,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "Deadline",
-     "link": "https://deadline.com/2026/12/avengers-doomsday-director-work-marvel-movie-completed-1237246776/"
-    },
-    {
-     "name": "Deadline",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaGVSd0VTYmZjRVp5dnpoOVZMX2FsMXc3WW5fQUhUNGFPMWxfYXBvNHE2b2lzOFRWQXFGVXV2bkwxRGFBT19Kd1BNSlFhcVlvb0daLUVvVG91TG9qQmdBR0hKLUFjd3kySEtnbkRjbFhCcm12NzZrb3F0NkJ2ZGdfdjM2NlFLX01pTktzVDRXMWd4NVdMRGFmYVlSRQ?oc=5"
-    }
-   ],
-   "_k": [
-    "5e8b18565ffc",
-    "4825bd38f266"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": true,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://deadline.com/2026/12/avengers-doomsday-director-work-marvel-movie-completed-1237246776/",
-     "tier": 80
-    },
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaGVSd0VTYmZjRVp5dnpoOVZMX2FsMXc3WW5fQUhUNGFPMWxfYXBvNHE2b2lzOFRWQXFGVXV2bkwxRGFBT19Kd1BNSlFhcVlvb0daLUVvVG91TG9qQmdBR0hKLUFjd3kySEtnbkRjbFhCcm12NzZrb3F0NkJ2ZGdfdjM2NlFLX01pTktzVDRXMWd4NVdMRGFmYVlSRQ?oc=5",
-     "tier": 80
     }
    ]
   },
@@ -6216,45 +6277,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "39f0441a8357",
-   "title": "Avengers: Doomsday, svelato il nome di una delle Streghe di Latveria (che conferma una teoria dei fan)",
-   "summary": "",
-   "published": "2026-12-09T17:21:00.000Z",
-   "updated": "2026-12-09T17:21:00.000Z",
-   "firstSeen": "2026-12-09T19:58:02.786Z",
-   "source": "ComingSoon.it",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN1NjWjduOVc3U2VUS0tRWEVsMEE0dlVxc253dEdOWTZuWF9LV2lqOHVEZDR3UTQweXcyYlJTNmdoRnNrcElfVTJwVDg0X0FwLVdCT3ZvVnByekZlVm4wMTZ5UHYycm4wRGxPcURNUW9iTjV4TS01RWgxWmJKSzRVZm5nTW9aX0pwdWVjLUdaVy0xQm1SLWFlZG9KRmZJdWFiQUhzZjhPVUtJZS1sQkZIRlVjbFhjZmZX?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ComingSoon.it",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN1NjWjduOVc3U2VUS0tRWEVsMEE0dlVxc253dEdOWTZuWF9LV2lqOHVEZDR3UTQweXcyYlJTNmdoRnNrcElfVTJwVDg0X0FwLVdCT3ZvVnByekZlVm4wMTZ5UHYycm4wRGxPcURNUW9iTjV4TS01RWgxWmJKSzRVZm5nTW9aX0pwdWVjLUdaVy0xQm1SLWFlZG9KRmZJdWFiQUhzZjhPVUtJZS1sQkZIRlVjbFhjZmZX?oc=5"
-    }
-   ],
-   "_k": [
-    "39f0441a8357"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ComingSoon.it",
-     "domain": "comingsoon.it",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN1NjWjduOVc3U2VUS0tRWEVsMEE0dlVxc253dEdOWTZuWF9LV2lqOHVEZDR3UTQweXcyYlJTNmdoRnNrcElfVTJwVDg0X0FwLVdCT3ZvVnByekZlVm4wMTZ5UHYycm4wRGxPcURNUW9iTjV4TS01RWgxWmJKSzRVZm5nTW9aX0pwdWVjLUdaVy0xQm1SLWFlZG9KRmZJdWFiQUhzZjhPVUtJZS1sQkZIRlVjbFhjZmZX?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6296,12 +6318,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
