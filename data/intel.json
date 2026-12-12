@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-12T02:11:53.205Z",
+ "generatedAt": "2026-12-12T03:57:23.748Z",
  "items": [
+  {
+   "id": "84d790910710",
+   "title": "Marvel and DC Officially Receive the Same Historic Honor Just Days Before ‘Avengers: Doomsday’",
+   "summary": "Marvel and DC have both been honored by the Library of Congress, with The Avengers and Batman officially added to the National Film Registry.",
+   "published": "2026-12-12T02:30:12.000Z",
+   "updated": "2026-12-12T02:30:12.000Z",
+   "firstSeen": "2026-12-12T03:57:23.748Z",
+   "source": "Collider",
+   "link": "https://collider.com/marvel-dc-avengers-batman-national-film-registry-2026/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/marvel-dc-avengers-batman-national-film-registry-2026/"
+    }
+   ],
+   "_k": [
+    "84d790910710"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": true,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/marvel-dc-avengers-batman-national-film-registry-2026/",
+     "tier": 65
+    }
+   ]
+  },
   {
    "id": "514cd2c2d382",
    "title": "Avengers: Doomsday Reveals New Story Details Surrounding Doctor Doom's Latverian Witches",
@@ -1170,15 +1209,20 @@
    "link": "https://screenrant.com/avengers-doomsday-dynamic-ticket-pricing-dune-part-3-comparison-box-office/",
    "label": "RUMOR",
    "score": 52,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "ScreenRant",
      "link": "https://screenrant.com/avengers-doomsday-dynamic-ticket-pricing-dune-part-3-comparison-box-office/"
+    },
+    {
+     "name": "ScreenRant",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcjZWVWlTQXBFVjc1c1l3ZGVMUG1FT2FONW1nb0JMMjd6cDJlY0RsYUJEcFNESk9sQm1HM3hhWFJ2dk9sYUhVRTZYSEtjT2ItVUhzcXJYX290UGRpMGg1RTNoLTc2cTM4dHp2VzNFLUl3UEdoaW9pM3JyWElsYkxXcUdjUlpJWnZZOUx5VS05azNmUkM5T2NXMDhJZ3B3Qms?oc=5"
     }
    ],
    "_k": [
-    "bd87d8d02108"
+    "bd87d8d02108",
+    "7e8e801bf542"
    ],
    "_t": 60,
    "_f": {
@@ -1194,6 +1238,12 @@
      "name": "ScreenRant",
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-doomsday-dynamic-ticket-pricing-dune-part-3-comparison-box-office/",
+     "tier": 60
+    },
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcjZWVWlTQXBFVjc1c1l3ZGVMUG1FT2FONW1nb0JMMjd6cDJlY0RsYUJEcFNESk9sQm1HM3hhWFJ2dk9sYUhVRTZYSEtjT2ItVUhzcXJYX290UGRpMGg1RTNoLTc2cTM4dHp2VzNFLUl3UEdoaW9pM3JyWElsYkxXcUdjUlpJWnZZOUx5VS05azNmUkM5T2NXMDhJZ3B3Qms?oc=5",
      "tier": 60
     }
    ]
@@ -1568,6 +1618,45 @@
      "domain": "cinema.everyeye.it",
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRS1GcVZFZ1A1ZFd6NjFPbk02OUNRMEItVnRuUll6ZGVxYWRYVXpFZkNJSDh6V3hFM3hpMEp1VGlINjdnOU5FcFBnWldLWWplamk4aWlDZkt5cmZ3TnQzYXA4VGhDZXg2ZEdrODZIR1RBZnR2bURFN3Roa1VYUmpQZE9VcldKU1dzNDUtR2pyWm8yd296VlJQRC14OUN3VE9iS0JQazB0OG1rc1dIM0VsM3lOTHZ5NW4wRlVGbVFzZlg2RndZMFhOVw?oc=5",
      "tier": 55
+    }
+   ]
+  },
+  {
+   "id": "08f15155025e",
+   "title": "Avengers: Doomsday Soundtrack Reveals Major Loki Spoiler As BTS Footage Reveals Another Doctor Doom Costume",
+   "summary": "",
+   "published": "2026-12-11T12:46:00.000Z",
+   "updated": "2026-12-11T12:46:00.000Z",
+   "firstSeen": "2026-12-12T03:57:23.748Z",
+   "source": "ComicBookMovie.com",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQS0ZUTHVvR2pUODhCNmU0TVFkNU1pekU0aDd6MXl1MVVuNTBJQ1pOcVpxaDFXRHVtUGRzaVhCcXpDNjlGeTdXY3R3X0VyaVhHQ3VtYTJEU0JmRVJSb0JXSFZfOTAwUEZURGdONW5yZk1xS0lKa080OExIMThYaFRwempqbmdrc29KTFlmelo5b0RTTml0Z2FxYnZ6RlhXTHBGSGpPaHNqbEx6NjVYaTFsckNxT1RaUFMzTFFqNXR2dEpYT3pYUV9YazVYa1FuOVJuNzIwR0lOQzZzMlJ6emxyS3FUY1prdkdEdWdYdkpXUlFZUEk2b0xxTjBaeW8?oc=5",
+   "label": "LEAK",
+   "score": 31,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ComicBookMovie.com",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQS0ZUTHVvR2pUODhCNmU0TVFkNU1pekU0aDd6MXl1MVVuNTBJQ1pOcVpxaDFXRHVtUGRzaVhCcXpDNjlGeTdXY3R3X0VyaVhHQ3VtYTJEU0JmRVJSb0JXSFZfOTAwUEZURGdONW5yZk1xS0lKa080OExIMThYaFRwempqbmdrc29KTFlmelo5b0RTTml0Z2FxYnZ6RlhXTHBGSGpPaHNqbEx6NjVYaTFsckNxT1RaUFMzTFFqNXR2dEpYT3pYUV9YazVYa1FuOVJuNzIwR0lOQzZzMlJ6emxyS3FUY1prdkdEdWdYdkpXUlFZUEk2b0xxTjBaeW8?oc=5"
+    }
+   ],
+   "_k": [
+    "08f15155025e"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": true,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ComicBookMovie.com",
+     "domain": "comicbookmovie.com",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQS0ZUTHVvR2pUODhCNmU0TVFkNU1pekU0aDd6MXl1MVVuNTBJQ1pOcVpxaDFXRHVtUGRzaVhCcXpDNjlGeTdXY3R3X0VyaVhHQ3VtYTJEU0JmRVJSb0JXSFZfOTAwUEZURGdONW5yZk1xS0lKa080OExIMThYaFRwempqbmdrc29KTFlmelo5b0RTTml0Z2FxYnZ6RlhXTHBGSGpPaHNqbEx6NjVYaTFsckNxT1RaUFMzTFFqNXR2dEpYT3pYUV9YazVYa1FuOVJuNzIwR0lOQzZzMlJ6emxyS3FUY1prdkdEdWdYdkpXUlFZUEk2b0xxTjBaeW8?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -6188,95 +6277,6 @@
      "tier": 80
     }
    ]
-  },
-  {
-   "id": "64e27e5f92ef",
-   "title": "Avengers: Doomsday. Al cinema dal 16 dicembre",
-   "summary": "",
-   "published": "2026-12-09T16:58:35.000Z",
-   "updated": "2026-12-09T16:58:35.000Z",
-   "firstSeen": "2026-12-09T18:45:07.567Z",
-   "source": "iO Donna",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUmVna05HaWc1a2h4NnVCX0RrVDR1U2RDLU9Kd21qdTdyZ0xfU0FKbm51M01FMWJBLTdPSXRBcEFhejVRNm9tMWhnSDYybVpIdFM5N1ljZmxEMWFvNHB5MFJtU093aDk4NHFlWEdSMWRMcms2ZkIwZkFQWWVUMUtkTFdxZE5zV0xQd08wQlRxRkRkYlpqLVctdGI2dHY4NzBxWVRaTlhwM3czV2E5ei00a0RialdIRWt5UE9aemV6empGWDdiQzJtM0RYaHdJNU9xSUE?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "iO Donna",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUmVna05HaWc1a2h4NnVCX0RrVDR1U2RDLU9Kd21qdTdyZ0xfU0FKbm51M01FMWJBLTdPSXRBcEFhejVRNm9tMWhnSDYybVpIdFM5N1ljZmxEMWFvNHB5MFJtU093aDk4NHFlWEdSMWRMcms2ZkIwZkFQWWVUMUtkTFdxZE5zV0xQd08wQlRxRkRkYlpqLVctdGI2dHY4NzBxWVRaTlhwM3czV2E5ei00a0RialdIRWt5UE9aemV6empGWDdiQzJtM0RYaHdJNU9xSUE?oc=5"
-    }
-   ],
-   "_k": [
-    "64e27e5f92ef"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "iO Donna",
-     "domain": "iodonna.it",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUmVna05HaWc1a2h4NnVCX0RrVDR1U2RDLU9Kd21qdTdyZ0xfU0FKbm51M01FMWJBLTdPSXRBcEFhejVRNm9tMWhnSDYybVpIdFM5N1ljZmxEMWFvNHB5MFJtU093aDk4NHFlWEdSMWRMcms2ZkIwZkFQWWVUMUtkTFdxZE5zV0xQd08wQlRxRkRkYlpqLVctdGI2dHY4NzBxWVRaTlhwM3czV2E5ei00a0RialdIRWt5UE9aemV6empGWDdiQzJtM0RYaHdJNU9xSUE?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "29becd906556",
-   "title": "Russo Brothers Address 'Avengers: Doomsday' Spoilers & Ask Fans To \"Keep What You See To Yourself\"",
-   "summary": "",
-   "published": "2026-12-09T15:53:00.000Z",
-   "updated": "2026-12-09T15:53:45.000Z",
-   "firstSeen": "2026-12-09T16:06:44.246Z",
-   "source": "Deadline",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS1NDZVpJQnlDNzhnYU1hbGZ3NnY0QnpEZHpVV05WUVhiazZJb01pbzdqdlJ4QU8xcVV6SkNwbzA0dWNxckZXM01zNDhTS3JKVXBNUEVwNWtxSFN4emdZX3l2b0d0dGI1Z0UwdUJ4LXViVHRHcDJFV1ZnZE1rMGRURU9YMjc5T1YwcXc?oc=5",
-   "label": "LEAK",
-   "score": 52,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "Deadline",
-     "link": "https://deadline.com/2026/12/russo-brothers-avengers-doomsday-spoilers-1237245517/"
-    },
-    {
-     "name": "Deadline",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS1NDZVpJQnlDNzhnYU1hbGZ3NnY0QnpEZHpVV05WUVhiazZJb01pbzdqdlJ4QU8xcVV6SkNwbzA0dWNxckZXM01zNDhTS3JKVXBNUEVwNWtxSFN4emdZX3l2b0d0dGI1Z0UwdUJ4LXViVHRHcDJFV1ZnZE1rMGRURU9YMjc5T1YwcXc?oc=5"
-    }
-   ],
-   "_k": [
-    "29becd906556",
-    "e0ea2190b6b1"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://deadline.com/2026/12/russo-brothers-avengers-doomsday-spoilers-1237245517/",
-     "tier": 80
-    },
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS1NDZVpJQnlDNzhnYU1hbGZ3NnY0QnpEZHpVV05WUVhiazZJb01pbzdqdlJ4QU8xcVV6SkNwbzA0dWNxckZXM01zNDhTS3JKVXBNUEVwNWtxSFN4emdZX3l2b0d0dGI1Z0UwdUJ4LXViVHRHcDJFV1ZnZE1rMGRURU9YMjc5T1YwcXc?oc=5",
-     "tier": 80
-    }
-   ]
   }
  ],
  "status": [
@@ -6289,13 +6289,13 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Google News EN",
@@ -6306,8 +6306,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 44,
-   "kept": 38
+   "read": 45,
+   "kept": 39
   },
   {
    "name": "Google News IT",
@@ -6329,7 +6329,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
