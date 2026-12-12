@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-12T19:14:54.040Z",
+ "generatedAt": "2026-12-12T20:39:52.895Z",
  "items": [
+  {
+   "id": "8b7f4c005e45",
+   "title": "Doctor Doom May Be Collecting Avengers Like Infinity Stones",
+   "summary": "What if Doctor Doom isn't hunting Earth's Mightiest Heroes simply to eliminate them, but because their powers are essential to his master plan?The latest clues surrounding Avengers: Doomsday suggest that Robert Downey Jr.'s Doctor Doom could be approaching the Avengers very diffe",
+   "published": "2026-12-12T20:00:18.000Z",
+   "updated": "2026-12-12T20:00:18.000Z",
+   "firstSeen": "2026-12-12T20:39:52.895Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/video/doctor-doom-may-be-collecting-avengers-like-infinity-stones/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/video/doctor-doom-may-be-collecting-avengers-like-infinity-stones/"
+    }
+   ],
+   "_k": [
+    "8b7f4c005e45"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/video/doctor-doom-may-be-collecting-avengers-like-infinity-stones/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "d5910ecde204",
    "title": "7 Characters Most Likely To Die in 'Avengers: Doomsday,' Ranked",
@@ -12,15 +51,20 @@
    "link": "https://collider.com/avengers-doomsday-deaths-likely-ranked/",
    "label": "RUMOR",
    "score": 46,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "Collider",
      "link": "https://collider.com/avengers-doomsday-deaths-likely-ranked/"
+    },
+    {
+     "name": "Collider",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16d1VNUFZCSXdjZy1lZDVTSVdXQUdlZi1LVzJjMmR3cXdVZ3FVT01ZbmtYT0lvOHlyOWJ3SEd2VDgtdFdtbWJZM3I1NXdKcjVSMHk5V2x3aDBtaE9zUnVIUkdGdlBRR0ExeFBoSA?oc=5"
     }
    ],
    "_k": [
-    "d5910ecde204"
+    "d5910ecde204",
+    "44586b84b190"
    ],
    "_t": 65,
    "_f": {
@@ -36,6 +80,12 @@
      "name": "Collider",
      "domain": "collider.com",
      "link": "https://collider.com/avengers-doomsday-deaths-likely-ranked/",
+     "tier": 65
+    },
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16d1VNUFZCSXdjZy1lZDVTSVdXQUdlZi1LVzJjMmR3cXdVZ3FVT01ZbmtYT0lvOHlyOWJ3SEd2VDgtdFdtbWJZM3I1NXdKcjVSMHk5V2x3aDBtaE9zUnVIUkdGdlBRR0ExeFBoSA?oc=5",
      "tier": 65
     }
    ]
@@ -125,6 +175,84 @@
      "name": "Polygon.com",
      "domain": "polygon.com",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pTlRfcTFmTEV4R1BDekdaVTl2dlVCcTRhTXJjN2Joc0RkX0pOcEZWOHRMc2I1cEF5Tmtsb0F1c2c3OVBYeTRvaURXUkUwSlNRTkVwMHhpSnp6UWhLdENMT0hfRW84VEFEZlNQcmpfQ2tJSmE5?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "ed38b384c368",
+   "title": "10 Marvel Cameos That Would Break The Internet In Avengers: Doomsday",
+   "summary": "",
+   "published": "2026-12-12T16:10:00.000Z",
+   "updated": "2026-12-12T16:10:00.000Z",
+   "firstSeen": "2026-12-12T20:39:52.895Z",
+   "source": "SlashFilm",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZm9lS0tGMlpPc3Y5aHJRd0hCd2FYc1psNGpnMHFIWkw2WVYyYjNuOTZ4NVZzV2tkcHVuSnVVZkttMDgxRVV4OEg2Wk9UVTYwZG1YM3FsU1JQRmhmcVFZMzl5UmhwUUJ2d0dyLVFoclVCT0hLaGV2eG1veUJQTUF1cWhjVVYtQXY3?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "SlashFilm",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZm9lS0tGMlpPc3Y5aHJRd0hCd2FYc1psNGpnMHFIWkw2WVYyYjNuOTZ4NVZzV2tkcHVuSnVVZkttMDgxRVV4OEg2Wk9UVTYwZG1YM3FsU1JQRmhmcVFZMzl5UmhwUUJ2d0dyLVFoclVCT0hLaGV2eG1veUJQTUF1cWhjVVYtQXY3?oc=5"
+    }
+   ],
+   "_k": [
+    "ed38b384c368"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "SlashFilm",
+     "domain": "slashfilm.com",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZm9lS0tGMlpPc3Y5aHJRd0hCd2FYc1psNGpnMHFIWkw2WVYyYjNuOTZ4NVZzV2tkcHVuSnVVZkttMDgxRVV4OEg2Wk9UVTYwZG1YM3FsU1JQRmhmcVFZMzl5UmhwUUJ2d0dyLVFoclVCT0hLaGV2eG1veUJQTUF1cWhjVVYtQXY3?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "2e8bc7241adb",
+   "title": "Ian McKellen joins Brotherhood Of Mutants who had \"no idea what's going on\" while filming Avengers: Doomsday",
+   "summary": "",
+   "published": "2026-12-12T15:30:00.000Z",
+   "updated": "2026-12-12T15:30:00.000Z",
+   "firstSeen": "2026-12-12T20:39:52.895Z",
+   "source": "A.V. Club",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDVGk1YUEwWFBPR2UzMUY5Q3hFME5jTGlXNUh4bERaeEU2M2ZBcVN3RmhpNEladUQ3dUpRdGVPSTY1WEJ1em9ja1BOT0l1TW9hVzVNdkRDNHZ5SGpUR3EtMjhqVXVnZ1FkMTY5X29vLVBCbU1pWXc?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "A.V. Club",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDVGk1YUEwWFBPR2UzMUY5Q3hFME5jTGlXNUh4bERaeEU2M2ZBcVN3RmhpNEladUQ3dUpRdGVPSTY1WEJ1em9ja1BOT0l1TW9hVzVNdkRDNHZ5SGpUR3EtMjhqVXVnZ1FkMTY5X29vLVBCbU1pWXc?oc=5"
+    }
+   ],
+   "_k": [
+    "2e8bc7241adb"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "A.V. Club",
+     "domain": "avclub.com",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDVGk1YUEwWFBPR2UzMUY5Q3hFME5jTGlXNUh4bERaeEU2M2ZBcVN3RmhpNEladUQ3dUpRdGVPSTY1WEJ1em9ja1BOT0l1TW9hVzVNdkRDNHZ5SGpUR3EtMjhqVXVnZ1FkMTY5X29vLVBCbU1pWXc?oc=5",
      "tier": 50
     }
    ]
@@ -1111,6 +1239,45 @@
      "name": "JustWatch",
      "domain": "guides.justwatch.com",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xcXpGUXJIWVJMNlVFUkFXRjkxcFJiS2EyamF5cWU4Tm1kT1Q0RmxIYlZNQ1ZrUVNvOGdCc1JoVnBPYUN4d0tqeUI2LVlDNW9wQnl2dGRtM2NxQlg4WlFvM0xoTkRSUE95U0dfRXVibkRsWDBCREVxUGZxVU4?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "057fa761afe0",
+   "title": "MF DOOM's \"All Caps\" Powers the Latest 'Avengers: Doomsday' Teaser",
+   "summary": "",
+   "published": "2026-12-11T23:40:52.000Z",
+   "updated": "2026-12-11T23:40:52.000Z",
+   "firstSeen": "2026-12-12T20:39:52.895Z",
+   "source": "Hypebeast",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQamtpZF9Vdk4wYUQ2dzYtZGUwZmp6RS14Z3Y2ejMxR3ZPMWtqSWtwWG92R2YzbDB2Zk1DLXBEWE1UeGNQSTV5WWZMS1Q2Z240R3hCX19Hb3dKN29BTWhzaGRsS3ppZDcwLWpCT3dHcnkteTRGN2lTZWFJMnkwTVFwTlpKZFFIZw?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Hypebeast",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQamtpZF9Vdk4wYUQ2dzYtZGUwZmp6RS14Z3Y2ejMxR3ZPMWtqSWtwWG92R2YzbDB2Zk1DLXBEWE1UeGNQSTV5WWZMS1Q2Z240R3hCX19Hb3dKN29BTWhzaGRsS3ppZDcwLWpCT3dHcnkteTRGN2lTZWFJMnkwTVFwTlpKZFFIZw?oc=5"
+    }
+   ],
+   "_k": [
+    "057fa761afe0"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Hypebeast",
+     "domain": "hypebeast.com",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQamtpZF9Vdk4wYUQ2dzYtZGUwZmp6RS14Z3Y2ejMxR3ZPMWtqSWtwWG92R2YzbDB2Zk1DLXBEWE1UeGNQSTV5WWZMS1Q2Z240R3hCX19Hb3dKN29BTWhzaGRsS3ppZDcwLWpCT3dHcnkteTRGN2lTZWFJMnkwTVFwTlpKZFFIZw?oc=5",
      "tier": 50
     }
    ]
@@ -6051,162 +6218,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "c1baf9d714ee",
-   "title": "Avengers: Doomsday, tutti i Funko Pop! per prepararsi al nuovo film Marvel",
-   "summary": "",
-   "published": "2026-12-10T10:04:40.000Z",
-   "updated": "2026-12-10T10:04:40.000Z",
-   "firstSeen": "2026-12-10T12:42:30.970Z",
-   "source": "Italia Top Games",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbVVEZEtEWUY0N3JNc2d1dFcwZTgtQl9fUUxxNmx4eDlyQ3pxR1puOW1FN0NTSU1ITGExcDFpV3pVSWt6SEdpdnIxRWptTWVuYnNaSWFabUxKaUpWLWkwUldVLWotc2drMkZMUjBsVlYxandQeldaWlJETmd2RFRjc3pQY3hjTFdsYnFwOFF4c1Z5a1lLWm9GczdkcmF2bFZNM2ZSUGw2SFhRZ290MFNhOXI0cEFNQ1duN0lPNTgtdHo?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Italia Top Games",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbVVEZEtEWUY0N3JNc2d1dFcwZTgtQl9fUUxxNmx4eDlyQ3pxR1puOW1FN0NTSU1ITGExcDFpV3pVSWt6SEdpdnIxRWptTWVuYnNaSWFabUxKaUpWLWkwUldVLWotc2drMkZMUjBsVlYxandQeldaWlJETmd2RFRjc3pQY3hjTFdsYnFwOFF4c1Z5a1lLWm9GczdkcmF2bFZNM2ZSUGw2SFhRZ290MFNhOXI0cEFNQ1duN0lPNTgtdHo?oc=5"
-    }
-   ],
-   "_k": [
-    "c1baf9d714ee"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Italia Top Games",
-     "domain": "italiatopgames.it",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbVVEZEtEWUY0N3JNc2d1dFcwZTgtQl9fUUxxNmx4eDlyQ3pxR1puOW1FN0NTSU1ITGExcDFpV3pVSWt6SEdpdnIxRWptTWVuYnNaSWFabUxKaUpWLWkwUldVLWotc2drMkZMUjBsVlYxandQeldaWlJETmd2RFRjc3pQY3hjTFdsYnFwOFF4c1Z5a1lLWm9GczdkcmF2bFZNM2ZSUGw2SFhRZ290MFNhOXI0cEFNQ1duN0lPNTgtdHo?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "d12c015fc7ea",
-   "title": "Avengers: Doomsday just confirmed a fan-favourite hero's return",
-   "summary": "",
-   "published": "2026-12-10T09:09:06.000Z",
-   "updated": "2026-12-10T09:09:06.000Z",
-   "firstSeen": "2026-12-10T11:06:30.347Z",
-   "source": "Empire",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaVZqTjAxb3N0VFRSRXpYY1AxQXBhZ0Z2VnhLMXU1WUxFOVNvZGVEdU5VODI5MjdpU1g5cjBOOVh2Skl0Rk9oRTJjU0U0akVqcnhWMEhIdE55NWZpMlhJNkx3OU01bEx0bDJOVWY2d3ltQlppdnVCMzRCV2lHdXJkMHY1dEJKSVFNSTdjeEMyeUMwa1BSRk5vYVVveS1IRFQ1X29kenQtTkdjZTBXdDExVFlaUkk1WU10eGJj?oc=5",
-   "label": "CONFERMATO",
-   "score": 75,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Empire",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaVZqTjAxb3N0VFRSRXpYY1AxQXBhZ0Z2VnhLMXU1WUxFOVNvZGVEdU5VODI5MjdpU1g5cjBOOVh2Skl0Rk9oRTJjU0U0akVqcnhWMEhIdE55NWZpMlhJNkx3OU01bEx0bDJOVWY2d3ltQlppdnVCMzRCV2lHdXJkMHY1dEJKSVFNSTdjeEMyeUMwa1BSRk5vYVVveS1IRFQ1X29kenQtTkdjZTBXdDExVFlaUkk1WU10eGJj?oc=5"
-    }
-   ],
-   "_k": [
-    "d12c015fc7ea"
-   ],
-   "_t": 70,
-   "_f": {
-    "confirm": true,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Empire",
-     "domain": "empireonline.com",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaVZqTjAxb3N0VFRSRXpYY1AxQXBhZ0Z2VnhLMXU1WUxFOVNvZGVEdU5VODI5MjdpU1g5cjBOOVh2Skl0Rk9oRTJjU0U0akVqcnhWMEhIdE55NWZpMlhJNkx3OU01bEx0bDJOVWY2d3ltQlppdnVCMzRCV2lHdXJkMHY1dEJKSVFNSTdjeEMyeUMwa1BSRk5vYVVveS1IRFQ1X29kenQtTkdjZTBXdDExVFlaUkk1WU10eGJj?oc=5",
-     "tier": 70
-    }
-   ]
-  },
-  {
-   "id": "1683bff08ad8",
-   "title": "Iman Vellani ritorna come Ms. Marvel in Avengers: Doomsday",
-   "summary": "",
-   "published": "2026-12-10T09:06:27.000Z",
-   "updated": "2026-12-10T09:06:27.000Z",
-   "firstSeen": "2026-12-10T09:17:03.677Z",
-   "source": "Lo Spazio Bianco",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeHE1bzAyMFVYY0dJUDFMVkVKcHZSakxEWFJPSWdINVRlaWZFVG1ubWRDa3RiSlRVRGd2Q044YmUtR3VhSl9Wd3hkeld5aWphMmhLYzdXZFFPQ0hfS1VqLXdQcFV4Nlg0OFZDNFp6V3ppTnl2UlNkWndLcTRBb2JwOUlPclRFQTRjRlJtTjBIX0c?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Lo Spazio Bianco",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeHE1bzAyMFVYY0dJUDFMVkVKcHZSakxEWFJPSWdINVRlaWZFVG1ubWRDa3RiSlRVRGd2Q044YmUtR3VhSl9Wd3hkeld5aWphMmhLYzdXZFFPQ0hfS1VqLXdQcFV4Nlg0OFZDNFp6V3ppTnl2UlNkWndLcTRBb2JwOUlPclRFQTRjRlJtTjBIX0c?oc=5"
-    }
-   ],
-   "_k": [
-    "1683bff08ad8"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Lo Spazio Bianco",
-     "domain": "lospaziobianco.it",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeHE1bzAyMFVYY0dJUDFMVkVKcHZSakxEWFJPSWdINVRlaWZFVG1ubWRDa3RiSlRVRGd2Q044YmUtR3VhSl9Wd3hkeld5aWphMmhLYzdXZFFPQ0hfS1VqLXdQcFV4Nlg0OFZDNFp6V3ppTnl2UlNkWndLcTRBb2JwOUlPclRFQTRjRlJtTjBIX0c?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "e8e10d3ca0d3",
-   "title": "Avengers: Doomsday full cast guide: Every Marvel return, cameo, and surprise confirmed",
-   "summary": "",
-   "published": "2026-12-10T09:05:02.000Z",
-   "updated": "2026-12-10T09:05:02.000Z",
-   "firstSeen": "2026-12-11T00:51:18.798Z",
-   "source": "Bam Smack Pow",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUzhrV2s5VEZRSGNGZk9HZVo1RXpmdlY0VW5JVGNKUUZWb2dpbTNncm1yMjJhX0cwX1JFcVljOERPSW9yTjlhU0RWdTRGN0dSMTJCZWE4b2VDem9mYU5FS3h3WERTU0s1UTJZSGc3Y08tV1ZYcXFPVFpmN2VZck5Zcnc0VkZIZTE1X0ROczJ4RHR0YVdHaXNDV0xCU0hIWjg?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Bam Smack Pow",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUzhrV2s5VEZRSGNGZk9HZVo1RXpmdlY0VW5JVGNKUUZWb2dpbTNncm1yMjJhX0cwX1JFcVljOERPSW9yTjlhU0RWdTRGN0dSMTJCZWE4b2VDem9mYU5FS3h3WERTU0s1UTJZSGc3Y08tV1ZYcXFPVFpmN2VZck5Zcnc0VkZIZTE1X0ROczJ4RHR0YVdHaXNDV0xCU0hIWjg?oc=5"
-    }
-   ],
-   "_k": [
-    "e8e10d3ca0d3"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Bam Smack Pow",
-     "domain": "bamsmackpow.com",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUzhrV2s5VEZRSGNGZk9HZVo1RXpmdlY0VW5JVGNKUUZWb2dpbTNncm1yMjJhX0cwX1JFcVljOERPSW9yTjlhU0RWdTRGN0dSMTJCZWE4b2VDem9mYU5FS3h3WERTU0s1UTJZSGc3Y08tV1ZYcXFPVFpmN2VZck5Zcnc0VkZIZTE1X0ROczJ4RHR0YVdHaXNDV0xCU0hIWjg?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6231,13 +6242,13 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 95
+   "kept": 97
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 41,
-   "kept": 34
+   "read": 40,
+   "kept": 33
   },
   {
    "name": "Google News IT",
@@ -6259,7 +6270,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
