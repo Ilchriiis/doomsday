@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-12T17:49:19.715Z",
+ "generatedAt": "2026-12-12T19:14:54.040Z",
  "items": [
+  {
+   "id": "d5910ecde204",
+   "title": "7 Characters Most Likely To Die in 'Avengers: Doomsday,' Ranked",
+   "summary": "Avengers: Doomsday will set Marvel’s greatest heroes against Doctor Doom, but it’s highly likely that some characters won’t survive the fight.",
+   "published": "2026-12-12T18:52:12.000Z",
+   "updated": "2026-12-12T18:52:12.000Z",
+   "firstSeen": "2026-12-12T19:14:54.040Z",
+   "source": "Collider",
+   "link": "https://collider.com/avengers-doomsday-deaths-likely-ranked/",
+   "label": "RUMOR",
+   "score": 46,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/avengers-doomsday-deaths-likely-ranked/"
+    }
+   ],
+   "_k": [
+    "d5910ecde204"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/avengers-doomsday-deaths-likely-ranked/",
+     "tier": 65
+    }
+   ]
+  },
   {
    "id": "56e95ff8756f",
    "title": "Robert Downey Jr. on 'Avengers: Doomsday' and Gwyneth Paltrow's Return",
@@ -6168,57 +6207,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "070853042610",
-   "title": "Major MCU Disney+ Hero Seemingly Confirmed For Avengers: Doomsday Return After 3 Years Absence",
-   "summary": "As Avengers: Doomsday opens this month, another beloved Marvel Cinematic Universe superhero has been seemingly confirmed to return for the film.",
-   "published": "2026-12-10T08:26:02.000Z",
-   "updated": "2026-12-10T08:26:02.000Z",
-   "firstSeen": "2026-12-10T09:17:03.677Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-iman-vellani-ms-marvel-return/",
-   "label": "RUMOR",
-   "score": 52,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-iman-vellani-ms-marvel-return/"
-    },
-    {
-     "name": "ScreenRant",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5YWgxTjEtR2hyUHJybDNBN1pPZ2pIUGxXbmppNjlsLXZKa01OeHhCa0hROUpPTkN4bmdnNmVOWEpDcE84RnZZTFh0ZWlGekhvVFpnVTRmWDNpcl9GQlVvRWZsTHpKMnlkdVg2VDNocnFDYlNGSFVSVnR2SQ?oc=5"
-    }
-   ],
-   "_k": [
-    "070853042610",
-    "7f0ae3bc1c50",
-    "69c82dcdf497"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": true,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-iman-vellani-ms-marvel-return/",
-     "tier": 60
-    },
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5YWgxTjEtR2hyUHJybDNBN1pPZ2pIUGxXbmppNjlsLXZKa01OeHhCa0hROUpPTkN4bmdnNmVOWEpDcE84RnZZTFh0ZWlGekhvVFpnVTRmWDNpcl9GQlVvRWZsTHpKMnlkdVg2VDNocnFDYlNGSFVSVnR2SQ?oc=5",
-     "tier": 60
-    }
-   ]
   }
  ],
  "status": [
@@ -6231,7 +6219,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Deadline",
@@ -6243,7 +6231,7 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 96
+   "kept": 95
   },
   {
    "name": "Google News EN leak",
@@ -6255,7 +6243,7 @@
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 99
+   "kept": 98
   },
   {
    "name": "r/marvelstudios",
