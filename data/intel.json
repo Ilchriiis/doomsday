@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T15:34:59.535Z",
+ "generatedAt": "2026-12-12T16:46:35.380Z",
  "items": [
   {
    "id": "e212400954c8",
@@ -231,6 +231,45 @@
      "name": "HyNerd",
      "domain": "hynerd.it",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43Q214WFdQRC1QMUJxdUNaQXQ4M2ZZSXNORDdyY18teC1lZ0Z5eGZFX3BCa3Y1X202ZFRmS2pvbE5fRUR1WDhyTWFmY2hHU09ZVHc1UC1MeXlqaWJxaXdHTkZaVEFiSTBFSWc?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "4705c38a9f01",
+   "title": "Robert Downey Jr. prova a spiegare a Gwyneth Paltrow 'Avengers: Doomsday' e gli eventi del MCU in questo divertente video",
+   "summary": "",
+   "published": "2026-12-12T10:09:48.000Z",
+   "updated": "2026-12-12T10:09:48.000Z",
+   "firstSeen": "2026-12-12T16:46:35.380Z",
+   "source": "Comics Universe",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdjlCMWpjNExlem1lVi1Od1dIZDcydnhIQ0VkOEJmMVJqUDlKZWpaTmlDYkk1aElIM3QyeHM4dkR0UVhwSG0zc2l6ZEE2eWRaSkotZUZQcUpNRkMtTm1FMTh6VnNhTmpaVkU1eVNLdTlyTm1HTi12U2tMNmpacG5QS2RKeTBxLVUzNXlNYlp4RkpHQl9RZm9KTW5yYThid2xmRk93OWhWNW1yd3Rfbzg4Z2dnWDRrYjJhSTByU2hFaXM1V1EtNy04d2p5Q2lLZmJvQUVCWmh4MlBfMERyT3Uw?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Comics Universe",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdjlCMWpjNExlem1lVi1Od1dIZDcydnhIQ0VkOEJmMVJqUDlKZWpaTmlDYkk1aElIM3QyeHM4dkR0UVhwSG0zc2l6ZEE2eWRaSkotZUZQcUpNRkMtTm1FMTh6VnNhTmpaVkU1eVNLdTlyTm1HTi12U2tMNmpacG5QS2RKeTBxLVUzNXlNYlp4RkpHQl9RZm9KTW5yYThid2xmRk93OWhWNW1yd3Rfbzg4Z2dnWDRrYjJhSTByU2hFaXM1V1EtNy04d2p5Q2lLZmJvQUVCWmh4MlBfMERyT3Uw?oc=5"
+    }
+   ],
+   "_k": [
+    "4705c38a9f01"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Comics Universe",
+     "domain": "comicsuniverse.it",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdjlCMWpjNExlem1lVi1Od1dIZDcydnhIQ0VkOEJmMVJqUDlKZWpaTmlDYkk1aElIM3QyeHM4dkR0UVhwSG0zc2l6ZEE2eWRaSkotZUZQcUpNRkMtTm1FMTh6VnNhTmpaVkU1eVNLdTlyTm1HTi12U2tMNmpacG5QS2RKeTBxLVUzNXlNYlp4RkpHQl9RZm9KTW5yYThid2xmRk93OWhWNW1yd3Rfbzg4Z2dnWDRrYjJhSTByU2hFaXM1V1EtNy04d2p5Q2lLZmJvQUVCWmh4MlBfMERyT3Uw?oc=5",
      "tier": 50
     }
    ]
@@ -6158,55 +6197,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "da3d04ed52f7",
-   "title": "Uno sguardo al multiverso unito di Avengers: Doomsday",
-   "summary": "",
-   "published": "2026-12-10T08:00:49.000Z",
-   "updated": "2026-12-10T08:02:04.000Z",
-   "firstSeen": "2026-12-10T09:17:03.677Z",
-   "source": "N3rdcore",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04eG9wTVdfRDhwdnZEQVFJcURXU1hrdm1GWjRfMnR2cm83MkI2MjBhM3gwbVNnRHdVaU9LaTBRNFE1R0d4SEcwWHlUeVpOSl9WRXQ3cGJMTWJRTFI2TXhxMG93?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "N3rdcore",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Vak1qREhUbUFUOWFHRXN2Wm9SbElCMmhhd1N6X2o3UjdIb2wtanJKV2o3bnpybnBQamZwM3ZtVTVyS2pTclZDMFhFeGpNZ0tuUzJLcVFoR19wVF95?oc=5"
-    },
-    {
-     "name": "N3rdcore",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04eG9wTVdfRDhwdnZEQVFJcURXU1hrdm1GWjRfMnR2cm83MkI2MjBhM3gwbVNnRHdVaU9LaTBRNFE1R0d4SEcwWHlUeVpOSl9WRXQ3cGJMTWJRTFI2TXhxMG93?oc=5"
-    }
-   ],
-   "_k": [
-    "da3d04ed52f7"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "N3rdcore",
-     "domain": "n3rdcore.it",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Vak1qREhUbUFUOWFHRXN2Wm9SbElCMmhhd1N6X2o3UjdIb2wtanJKV2o3bnpybnBQamZwM3ZtVTVyS2pTclZDMFhFeGpNZ0tuUzJLcVFoR19wVF95?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "N3rdcore",
-     "domain": "n3rdcore.it",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04eG9wTVdfRDhwdnZEQVFJcURXU1hrdm1GWjRfMnR2cm83MkI2MjBhM3gwbVNnRHdVaU9LaTBRNFE1R0d4SEcwWHlUeVpOSl9WRXQ3cGJMTWJRTFI2TXhxMG93?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6231,13 +6221,13 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 95
+   "kept": 96
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 42,
-   "kept": 35
+   "read": 41,
+   "kept": 34
   },
   {
    "name": "Google News IT",
