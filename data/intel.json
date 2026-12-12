@@ -1,6 +1,95 @@
 {
- "generatedAt": "2026-12-12T16:46:35.380Z",
+ "generatedAt": "2026-12-12T17:49:19.715Z",
  "items": [
+  {
+   "id": "56e95ff8756f",
+   "title": "Robert Downey Jr. on 'Avengers: Doomsday' and Gwyneth Paltrow's Return",
+   "summary": "",
+   "published": "2026-12-11T16:00:00.000Z",
+   "updated": "2026-12-12T17:16:32.000Z",
+   "firstSeen": "2026-12-11T20:09:32.488Z",
+   "source": "Variety",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMWRSc0VEMFdsbXAwNTRQSVgwbTdPVklzOGxRSlhPa0xZVFpUUjB3ZXNNdVktRFFOYy1MVU5wY294SjUwV1l3RTZTMTZWNmI4bHV6bkpYNnZyTXQ2bm9CbWF0THFoa2U3eGJJUzIzcG0yN3RRbUlPV01fVHIwX1FtamRkUjY4NjRoTXdseTlCVjRRTGdFX2dwVkM3VXloMVBEYnlIZzFHUQ?oc=5",
+   "label": "RUMOR",
+   "score": 66,
+   "sourcesCount": 2,
+   "sources": [
+    {
+     "name": "Variety",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMWRSc0VEMFdsbXAwNTRQSVgwbTdPVklzOGxRSlhPa0xZVFpUUjB3ZXNNdVktRFFOYy1MVU5wY294SjUwV1l3RTZTMTZWNmI4bHV6bkpYNnZyTXQ2bm9CbWF0THFoa2U3eGJJUzIzcG0yN3RRbUlPV01fVHIwX1FtamRkUjY4NjRoTXdseTlCVjRRTGdFX2dwVkM3VXloMVBEYnlIZzFHUQ?oc=5"
+    },
+    {
+     "name": "MegaNerd",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVXlpT3EyQmZxSHpvNmRweERlSHdOTE1PQjNSY3IzQUp6OTlBZ3dYV180V0VOdFRYVDJjcG53cUZKeS1qelZqX0s0SUtDNXpvc09Sdk1YYjA0ZDhzTGNRYm9VTTA0UDBHbmhZLXNkNm8xTS1FWEgwRmRZWlNRbjRjOA?oc=5"
+    }
+   ],
+   "_k": [
+    "56e95ff8756f",
+    "f00adb8ea6e0"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Variety",
+     "domain": "variety.com",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMWRSc0VEMFdsbXAwNTRQSVgwbTdPVklzOGxRSlhPa0xZVFpUUjB3ZXNNdVktRFFOYy1MVU5wY294SjUwV1l3RTZTMTZWNmI4bHV6bkpYNnZyTXQ2bm9CbWF0THFoa2U3eGJJUzIzcG0yN3RRbUlPV01fVHIwX1FtamRkUjY4NjRoTXdseTlCVjRRTGdFX2dwVkM3VXloMVBEYnlIZzFHUQ?oc=5",
+     "tier": 80
+    },
+    {
+     "name": "MegaNerd",
+     "domain": "meganerd.it",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVXlpT3EyQmZxSHpvNmRweERlSHdOTE1PQjNSY3IzQUp6OTlBZ3dYV180V0VOdFRYVDJjcG53cUZKeS1qelZqX0s0SUtDNXpvc09Sdk1YYjA0ZDhzTGNRYm9VTTA0UDBHbmhZLXNkNm8xTS1FWEgwRmRZWlNRbjRjOA?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "c3f6cf2c6953",
+   "title": "Avengers: Doomsday’s Cast List Is Still Missing These 11 Marvel Characters",
+   "summary": "",
+   "published": "2026-12-12T17:00:17.000Z",
+   "updated": "2026-12-12T17:00:17.000Z",
+   "firstSeen": "2026-12-12T17:49:19.715Z",
+   "source": "Polygon.com",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pTlRfcTFmTEV4R1BDekdaVTl2dlVCcTRhTXJjN2Joc0RkX0pOcEZWOHRMc2I1cEF5Tmtsb0F1c2c3OVBYeTRvaURXUkUwSlNRTkVwMHhpSnp6UWhLdENMT0hfRW84VEFEZlNQcmpfQ2tJSmE5?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Polygon.com",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pTlRfcTFmTEV4R1BDekdaVTl2dlVCcTRhTXJjN2Joc0RkX0pOcEZWOHRMc2I1cEF5Tmtsb0F1c2c3OVBYeTRvaURXUkUwSlNRTkVwMHhpSnp6UWhLdENMT0hfRW84VEFEZlNQcmpfQ2tJSmE5?oc=5"
+    }
+   ],
+   "_k": [
+    "c3f6cf2c6953"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Polygon.com",
+     "domain": "polygon.com",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pTlRfcTFmTEV4R1BDekdaVTl2dlVCcTRhTXJjN2Joc0RkX0pOcEZWOHRMc2I1cEF5Tmtsb0F1c2c3OVBYeTRvaURXUkUwSlNRTkVwMHhpSnp6UWhLdENMT0hfRW84VEFEZlNQcmpfQ2tJSmE5?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "e212400954c8",
    "title": "Il Dunesday, la sfida tra Avengers: Doomsday e Dune – Parte 3, non è ancora iniziato ufficialmente ma gli Avengers sono già in vantaggio",
@@ -2336,45 +2425,6 @@
    ]
   },
   {
-   "id": "56e95ff8756f",
-   "title": "Robert Downey Jr. on 'Avengers: Doomsday' and Gwyneth Paltrow's Return",
-   "summary": "",
-   "published": "2026-12-11T16:00:00.000Z",
-   "updated": "2026-12-11T16:00:00.000Z",
-   "firstSeen": "2026-12-11T20:09:32.488Z",
-   "source": "Variety",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMWRSc0VEMFdsbXAwNTRQSVgwbTdPVklzOGxRSlhPa0xZVFpUUjB3ZXNNdVktRFFOYy1MVU5wY294SjUwV1l3RTZTMTZWNmI4bHV6bkpYNnZyTXQ2bm9CbWF0THFoa2U3eGJJUzIzcG0yN3RRbUlPV01fVHIwX1FtamRkUjY4NjRoTXdseTlCVjRRTGdFX2dwVkM3VXloMVBEYnlIZzFHUQ?oc=5",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Variety",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMWRSc0VEMFdsbXAwNTRQSVgwbTdPVklzOGxRSlhPa0xZVFpUUjB3ZXNNdVktRFFOYy1MVU5wY294SjUwV1l3RTZTMTZWNmI4bHV6bkpYNnZyTXQ2bm9CbWF0THFoa2U3eGJJUzIzcG0yN3RRbUlPV01fVHIwX1FtamRkUjY4NjRoTXdseTlCVjRRTGdFX2dwVkM3VXloMVBEYnlIZzFHUQ?oc=5"
-    }
-   ],
-   "_k": [
-    "56e95ff8756f"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMWRSc0VEMFdsbXAwNTRQSVgwbTdPVklzOGxRSlhPa0xZVFpUUjB3ZXNNdVktRFFOYy1MVU5wY294SjUwV1l3RTZTMTZWNmI4bHV6bkpYNnZyTXQ2bm9CbWF0THFoa2U3eGJJUzIzcG0yN3RRbUlPV01fVHIwX1FtamRkUjY4NjRoTXdseTlCVjRRTGdFX2dwVkM3VXloMVBEYnlIZzFHUQ?oc=5",
-     "tier": 80
-    }
-   ]
-  },
-  {
    "id": "1cf46cf11c66",
    "title": "Avengers: Doomsday il ritorno Marvel del Dottor Destino",
    "summary": "",
@@ -2905,24 +2955,29 @@
   },
   {
    "id": "0b7520a4e821",
-   "title": "‘Avengers: Doomsday’ Detailed Extended Footage Description: Steve Meets Loki, Avengers vs. X-Men, Doctor Doom and More",
+   "title": "‘Avengers: Doomsday’ Detailed Extended Footage Description: Steve Meets Loki, Avengers vs. X-Men, Doom and Xavier",
    "summary": "",
-   "published": "2026-12-11T10:57:00.000Z",
+   "published": "2026-12-11T05:27:17.000Z",
    "updated": "2026-12-11T10:57:00.000Z",
    "firstSeen": "2026-12-12T00:07:47.459Z",
-   "source": "Maxblizz",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lWDQ4WGdNX3VrczdrR0lMZEQtMk0xT1EzeUticVI0b2xnaUNpRmZwOGJRNjg0WEl1NW01N0t2OV95bWIyQ3MySmdzUk5ITEFBQk5zT3pVdDlZYW5SaWF4NE1WSXZpcmVLckNrWW1mZ0xyODBudFE?oc=5",
+   "source": "Nexus Point News",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOUkyeV9nRFhxRGM4dEFDclYxUWRfRDBiSzByN0xJa1JXc2d2TW16c0xZcTByNEdyTnhHSlhGdEZHSWNhRjhZZG1Wc1ZzZXNiTE1CSG1la1FHQVpOc3lFTFlDTkVqLW5SSFBHRmIxYkFQSmlGaHRMVWp1Vmo2THFnQ3lZcklDd2d5aEJEX21COHVLN3IwYXlndVVYalhUbU1OelB6akRid0dLdWVObFFkUVVCa2xjdGRXWmcwZHpZcko3T0VSMmNtSUtyNEliU2c?oc=5",
    "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
+   "score": 45,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "Maxblizz",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lWDQ4WGdNX3VrczdrR0lMZEQtMk0xT1EzeUticVI0b2xnaUNpRmZwOGJRNjg0WEl1NW01N0t2OV95bWIyQ3MySmdzUk5ITEFBQk5zT3pVdDlZYW5SaWF4NE1WSXZpcmVLckNrWW1mZ0xyODBudFE?oc=5"
+    },
+    {
+     "name": "Nexus Point News",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOUkyeV9nRFhxRGM4dEFDclYxUWRfRDBiSzByN0xJa1JXc2d2TW16c0xZcTByNEdyTnhHSlhGdEZHSWNhRjhZZG1Wc1ZzZXNiTE1CSG1la1FHQVpOc3lFTFlDTkVqLW5SSFBHRmIxYkFQSmlGaHRMVWp1Vmo2THFnQ3lZcklDd2d5aEJEX21COHVLN3IwYXlndVVYalhUbU1OelB6akRid0dLdWVObFFkUVVCa2xjdGRXWmcwZHpZcko3T0VSMmNtSUtyNEliU2c?oc=5"
     }
    ],
    "_k": [
-    "0b7520a4e821"
+    "0b7520a4e821",
+    "4660e66cfc86"
    ],
    "_t": 50,
    "_f": {
@@ -2938,6 +2993,12 @@
      "name": "Maxblizz",
      "domain": "maxblizz.com",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lWDQ4WGdNX3VrczdrR0lMZEQtMk0xT1EzeUticVI0b2xnaUNpRmZwOGJRNjg0WEl1NW01N0t2OV95bWIyQ3MySmdzUk5ITEFBQk5zT3pVdDlZYW5SaWF4NE1WSXZpcmVLckNrWW1mZ0xyODBudFE?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Nexus Point News",
+     "domain": "nexuspointnews.com",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOUkyeV9nRFhxRGM4dEFDclYxUWRfRDBiSzByN0xJa1JXc2d2TW16c0xZcTByNEdyTnhHSlhGdEZHSWNhRjhZZG1Wc1ZzZXNiTE1CSG1la1FHQVpOc3lFTFlDTkVqLW5SSFBHRmIxYkFQSmlGaHRMVWp1Vmo2THFnQ3lZcklDd2d5aEJEX21COHVLN3IwYXlndVVYalhUbU1OelB6akRid0dLdWVObFFkUVVCa2xjdGRXWmcwZHpZcko3T0VSMmNtSUtyNEliU2c?oc=5",
      "tier": 50
     }
    ]
@@ -6156,45 +6217,6 @@
      "domain": "screenrant.com",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5YWgxTjEtR2hyUHJybDNBN1pPZ2pIUGxXbmppNjlsLXZKa01OeHhCa0hROUpPTkN4bmdnNmVOWEpDcE84RnZZTFh0ZWlGekhvVFpnVTRmWDNpcl9GQlVvRWZsTHpKMnlkdVg2VDNocnFDYlNGSFVSVnR2SQ?oc=5",
      "tier": 60
-    }
-   ]
-  },
-  {
-   "id": "a1da342611da",
-   "title": "Robert Downey Jr. racconta Avengers: Doomsday",
-   "summary": "",
-   "published": "2026-12-10T08:12:49.000Z",
-   "updated": "2026-12-10T08:12:49.000Z",
-   "firstSeen": "2026-12-10T09:17:03.677Z",
-   "source": "Cinematografo",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdHlDNlhlVHdMODJndkJNdXFhZTZ2ZFF5LXptRlJGdjlHYXYzZERNRzJHZzFTZnRJOW53UVdSNk9rWk16aFl4WjViNDZ0SjVPS3ZHeUExMDVTY0daNWxXemN5RG1yeWJraWZIVW1xQmlIYXBlNVl4X0FyamJ6WUE4UVo3QUNGYUhVbGlCNWJhXzY?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Cinematografo",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdHlDNlhlVHdMODJndkJNdXFhZTZ2ZFF5LXptRlJGdjlHYXYzZERNRzJHZzFTZnRJOW53UVdSNk9rWk16aFl4WjViNDZ0SjVPS3ZHeUExMDVTY0daNWxXemN5RG1yeWJraWZIVW1xQmlIYXBlNVl4X0FyamJ6WUE4UVo3QUNGYUhVbGlCNWJhXzY?oc=5"
-    }
-   ],
-   "_k": [
-    "a1da342611da"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Cinematografo",
-     "domain": "cinematografo.it",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdHlDNlhlVHdMODJndkJNdXFhZTZ2ZFF5LXptRlJGdjlHYXYzZERNRzJHZzFTZnRJOW53UVdSNk9rWk16aFl4WjViNDZ0SjVPS3ZHeUExMDVTY0daNWxXemN5RG1yeWJraWZIVW1xQmlIYXBlNVl4X0FyamJ6WUE4UVo3QUNGYUhVbGlCNWJhXzY?oc=5",
-     "tier": 50
     }
    ]
   }
