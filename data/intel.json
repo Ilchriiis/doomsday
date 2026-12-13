@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-12T23:04:58.276Z",
+ "generatedAt": "2026-12-13T00:11:30.974Z",
  "items": [
+  {
+   "id": "1b011dc87d09",
+   "title": "Every Young Avengers Member Confirmed For Doomsday, Ranked By Power",
+   "summary": "Marvel has officially confirmed key Young Avengers heroes are back in Doomsday - but how powerful are these new, younger superheroes?",
+   "published": "2026-12-12T23:25:18.000Z",
+   "updated": "2026-12-12T23:25:18.000Z",
+   "firstSeen": "2026-12-13T00:11:30.974Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-young-avengers-ranked/",
+   "label": "RUMOR",
+   "score": 52,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-young-avengers-ranked/"
+    }
+   ],
+   "_k": [
+    "1b011dc87d09"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": true,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-young-avengers-ranked/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "82bac3ce73ee",
    "title": "La star di Avengers: Doomsday Robert Downey Jr. è Dottor Destino, scelta «disperata» smentita dalle stime",
@@ -115,6 +154,45 @@
      "domain": "screenrant.com",
      "link": "https://screenrant.com/video/doctor-doom-may-be-collecting-avengers-like-infinity-stones/",
      "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "62b2baae15a3",
+   "title": "Avengers: Doomsday, tutto quello che c’è da sapere sui tre universi che vedremo nel film",
+   "summary": "",
+   "published": "2026-12-12T19:20:11.000Z",
+   "updated": "2026-12-12T19:20:11.000Z",
+   "firstSeen": "2026-12-13T00:11:30.974Z",
+   "source": "www.moviestruckers.it",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbDA0ZDdRdkxzaU9EbnBPa28xd01SV0xBT0c5N2xZNktfYlZFcGRaRHNRQnJUMk9PeHdZMGszcEVNcXlQaGdGSlJ2eTVCUmNvV2tFNEk2OE81clI2djNHNG0wVVdZd0QwRXZIRUFTYk15NVNpd1hyZ1hUa0tSZVdodURTMFRuRXVjWFQ1M0NDc2V1Q09nSjFHdVdUOWJOcDg1WGQ5ZHR4eEdBYlBnRnRpeEY4QUpvQQ?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "www.moviestruckers.it",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbDA0ZDdRdkxzaU9EbnBPa28xd01SV0xBT0c5N2xZNktfYlZFcGRaRHNRQnJUMk9PeHdZMGszcEVNcXlQaGdGSlJ2eTVCUmNvV2tFNEk2OE81clI2djNHNG0wVVdZd0QwRXZIRUFTYk15NVNpd1hyZ1hUa0tSZVdodURTMFRuRXVjWFQ1M0NDc2V1Q09nSjFHdVdUOWJOcDg1WGQ5ZHR4eEdBYlBnRnRpeEY4QUpvQQ?oc=5"
+    }
+   ],
+   "_k": [
+    "62b2baae15a3"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "www.moviestruckers.it",
+     "domain": "moviestruckers.it",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbDA0ZDdRdkxzaU9EbnBPa28xd01SV0xBT0c5N2xZNktfYlZFcGRaRHNRQnJUMk9PeHdZMGszcEVNcXlQaGdGSlJ2eTVCUmNvV2tFNEk2OE81clI2djNHNG0wVVdZd0QwRXZIRUFTYk15NVNpd1hyZ1hUa0tSZVdodURTMFRuRXVjWFQ1M0NDc2V1Q09nSjFHdVdUOWJOcDg1WGQ5ZHR4eEdBYlBnRnRpeEY4QUpvQQ?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -956,6 +1034,45 @@
      "domain": "rainews.it",
      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQkVldjR0YWM4YUlFVk1haHQxTjNBV0pxdzJKWEtraTdrTjlkVFIxdVgwVVdBRTlRNFBVakJjdXFuRDFMNFZpekcxM3pJczBtMWI0b0Z1bjB5V292ZHFkWWFrekppSVpvZDFpVXBCTFE0S3NTYkhlQTdmZUZVa2EtVjlVRzNnaDY2YUczek9aSTd4V282MVA2NjVwMlpubV8yOVh2bllydk5NZHNYY0hmYXdRNGthX1N2WXRBZkxNVUkzcnEwZzlhaXJ2Szd4VkZqNUVIZFM2UlhCU3E5eTRmRWVYejg1SEVKVXRBcXdqSnc3SHdCUWllYlZ3ZlBnT03SAYQCQVVfeXFMTm1sNmdGNDFvVmNldEpjY0k3bDRjR2pzcFo5d0NFaVZZbWwyUGRDVGRMbGh1NDFDNm5qUXlEWmJybUQtMHNKVkhlcy1jWlRUNkZjUjlBWmxNbWRRNlB5bW16V1ljUFpva1RBSmFEcUFic1ZZa0FSM0xLQ0R0dE1RSnhUaW9KMzNCZHI2amhnaU1HSTJUWmU4NlJ0czljTFVrT19YZHdyOE5KclhmNWt2a09VLTJvSk9SQ1A1ZV9SdlByWkQxeVQ3SW9lS3BEYk1lR0h3aFRPRXZJSGZpcGpELWxrZzF4MGo0UXBEdnRFVWRyUzZxcmVxcjl4M0F3YVh0dFRIWUM?oc=5",
      "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "e21f38f7f11f",
+   "title": "Avengers: Doomsday è stato completato: \"Appena una settimana e mezza fa\"",
+   "summary": "",
+   "published": "2026-12-11T10:00:20.000Z",
+   "updated": "2026-12-12T08:01:56.000Z",
+   "firstSeen": "2026-12-11T10:26:16.218Z",
+   "source": "Movieplayer",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMUZObHpTLXRUZ3J0RlZVallkSW9uTXNXT3lNUDl1aFNFUUVBTmxYZkw2TkRmU1JYeXJ3SExJZ1M0XzlZS2t4UGVDd0ZZUXh4YWlCTk1zVnhqNzlibUpsaW1wZmE2Uk1MaWxKcmZZcnZZTHFNUzhWMnJ1cy1zR1M5dUVudjljZTJubkNuMXhWQTVtaUZjUTZtaXhvSXU?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Movieplayer",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMUZObHpTLXRUZ3J0RlZVallkSW9uTXNXT3lNUDl1aFNFUUVBTmxYZkw2TkRmU1JYeXJ3SExJZ1M0XzlZS2t4UGVDd0ZZUXh4YWlCTk1zVnhqNzlibUpsaW1wZmE2Uk1MaWxKcmZZcnZZTHFNUzhWMnJ1cy1zR1M5dUVudjljZTJubkNuMXhWQTVtaUZjUTZtaXhvSXU?oc=5"
+    }
+   ],
+   "_k": [
+    "e21f38f7f11f"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Movieplayer",
+     "domain": "movieplayer.it",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMUZObHpTLXRUZ3J0RlZVallkSW9uTXNXT3lNUDl1aFNFUUVBTmxYZkw2TkRmU1JYeXJ3SExJZ1M0XzlZS2t4UGVDd0ZZUXh4YWlCTk1zVnhqNzlibUpsaW1wZmE2Uk1MaWxKcmZZcnZZTHFNUzhWMnJ1cy1zR1M5dUVudjljZTJubkNuMXhWQTVtaUZjUTZtaXhvSXU?oc=5",
+     "tier": 55
     }
    ]
   },
@@ -3401,45 +3518,6 @@
      "domain": "nerdalquadrato.it",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0teVI5RzlmWHVpTUdBWGhqcHJOci1VV1UxOU1OMFp5SkxiY2NxZUp3NWpMQzQ3S3QzWkFObkJzcFBNSl9UaWFKbmJQODZLRnlsaEREU3F6UTB0SWhNNHpvaDFlSDVaZ3N4UzlwQ1JWRkRlN0k1Y3Jj?oc=5",
      "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "e21f38f7f11f",
-   "title": "Avengers: Doomsday è stato completato: \"Appena una settimana e mezza fa\"",
-   "summary": "",
-   "published": "2026-12-11T10:00:20.000Z",
-   "updated": "2026-12-11T10:01:56.000Z",
-   "firstSeen": "2026-12-11T10:26:16.218Z",
-   "source": "Movieplayer",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMUZObHpTLXRUZ3J0RlZVallkSW9uTXNXT3lNUDl1aFNFUUVBTmxYZkw2TkRmU1JYeXJ3SExJZ1M0XzlZS2t4UGVDd0ZZUXh4YWlCTk1zVnhqNzlibUpsaW1wZmE2Uk1MaWxKcmZZcnZZTHFNUzhWMnJ1cy1zR1M5dUVudjljZTJubkNuMXhWQTVtaUZjUTZtaXhvSXU?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Movieplayer",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMUZObHpTLXRUZ3J0RlZVallkSW9uTXNXT3lNUDl1aFNFUUVBTmxYZkw2TkRmU1JYeXJ3SExJZ1M0XzlZS2t4UGVDd0ZZUXh4YWlCTk1zVnhqNzlibUpsaW1wZmE2Uk1MaWxKcmZZcnZZTHFNUzhWMnJ1cy1zR1M5dUVudjljZTJubkNuMXhWQTVtaUZjUTZtaXhvSXU?oc=5"
-    }
-   ],
-   "_k": [
-    "e21f38f7f11f"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Movieplayer",
-     "domain": "movieplayer.it",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMUZObHpTLXRUZ3J0RlZVallkSW9uTXNXT3lNUDl1aFNFUUVBTmxYZkw2TkRmU1JYeXJ3SExJZ1M0XzlZS2t4UGVDd0ZZUXh4YWlCTk1zVnhqNzlibUpsaW1wZmE2Uk1MaWxKcmZZcnZZTHFNUzhWMnJ1cy1zR1M5dUVudjljZTJubkNuMXhWQTVtaUZjUTZtaXhvSXU?oc=5",
-     "tier": 55
     }
    ]
   },
@@ -6140,84 +6218,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "4dbc89485af0",
-   "title": "Avengers: Endgame to Doomsday - The Most Important Things That Happened Between the Movies",
-   "summary": "",
-   "published": "2026-12-10T13:00:00.000Z",
-   "updated": "2026-12-10T13:00:00.000Z",
-   "firstSeen": "2026-12-11T10:26:16.218Z",
-   "source": "IGN",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZWpxWDJIUmdsUmJEZXVTTlNZR2JFY1IzRkxibm5vVjllbjN6U1dEYmU1Y21jSm9OWEdCNHQ5Z3EwZGFKWFB0MFFyU0ZIenRJa3RVQ2h1WXFyQkkwRGdnaU5vVXFrTWhKRkltUEoteG9UUGFiQVd2R3dfbmo2cHF3a2FyQlVuVDhnLUh2ZEsxcFpZUjJxeFRoVjNLTUtRSHQtamRwRXhGVzc3LTFnTGNkanhLdGtQdlZyRDJ2VzVXYw?oc=5",
-   "label": "RUMOR",
-   "score": 49,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "IGN",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZWpxWDJIUmdsUmJEZXVTTlNZR2JFY1IzRkxibm5vVjllbjN6U1dEYmU1Y21jSm9OWEdCNHQ5Z3EwZGFKWFB0MFFyU0ZIenRJa3RVQ2h1WXFyQkkwRGdnaU5vVXFrTWhKRkltUEoteG9UUGFiQVd2R3dfbmo2cHF3a2FyQlVuVDhnLUh2ZEsxcFpZUjJxeFRoVjNLTUtRSHQtamRwRXhGVzc3LTFnTGNkanhLdGtQdlZyRDJ2VzVXYw?oc=5"
-    }
-   ],
-   "_k": [
-    "4dbc89485af0"
-   ],
-   "_t": 70,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "IGN",
-     "domain": "ign.com",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZWpxWDJIUmdsUmJEZXVTTlNZR2JFY1IzRkxibm5vVjllbjN6U1dEYmU1Y21jSm9OWEdCNHQ5Z3EwZGFKWFB0MFFyU0ZIenRJa3RVQ2h1WXFyQkkwRGdnaU5vVXFrTWhKRkltUEoteG9UUGFiQVd2R3dfbmo2cHF3a2FyQlVuVDhnLUh2ZEsxcFpZUjJxeFRoVjNLTUtRSHQtamRwRXhGVzc3LTFnTGNkanhLdGtQdlZyRDJ2VzVXYw?oc=5",
-     "tier": 70
-    }
-   ]
-  },
-  {
-   "id": "778959198ba7",
-   "title": "Avengers: Doomsday, il cast cresce ancora a pochi giorni dall'uscita! Annunciata un'altra star degli Young Avengers",
-   "summary": "",
-   "published": "2026-12-10T11:45:00.000Z",
-   "updated": "2026-12-10T11:45:00.000Z",
-   "firstSeen": "2026-12-10T12:42:30.970Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQlNSbE96dy1NeWcyT1JSRFlWeWI1bzQtVS15bFFpZ3ZtcndEZ2hLaW1YUGZyVW9rZ3h3WlczWWstTmY5bkNDck1qT2I3azNSMVJLSG1wc0Ytb0pfR1JRcnY5Y3pFQzJPUkZmTDRvVGtUSkppbWtOYnFmU3ZNSzdxc0kwNjhHTmlVWVVYc0Z3ckIwOC1RSU5jNzJyZjhTSzVYV1gyeExac2dVVXdlVnlLeVhGa293OXZWYTVFYTliYW5rdXc?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQlNSbE96dy1NeWcyT1JSRFlWeWI1bzQtVS15bFFpZ3ZtcndEZ2hLaW1YUGZyVW9rZ3h3WlczWWstTmY5bkNDck1qT2I3azNSMVJLSG1wc0Ytb0pfR1JRcnY5Y3pFQzJPUkZmTDRvVGtUSkppbWtOYnFmU3ZNSzdxc0kwNjhHTmlVWVVYc0Z3ckIwOC1RSU5jNzJyZjhTSzVYV1gyeExac2dVVXdlVnlLeVhGa293OXZWYTVFYTliYW5rdXc?oc=5"
-    }
-   ],
-   "_k": [
-    "778959198ba7"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQlNSbE96dy1NeWcyT1JSRFlWeWI1bzQtVS15bFFpZ3ZtcndEZ2hLaW1YUGZyVW9rZ3h3WlczWWstTmY5bkNDck1qT2I3azNSMVJLSG1wc0Ytb0pfR1JRcnY5Y3pFQzJPUkZmTDRvVGtUSkppbWtOYnFmU3ZNSzdxc0kwNjhHTmlVWVVYc0Z3ckIwOC1RSU5jNzJyZjhTSzVYV1gyeExac2dVVXdlVnlLeVhGa293OXZWYTVFYTliYW5rdXc?oc=5",
-     "tier": 55
-    }
-   ]
   }
  ],
  "status": [
@@ -6242,7 +6242,7 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 97
+   "kept": 96
   },
   {
    "name": "Google News EN leak",
@@ -6254,7 +6254,7 @@
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 99
+   "kept": 98
   },
   {
    "name": "r/marvelstudios",
@@ -6270,7 +6270,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
