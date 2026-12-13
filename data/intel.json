@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T06:37:25.773Z",
+ "generatedAt": "2026-12-13T08:47:31.654Z",
  "items": [
   {
    "id": "1d730e9d93ec",
@@ -82,23 +82,28 @@
   {
    "id": "4604f91413d4",
    "title": "New Avengers: Doomsday’s Release May Have Just Spoiled Its Shocking Ending",
-   "summary": "Marvel Studios may have just spoiled the ending of Avengers: Doomsday with a new release ahead of the film's highly anticipated premiere.",
-   "published": "2026-12-13T03:19:18.000Z",
+   "summary": "",
+   "published": "2026-12-13T03:19:00.000Z",
    "updated": "2026-12-13T03:19:18.000Z",
    "firstSeen": "2026-12-13T04:11:51.684Z",
    "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-soundtrack-release-spoiled-ending/",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNVVTZ3AwN2otSEdjSlU3blVYZUdONk0wdDlRZllkV25pdjQxdzFCM25xSms1YTZzaS1xLXlVMmpLTUVScGFFdFRnWnZFajEzUm5KWERQMmtJYTNJWkc4eF9BNGRrQ3B6RFRQT1RFZW9rOFIxLUY0dmdIeVJhU043NQ?oc=5",
    "label": "RUMOR",
    "score": 42,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "ScreenRant",
      "link": "https://screenrant.com/avengers-doomsday-soundtrack-release-spoiled-ending/"
+    },
+    {
+     "name": "ScreenRant",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNVVTZ3AwN2otSEdjSlU3blVYZUdONk0wdDlRZllkV25pdjQxdzFCM25xSms1YTZzaS1xLXlVMmpLTUVScGFFdFRnWnZFajEzUm5KWERQMmtJYTNJWkc4eF9BNGRrQ3B6RFRQT1RFZW9rOFIxLUY0dmdIeVJhU043NQ?oc=5"
     }
    ],
    "_k": [
-    "4604f91413d4"
+    "4604f91413d4",
+    "eb019a1dc5f3"
    ],
    "_t": 60,
    "_f": {
@@ -114,6 +119,12 @@
      "name": "ScreenRant",
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-doomsday-soundtrack-release-spoiled-ending/",
+     "tier": 60
+    },
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNVVTZ3AwN2otSEdjSlU3blVYZUdONk0wdDlRZllkV25pdjQxdzFCM25xSms1YTZzaS1xLXlVMmpLTUVScGFFdFRnWnZFajEzUm5KWERQMmtJYTNJWkc4eF9BNGRrQ3B6RFRQT1RFZW9rOFIxLUY0dmdIeVJhU043NQ?oc=5",
      "tier": 60
     }
    ]
@@ -3621,6 +3632,85 @@
    ]
   },
   {
+   "id": "235ab16cfd4f",
+   "title": "Avengers: Doomsday Rumor Reveals Another Last-Minute Cast Addition X-Men Fans Will Love",
+   "summary": "",
+   "published": "2026-12-10T23:25:11.000Z",
+   "updated": "2026-12-11T12:28:31.000Z",
+   "firstSeen": "2026-12-11T00:51:18.798Z",
+   "source": "AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc2xvSjVEdkF1NTVfZkR1QkdId0dUZUlWNFpuSXVSaTExdnZOZnlLMVZRVTdxbDZRNGlPVjVoalFGZkg1S3ZWdENYTFBjaGk2YjNMcE5VUExzZjRjWlFteGdmdmZVZ0l2ZkRvMVR6UzAwd2Rtc0dtdmdRRU9MVkJkcGpYX0MydGJadFQ4?oc=5",
+   "label": "RUMOR",
+   "score": 57,
+   "sourcesCount": 5,
+   "sources": [
+    {
+     "name": "AOL.com",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc2xvSjVEdkF1NTVfZkR1QkdId0dUZUlWNFpuSXVSaTExdnZOZnlLMVZRVTdxbDZRNGlPVjVoalFGZkg1S3ZWdENYTFBjaGk2YjNMcE5VUExzZjRjWlFteGdmdmZVZ0l2ZkRvMVR6UzAwd2Rtc0dtdmdRRU9MVkJkcGpYX0MydGJadFQ4?oc=5"
+    },
+    {
+     "name": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOEZPX3N4a3NfUmZDemVpZWhmVjJiRlZycUhWUGRpdER3Y05vODFWYUlBYnhYaWRuNWRxOVdUYS1PUW1XSl8wLVMtYmpPTVZfdC1qdFRtdHJOeHNQNHVHNGhKZi1hckh5bmtuVzUtSFROUmVIdTNzbFBoVWdRYmk2cGZWUllEZ29VcGFCYlRXelk4bHhEY2tGbkpGS0tNQnIwSHdxNmI1VmtHdw?oc=5"
+    },
+    {
+     "name": "SuperHeroHype",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMGJrMWk5X1dvdWZSN01lWlNQRzhrcTF0aWRMYVgxODRVUTlBeTRNbkFEb3hmYVg0amh5SUJjV2tOWmdSOWRfSmRPRnhMTDlmU1IzRnJseDg2SFZ6VlUyX0M1YThjeDl3bmFhUEtDZnVjbDZqb2Jmd3JSbTJsakdpZEdPVDJDSExnaVRfVm0wRDVMb3A5V3k3SDUxN2dQWXhJTW8tZkZuWFJteGhwZlHSAbMBQVVfeXFMTkNzMko5d192MlVIa0RrWlRFajdYWllEZ1ZBT2hEem0tS0FCODhTRklOTEhIODNxWE1XMGx4UTN6QjA1YURCSzBqZW45NTB4b3o2OHhWYWUtZ0h0UzJCWkhBS01KSFE2VC1uUDR2NmtSYWtsbmNaUXV2cWRiaUsxSVlRTXl3ejlqN2VrNVRzOF9IV2l4SWhQYy1VcTVvSHEzUk9jR3ZMNldtTGp1WWphRnBtM2s?oc=5"
+    },
+    {
+     "name": "AOL.com",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2VsUF9lVmNYTU1BMF9EU2pFdmtRT0xVS3RVM05iTlo0ZExveDd5RFlFSU5IVldVa3NiU3lCNGg5aUdyS1JjWkdDVVBUZFJsaXNGM1pIdDZHU2xnMlozeEkwRTFiOUNwZ0tMM25XdEJkeUo3eFEzRm9rMFlxNDQ1M2trdVV6QkxVbVo4?oc=5"
+    },
+    {
+     "name": "NewsBreak: Local News & Alerts",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOXUxTk8xOFlvcGphTlBkOHB3SGNXeEZna2E0VmNxWnJENFBTdlV0NjRkaFpKV1YzcERjYXJ5cW9kNW5GMnhSWnJsZUR1TmZ4V1VjYWtXakg3RF9YZFFVeHBJeGRfYTNDX0JoTWtRRDMwMGFjbVNrSm40ZkdMYUMzRk9OU003QkFkTmtEeFlNcmd0cnJvMTVHa1lMRlJIbjFOMGFZQmJJbUxLM2dhTkFLTHh1STF6bkttc0ZYQ25naW51WjJLRUctR2lHWjBrMHB3VDhSUUJKRkxvZHUy?oc=5"
+    }
+   ],
+   "_k": [
+    "235ab16cfd4f"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": true,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "AOL.com",
+     "domain": "aol.com",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc2xvSjVEdkF1NTVfZkR1QkdId0dUZUlWNFpuSXVSaTExdnZOZnlLMVZRVTdxbDZRNGlPVjVoalFGZkg1S3ZWdENYTFBjaGk2YjNMcE5VUExzZjRjWlFteGdmdmZVZ0l2ZkRvMVR6UzAwd2Rtc0dtdmdRRU9MVkJkcGpYX0MydGJadFQ4?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Yahoo",
+     "domain": "yahoo.com",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOEZPX3N4a3NfUmZDemVpZWhmVjJiRlZycUhWUGRpdER3Y05vODFWYUlBYnhYaWRuNWRxOVdUYS1PUW1XSl8wLVMtYmpPTVZfdC1qdFRtdHJOeHNQNHVHNGhKZi1hckh5bmtuVzUtSFROUmVIdTNzbFBoVWdRYmk2cGZWUllEZ29VcGFCYlRXelk4bHhEY2tGbkpGS0tNQnIwSHdxNmI1VmtHdw?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "SuperHeroHype",
+     "domain": "superherohype.com",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMGJrMWk5X1dvdWZSN01lWlNQRzhrcTF0aWRMYVgxODRVUTlBeTRNbkFEb3hmYVg0amh5SUJjV2tOWmdSOWRfSmRPRnhMTDlmU1IzRnJseDg2SFZ6VlUyX0M1YThjeDl3bmFhUEtDZnVjbDZqb2Jmd3JSbTJsakdpZEdPVDJDSExnaVRfVm0wRDVMb3A5V3k3SDUxN2dQWXhJTW8tZkZuWFJteGhwZlHSAbMBQVVfeXFMTkNzMko5d192MlVIa0RrWlRFajdYWllEZ1ZBT2hEem0tS0FCODhTRklOTEhIODNxWE1XMGx4UTN6QjA1YURCSzBqZW45NTB4b3o2OHhWYWUtZ0h0UzJCWkhBS01KSFE2VC1uUDR2NmtSYWtsbmNaUXV2cWRiaUsxSVlRTXl3ejlqN2VrNVRzOF9IV2l4SWhQYy1VcTVvSHEzUk9jR3ZMNldtTGp1WWphRnBtM2s?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "AOL.com",
+     "domain": "aol.com",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2VsUF9lVmNYTU1BMF9EU2pFdmtRT0xVS3RVM05iTlo0ZExveDd5RFlFSU5IVldVa3NiU3lCNGg5aUdyS1JjWkdDVVBUZFJsaXNGM1pIdDZHU2xnMlozeEkwRTFiOUNwZ0tMM25XdEJkeUo3eFEzRm9rMFlxNDQ1M2trdVV6QkxVbVo4?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "NewsBreak: Local News & Alerts",
+     "domain": "newsbreak.com",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOXUxTk8xOFlvcGphTlBkOHB3SGNXeEZna2E0VmNxWnJENFBTdlV0NjRkaFpKV1YzcERjYXJ5cW9kNW5GMnhSWnJsZUR1TmZ4V1VjYWtXakg3RF9YZFFVeHBJeGRfYTNDX0JoTWtRRDMwMGFjbVNrSm40ZkdMYUMzRk9OU003QkFkTmtEeFlNcmd0cnJvMTVHa1lMRlJIbjFOMGFZQmJJbUxLM2dhTkFLTHh1STF6bkttc0ZYQ25naW51WjJLRUctR2lHWjBrMHB3VDhSUUJKRkxvZHUy?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "d892337a9de5",
    "title": "Who is Doctor Doom? What to know before ‘Avengers: Doomsday’",
    "summary": "",
@@ -4528,75 +4618,6 @@
      "name": "Houston Chronicle",
      "domain": "houstonchronicle.com",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSkNvNklCUGFmWjJ0RUxzREQ0QWpoVkRlS2lnbW9yejdkQ0QxRHRDekczMTBuNTdVVE1sMVpjaXd4Y2RrN2RVdEhGR0hCckdlRVpZN1pONHNPZlNmekxOWmZMUmpYamRZUF9MXzhNSjNpM0F3Sk85cEZTamI3enhFNFVmdFBLUjZobXdzQUdPMGdJai1hVzVnQV9WM2ljVHluS3BNa1JHX1gzYUk?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "235ab16cfd4f",
-   "title": "Avengers: Doomsday Rumor Reveals Another Last-Minute Cast Addition X-Men Fans Will Love",
-   "summary": "",
-   "published": "2026-12-10T23:25:11.000Z",
-   "updated": "2026-12-10T23:30:54.000Z",
-   "firstSeen": "2026-12-11T00:51:18.798Z",
-   "source": "AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc2xvSjVEdkF1NTVfZkR1QkdId0dUZUlWNFpuSXVSaTExdnZOZnlLMVZRVTdxbDZRNGlPVjVoalFGZkg1S3ZWdENYTFBjaGk2YjNMcE5VUExzZjRjWlFteGdmdmZVZ0l2ZkRvMVR6UzAwd2Rtc0dtdmdRRU9MVkJkcGpYX0MydGJadFQ4?oc=5",
-   "label": "RUMOR",
-   "score": 47,
-   "sourcesCount": 4,
-   "sources": [
-    {
-     "name": "AOL.com",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc2xvSjVEdkF1NTVfZkR1QkdId0dUZUlWNFpuSXVSaTExdnZOZnlLMVZRVTdxbDZRNGlPVjVoalFGZkg1S3ZWdENYTFBjaGk2YjNMcE5VUExzZjRjWlFteGdmdmZVZ0l2ZkRvMVR6UzAwd2Rtc0dtdmdRRU9MVkJkcGpYX0MydGJadFQ4?oc=5"
-    },
-    {
-     "name": "Yahoo",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOEZPX3N4a3NfUmZDemVpZWhmVjJiRlZycUhWUGRpdER3Y05vODFWYUlBYnhYaWRuNWRxOVdUYS1PUW1XSl8wLVMtYmpPTVZfdC1qdFRtdHJOeHNQNHVHNGhKZi1hckh5bmtuVzUtSFROUmVIdTNzbFBoVWdRYmk2cGZWUllEZ29VcGFCYlRXelk4bHhEY2tGbkpGS0tNQnIwSHdxNmI1VmtHdw?oc=5"
-    },
-    {
-     "name": "SuperHeroHype",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMGJrMWk5X1dvdWZSN01lWlNQRzhrcTF0aWRMYVgxODRVUTlBeTRNbkFEb3hmYVg0amh5SUJjV2tOWmdSOWRfSmRPRnhMTDlmU1IzRnJseDg2SFZ6VlUyX0M1YThjeDl3bmFhUEtDZnVjbDZqb2Jmd3JSbTJsakdpZEdPVDJDSExnaVRfVm0wRDVMb3A5V3k3SDUxN2dQWXhJTW8tZkZuWFJteGhwZlHSAbMBQVVfeXFMTkNzMko5d192MlVIa0RrWlRFajdYWllEZ1ZBT2hEem0tS0FCODhTRklOTEhIODNxWE1XMGx4UTN6QjA1YURCSzBqZW45NTB4b3o2OHhWYWUtZ0h0UzJCWkhBS01KSFE2VC1uUDR2NmtSYWtsbmNaUXV2cWRiaUsxSVlRTXl3ejlqN2VrNVRzOF9IV2l4SWhQYy1VcTVvSHEzUk9jR3ZMNldtTGp1WWphRnBtM2s?oc=5"
-    },
-    {
-     "name": "AOL.com",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2VsUF9lVmNYTU1BMF9EU2pFdmtRT0xVS3RVM05iTlo0ZExveDd5RFlFSU5IVldVa3NiU3lCNGg5aUdyS1JjWkdDVVBUZFJsaXNGM1pIdDZHU2xnMlozeEkwRTFiOUNwZ0tMM25XdEJkeUo3eFEzRm9rMFlxNDQ1M2trdVV6QkxVbVo4?oc=5"
-    }
-   ],
-   "_k": [
-    "235ab16cfd4f"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": true,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "AOL.com",
-     "domain": "aol.com",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc2xvSjVEdkF1NTVfZkR1QkdId0dUZUlWNFpuSXVSaTExdnZOZnlLMVZRVTdxbDZRNGlPVjVoalFGZkg1S3ZWdENYTFBjaGk2YjNMcE5VUExzZjRjWlFteGdmdmZVZ0l2ZkRvMVR6UzAwd2Rtc0dtdmdRRU9MVkJkcGpYX0MydGJadFQ4?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Yahoo",
-     "domain": "yahoo.com",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOEZPX3N4a3NfUmZDemVpZWhmVjJiRlZycUhWUGRpdER3Y05vODFWYUlBYnhYaWRuNWRxOVdUYS1PUW1XSl8wLVMtYmpPTVZfdC1qdFRtdHJOeHNQNHVHNGhKZi1hckh5bmtuVzUtSFROUmVIdTNzbFBoVWdRYmk2cGZWUllEZ29VcGFCYlRXelk4bHhEY2tGbkpGS0tNQnIwSHdxNmI1VmtHdw?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "SuperHeroHype",
-     "domain": "superherohype.com",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMGJrMWk5X1dvdWZSN01lWlNQRzhrcTF0aWRMYVgxODRVUTlBeTRNbkFEb3hmYVg0amh5SUJjV2tOWmdSOWRfSmRPRnhMTDlmU1IzRnJseDg2SFZ6VlUyX0M1YThjeDl3bmFhUEtDZnVjbDZqb2Jmd3JSbTJsakdpZEdPVDJDSExnaVRfVm0wRDVMb3A5V3k3SDUxN2dQWXhJTW8tZkZuWFJteGhwZlHSAbMBQVVfeXFMTkNzMko5d192MlVIa0RrWlRFajdYWllEZ1ZBT2hEem0tS0FCODhTRklOTEhIODNxWE1XMGx4UTN6QjA1YURCSzBqZW45NTB4b3o2OHhWYWUtZ0h0UzJCWkhBS01KSFE2VC1uUDR2NmtSYWtsbmNaUXV2cWRiaUsxSVlRTXl3ejlqN2VrNVRzOF9IV2l4SWhQYy1VcTVvSHEzUk9jR3ZMNldtTGp1WWphRnBtM2s?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "AOL.com",
-     "domain": "aol.com",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2VsUF9lVmNYTU1BMF9EU2pFdmtRT0xVS3RVM05iTlo0ZExveDd5RFlFSU5IVldVa3NiU3lCNGg5aUdyS1JjWkdDVVBUZFJsaXNGM1pIdDZHU2xnMlozeEkwRTFiOUNwZ0tMM25XdEJkeUo3eFEzRm9rMFlxNDQ1M2trdVV6QkxVbVo4?oc=5",
      "tier": 50
     }
    ]
@@ -6274,19 +6295,19 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 97
+   "kept": 98
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 40,
-   "kept": 34
+   "read": 41,
+   "kept": 35
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 98
+   "kept": 99
   },
   {
    "name": "r/marvelstudios",
@@ -6302,7 +6323,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
