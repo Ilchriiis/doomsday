@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-13T15:50:14.532Z",
+ "generatedAt": "2026-12-13T17:14:01.844Z",
  "items": [
+  {
+   "id": "8ef212bc415c",
+   "title": "Universal First Studio To Cross $2B At 2026 Domestic Box Office",
+   "summary": "Universal Film is the first major studio to cross $2 billion at the North American box office in 2026. This is all before Disney dominates the holiday season with Marvel Studio’s Avengers: Doomsday. The milestone marks the second time in Universal’s history that the Studio has cr",
+   "published": "2026-12-13T16:10:00.000Z",
+   "updated": "2026-12-13T16:10:00.000Z",
+   "firstSeen": "2026-12-13T17:14:01.844Z",
+   "source": "Deadline",
+   "link": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Deadline",
+     "link": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/"
+    }
+   ],
+   "_k": [
+    "8ef212bc415c"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
+     "tier": 80
+    }
+   ]
+  },
   {
    "id": "a05e2448b6c0",
    "title": "Taylor Sheridan’s New Crime Thriller Challenges Hollywood’s Biggest Blockbuster Weekend",
@@ -37,6 +76,84 @@
      "domain": "collider.com",
      "link": "https://collider.com/frisco-king-tulsa-king-spinoff-december-18-premiere/",
      "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "726e20bb5afa",
+   "title": "Avengers: Doomsday, Robert Downey Jr.: «Sapevo che sarebbe stato difficile, ma amo le sfide»",
+   "summary": "",
+   "published": "2026-12-13T15:00:00.000Z",
+   "updated": "2026-12-13T15:00:00.000Z",
+   "firstSeen": "2026-12-13T17:14:01.844Z",
+   "source": "Panorama",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaHFxSHR1T3VRcE5OWHFJTFJ2Yk54WjZrZnRvNlJpVzkwaTZOQWFOeFZfMFN5TEFqTUhsS2lDT1ltRXB2eVlXSjJDMnFwSFU1d0lNeFk5cUt0M1dqOV8xRWphVWlrNUxsbDd5UHlwT3NlY1YwS3Bfb0t1eEdPaHZIQ3dmQlVjTk5nSEFjaGw3aHdLT3ZydEhRM1ZZMjRkQlZoSHA5ZDdZVWNHU0RzR2gzd0U0LXdTc2EzWlJoQkswYmFqRjlzQ1RISw?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Panorama",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaHFxSHR1T3VRcE5OWHFJTFJ2Yk54WjZrZnRvNlJpVzkwaTZOQWFOeFZfMFN5TEFqTUhsS2lDT1ltRXB2eVlXSjJDMnFwSFU1d0lNeFk5cUt0M1dqOV8xRWphVWlrNUxsbDd5UHlwT3NlY1YwS3Bfb0t1eEdPaHZIQ3dmQlVjTk5nSEFjaGw3aHdLT3ZydEhRM1ZZMjRkQlZoSHA5ZDdZVWNHU0RzR2gzd0U0LXdTc2EzWlJoQkswYmFqRjlzQ1RISw?oc=5"
+    }
+   ],
+   "_k": [
+    "726e20bb5afa"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Panorama",
+     "domain": "panorama.it",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaHFxSHR1T3VRcE5OWHFJTFJ2Yk54WjZrZnRvNlJpVzkwaTZOQWFOeFZfMFN5TEFqTUhsS2lDT1ltRXB2eVlXSjJDMnFwSFU1d0lNeFk5cUt0M1dqOV8xRWphVWlrNUxsbDd5UHlwT3NlY1YwS3Bfb0t1eEdPaHZIQ3dmQlVjTk5nSEFjaGw3aHdLT3ZydEhRM1ZZMjRkQlZoSHA5ZDdZVWNHU0RzR2gzd0U0LXdTc2EzWlJoQkswYmFqRjlzQ1RISw?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "1f319c93058b",
+   "title": "Avengers: Doomsday, svelati ufficialmente i nomi delle Streghe di Latveria: una di loro è Wanda?",
+   "summary": "",
+   "published": "2026-12-13T15:00:00.000Z",
+   "updated": "2026-12-13T15:00:00.000Z",
+   "firstSeen": "2026-12-13T17:14:01.844Z",
+   "source": "Everyeye Cinema",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd0dyWFpqNnJhblJDM0FOem8xLXM4QUxtM0RYTmlnQmdLWUlFLXNxekdFWnhFVVVEU3V6YmpVMWxYc3N6Q1gwUzlOMUtYZ2tuU3RFbWl4RFd1MGlUeFNLNWZKOV80Z2FMWWRTQlZZSjdSRFc5MmQ2dlNYUE14czZIYTJBX3dyWXFVc1dLQ3RwVXpkZ1JJRXRSUGNfSVJvRjl2WDNJU1Z5dlJvQ0pPa0pETXV0dlQ?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Everyeye Cinema",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd0dyWFpqNnJhblJDM0FOem8xLXM4QUxtM0RYTmlnQmdLWUlFLXNxekdFWnhFVVVEU3V6YmpVMWxYc3N6Q1gwUzlOMUtYZ2tuU3RFbWl4RFd1MGlUeFNLNWZKOV80Z2FMWWRTQlZZSjdSRFc5MmQ2dlNYUE14czZIYTJBX3dyWXFVc1dLQ3RwVXpkZ1JJRXRSUGNfSVJvRjl2WDNJU1Z5dlJvQ0pPa0pETXV0dlQ?oc=5"
+    }
+   ],
+   "_k": [
+    "1f319c93058b"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Everyeye Cinema",
+     "domain": "cinema.everyeye.it",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd0dyWFpqNnJhblJDM0FOem8xLXM4QUxtM0RYTmlnQmdLWUlFLXNxekdFWnhFVVVEU3V6YmpVMWxYc3N6Q1gwUzlOMUtYZ2tuU3RFbWl4RFd1MGlUeFNLNWZKOV80Z2FMWWRTQlZZSjdSRFc5MmQ2dlNYUE14czZIYTJBX3dyWXFVc1dLQ3RwVXpkZ1JJRXRSUGNfSVJvRjl2WDNJU1Z5dlJvQ0pPa0pETXV0dlQ?oc=5",
+     "tier": 55
     }
    ]
   },
@@ -6176,123 +6293,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "17fc91aaf72f",
-   "title": "Avengers: Doomsday, c’è anche Iman Vellani: Ms. Marvel completa i Young Avengers",
-   "summary": "",
-   "published": "2026-12-10T16:41:55.000Z",
-   "updated": "2026-12-10T16:41:55.000Z",
-   "firstSeen": "2026-12-10T18:02:15.454Z",
-   "source": "MegaNerd",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5STXRhZFZKY1p4MFRoTU9xVjZld0xmaFRoRWxwZ1d0ZFV3YzU1Q3l6b2VocS1BaW15S1RhdFhtRjNJb2NMb0dPQlh6RjhuRXp2c09OR3lzZWQyN2J1WG80b2M5MjVmQ1lraENfMy1uS2padjQ?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "MegaNerd",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5STXRhZFZKY1p4MFRoTU9xVjZld0xmaFRoRWxwZ1d0ZFV3YzU1Q3l6b2VocS1BaW15S1RhdFhtRjNJb2NMb0dPQlh6RjhuRXp2c09OR3lzZWQyN2J1WG80b2M5MjVmQ1lraENfMy1uS2padjQ?oc=5"
-    }
-   ],
-   "_k": [
-    "17fc91aaf72f"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "MegaNerd",
-     "domain": "meganerd.it",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5STXRhZFZKY1p4MFRoTU9xVjZld0xmaFRoRWxwZ1d0ZFV3YzU1Q3l6b2VocS1BaW15S1RhdFhtRjNJb2NMb0dPQlh6RjhuRXp2c09OR3lzZWQyN2J1WG80b2M5MjVmQ1lraENfMy1uS2padjQ?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "c6633e091f55",
-   "title": "Avengers: Doomsday, Iman Vellani conferma la sua presenza: sono in arrivo gli Young Avengers? (VIDEO)",
-   "summary": "",
-   "published": "2026-12-10T16:37:00.000Z",
-   "updated": "2026-12-10T16:37:00.000Z",
-   "firstSeen": "2026-12-11T08:27:54.191Z",
-   "source": "ComingSoon.it",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNemJVNDNFTUlLbzh1VGUwYU1CUGdCVmhTZWtuMGJGYk5ZMFhVTGhIMk9KS1diRWxjVTFFdUhQRU50NGhEZmxEVENRRXVkU2tjbmcxTmNWcmFybWRaYWxDUDRyMExJcnlZZHVTeTc5WFJWM0Vnd0dqeHFjWHlMV0VORElHZmNlZlJaRGVkSzFSejgtMUp4UEUwNW9ZZ3NKZUhPbzZaSnZaajNVZlNlZURKMVVkN0l2OG5DYmdwN3pB?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ComingSoon.it",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNemJVNDNFTUlLbzh1VGUwYU1CUGdCVmhTZWtuMGJGYk5ZMFhVTGhIMk9KS1diRWxjVTFFdUhQRU50NGhEZmxEVENRRXVkU2tjbmcxTmNWcmFybWRaYWxDUDRyMExJcnlZZHVTeTc5WFJWM0Vnd0dqeHFjWHlMV0VORElHZmNlZlJaRGVkSzFSejgtMUp4UEUwNW9ZZ3NKZUhPbzZaSnZaajNVZlNlZURKMVVkN0l2OG5DYmdwN3pB?oc=5"
-    }
-   ],
-   "_k": [
-    "c6633e091f55"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ComingSoon.it",
-     "domain": "comingsoon.it",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNemJVNDNFTUlLbzh1VGUwYU1CUGdCVmhTZWtuMGJGYk5ZMFhVTGhIMk9KS1diRWxjVTFFdUhQRU50NGhEZmxEVENRRXVkU2tjbmcxTmNWcmFybWRaYWxDUDRyMExJcnlZZHVTeTc5WFJWM0Vnd0dqeHFjWHlMV0VORElHZmNlZlJaRGVkSzFSejgtMUp4UEUwNW9ZZ3NKZUhPbzZaSnZaajNVZlNlZURKMVVkN0l2OG5DYmdwN3pB?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "afe0af8333e9",
-   "title": "Avengers: Doomsday’s Steve Rogers Plot Hole Addressed By Russo Brothers",
-   "summary": "",
-   "published": "2026-12-10T16:33:59.000Z",
-   "updated": "2026-12-10T16:33:59.000Z",
-   "firstSeen": "2026-12-12T10:25:49.127Z",
-   "source": "ScreenRant",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYmYxdzY4ZEtld3pfRXlUQkJVRENJWG5fNWs5eWx3VnF4S1djZERuQkVsdlpIbXVZeXpWQnJyZko3aUVteWJyVkhlazY1bFAycUdGVjZSd2FWSU55Sk85Y1N0MkppaXI1WmpHZl92bHlHTWozRUwzeWxEYVllMzZiRFBRYzM5RC1PTzNDbEFFT3EzMGhvOVdjc3VaREc0TUU?oc=5",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYmYxdzY4ZEtld3pfRXlUQkJVRENJWG5fNWs5eWx3VnF4S1djZERuQkVsdlpIbXVZeXpWQnJyZko3aUVteWJyVkhlazY1bFAycUdGVjZSd2FWSU55Sk85Y1N0MkppaXI1WmpHZl92bHlHTWozRUwzeWxEYVllMzZiRFBRYzM5RC1PTzNDbEFFT3EzMGhvOVdjc3VaREc0TUU?oc=5"
-    }
-   ],
-   "_k": [
-    "afe0af8333e9"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYmYxdzY4ZEtld3pfRXlUQkJVRENJWG5fNWs5eWx3VnF4S1djZERuQkVsdlpIbXVZeXpWQnJyZko3aUVteWJyVkhlazY1bFAycUdGVjZSd2FWSU55Sk85Y1N0MkppaXI1WmpHZl92bHlHTWozRUwzeWxEYVllMzZiRFBRYzM5RC1PTzNDbEFFT3EzMGhvOVdjc3VaREc0TUU?oc=5",
-     "tier": 60
-    }
-   ]
   }
  ],
  "status": [
@@ -6311,32 +6311,35 @@
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Google News EN",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true,
+   "read": 100,
+   "kept": 96
   },
   {
    "name": "Google News EN leak",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true,
+   "read": 43,
+   "kept": 35
   },
   {
    "name": "Google News IT",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true,
+   "read": 100,
+   "kept": 99
   },
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
