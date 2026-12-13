@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T13:26:23.386Z",
+ "generatedAt": "2026-12-13T14:44:56.472Z",
  "items": [
   {
    "id": "ae6db60cdf5e",
@@ -76,6 +76,78 @@
      "domain": "cinema.everyeye.it",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRFhBbUZjUHRDNzVPUVpwSGdXeDlCT0RNb2QwalBUeUhpcGVCX1FtU21TTXpMT0ZUcjktTmxMN1V4cXh1bGJBcEZZSkdsVVN4dUJiYW9TTWRvUFd1MzhmMm5fY3M5WDgwR1BwVHNaOWp6bXFZUzh5T1BTb29FNnlYelRFSzNsaTRqMlJ0a1NKeE1EaVVIWWdNMXpyVUFQV3NETzFqbTlNSWkxUQ?oc=5",
      "tier": 55
+    }
+   ]
+  },
+  {
+   "id": "ccefc2cd0862",
+   "title": "UCI Cinemas: per “Dune – Parte Tre” e “Avengers: Doomsday”…",
+   "summary": "",
+   "published": "2026-12-09T13:45:05.000Z",
+   "updated": "2026-12-13T11:00:26.000Z",
+   "firstSeen": "2026-12-11T08:27:54.191Z",
+   "source": "Global Story Telling",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZ3Q2dZRl9waHo4MjdHdm9ialh5TXJnZmVfMEVCWWhpd2c3dWgyTXhZM2twZHJKSVg3SHQ4S01JeHlGa3FRb09uTUdDdXFtbFpUVlpVTWF5OElORTBnSE5kMmJOQVdBQmFxam9aY2lzM1J4RC1LSFc3WFJxTFBwOTU1bG1RQjdPendXQVEwY1EtWWdJWUd0V0duMWM?oc=5",
+   "label": "RUMOR",
+   "score": 65,
+   "sourcesCount": 4,
+   "sources": [
+    {
+     "name": "Vivere Roma",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZENqYjVqal91NGxzZ29NSnRpcjVfVU5yZUY0ci1EUGJZM1RoeUZtUEdvOVcxcXRyY0hCSFhueWlQQ3hzeTlhSWpkUDlxcjRkZVBLNEpsLU9WWWt0ekJ6NjZPc0REVllUaXVVbnRvVF9nRkFWdHRjZC1US2IxUS1uQkJKbDF1bkRTUm9waDA2N3lrRnZwMjJTTEd5UW5sZnJ4Qzhn?oc=5"
+    },
+    {
+     "name": "Global Story Telling",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZ3Q2dZRl9waHo4MjdHdm9ialh5TXJnZmVfMEVCWWhpd2c3dWgyTXhZM2twZHJKSVg3SHQ4S01JeHlGa3FRb09uTUdDdXFtbFpUVlpVTWF5OElORTBnSE5kMmJOQVdBQmFxam9aY2lzM1J4RC1LSFc3WFJxTFBwOTU1bG1RQjdPendXQVEwY1EtWWdJWUd0V0duMWM?oc=5"
+    },
+    {
+     "name": "Lost in Cinema",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWlRZTXc4Tnh1djRWZ2FwUlVqbmYya0RWZHRVdzNsbzRIVlFZTWZhcWVJYzZETVo5U1QzUk8ybHhnalJlODY1VHNmTWczOE9tb3hmUVNaSnZPUms4b3Q1NGt6Y3dpbUJjNWk2UW10NHpZU2xWSjBSXzhScU5ybXRUUDBuVW4?oc=5"
+    },
+    {
+     "name": "Oggi Roma",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS2R6bFZTaFlGUldLaGgzdDBaTW13S1VMMnpGZldXZHNyaFAtVGQ0S0lpOENHNUNRS2tmN25fdERJeW5sOXh6OW1xY3JGZXdLb283eWd1VWhFYzAtZFk3M2gzLVdXUHIzQVZIQ081TnBpQUxkczFVemtrS0JmSVFJYUtaQkdvVndyaXdV0gGQAUFVX3lxTE0wNkFqN1V4ejdSQ0hoQW52aXVmVV9fcDhaYzF6bkVoN3FnUWlmWHNBUTRRakcyZ0NMa29YQ1NHNnZzM3ZrUVlhbS1iU1B0LXREVjJHMGtOOURxRTFSMVlSNFJKYzVoNkZNS081a0hnRy15VjJ5eDhzYnlzM0hrOUxDNGozeVJjUEZMdk1XOUN6OA?oc=5"
+    }
+   ],
+   "_k": [
+    "ccefc2cd0862",
+    "0eb4656a166a",
+    "157e020e7978",
+    "c29a95896ac8"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Vivere Roma",
+     "domain": "vivereroma.org",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZENqYjVqal91NGxzZ29NSnRpcjVfVU5yZUY0ci1EUGJZM1RoeUZtUEdvOVcxcXRyY0hCSFhueWlQQ3hzeTlhSWpkUDlxcjRkZVBLNEpsLU9WWWt0ekJ6NjZPc0REVllUaXVVbnRvVF9nRkFWdHRjZC1US2IxUS1uQkJKbDF1bkRTUm9waDA2N3lrRnZwMjJTTEd5UW5sZnJ4Qzhn?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Global Story Telling",
+     "domain": "globalstorytelling.it",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZ3Q2dZRl9waHo4MjdHdm9ialh5TXJnZmVfMEVCWWhpd2c3dWgyTXhZM2twZHJKSVg3SHQ4S01JeHlGa3FRb09uTUdDdXFtbFpUVlpVTWF5OElORTBnSE5kMmJOQVdBQmFxam9aY2lzM1J4RC1LSFc3WFJxTFBwOTU1bG1RQjdPendXQVEwY1EtWWdJWUd0V0duMWM?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Lost in Cinema",
+     "domain": "lostincinema.it",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWlRZTXc4Tnh1djRWZ2FwUlVqbmYya0RWZHRVdzNsbzRIVlFZTWZhcWVJYzZETVo5U1QzUk8ybHhnalJlODY1VHNmTWczOE9tb3hmUVNaSnZPUms4b3Q1NGt6Y3dpbUJjNWk2UW10NHpZU2xWSjBSXzhScU5ybXRUUDBuVW4?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Oggi Roma",
+     "domain": "oggiroma.it",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS2R6bFZTaFlGUldLaGgzdDBaTW13S1VMMnpGZldXZHNyaFAtVGQ0S0lpOENHNUNRS2tmN25fdERJeW5sOXh6OW1xY3JGZXdLb283eWd1VWhFYzAtZFk3M2gzLVdXUHIzQVZIQ081TnBpQUxkczFVemtrS0JmSVFJYUtaQkdvVndyaXdV0gGQAUFVX3lxTE0wNkFqN1V4ejdSQ0hoQW52aXVmVV9fcDhaYzF6bkVoN3FnUWlmWHNBUTRRakcyZ0NMa29YQ1NHNnZzM3ZrUVlhbS1iU1B0LXREVjJHMGtOOURxRTFSMVlSNFJKYzVoNkZNS081a0hnRy15VjJ5eDhzYnlzM0hrOUxDNGozeVJjUEZMdk1XOUN6OA?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -4397,67 +4469,6 @@
    ]
   },
   {
-   "id": "ccefc2cd0862",
-   "title": "UCI Cinemas: per “Dune – Parte Tre” e “Avengers: Doomsday”…",
-   "summary": "",
-   "published": "2026-12-09T13:45:05.000Z",
-   "updated": "2026-12-11T07:40:25.000Z",
-   "firstSeen": "2026-12-11T08:27:54.191Z",
-   "source": "Global Story Telling",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZ3Q2dZRl9waHo4MjdHdm9ialh5TXJnZmVfMEVCWWhpd2c3dWgyTXhZM2twZHJKSVg3SHQ4S01JeHlGa3FRb09uTUdDdXFtbFpUVlpVTWF5OElORTBnSE5kMmJOQVdBQmFxam9aY2lzM1J4RC1LSFc3WFJxTFBwOTU1bG1RQjdPendXQVEwY1EtWWdJWUd0V0duMWM?oc=5",
-   "label": "RUMOR",
-   "score": 55,
-   "sourcesCount": 3,
-   "sources": [
-    {
-     "name": "Vivere Roma",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZENqYjVqal91NGxzZ29NSnRpcjVfVU5yZUY0ci1EUGJZM1RoeUZtUEdvOVcxcXRyY0hCSFhueWlQQ3hzeTlhSWpkUDlxcjRkZVBLNEpsLU9WWWt0ekJ6NjZPc0REVllUaXVVbnRvVF9nRkFWdHRjZC1US2IxUS1uQkJKbDF1bkRTUm9waDA2N3lrRnZwMjJTTEd5UW5sZnJ4Qzhn?oc=5"
-    },
-    {
-     "name": "Global Story Telling",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZ3Q2dZRl9waHo4MjdHdm9ialh5TXJnZmVfMEVCWWhpd2c3dWgyTXhZM2twZHJKSVg3SHQ4S01JeHlGa3FRb09uTUdDdXFtbFpUVlpVTWF5OElORTBnSE5kMmJOQVdBQmFxam9aY2lzM1J4RC1LSFc3WFJxTFBwOTU1bG1RQjdPendXQVEwY1EtWWdJWUd0V0duMWM?oc=5"
-    },
-    {
-     "name": "Lost in Cinema",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWlRZTXc4Tnh1djRWZ2FwUlVqbmYya0RWZHRVdzNsbzRIVlFZTWZhcWVJYzZETVo5U1QzUk8ybHhnalJlODY1VHNmTWczOE9tb3hmUVNaSnZPUms4b3Q1NGt6Y3dpbUJjNWk2UW10NHpZU2xWSjBSXzhScU5ybXRUUDBuVW4?oc=5"
-    }
-   ],
-   "_k": [
-    "ccefc2cd0862",
-    "0eb4656a166a",
-    "157e020e7978"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Vivere Roma",
-     "domain": "vivereroma.org",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZENqYjVqal91NGxzZ29NSnRpcjVfVU5yZUY0ci1EUGJZM1RoeUZtUEdvOVcxcXRyY0hCSFhueWlQQ3hzeTlhSWpkUDlxcjRkZVBLNEpsLU9WWWt0ekJ6NjZPc0REVllUaXVVbnRvVF9nRkFWdHRjZC1US2IxUS1uQkJKbDF1bkRTUm9waDA2N3lrRnZwMjJTTEd5UW5sZnJ4Qzhn?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Global Story Telling",
-     "domain": "globalstorytelling.it",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZ3Q2dZRl9waHo4MjdHdm9ialh5TXJnZmVfMEVCWWhpd2c3dWgyTXhZM2twZHJKSVg3SHQ4S01JeHlGa3FRb09uTUdDdXFtbFpUVlpVTWF5OElORTBnSE5kMmJOQVdBQmFxam9aY2lzM1J4RC1LSFc3WFJxTFBwOTU1bG1RQjdPendXQVEwY1EtWWdJWUd0V0duMWM?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Lost in Cinema",
-     "domain": "lostincinema.it",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWlRZTXc4Tnh1djRWZ2FwUlVqbmYya0RWZHRVdzNsbzRIVlFZTWZhcWVJYzZETVo5U1QzUk8ybHhnalJlODY1VHNmTWczOE9tb3hmUVNaSnZPUms4b3Q1NGt6Y3dpbUJjNWk2UW10NHpZU2xWSjBSXzhScU5ybXRUUDBuVW4?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
    "id": "bfdcca8a2524",
    "title": "Avengers: Doomsday’s New Poster Paints a Grim Picture of What’s Coming for the MCU",
    "summary": "",
@@ -6312,8 +6323,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 41,
-   "kept": 34
+   "read": 43,
+   "kept": 36
   },
   {
    "name": "Google News IT",
