@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-13T14:44:56.472Z",
+ "generatedAt": "2026-12-13T15:50:14.532Z",
  "items": [
+  {
+   "id": "a05e2448b6c0",
+   "title": "Taylor Sheridan’s New Crime Thriller Challenges Hollywood’s Biggest Blockbuster Weekend",
+   "summary": "Samuel L. Jackson’s Frisco King premieres on December 18 with two episodes on Paramount+, as Avengers: Doomsday and Dune: Part 3 hit theaters.",
+   "published": "2026-12-13T15:00:12.000Z",
+   "updated": "2026-12-13T15:00:12.000Z",
+   "firstSeen": "2026-12-13T15:50:14.532Z",
+   "source": "Collider",
+   "link": "https://collider.com/frisco-king-tulsa-king-spinoff-december-18-premiere/",
+   "label": "RUMOR",
+   "score": 46,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/frisco-king-tulsa-king-spinoff-december-18-premiere/"
+    }
+   ],
+   "_k": [
+    "a05e2448b6c0"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/frisco-king-tulsa-king-spinoff-december-18-premiere/",
+     "tier": 65
+    }
+   ]
+  },
   {
    "id": "ae6db60cdf5e",
    "title": "Avengers: Doomsday, Vanessa Kirby è la 'nuova Tom Holland' dopo questo grosso spoiler: 'Ci è permesso dirlo?'",
@@ -6254,46 +6293,6 @@
      "tier": 60
     }
    ]
-  },
-  {
-   "id": "6c1b5a109f99",
-   "title": "Anthony Mackie says he and Simu Liu bonded over ‘how much we hated a certain actor’ on Avengers: Doomsday set",
-   "summary": "",
-   "published": "2026-12-10T16:31:38.000Z",
-   "updated": "2026-12-10T16:31:38.000Z",
-   "firstSeen": "2026-12-10T18:02:15.454Z",
-   "source": "Entertainment Weekly",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdGhiS2hHTmJfMEN0QUlMcnd0aWwtQjl5YnRXR1dJYlY5TFdHTXNXY0dLd0JjT3ZWTzRncWE0ZDhtSlhoU21aWmJLazNrOVAzdWdKTHczTm1Ta0R1YWRCYXJhUWZ2Q3R2UGhqSWwyaHhJeEdDYWhGQkYxQnBBbTd4WUZ5cw?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Entertainment Weekly",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdGhiS2hHTmJfMEN0QUlMcnd0aWwtQjl5YnRXR1dJYlY5TFdHTXNXY0dLd0JjT3ZWTzRncWE0ZDhtSlhoU21aWmJLazNrOVAzdWdKTHczTm1Ta0R1YWRCYXJhUWZ2Q3R2UGhqSWwyaHhJeEdDYWhGQkYxQnBBbTd4WUZ5cw?oc=5"
-    }
-   ],
-   "_k": [
-    "6c1b5a109f99",
-    "12cb9d58f5a6"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Entertainment Weekly",
-     "domain": "ew.com",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdGhiS2hHTmJfMEN0QUlMcnd0aWwtQjl5YnRXR1dJYlY5TFdHTXNXY0dLd0JjT3ZWTzRncWE0ZDhtSlhoU21aWmJLazNrOVAzdWdKTHczTm1Ta0R1YWRCYXJhUWZ2Q3R2UGhqSWwyaHhJeEdDYWhGQkYxQnBBbTd4WUZ5cw?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6306,7 +6305,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Deadline",
@@ -6316,31 +6315,28 @@
   },
   {
    "name": "Google News EN",
-   "ok": true,
-   "read": 100,
-   "kept": 96
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News EN leak",
-   "ok": true,
-   "read": 43,
-   "kept": 36
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News IT",
-   "ok": true,
-   "read": 100,
-   "kept": 99
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
