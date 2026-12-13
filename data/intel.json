@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-13T10:33:07.869Z",
+ "generatedAt": "2026-12-13T11:54:52.118Z",
  "items": [
+  {
+   "id": "2010a288db74",
+   "title": "Avengers: Doomsday, Thor userà la Odinforce? Il nuovo potere spiegato bene",
+   "summary": "",
+   "published": "2026-12-13T11:45:00.000Z",
+   "updated": "2026-12-13T11:45:00.000Z",
+   "firstSeen": "2026-12-13T11:54:52.118Z",
+   "source": "Everyeye Cinema",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRFhBbUZjUHRDNzVPUVpwSGdXeDlCT0RNb2QwalBUeUhpcGVCX1FtU21TTXpMT0ZUcjktTmxMN1V4cXh1bGJBcEZZSkdsVVN4dUJiYW9TTWRvUFd1MzhmMm5fY3M5WDgwR1BwVHNaOWp6bXFZUzh5T1BTb29FNnlYelRFSzNsaTRqMlJ0a1NKeE1EaVVIWWdNMXpyVUFQV3NETzFqbTlNSWkxUQ?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Everyeye Cinema",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRFhBbUZjUHRDNzVPUVpwSGdXeDlCT0RNb2QwalBUeUhpcGVCX1FtU21TTXpMT0ZUcjktTmxMN1V4cXh1bGJBcEZZSkdsVVN4dUJiYW9TTWRvUFd1MzhmMm5fY3M5WDgwR1BwVHNaOWp6bXFZUzh5T1BTb29FNnlYelRFSzNsaTRqMlJ0a1NKeE1EaVVIWWdNMXpyVUFQV3NETzFqbTlNSWkxUQ?oc=5"
+    }
+   ],
+   "_k": [
+    "2010a288db74"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Everyeye Cinema",
+     "domain": "cinema.everyeye.it",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRFhBbUZjUHRDNzVPUVpwSGdXeDlCT0RNb2QwalBUeUhpcGVCX1FtU21TTXpMT0ZUcjktTmxMN1V4cXh1bGJBcEZZSkdsVVN4dUJiYW9TTWRvUFd1MzhmMm5fY3M5WDgwR1BwVHNaOWp6bXFZUzh5T1BTb29FNnlYelRFSzNsaTRqMlJ0a1NKeE1EaVVIWWdNMXpyVUFQV3NETzFqbTlNSWkxUQ?oc=5",
+     "tier": 55
+    }
+   ]
+  },
   {
    "id": "04cea47c48ad",
    "title": "Robert Downey Jr. flips the script in ‘Avengers: Doomsday’",
@@ -4328,8 +4367,8 @@
    "source": "Global Story Telling",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZ3Q2dZRl9waHo4MjdHdm9ialh5TXJnZmVfMEVCWWhpd2c3dWgyTXhZM2twZHJKSVg3SHQ4S01JeHlGa3FRb09uTUdDdXFtbFpUVlpVTWF5OElORTBnSE5kMmJOQVdBQmFxam9aY2lzM1J4RC1LSFc3WFJxTFBwOTU1bG1RQjdPendXQVEwY1EtWWdJWUd0V0duMWM?oc=5",
    "label": "RUMOR",
-   "score": 45,
-   "sourcesCount": 2,
+   "score": 55,
+   "sourcesCount": 3,
    "sources": [
     {
      "name": "Vivere Roma",
@@ -4338,11 +4377,16 @@
     {
      "name": "Global Story Telling",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZ3Q2dZRl9waHo4MjdHdm9ialh5TXJnZmVfMEVCWWhpd2c3dWgyTXhZM2twZHJKSVg3SHQ4S01JeHlGa3FRb09uTUdDdXFtbFpUVlpVTWF5OElORTBnSE5kMmJOQVdBQmFxam9aY2lzM1J4RC1LSFc3WFJxTFBwOTU1bG1RQjdPendXQVEwY1EtWWdJWUd0V0duMWM?oc=5"
+    },
+    {
+     "name": "Lost in Cinema",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWlRZTXc4Tnh1djRWZ2FwUlVqbmYya0RWZHRVdzNsbzRIVlFZTWZhcWVJYzZETVo5U1QzUk8ybHhnalJlODY1VHNmTWczOE9tb3hmUVNaSnZPUms4b3Q1NGt6Y3dpbUJjNWk2UW10NHpZU2xWSjBSXzhScU5ybXRUUDBuVW4?oc=5"
     }
    ],
    "_k": [
     "ccefc2cd0862",
-    "0eb4656a166a"
+    "0eb4656a166a",
+    "157e020e7978"
    ],
    "_t": 50,
    "_f": {
@@ -4364,6 +4408,12 @@
      "name": "Global Story Telling",
      "domain": "globalstorytelling.it",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZ3Q2dZRl9waHo4MjdHdm9ialh5TXJnZmVfMEVCWWhpd2c3dWgyTXhZM2twZHJKSVg3SHQ4S01JeHlGa3FRb09uTUdDdXFtbFpUVlpVTWF5OElORTBnSE5kMmJOQVdBQmFxam9aY2lzM1J4RC1LSFc3WFJxTFBwOTU1bG1RQjdPendXQVEwY1EtWWdJWUd0V0duMWM?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Lost in Cinema",
+     "domain": "lostincinema.it",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWlRZTXc4Tnh1djRWZ2FwUlVqbmYya0RWZHRVdzNsbzRIVlFZTWZhcWVJYzZETVo5U1QzUk8ybHhnalJlODY1VHNmTWczOE9tb3hmUVNaSnZPUms4b3Q1NGt6Y3dpbUJjNWk2UW10NHpZU2xWSjBSXzhScU5ybXRUUDBuVW4?oc=5",
      "tier": 50
     }
    ]
@@ -6233,45 +6283,6 @@
      "tier": 55
     }
    ]
-  },
-  {
-   "id": "48b495ee35d3",
-   "title": "Avengers: Doomsday Soundtrack Titles May Have Revealed Major Spoilers",
-   "summary": "",
-   "published": "2026-12-10T16:12:41.000Z",
-   "updated": "2026-12-10T16:12:41.000Z",
-   "firstSeen": "2026-12-10T19:29:37.904Z",
-   "source": "SlashFilm",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV2ZWSGVmejkwZm5ZUzNPSGNuMU41UUs4SWowOHNCTHUyNDdoX2J0eEVQaGtuS3NOYjBTeVlsZFJfU3Z4MUppczRRVll5aWpYMmkxYWZPRVBqMGZ5QTcyZUNHbWM5elBLQV91b2FPY0VCZ05VQ2xGaDI0cVRVTFVTR3VDNnpHZw?oc=5",
-   "label": "LEAK",
-   "score": 31,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "SlashFilm",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV2ZWSGVmejkwZm5ZUzNPSGNuMU41UUs4SWowOHNCTHUyNDdoX2J0eEVQaGtuS3NOYjBTeVlsZFJfU3Z4MUppczRRVll5aWpYMmkxYWZPRVBqMGZ5QTcyZUNHbWM5elBLQV91b2FPY0VCZ05VQ2xGaDI0cVRVTFVTR3VDNnpHZw?oc=5"
-    }
-   ],
-   "_k": [
-    "48b495ee35d3"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "SlashFilm",
-     "domain": "slashfilm.com",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV2ZWSGVmejkwZm5ZUzNPSGNuMU41UUs4SWowOHNCTHUyNDdoX2J0eEVQaGtuS3NOYjBTeVlsZFJfU3Z4MUppczRRVll5aWpYMmkxYWZPRVBqMGZ5QTcyZUNHbWM5elBLQV91b2FPY0VCZ05VQ2xGaDI0cVRVTFVTR3VDNnpHZw?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6296,13 +6307,13 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 97
+   "kept": 96
   },
   {
    "name": "Google News EN leak",
    "ok": true,
    "read": 41,
-   "kept": 35
+   "kept": 34
   },
   {
    "name": "Google News IT",
