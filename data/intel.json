@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T19:44:42.654Z",
+ "generatedAt": "2026-12-13T20:40:44.384Z",
  "items": [
   {
    "id": "b54328904fc8",
@@ -396,7 +396,7 @@
    "title": "UCI Cinemas: per “Dune – Parte Tre” e “Avengers: Doomsday”…",
    "summary": "",
    "published": "2026-12-09T13:45:05.000Z",
-   "updated": "2026-12-13T11:00:26.000Z",
+   "updated": "2026-12-13T11:14:39.000Z",
    "firstSeen": "2026-12-11T08:27:54.191Z",
    "source": "Global Story Telling",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZ3Q2dZRl9waHo4MjdHdm9ialh5TXJnZmVfMEVCWWhpd2c3dWgyTXhZM2twZHJKSVg3SHQ4S01JeHlGa3FRb09uTUdDdXFtbFpUVlpVTWF5OElORTBnSE5kMmJOQVdBQmFxam9aY2lzM1J4RC1LSFc3WFJxTFBwOTU1bG1RQjdPendXQVEwY1EtWWdJWUd0V0duMWM?oc=5",
@@ -5309,6 +5309,45 @@
    ]
   },
   {
+   "id": "90a0714d58ac",
+   "title": "\"Avengers: Doomsday\" Global Tour Brings Marvel Icons to Shanghai",
+   "summary": "",
+   "published": "2026-12-10T23:31:56.000Z",
+   "updated": "2026-12-10T23:31:56.000Z",
+   "firstSeen": "2026-12-13T20:40:44.384Z",
+   "source": "LaughingPlace.com",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPblZvNkU1UV9WMVozOC1OcXpwZ2dxLTNwa1dwRkN4aTNlTXVtNWxHbHNGdUpmM2puTGdpUTFwcFVIblpHUlkyVnVDSTY0RnpobUpHSnpOWjZvdFMtUUowRVdRYmM4a182M0hSbzhKTXNPeEZ5UjRnSUNhS1N6ZWNYS0NzTm5wZ3RqU3p3?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "LaughingPlace.com",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPblZvNkU1UV9WMVozOC1OcXpwZ2dxLTNwa1dwRkN4aTNlTXVtNWxHbHNGdUpmM2puTGdpUTFwcFVIblpHUlkyVnVDSTY0RnpobUpHSnpOWjZvdFMtUUowRVdRYmM4a182M0hSbzhKTXNPeEZ5UjRnSUNhS1N6ZWNYS0NzTm5wZ3RqU3p3?oc=5"
+    }
+   ],
+   "_k": [
+    "90a0714d58ac"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "LaughingPlace.com",
+     "domain": "laughingplace.com",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPblZvNkU1UV9WMVozOC1OcXpwZ2dxLTNwa1dwRkN4aTNlTXVtNWxHbHNGdUpmM2puTGdpUTFwcFVIblpHUlkyVnVDSTY0RnpobUpHSnpOWjZvdFMtUUowRVdRYmM4a182M0hSbzhKTXNPeEZ5UjRnSUNhS1N6ZWNYS0NzTm5wZ3RqU3p3?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "4ac7301ed9f4",
    "title": "Avengers: Doomsday Director Addresses MCU Movie’s Rumored Tribute to Late Legend",
    "summary": "",
@@ -6212,45 +6251,6 @@
      "tier": 55
     }
    ]
-  },
-  {
-   "id": "5323ac1009fb",
-   "title": "Empire’s ‘Avengers: Doomsday’ Covers Bring the Multiverse Together",
-   "summary": "",
-   "published": "2026-12-10T18:24:57.000Z",
-   "updated": "2026-12-10T18:24:57.000Z",
-   "firstSeen": "2026-12-11T18:27:51.422Z",
-   "source": "IMDb",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Sckp1dEVvbl9ubDM1SGNkT2tIZDNJc051X1diRDV3ZkwtRVhsRm9JY1l6eGhZRmxfWWpzMXJQQkNJOGFhOGJqNUx6NUktRXJnaUE?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Sckp1dEVvbl9ubDM1SGNkT2tIZDNJc051X1diRDV3ZkwtRVhsRm9JY1l6eGhZRmxfWWpzMXJQQkNJOGFhOGJqNUx6NUktRXJnaUE?oc=5"
-    }
-   ],
-   "_k": [
-    "5323ac1009fb"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Sckp1dEVvbl9ubDM1SGNkT2tIZDNJc051X1diRDV3ZkwtRVhsRm9JY1l6eGhZRmxfWWpzMXJQQkNJOGFhOGJqNUx6NUktRXJnaUE?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6281,7 +6281,7 @@
    "name": "Google News EN leak",
    "ok": true,
    "read": 43,
-   "kept": 36
+   "kept": 35
   },
   {
    "name": "Google News IT",
@@ -6292,18 +6292,18 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
