@@ -1,26 +1,31 @@
 {
- "generatedAt": "2026-12-14T02:21:09.872Z",
+ "generatedAt": "2026-12-14T04:09:19.814Z",
  "items": [
   {
    "id": "9b15984480f1",
    "title": "Avengers: Doomsday Directors Addresses If Audience Response Will Affect Secret Wars Ahead Of 2027 Filming",
-   "summary": "While Doomsday and Secret Wars are companion films, audience response to the upcoming Avengers flick may or may not affect its sequel.",
-   "published": "2026-12-14T01:53:23.000Z",
+   "summary": "",
+   "published": "2026-12-14T01:53:00.000Z",
    "updated": "2026-12-14T01:53:23.000Z",
    "firstSeen": "2026-12-14T02:21:09.872Z",
    "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-secret-wars-audience-reception-2027-filming/",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPem1ucXpCMUZoRXhjWUxSNHBaZEYxR05UdkNQUnJRVmVHbWxqd0p5RXY1eE1PN1RCLU9hZDdhR2l3UkVQdkFGMjVaV3d6RlIxMG81bTBySkx0WVFFUVZYX2huQzQta1FzUUxIMDhPYVJDR3R1SzNEOHRxVlFyWEs2UFZhdHBuNklIc1MzZEZR?oc=5",
    "label": "RUMOR",
    "score": 42,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "ScreenRant",
      "link": "https://screenrant.com/avengers-doomsday-secret-wars-audience-reception-2027-filming/"
+    },
+    {
+     "name": "ScreenRant",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPem1ucXpCMUZoRXhjWUxSNHBaZEYxR05UdkNQUnJRVmVHbWxqd0p5RXY1eE1PN1RCLU9hZDdhR2l3UkVQdkFGMjVaV3d6RlIxMG81bTBySkx0WVFFUVZYX2huQzQta1FzUUxIMDhPYVJDR3R1SzNEOHRxVlFyWEs2UFZhdHBuNklIc1MzZEZR?oc=5"
     }
    ],
    "_k": [
-    "9b15984480f1"
+    "9b15984480f1",
+    "e5813c4e946e"
    ],
    "_t": 60,
    "_f": {
@@ -37,6 +42,51 @@
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-doomsday-secret-wars-audience-reception-2027-filming/",
      "tier": 60
+    },
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPem1ucXpCMUZoRXhjWUxSNHBaZEYxR05UdkNQUnJRVmVHbWxqd0p5RXY1eE1PN1RCLU9hZDdhR2l3UkVQdkFGMjVaV3d6RlIxMG81bTBySkx0WVFFUVZYX2huQzQta1FzUUxIMDhPYVJDR3R1SzNEOHRxVlFyWEs2UFZhdHBuNklIc1MzZEZR?oc=5",
+     "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "e212400954c8",
+   "title": "Il Dunesday, la sfida tra Avengers: Doomsday e Dune – Parte 3, non è ancora iniziato ufficialmente ma gli Avengers sono già in vantaggio",
+   "summary": "",
+   "published": "2026-12-12T14:38:19.000Z",
+   "updated": "2026-12-14T00:42:28.000Z",
+   "firstSeen": "2026-12-12T15:34:59.535Z",
+   "source": "Rivista Studio",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZnJsU3FoWVNZOFNnTWxVcVZHS0FkT3lITHdfTXNUT05uWUZ3a1V6bnJxd0hidlpJOXY5UkVPeFA5ejB4bk4yNG5yYWtRSm5WTEJUWGlxbkxTbm9uckI0Sjhua2VUMk1VSlFsZEMtc3VxbzFFbVRYZjdfUnd0VnRqeEh0NlRPS3NrOEFR?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Rivista Studio",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZnJsU3FoWVNZOFNnTWxVcVZHS0FkT3lITHdfTXNUT05uWUZ3a1V6bnJxd0hidlpJOXY5UkVPeFA5ejB4bk4yNG5yYWtRSm5WTEJUWGlxbkxTbm9uckI0Sjhua2VUMk1VSlFsZEMtc3VxbzFFbVRYZjdfUnd0VnRqeEh0NlRPS3NrOEFR?oc=5"
+    }
+   ],
+   "_k": [
+    "e212400954c8"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Rivista Studio",
+     "domain": "rivistastudio.com",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZnJsU3FoWVNZOFNnTWxVcVZHS0FkT3lITHdfTXNUT05uWUZ3a1V6bnJxd0hidlpJOXY5UkVPeFA5ejB4bk4yNG5yYWtRSm5WTEJUWGlxbkxTbm9uckI0Sjhua2VUMk1VSlFsZEMtc3VxbzFFbVRYZjdfUnd0VnRqeEh0NlRPS3NrOEFR?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -1996,45 +2046,6 @@
      "name": "Inverse",
      "domain": "inverse.com",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcDBENm1XcVN2VG5fc29tVWRIRWNlWjFZUXVCMlZDZEZFTlNpTk5ZMktyVGcxWjROVmREOXpLYy0zTm9FY25OV1M0Xzlaa1R5UEtNZzZmQTF3YVA1Sl9VaEJfRWdZUHIybWNBckp5RzRRbDdBdERBSUdISm81X3N4dmJuUnRaZGdVWkJDTnlTUmE2ZlU?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "e212400954c8",
-   "title": "Il Dunesday, la sfida tra Avengers: Doomsday e Dune – Parte 3, non è ancora iniziato ufficialmente ma gli Avengers sono già in vantaggio",
-   "summary": "",
-   "published": "2026-12-12T14:38:19.000Z",
-   "updated": "2026-12-12T14:38:19.000Z",
-   "firstSeen": "2026-12-12T15:34:59.535Z",
-   "source": "Rivista Studio",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZnJsU3FoWVNZOFNnTWxVcVZHS0FkT3lITHdfTXNUT05uWUZ3a1V6bnJxd0hidlpJOXY5UkVPeFA5ejB4bk4yNG5yYWtRSm5WTEJUWGlxbkxTbm9uckI0Sjhua2VUMk1VSlFsZEMtc3VxbzFFbVRYZjdfUnd0VnRqeEh0NlRPS3NrOEFR?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Rivista Studio",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZnJsU3FoWVNZOFNnTWxVcVZHS0FkT3lITHdfTXNUT05uWUZ3a1V6bnJxd0hidlpJOXY5UkVPeFA5ejB4bk4yNG5yYWtRSm5WTEJUWGlxbkxTbm9uckI0Sjhua2VUMk1VSlFsZEMtc3VxbzFFbVRYZjdfUnd0VnRqeEh0NlRPS3NrOEFR?oc=5"
-    }
-   ],
-   "_k": [
-    "e212400954c8"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Rivista Studio",
-     "domain": "rivistastudio.com",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZnJsU3FoWVNZOFNnTWxVcVZHS0FkT3lITHdfTXNUT05uWUZ3a1V6bnJxd0hidlpJOXY5UkVPeFA5ejB4bk4yNG5yYWtRSm5WTEJUWGlxbkxTbm9uckI0Sjhua2VUMk1VSlFsZEMtc3VxbzFFbVRYZjdfUnd0VnRqeEh0NlRPS3NrOEFR?oc=5",
      "tier": 50
     }
    ]
@@ -6215,7 +6226,7 @@
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Google News EN",
@@ -6226,29 +6237,30 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 43,
-   "kept": 36
+   "read": 42,
+   "kept": 35
   },
   {
    "name": "Google News IT",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "read": 100,
+   "kept": 99
   },
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
