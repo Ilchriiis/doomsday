@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-17T22:18:39.874Z",
+ "generatedAt": "2026-12-17T22:57:04.190Z",
  "items": [
+  {
+   "id": "86b0c739b167",
+   "title": "Prime Video's Chris Evans Action Movie With Near-Perfect RT Audience Score Has One Of Its Best Casts",
+   "summary": "Chris Evans' action movie is climbing Prime Video's charts as Avengers: Doomsday deals with controversy, and it has one of the streamer's best casts.",
+   "published": "2026-12-17T22:54:33.000Z",
+   "updated": "2026-12-17T22:54:33.000Z",
+   "firstSeen": "2026-12-17T22:57:04.190Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/prime-video-red-one-action-movie-cast-best/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/prime-video-red-one-action-movie-cast-best/"
+    }
+   ],
+   "_k": [
+    "86b0c739b167"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/prime-video-red-one-action-movie-cast-best/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "c1032a97d9c4",
    "title": "Letitia Wright Says ‘Hella Fight Scenes Were Cut’ From ‘Avengers: Doomsday’ and Tells Upset Fan to ‘Talk to the Studio’",
@@ -6117,45 +6156,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "09e3a473904d",
-   "title": "Avengers: Doomsday review – stop the world, I want to get off",
-   "summary": "",
-   "published": "2026-12-16T16:20:03.000Z",
-   "updated": "2026-12-16T16:20:03.000Z",
-   "firstSeen": "2026-12-17T11:21:19.901Z",
-   "source": "Little White Lies",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPT09wZHBRTDdlTXhxSzM1Y3RQY3drY2hOMk1TdzB4UGRJN3hnU0RyQkl2UHM2TWpJWFlabXU5UEs2TDZ6a3JwRWNLZG5sVlhsZHRlMWZjNGltMkRx?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Little White Lies",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPT09wZHBRTDdlTXhxSzM1Y3RQY3drY2hOMk1TdzB4UGRJN3hnU0RyQkl2UHM2TWpJWFlabXU5UEs2TDZ6a3JwRWNLZG5sVlhsZHRlMWZjNGltMkRx?oc=5"
-    }
-   ],
-   "_k": [
-    "09e3a473904d"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Little White Lies",
-     "domain": "lwlies.com",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPT09wZHBRTDdlTXhxSzM1Y3RQY3drY2hOMk1TdzB4UGRJN3hnU0RyQkl2UHM2TWpJWFlabXU5UEs2TDZ6a3JwRWNLZG5sVlhsZHRlMWZjNGltMkRx?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6168,7 +6168,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Deadline",
@@ -6185,30 +6185,30 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 95,
+   "read": 94,
    "kept": 82
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 96
+   "kept": 97
   },
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "The Hollywood Reporter",
