@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-12-17T13:59:52.171Z",
+ "generatedAt": "2026-12-17T14:52:14.523Z",
  "items": [
+  {
+   "id": "fd86430501c6",
+   "title": "Attesa finita, in sala “Avengers: Doomsday”. In arrivo anche “Rocky sono io”",
+   "summary": "",
+   "published": "2026-12-17T14:39:45.000Z",
+   "updated": "2026-12-17T14:39:45.000Z",
+   "firstSeen": "2026-12-17T14:52:14.523Z",
+   "source": "La Difesa del Popolo",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLS1MdGpPaHVKcnQzN1JfZXZpSGZlV1hvbVROUTJfeEtfZFk5V2RSM0JsT0ZxT3pWT3hNSGFDZkE5bWRIaW4yMHJlU2FUdFNXZWJlNDBOTzllc0Z4Y3dQY0VRMG04SER1RVdWRlZiTXktT2UxNVRpT2c0eU05ZTZPMmU4aVJNckh3LTY3Z0MxMWFMLUpEQzJ6QlNEbENQRUE?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "La Difesa del Popolo",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLS1MdGpPaHVKcnQzN1JfZXZpSGZlV1hvbVROUTJfeEtfZFk5V2RSM0JsT0ZxT3pWT3hNSGFDZkE5bWRIaW4yMHJlU2FUdFNXZWJlNDBOTzllc0Z4Y3dQY0VRMG04SER1RVdWRlZiTXktT2UxNVRpT2c0eU05ZTZPMmU4aVJNckh3LTY3Z0MxMWFMLUpEQzJ6QlNEbENQRUE?oc=5"
+    }
+   ],
+   "_k": [
+    "fd86430501c6"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "La Difesa del Popolo",
+     "domain": "difesapopolo.it",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLS1MdGpPaHVKcnQzN1JfZXZpSGZlV1hvbVROUTJfeEtfZFk5V2RSM0JsT0ZxT3pWT3hNSGFDZkE5bWRIaW4yMHJlU2FUdFNXZWJlNDBOTzllc0Z4Y3dQY0VRMG04SER1RVdWRlZiTXktT2UxNVRpT2c0eU05ZTZPMmU4aVJNckh3LTY3Z0MxMWFMLUpEQzJ6QlNEbENQRUE?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "35879a1e464f",
+   "title": "Avengers Doomsday: Robert Downey Jr's Marvel film hit by post-credits scene leak hours after India release",
+   "summary": "",
+   "published": "2026-12-17T14:22:15.000Z",
+   "updated": "2026-12-17T14:22:15.000Z",
+   "firstSeen": "2026-12-17T14:52:14.523Z",
+   "source": "India.com",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNa1pQakNYdGtJb29GTU14UVBZMFJBbkxxSnBGcHhyVkUyTGdHM2xpQWlQUXh0TS1zU1dtN3NZQTR5RWJHTVFkZ1RqWU1PaXprTWRxMVhuMnFrblNVd1RXdS01cExDcWt6aGxJdVZ4b0kzb2R0S3hUN1JZcnE4VjlSc2tYWWljbTVPWlMtRWF5TFo0d2wxNFFoVklkMGN0X1NvQ1kzRklGWDFjZmx1djJJN0JzcVFMRW95dVpFLUdKdnRyQUFrVFdDRVVVWGlOY3V4cnRZUkxvdnc2d1lWZGJVZlAwb9IB6AFBVV95cUxNTU9XQWpWUkZwM1YxRFM0ZzBZVjVPVzc3aGE2SjJCYmhmbm83WmVOai12b2g0dGZnTnNJbDdTbnI0OEl1bWhVTVNuREpPYVhWTWNBQlBhOVFmeE9pSlBtOVAyMWxqU1VIZk1YWFpwUEtQMTlYNlRwYzVPSGs1T1NyZmswYTJvM1Q0ZXhMWlB4RDRCcVlTYy0xWHljbGJTeUNYLWJsMS1hSFRmbVNRRUVGc0hqUGNGeEFDZ1lra1Z1eU9QRGZXVjlYamdhVldJYVdKSHRxbmwwUUlrQWtFdFl1a2FuNDBISzdh?oc=5",
+   "label": "LEAK",
+   "score": 31,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "India.com",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNa1pQakNYdGtJb29GTU14UVBZMFJBbkxxSnBGcHhyVkUyTGdHM2xpQWlQUXh0TS1zU1dtN3NZQTR5RWJHTVFkZ1RqWU1PaXprTWRxMVhuMnFrblNVd1RXdS01cExDcWt6aGxJdVZ4b0kzb2R0S3hUN1JZcnE4VjlSc2tYWWljbTVPWlMtRWF5TFo0d2wxNFFoVklkMGN0X1NvQ1kzRklGWDFjZmx1djJJN0JzcVFMRW95dVpFLUdKdnRyQUFrVFdDRVVVWGlOY3V4cnRZUkxvdnc2d1lWZGJVZlAwb9IB6AFBVV95cUxNTU9XQWpWUkZwM1YxRFM0ZzBZVjVPVzc3aGE2SjJCYmhmbm83WmVOai12b2g0dGZnTnNJbDdTbnI0OEl1bWhVTVNuREpPYVhWTWNBQlBhOVFmeE9pSlBtOVAyMWxqU1VIZk1YWFpwUEtQMTlYNlRwYzVPSGs1T1NyZmswYTJvM1Q0ZXhMWlB4RDRCcVlTYy0xWHljbGJTeUNYLWJsMS1hSFRmbVNRRUVGc0hqUGNGeEFDZ1lra1Z1eU9QRGZXVjlYamdhVldJYVdKSHRxbmwwUUlrQWtFdFl1a2FuNDBISzdh?oc=5"
+    }
+   ],
+   "_k": [
+    "35879a1e464f"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": true,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "India.com",
+     "domain": "india.com",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNa1pQakNYdGtJb29GTU14UVBZMFJBbkxxSnBGcHhyVkUyTGdHM2xpQWlQUXh0TS1zU1dtN3NZQTR5RWJHTVFkZ1RqWU1PaXprTWRxMVhuMnFrblNVd1RXdS01cExDcWt6aGxJdVZ4b0kzb2R0S3hUN1JZcnE4VjlSc2tYWWljbTVPWlMtRWF5TFo0d2wxNFFoVklkMGN0X1NvQ1kzRklGWDFjZmx1djJJN0JzcVFMRW95dVpFLUdKdnRyQUFrVFdDRVVVWGlOY3V4cnRZUkxvdnc2d1lWZGJVZlAwb9IB6AFBVV95cUxNTU9XQWpWUkZwM1YxRFM0ZzBZVjVPVzc3aGE2SjJCYmhmbm83WmVOai12b2g0dGZnTnNJbDdTbnI0OEl1bWhVTVNuREpPYVhWTWNBQlBhOVFmeE9pSlBtOVAyMWxqU1VIZk1YWFpwUEtQMTlYNlRwYzVPSGs1T1NyZmswYTJvM1Q0ZXhMWlB4RDRCcVlTYy0xWHljbGJTeUNYLWJsMS1hSFRmbVNRRUVGc0hqUGNGeEFDZ1lra1Z1eU9QRGZXVjlYamdhVldJYVdKSHRxbmwwUUlrQWtFdFl1a2FuNDBISzdh?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "d8c2a2c92550",
    "title": "Dunesday, sfida tra 'Avengers: Doomsday' e 'Dune: Part Three' al cinema",
@@ -4599,6 +4677,45 @@
    ]
   },
   {
+   "id": "2ebbd3df9c02",
+   "title": "Avengers: Doomsday review: All the heroes in the multiverse can't save this mess",
+   "summary": "",
+   "published": "2026-12-16T15:03:52.000Z",
+   "updated": "2026-12-16T15:03:52.000Z",
+   "firstSeen": "2026-12-17T14:52:14.523Z",
+   "source": "Roger Ebert",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IcnJaX1J5MHpHLXYtWHJVUENtZXlWUUxvdlh0SGZpQW91YmRER3BqWndMTl9FdzRKVTRWeDNFbDN2V3V2V1E1TVd2UmxDNEN5X1NCQUZ3YXZUT2UwblpzcktBQUF3Y283WkF0WUpmVnY5SENDNF9obG1R?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Roger Ebert",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IcnJaX1J5MHpHLXYtWHJVUENtZXlWUUxvdlh0SGZpQW91YmRER3BqWndMTl9FdzRKVTRWeDNFbDN2V3V2V1E1TVd2UmxDNEN5X1NCQUZ3YXZUT2UwblpzcktBQUF3Y283WkF0WUpmVnY5SENDNF9obG1R?oc=5"
+    }
+   ],
+   "_k": [
+    "2ebbd3df9c02"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Roger Ebert",
+     "domain": "rogerebert.com",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IcnJaX1J5MHpHLXYtWHJVUENtZXlWUUxvdlh0SGZpQW91YmRER3BqWndMTl9FdzRKVTRWeDNFbDN2V3V2V1E1TVd2UmxDNEN5X1NCQUZ3YXZUT2UwblpzcktBQUF3Y283WkF0WUpmVnY5SENDNF9obG1R?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "eff1bc4eaf7f",
    "title": "Weekend al cinema con 'Dune 3' e 'Avengers: Doomsday'",
    "summary": "",
@@ -6103,123 +6220,6 @@
      "tier": 55
     }
    ]
-  },
-  {
-   "id": "130d1dbbb6af",
-   "title": "Avengers: Doomsday e la fatica di stupire ancora",
-   "summary": "",
-   "published": "2026-12-16T10:52:08.000Z",
-   "updated": "2026-12-16T10:52:08.000Z",
-   "firstSeen": "2026-12-16T11:29:35.661Z",
-   "source": "Fumettologica",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tLUVCNURGdEt4OGw2WFJlVXZZbUUtSXBkSXByaGZyd3EyN2J3T2tjdE9VcjR0THpDZlJmMzVuY3JSb0x5MTVLSnR1WVY1bTJyeEVFUS1EcHJBd1d1SVJmRG9WZVViVUNQdlNudDV5dW5pc3VOcGc?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Fumettologica",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tLUVCNURGdEt4OGw2WFJlVXZZbUUtSXBkSXByaGZyd3EyN2J3T2tjdE9VcjR0THpDZlJmMzVuY3JSb0x5MTVLSnR1WVY1bTJyeEVFUS1EcHJBd1d1SVJmRG9WZVViVUNQdlNudDV5dW5pc3VOcGc?oc=5"
-    }
-   ],
-   "_k": [
-    "130d1dbbb6af"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Fumettologica",
-     "domain": "fumettologica.it",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tLUVCNURGdEt4OGw2WFJlVXZZbUUtSXBkSXByaGZyd3EyN2J3T2tjdE9VcjR0THpDZlJmMzVuY3JSb0x5MTVLSnR1WVY1bTJyeEVFUS1EcHJBd1d1SVJmRG9WZVViVUNQdlNudDV5dW5pc3VOcGc?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "f93620585668",
-   "title": "Avengers: Doomsday – Recensione no spoiler",
-   "summary": "",
-   "published": "2026-12-16T10:48:51.000Z",
-   "updated": "2026-12-16T10:48:51.000Z",
-   "firstSeen": "2026-12-16T15:27:11.471Z",
-   "source": "MegaNerd",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR2wtUHo5bzJRYTRCSFVTUFk4VmlRTE9nRG1uYXl1cDdIYUlsMmFRek1pNlpmdnVYT0xGZi12UEtaUXMydEF2TXZjanNJb0Q3dHhNME1ZcDNvRy1ZR0Vwa3RNZXNlaGg1VTRjMVA4dWRudk40c3pZbzQzS0dfYnFpbQ?oc=5",
-   "label": "LEAK",
-   "score": 31,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "MegaNerd",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR2wtUHo5bzJRYTRCSFVTUFk4VmlRTE9nRG1uYXl1cDdIYUlsMmFRek1pNlpmdnVYT0xGZi12UEtaUXMydEF2TXZjanNJb0Q3dHhNME1ZcDNvRy1ZR0Vwa3RNZXNlaGg1VTRjMVA4dWRudk40c3pZbzQzS0dfYnFpbQ?oc=5"
-    }
-   ],
-   "_k": [
-    "f93620585668"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "MegaNerd",
-     "domain": "meganerd.it",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR2wtUHo5bzJRYTRCSFVTUFk4VmlRTE9nRG1uYXl1cDdIYUlsMmFRek1pNlpmdnVYT0xGZi12UEtaUXMydEF2TXZjanNJb0Q3dHhNME1ZcDNvRy1ZR0Vwa3RNZXNlaGg1VTRjMVA4dWRudk40c3pZbzQzS0dfYnFpbQ?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "36f752a8af38",
-   "title": "Avengers: Doomsday riporta gli eroi Marvel in 601 cinema",
-   "summary": "",
-   "published": "2026-12-16T10:47:46.000Z",
-   "updated": "2026-12-16T10:47:46.000Z",
-   "firstSeen": "2026-12-16T11:29:35.661Z",
-   "source": "https://boxofficebiz.it/",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTNBVUdBNGZUUnlhTHNRaHZGcjliSURZY3lxOUpJQ09iV0RrcnNIUU5hTjNSNVVEelUyRUVIZzNzdVozYzV4RnVZVzB4YnNDYWxtdGNubFBpbWxNVjhINXI1TE43Smw1WHNZZXVrNnNuQnp4RmVRaklWdHoyUlNFQ2VQT0VQTGhZTHlHejdn?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "https://boxofficebiz.it/",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTNBVUdBNGZUUnlhTHNRaHZGcjliSURZY3lxOUpJQ09iV0RrcnNIUU5hTjNSNVVEelUyRUVIZzNzdVozYzV4RnVZVzB4YnNDYWxtdGNubFBpbWxNVjhINXI1TE43Smw1WHNZZXVrNnNuQnp4RmVRaklWdHoyUlNFQ2VQT0VQTGhZTHlHejdn?oc=5"
-    }
-   ],
-   "_k": [
-    "36f752a8af38"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "https://boxofficebiz.it/",
-     "domain": "boxofficebiz.it",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTNBVUdBNGZUUnlhTHNRaHZGcjliSURZY3lxOUpJQ09iV0RrcnNIUU5hTjNSNVVEelUyRUVIZzNzdVozYzV4RnVZVzB4YnNDYWxtdGNubFBpbWxNVjhINXI1TE43Smw1WHNZZXVrNnNuQnp4RmVRaklWdHoyUlNFQ2VQT0VQTGhZTHlHejdn?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6238,7 +6238,7 @@
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Google News EN",
@@ -6250,23 +6250,23 @@
    "name": "Google News EN leak",
    "ok": true,
    "read": 100,
-   "kept": 89
+   "kept": 88
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 97
+   "kept": 96
   },
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
