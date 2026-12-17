@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-17T02:49:32.308Z",
+ "generatedAt": "2026-12-17T03:43:48.409Z",
  "items": [
+  {
+   "id": "7bb02f9ebc67",
+   "title": "‘Avengers: Doomsday’: Doomed To Repeat History Over Again",
+   "summary": "",
+   "published": "2026-12-17T03:14:26.000Z",
+   "updated": "2026-12-17T03:14:26.000Z",
+   "firstSeen": "2026-12-17T03:43:48.409Z",
+   "source": "Forbes",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYk5Wb3JuSVdjdUJScTZPYjVWb2hQN2NfNmRCeUViakZGR3FORU9WT0RuYjlZaXc0WklvYkc0V3Zfd2JfQ1pEenMyTGVNeTJRWHpLWVhPcnloNmZJM1VYelhUamNkdVlVRi1RWFkzM084di1xa2Itb0VERzR4TE9acS1WWnczZTl3Q3lEem9KeHUtbG1VYm9NdTdMdTI1RWVpS1ZYejBEbG8xWG8?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Forbes",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYk5Wb3JuSVdjdUJScTZPYjVWb2hQN2NfNmRCeUViakZGR3FORU9WT0RuYjlZaXc0WklvYkc0V3Zfd2JfQ1pEenMyTGVNeTJRWHpLWVhPcnloNmZJM1VYelhUamNkdVlVRi1RWFkzM084di1xa2Itb0VERzR4TE9acS1WWnczZTl3Q3lEem9KeHUtbG1VYm9NdTdMdTI1RWVpS1ZYejBEbG8xWG8?oc=5"
+    }
+   ],
+   "_k": [
+    "7bb02f9ebc67"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Forbes",
+     "domain": "forbes.com",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYk5Wb3JuSVdjdUJScTZPYjVWb2hQN2NfNmRCeUViakZGR3FORU9WT0RuYjlZaXc0WklvYkc0V3Zfd2JfQ1pEenMyTGVNeTJRWHpLWVhPcnloNmZJM1VYelhUamNkdVlVRi1RWFkzM084di1xa2Itb0VERzR4TE9acS1WWnczZTl3Q3lEem9KeHUtbG1VYm9NdTdMdTI1RWVpS1ZYejBEbG8xWG8?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "c7d4293b11be",
    "title": "‘Avengers: Doomsday’ Director Says It’s ‘Not a Safe Movie’ and Was ‘Made’ for Fans: ‘Form Your Own Opinions. Get Angry. Argue. Take Ownership’",
@@ -561,6 +600,45 @@
      "name": "Recenserie",
      "domain": "recenserie.com",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GenA3LTRUSmJnai1seVd0aWo4d3JwSDhUZlBGVTZkaGZKYVB5N0kyaHpONHRoZ3FaNU5GSzNMSTBqTWVzOUJnV2t4UFkzWU1zdThwS3NtSWdqVTFka0xITTFmM05SenM?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "643d2571651a",
+   "title": "PSA: What Marvel fans need to know before 'Avengers: Doomsday'",
+   "summary": "",
+   "published": "2026-12-16T22:46:28.000Z",
+   "updated": "2026-12-16T22:46:28.000Z",
+   "firstSeen": "2026-12-17T03:43:48.409Z",
+   "source": "Mashable",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lVmxUczdsSFlYVW1QajJrekR0RGFYeEpQT1F5MURXRm96Y1RYSmhzenJIdlk0anM5VFQ4U3U2RE02clRsaW9wR3J0aU94UHlQWHdQalN3QjI0dWFXa0ZoRXhaYXRmWFQyeEVfLW5Eak5uNTQ?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Mashable",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lVmxUczdsSFlYVW1QajJrekR0RGFYeEpQT1F5MURXRm96Y1RYSmhzenJIdlk0anM5VFQ4U3U2RE02clRsaW9wR3J0aU94UHlQWHdQalN3QjI0dWFXa0ZoRXhaYXRmWFQyeEVfLW5Eak5uNTQ?oc=5"
+    }
+   ],
+   "_k": [
+    "643d2571651a"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Mashable",
+     "domain": "mashable.com",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lVmxUczdsSFlYVW1QajJrekR0RGFYeEpQT1F5MURXRm96Y1RYSmhzenJIdlk0anM5VFQ4U3U2RE02clRsaW9wR3J0aU94UHlQWHdQalN3QjI0dWFXa0ZoRXhaYXRmWFQyeEVfLW5Eak5uNTQ?oc=5",
      "tier": 50
     }
    ]
@@ -6172,84 +6250,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "3cc7129b0e60",
-   "title": "La differenza tra Infinity Vision di Avengers Doomsday e l’IMAX usato per Dune 3",
-   "summary": "",
-   "published": "2026-12-16T06:00:11.000Z",
-   "updated": "2026-12-16T06:00:11.000Z",
-   "firstSeen": "2026-12-16T06:28:15.848Z",
-   "source": "Geopop",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZHRaTzl6d1hDSk10MGNBVk16bF9JemdhMU9uWHYtWmZKWkg2WGk2cXpKbzBYM2dTUlg0VjBCYWJ0czdrYWxydER0R2NpUEUwZGRzV1FWOWEtZ3R5dWJwQUwwS3lZMHh0SFVfTTg5d2xUZEtKREVDN3dGV2tadEFOQ0V1bERjcXdFZXRYRDZFVHE2ZU5QWlo3MWNoR0Q2ckt1ajQtcw?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Geopop",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZHRaTzl6d1hDSk10MGNBVk16bF9JemdhMU9uWHYtWmZKWkg2WGk2cXpKbzBYM2dTUlg0VjBCYWJ0czdrYWxydER0R2NpUEUwZGRzV1FWOWEtZ3R5dWJwQUwwS3lZMHh0SFVfTTg5d2xUZEtKREVDN3dGV2tadEFOQ0V1bERjcXdFZXRYRDZFVHE2ZU5QWlo3MWNoR0Q2ckt1ajQtcw?oc=5"
-    }
-   ],
-   "_k": [
-    "3cc7129b0e60"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Geopop",
-     "domain": "geopop.it",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZHRaTzl6d1hDSk10MGNBVk16bF9JemdhMU9uWHYtWmZKWkg2WGk2cXpKbzBYM2dTUlg0VjBCYWJ0czdrYWxydER0R2NpUEUwZGRzV1FWOWEtZ3R5dWJwQUwwS3lZMHh0SFVfTTg5d2xUZEtKREVDN3dGV2tadEFOQ0V1bERjcXdFZXRYRDZFVHE2ZU5QWlo3MWNoR0Q2ckt1ajQtcw?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "57068a410d02",
-   "title": "\"Avengers: Doomsday\" arriva al cinema, c'è anche la Sicilia: le origini dei fratelli Russo",
-   "summary": "",
-   "published": "2026-12-16T05:33:49.000Z",
-   "updated": "2026-12-16T05:33:49.000Z",
-   "firstSeen": "2026-12-16T05:45:21.613Z",
-   "source": "Balarm.it",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbndBMkQwV3lMdzZfQlBacnRtTmI4elIxaV9Bdk50MEFGVE9VS0g0ZzRjaFBCWUw0SWNwY2F5bEp2UnE0R1VoUlZuQWxMZG5sTEVTU3NJOERST0dqQkF0WHhuMHNfUWg3UDFjTWIxcDR3YWtMaGJWbnlTYkxpeTRrbW0zdGJQdTE4VFRGZGJTclhWeC05NXBvSHJKZXVfdzNLRi1KT3RpSGI1T0ZzNFFLZUZpekMxLXRMajlV?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Balarm.it",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbndBMkQwV3lMdzZfQlBacnRtTmI4elIxaV9Bdk50MEFGVE9VS0g0ZzRjaFBCWUw0SWNwY2F5bEp2UnE0R1VoUlZuQWxMZG5sTEVTU3NJOERST0dqQkF0WHhuMHNfUWg3UDFjTWIxcDR3YWtMaGJWbnlTYkxpeTRrbW0zdGJQdTE4VFRGZGJTclhWeC05NXBvSHJKZXVfdzNLRi1KT3RpSGI1T0ZzNFFLZUZpekMxLXRMajlV?oc=5"
-    }
-   ],
-   "_k": [
-    "57068a410d02"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Balarm.it",
-     "domain": "balarm.it",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbndBMkQwV3lMdzZfQlBacnRtTmI4elIxaV9Bdk50MEFGVE9VS0g0ZzRjaFBCWUw0SWNwY2F5bEp2UnE0R1VoUlZuQWxMZG5sTEVTU3NJOERST0dqQkF0WHhuMHNfUWg3UDFjTWIxcDR3YWtMaGJWbnlTYkxpeTRrbW0zdGJQdTE4VFRGZGJTclhWeC05NXBvSHJKZXVfdzNLRi1KT3RpSGI1T0ZzNFFLZUZpekMxLXRMajlV?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6279,8 +6279,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 97,
-   "kept": 86
+   "read": 96,
+   "kept": 85
   },
   {
    "name": "Google News IT",
