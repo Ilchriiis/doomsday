@@ -1,6 +1,123 @@
 {
- "generatedAt": "2026-12-17T19:44:13.375Z",
+ "generatedAt": "2026-12-17T20:20:32.981Z",
  "items": [
+  {
+   "id": "99c8bdaa6061",
+   "title": "Avengers: Doomsday's Ending Delivers Bombshell MCU Cameo As Doctor Doom Rewrites The MCU",
+   "summary": "Avengers: Doomsday's bleak ending and massive cliffhangers lay the groundwork for a wild conclusion to the MCU's Multiverse Saga with Secret Wars.",
+   "published": "2026-12-17T20:00:19.000Z",
+   "updated": "2026-12-17T20:00:19.000Z",
+   "firstSeen": "2026-12-17T20:20:32.981Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-ending-explained/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-ending-explained/"
+    }
+   ],
+   "_k": [
+    "99c8bdaa6061"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-ending-explained/",
+     "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "767cb21ea4e4",
+   "title": "Box Office: ‘Avengers: Doomsday’ Crosses $100 Million Internationally on Opening Day",
+   "summary": "The Avengers are assembling some truly heroic box office grosses. Disney and Marvel’s “Avengers: Doomsday” has generated a massive $101.3 million from 28 international markets on Wednesday, its first day of release. Top territories are China with $39.1 million, the United Kingdom",
+   "published": "2026-12-17T19:51:29.000Z",
+   "updated": "2026-12-17T19:51:29.000Z",
+   "firstSeen": "2026-12-17T20:20:32.981Z",
+   "source": "Variety",
+   "link": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-100-million-internationally-opening-day-1236978251/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Variety",
+     "link": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-100-million-internationally-opening-day-1236978251/"
+    }
+   ],
+   "_k": [
+    "767cb21ea4e4"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Variety",
+     "domain": "variety.com",
+     "link": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-100-million-internationally-opening-day-1236978251/",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "43fd7963bbc0",
+   "title": "Box Office: ‘Avengers: Doomsday’ Tops $125 Million Overseas Amid Signs of Post-Opening Weekend Peril",
+   "summary": "",
+   "published": "2026-12-17T19:40:28.000Z",
+   "updated": "2026-12-17T19:40:28.000Z",
+   "firstSeen": "2026-12-17T20:20:32.981Z",
+   "source": "The Outside Scoop | Scott Mendelson",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdE9mcVY2WVQ0dTBtTG1vTmhxT192VGVfODg1UkI4ejN4bTdBUTRoTjB6eld2NWRTVkRxVGU2d3F6YURyVklNX3FnVHpYSGJ4dW9VWmJ0X2k1N2RBSnVRM2wwUnFPcGRzbEc5QUpQbExBeDktTnNuSjFSa3h3UnpacWpyTV8wQzdoMVpIdFJUVTk3SXRGZXFN?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "The Outside Scoop | Scott Mendelson",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdE9mcVY2WVQ0dTBtTG1vTmhxT192VGVfODg1UkI4ejN4bTdBUTRoTjB6eld2NWRTVkRxVGU2d3F6YURyVklNX3FnVHpYSGJ4dW9VWmJ0X2k1N2RBSnVRM2wwUnFPcGRzbEc5QUpQbExBeDktTnNuSjFSa3h3UnpacWpyTV8wQzdoMVpIdFJUVTk3SXRGZXFN?oc=5"
+    }
+   ],
+   "_k": [
+    "43fd7963bbc0"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "The Outside Scoop | Scott Mendelson",
+     "domain": "scottmendelson.substack.com",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdE9mcVY2WVQ0dTBtTG1vTmhxT192VGVfODg1UkI4ejN4bTdBUTRoTjB6eld2NWRTVkRxVGU2d3F6YURyVklNX3FnVHpYSGJ4dW9VWmJ0X2k1N2RBSnVRM2wwUnFPcGRzbEc5QUpQbExBeDktTnNuSjFSa3h3UnpacWpyTV8wQzdoMVpIdFJUVTk3SXRGZXFN?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "659357f39e06",
    "title": "All 7 Marvel Movies Upcoming After Avengers: Doomsday, Ranked By Hype",
@@ -438,6 +555,45 @@
      "domain": "cinema.everyeye.it",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOWw3VzAySWJQaTB3N1hpV3FUblIzbHBBamZ6ZHEzSzJDRTdvVW1mUWFZT2JYSnRVek9MU3dkQ3hOX0lfVHViaUpRUkVXbUJ2b0hsMnhVb3A2TVBleDFMWHR4c182N1Z2cVk5UDcwbTI5YldscVc1c0pjNjBJVFBLODBHNHo0MDhKeFRWWVJZU3pmQUctVjdpNTN4dG54SEYz?oc=5",
      "tier": 55
+    }
+   ]
+  },
+  {
+   "id": "516d65808a42",
+   "title": "Are ‘Avengers: Doomsday,' ‘Dune: Part 3' worth the hype? Richard Roeper reviews",
+   "summary": "",
+   "published": "2026-12-17T16:40:51.000Z",
+   "updated": "2026-12-17T16:40:51.000Z",
+   "firstSeen": "2026-12-17T20:20:32.981Z",
+   "source": "NBC 5 Chicago",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNajdxczl6YjlmTjhmbDEwQm1lRVd6U1NJOEx6WUtpSEJOc0ROOXBtUE01enM0UGcwd2RBeHFKR1YxYkFtLTVyR2tzSXlsWjV4M0NFQ1BYS0VQeWJ6TC1STVJEWHdGbmZONjJxYThIbUx1RXd1eXBSaFVrUDlVOEgzZ182Zjd2QnFMMk4tWWZyblh1R1A4RmFaYjZGUGNuUlpMdmJGZmtkMkJvdHUtVXZJUFlzbWNJcGZRUGtPV2taVlQ1LXZkZVhoSFh5MEFYUUlMVUxzdG0xMGVEdTlUX1HSAeYBQVVfeXFMUDNJSEpxc3VqeFM3eDBtYW5ocmUxUjJ2dFMzZ3FiMXhDS1ZlY2dhQk9PbEJ6aGg2WUpDUHVpb3FmaEFaWmJ2a3Y0VW0xZC05a29MWkFpRi0xMTBQY1kyMk1uVUZQbVhlamE1VVNWZFoxb1hnbmdRajR6WXRxeHBxMTQ4ZnluNVZKOFFPekk4QXNDTjllMVVsbWNRNmFCRGQ1N19oS2hnNFE3elFRSTZxRUpoX1llNmM0d1poMXF4dUlBclpYMjhVM0Eyb2IxYld6dHEweFZnWFNZZjlVWkJzdVpiNzdPY3c?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "NBC 5 Chicago",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNajdxczl6YjlmTjhmbDEwQm1lRVd6U1NJOEx6WUtpSEJOc0ROOXBtUE01enM0UGcwd2RBeHFKR1YxYkFtLTVyR2tzSXlsWjV4M0NFQ1BYS0VQeWJ6TC1STVJEWHdGbmZONjJxYThIbUx1RXd1eXBSaFVrUDlVOEgzZ182Zjd2QnFMMk4tWWZyblh1R1A4RmFaYjZGUGNuUlpMdmJGZmtkMkJvdHUtVXZJUFlzbWNJcGZRUGtPV2taVlQ1LXZkZVhoSFh5MEFYUUlMVUxzdG0xMGVEdTlUX1HSAeYBQVVfeXFMUDNJSEpxc3VqeFM3eDBtYW5ocmUxUjJ2dFMzZ3FiMXhDS1ZlY2dhQk9PbEJ6aGg2WUpDUHVpb3FmaEFaWmJ2a3Y0VW0xZC05a29MWkFpRi0xMTBQY1kyMk1uVUZQbVhlamE1VVNWZFoxb1hnbmdRajR6WXRxeHBxMTQ4ZnluNVZKOFFPekk4QXNDTjllMVVsbWNRNmFCRGQ1N19oS2hnNFE3elFRSTZxRUpoX1llNmM0d1poMXF4dUlBclpYMjhVM0Eyb2IxYld6dHEweFZnWFNZZjlVWkJzdVpiNzdPY3c?oc=5"
+    }
+   ],
+   "_k": [
+    "516d65808a42"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "NBC 5 Chicago",
+     "domain": "nbcchicago.com",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNajdxczl6YjlmTjhmbDEwQm1lRVd6U1NJOEx6WUtpSEJOc0ROOXBtUE01enM0UGcwd2RBeHFKR1YxYkFtLTVyR2tzSXlsWjV4M0NFQ1BYS0VQeWJ6TC1STVJEWHdGbmZONjJxYThIbUx1RXd1eXBSaFVrUDlVOEgzZ182Zjd2QnFMMk4tWWZyblh1R1A4RmFaYjZGUGNuUlpMdmJGZmtkMkJvdHUtVXZJUFlzbWNJcGZRUGtPV2taVlQ1LXZkZVhoSFh5MEFYUUlMVUxzdG0xMGVEdTlUX1HSAeYBQVVfeXFMUDNJSEpxc3VqeFM3eDBtYW5ocmUxUjJ2dFMzZ3FiMXhDS1ZlY2dhQk9PbEJ6aGg2WUpDUHVpb3FmaEFaWmJ2a3Y0VW0xZC05a29MWkFpRi0xMTBQY1kyMk1uVUZQbVhlamE1VVNWZFoxb1hnbmdRajR6WXRxeHBxMTQ4ZnluNVZKOFFPekk4QXNDTjllMVVsbWNRNmFCRGQ1N19oS2hnNFE3elFRSTZxRUpoX1llNmM0d1poMXF4dUlBclpYMjhVM0Eyb2IxYld6dHEweFZnWFNZZjlVWkJzdVpiNzdPY3c?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -6033,172 +6189,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "2ebbd3df9c02",
-   "title": "Avengers: Doomsday review: All the heroes in the multiverse can't save this mess",
-   "summary": "",
-   "published": "2026-12-16T02:00:10.000Z",
-   "updated": "2026-12-16T15:03:52.000Z",
-   "firstSeen": "2026-12-17T14:52:14.523Z",
-   "source": "Roger Ebert",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IcnJaX1J5MHpHLXYtWHJVUENtZXlWUUxvdlh0SGZpQW91YmRER3BqWndMTl9FdzRKVTRWeDNFbDN2V3V2V1E1TVd2UmxDNEN5X1NCQUZ3YXZUT2UwblpzcktBQUF3Y283WkF0WUpmVnY5SENDNF9obG1R?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Roger Ebert",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IcnJaX1J5MHpHLXYtWHJVUENtZXlWUUxvdlh0SGZpQW91YmRER3BqWndMTl9FdzRKVTRWeDNFbDN2V3V2V1E1TVd2UmxDNEN5X1NCQUZ3YXZUT2UwblpzcktBQUF3Y283WkF0WUpmVnY5SENDNF9obG1R?oc=5"
-    }
-   ],
-   "_k": [
-    "2ebbd3df9c02"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Roger Ebert",
-     "domain": "rogerebert.com",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IcnJaX1J5MHpHLXYtWHJVUENtZXlWUUxvdlh0SGZpQW91YmRER3BqWndMTl9FdzRKVTRWeDNFbDN2V3V2V1E1TVd2UmxDNEN5X1NCQUZ3YXZUT2UwblpzcktBQUF3Y283WkF0WUpmVnY5SENDNF9obG1R?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "eff1bc4eaf7f",
-   "title": "Weekend al cinema con 'Dune 3' e 'Avengers: Doomsday'",
-   "summary": "",
-   "published": "2026-12-16T14:59:00.000Z",
-   "updated": "2026-12-16T15:00:28.000Z",
-   "firstSeen": "2026-12-16T15:27:11.471Z",
-   "source": "ANSA",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMUtYYTJYb1FINzgwQjNIMXNRTnJBWDJfSlFxSzVMQ3dZdldrOEQzaUV0Y1VTdlNacVdEV0FRN2Z5YXJBZkVFU1FEYVhWd1JCaHRYSjNnYWI2SnNXYWt1SE1CTGR1bGdmd3RRN1dOX2NLYmZLa3g5b2JmU0poYUhIRUg3cENrQVRKaC1Db1Vqd3JkMzRZT2hfWDFFVUJHZTB0dU1ya1RjRzR0YXBwOTdIU05UdG8tWlVELUxmTGl2emRzMmJvd2ZYNDVycURnb0VnX2o4T1p6UG1GRUhEcXNhVEdBTdIB6AFBVV95cUxOV0pYUURLX2hhR3hPMDJzNnp1MVBlN1NuNjdhSTRURXZrZFd4SkxkODFQYzVnVjhMMTVFRkFIREtzdnR0dGd6UkEtRjM5Wmg0bHRuM1BUcjZiQmp4UkEwLUJKMFNiY05Mbml5cmpEWk9Ea0I4Q3J4cWJTRWZMbHFTT3c0RFdYWVQ2X1dRdjRTaXdZeVJLTmthWGtDZ2poQ3lVc3oteEh1emlNU29jLTNNc3pjek9xUmswbENQbU5FRmNWMmhwYnQ5VlJGclQyTnV0SGpqOEJlSzVQZEw2QkFnVk9Zakt5UFJH?oc=5",
-   "label": "RUMOR",
-   "score": 45,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "Il Mattino di Padova",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbUtLTld5a3Z6aEd2Zlc4R0ZKbGhkaldsNmhTVkl1NkRzdGpjOHZMTWZxWnVBNjQ4aEFSekY3UnRiaWlubm9ua1IyVnBmZ3oybkNZV0ZtcXJBUThfVWxPQ2wzUWNBY0lVc2lNVDZsOXdxc3RlZXdPZ1hpXzczMldXMHgySm5YR2pzTUVyUkZta2o0SFlmd1gwNA?oc=5"
-    },
-    {
-     "name": "ANSA",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMUtYYTJYb1FINzgwQjNIMXNRTnJBWDJfSlFxSzVMQ3dZdldrOEQzaUV0Y1VTdlNacVdEV0FRN2Z5YXJBZkVFU1FEYVhWd1JCaHRYSjNnYWI2SnNXYWt1SE1CTGR1bGdmd3RRN1dOX2NLYmZLa3g5b2JmU0poYUhIRUg3cENrQVRKaC1Db1Vqd3JkMzRZT2hfWDFFVUJHZTB0dU1ya1RjRzR0YXBwOTdIU05UdG8tWlVELUxmTGl2emRzMmJvd2ZYNDVycURnb0VnX2o4T1p6UG1GRUhEcXNhVEdBTdIB6AFBVV95cUxOV0pYUURLX2hhR3hPMDJzNnp1MVBlN1NuNjdhSTRURXZrZFd4SkxkODFQYzVnVjhMMTVFRkFIREtzdnR0dGd6UkEtRjM5Wmg0bHRuM1BUcjZiQmp4UkEwLUJKMFNiY05Mbml5cmpEWk9Ea0I4Q3J4cWJTRWZMbHFTT3c0RFdYWVQ2X1dRdjRTaXdZeVJLTmthWGtDZ2poQ3lVc3oteEh1emlNU29jLTNNc3pjek9xUmswbENQbU5FRmNWMmhwYnQ5VlJGclQyTnV0SGpqOEJlSzVQZEw2QkFnVk9Zakt5UFJH?oc=5"
-    }
-   ],
-   "_k": [
-    "eff1bc4eaf7f"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Il Mattino di Padova",
-     "domain": "mattinopadova.it",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbUtLTld5a3Z6aEd2Zlc4R0ZKbGhkaldsNmhTVkl1NkRzdGpjOHZMTWZxWnVBNjQ4aEFSekY3UnRiaWlubm9ua1IyVnBmZ3oybkNZV0ZtcXJBUThfVWxPQ2wzUWNBY0lVc2lNVDZsOXdxc3RlZXdPZ1hpXzczMldXMHgySm5YR2pzTUVyUkZta2o0SFlmd1gwNA?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "ANSA",
-     "domain": "ansa.it",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMUtYYTJYb1FINzgwQjNIMXNRTnJBWDJfSlFxSzVMQ3dZdldrOEQzaUV0Y1VTdlNacVdEV0FRN2Z5YXJBZkVFU1FEYVhWd1JCaHRYSjNnYWI2SnNXYWt1SE1CTGR1bGdmd3RRN1dOX2NLYmZLa3g5b2JmU0poYUhIRUg3cENrQVRKaC1Db1Vqd3JkMzRZT2hfWDFFVUJHZTB0dU1ya1RjRzR0YXBwOTdIU05UdG8tWlVELUxmTGl2emRzMmJvd2ZYNDVycURnb0VnX2o4T1p6UG1GRUhEcXNhVEdBTdIB6AFBVV95cUxOV0pYUURLX2hhR3hPMDJzNnp1MVBlN1NuNjdhSTRURXZrZFd4SkxkODFQYzVnVjhMMTVFRkFIREtzdnR0dGd6UkEtRjM5Wmg0bHRuM1BUcjZiQmp4UkEwLUJKMFNiY05Mbml5cmpEWk9Ea0I4Q3J4cWJTRWZMbHFTT3c0RFdYWVQ2X1dRdjRTaXdZeVJLTmthWGtDZ2poQ3lVc3oteEh1emlNU29jLTNNc3pjek9xUmswbENQbU5FRmNWMmhwYnQ5VlJGclQyTnV0SGpqOEJlSzVQZEw2QkFnVk9Zakt5UFJH?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "174fb7892e7c",
-   "title": "Avengers: Doomsday, spiegazione della scena post-credit segreta: cosa vuol dire?",
-   "summary": "",
-   "published": "2026-12-16T15:00:00.000Z",
-   "updated": "2026-12-16T15:00:00.000Z",
-   "firstSeen": "2026-12-16T16:11:13.836Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUFzSE5zdk53bnhRdnB1a01XMDRwX3hXNWhiSEdYRnNXRGtwOUs5S0paWDdVXzUyT1RkbExJMWRiTWVwcHhmOFdpRTNtdGN1ck5TaUY5ZkJkMnZpMS1UYV9HRHNDZTlqcUdpMjdlbmFzYnBjb1RTWlJON0YyZDVRZ3ZJSEc5eGJMcG40NW5ITTBpdG9IUzdJUUd4ZkpGa3JTSGFvYnJzWlhWVk1EV0tmM3c0OTdXeFdy?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUFzSE5zdk53bnhRdnB1a01XMDRwX3hXNWhiSEdYRnNXRGtwOUs5S0paWDdVXzUyT1RkbExJMWRiTWVwcHhmOFdpRTNtdGN1ck5TaUY5ZkJkMnZpMS1UYV9HRHNDZTlqcUdpMjdlbmFzYnBjb1RTWlJON0YyZDVRZ3ZJSEc5eGJMcG40NW5ITTBpdG9IUzdJUUd4ZkpGa3JTSGFvYnJzWlhWVk1EV0tmM3c0OTdXeFdy?oc=5"
-    }
-   ],
-   "_k": [
-    "174fb7892e7c"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUFzSE5zdk53bnhRdnB1a01XMDRwX3hXNWhiSEdYRnNXRGtwOUs5S0paWDdVXzUyT1RkbExJMWRiTWVwcHhmOFdpRTNtdGN1ck5TaUY5ZkJkMnZpMS1UYV9HRHNDZTlqcUdpMjdlbmFzYnBjb1RTWlJON0YyZDVRZ3ZJSEc5eGJMcG40NW5ITTBpdG9IUzdJUUd4ZkpGa3JTSGFvYnJzWlhWVk1EV0tmM3c0OTdXeFdy?oc=5",
-     "tier": 55
-    }
-   ]
-  },
-  {
-   "id": "12a20d7468da",
-   "title": "Marvel Rivals: come ottenere le nuove skin gratis di Avengers Doomsday",
-   "summary": "",
-   "published": "2026-12-16T14:58:00.000Z",
-   "updated": "2026-12-16T14:58:00.000Z",
-   "firstSeen": "2026-12-16T15:27:11.471Z",
-   "source": "Everyeye.it",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa0NOaklOSXhMZFBZc1g1cmxVV1JyaHYyVFBiQnpFYWNnT2RrbDhLblFCZ25CV3BkSDlMMkRlaThqdWN3VGpCOUdUaUZLWGEzc2lIVjY2TjEwVEE4ZmtBbVpidWZfdmRHdFBzckpCSDd4eVpITjZJRHBBcVhGRUJjWHBjNkhjVEpkeGVBbjFBZkw5dEZoeV9WUW0yZENmRVdzV0o3RUNwdEVIY0E?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa0NOaklOSXhMZFBZc1g1cmxVV1JyaHYyVFBiQnpFYWNnT2RrbDhLblFCZ25CV3BkSDlMMkRlaThqdWN3VGpCOUdUaUZLWGEzc2lIVjY2TjEwVEE4ZmtBbVpidWZfdmRHdFBzckpCSDd4eVpITjZJRHBBcVhGRUJjWHBjNkhjVEpkeGVBbjFBZkw5dEZoeV9WUW0yZENmRVdzV0o3RUNwdEVIY0E?oc=5"
-    }
-   ],
-   "_k": [
-    "12a20d7468da"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye.it",
-     "domain": "everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa0NOaklOSXhMZFBZc1g1cmxVV1JyaHYyVFBiQnpFYWNnT2RrbDhLblFCZ25CV3BkSDlMMkRlaThqdWN3VGpCOUdUaUZLWGEzc2lIVjY2TjEwVEE4ZmtBbVpidWZfdmRHdFBzckpCSDd4eVpITjZJRHBBcVhGRUJjWHBjNkhjVEpkeGVBbjFBZkw5dEZoeV9WUW0yZENmRVdzV0o3RUNwdEVIY0E?oc=5",
-     "tier": 55
-    }
-   ]
   }
  ],
  "status": [
@@ -6211,7 +6201,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 0
   },
   {
    "name": "Deadline",
@@ -6223,19 +6213,19 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 96
+   "kept": 97
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 100,
-   "kept": 88
+   "read": 94,
+   "kept": 81
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 97
+   "kept": 96
   },
   {
    "name": "r/marvelstudios",
@@ -6251,7 +6241,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "The Hollywood Reporter",
@@ -6263,7 +6253,7 @@
    "name": "Variety",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   }
  ]
 }
