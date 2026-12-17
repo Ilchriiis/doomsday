@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-12-17T11:21:19.901Z",
+ "generatedAt": "2026-12-17T12:03:25.931Z",
  "items": [
+  {
+   "id": "a9bf0819ed86",
+   "title": "Avengers: Doomsday - La recensione del film Marvel",
+   "summary": "",
+   "published": "2026-12-17T11:34:31.000Z",
+   "updated": "2026-12-17T11:34:31.000Z",
+   "firstSeen": "2026-12-17T12:03:25.931Z",
+   "source": "Cinemando",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90N2RtamdnMUZWWHI4X2d0ZGZIWjNFUUx1WjJORW13RTg4QUpZTU9YUjF4QUdobVdKaWV0WlgxNDRld2FLNVZ1Wm9KVUxWZkkta1ZlYkRxZUVDZENlVGZic0hJbWNWVk1qd2ZWemlwU202X0RUa3Vn?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Cinemando",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90N2RtamdnMUZWWHI4X2d0ZGZIWjNFUUx1WjJORW13RTg4QUpZTU9YUjF4QUdobVdKaWV0WlgxNDRld2FLNVZ1Wm9KVUxWZkkta1ZlYkRxZUVDZENlVGZic0hJbWNWVk1qd2ZWemlwU202X0RUa3Vn?oc=5"
+    }
+   ],
+   "_k": [
+    "a9bf0819ed86"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Cinemando",
+     "domain": "cinemando.blog",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90N2RtamdnMUZWWHI4X2d0ZGZIWjNFUUx1WjJORW13RTg4QUpZTU9YUjF4QUdobVdKaWV0WlgxNDRld2FLNVZ1Wm9KVUxWZkkta1ZlYkRxZUVDZENlVGZic0hJbWNWVk1qd2ZWemlwU202X0RUa3Vn?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "633ea4ff4a9f",
+   "title": "‘Avengers: Doomsday’ Is Officially the Worst-Reviewed MCU Movie of All Time on Rotten Tomatoes",
+   "summary": "Reviews for Avengers: Doomsday are in, and the superhero epic is officially the lowest-rated film of the MCU on Rotten Tomatoes.",
+   "published": "2026-12-17T11:30:12.000Z",
+   "updated": "2026-12-17T11:30:12.000Z",
+   "firstSeen": "2026-12-17T12:03:25.931Z",
+   "source": "Collider",
+   "link": "https://collider.com/avengers-doomsday-lowest-rated-mcu-movie-rotten-tomatoes/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/avengers-doomsday-lowest-rated-mcu-movie-rotten-tomatoes/"
+    }
+   ],
+   "_k": [
+    "633ea4ff4a9f"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": true,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/avengers-doomsday-lowest-rated-mcu-movie-rotten-tomatoes/",
+     "tier": 65
+    }
+   ]
+  },
   {
    "id": "f4edf04890c2",
    "title": "Avengers: Doomsday, ha il peggior risultato della saga su Rotten Tomatoes",
@@ -84,7 +162,7 @@
    "title": "Gli Avengers fanno il botto: il nuovo Doomsday esordisce al box office mercoledì 16 dicembre con 4.184.279 euro",
    "summary": "",
    "published": "2026-12-17T09:47:25.000Z",
-   "updated": "2026-12-17T09:47:25.000Z",
+   "updated": "2026-12-17T09:48:55.000Z",
    "firstSeen": "2026-12-17T10:27:17.642Z",
    "source": "Cinematografo",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZkh5NnByTE5DWEtNWG5RSDAyNHd3U0JHUlhiSEYwS3EwbWJMS0htQ3RDckJua0xjR1pXRmpMaHB2ZGpBTEhfSGdkVXY1Y2JzZXpDT3Zsd0d2bGVjVmdqQmlHWlg4YXZTeEZHYXljRUZyMTk1R2RYaXFsS3FzQ214YVRn?oc=5",
@@ -363,6 +441,45 @@
    ],
    "_k": [
     "92890494b440"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Everyeye Cinema",
+     "domain": "cinema.everyeye.it",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcVF6VUMwRkxYWTNUME13djZyMXVYdkpiekE0cE5oYXVWQTNJNFg0MFEzeHhUSXZyS2ExbFVHc2tjdHFqMC12UHh1dTQ0UV9vcTlEbGY1eTdhQURVQUhZSl8wQzFUV25Lc0M5QmdlOVFoQ05fVFFNSDdKdUptNEg0UWh2d0pUeHZILWplSW10UGdNaGh0ZC1WYjNHZDhMLWxybjk0TEM5VUhSZ0poQTUxUDdOeXk?oc=5",
+     "tier": 55
+    }
+   ]
+  },
+  {
+   "id": "e613a54d0f73",
+   "title": "Avengers: Doomsday, i Russo difendono il film dalle critiche: sapevano che i fan si sarebbero arrabbiati",
+   "summary": "",
+   "published": "2026-12-17T08:30:00.000Z",
+   "updated": "2026-12-17T08:30:00.000Z",
+   "firstSeen": "2026-12-17T12:03:25.931Z",
+   "source": "Everyeye Cinema",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcVF6VUMwRkxYWTNUME13djZyMXVYdkpiekE0cE5oYXVWQTNJNFg0MFEzeHhUSXZyS2ExbFVHc2tjdHFqMC12UHh1dTQ0UV9vcTlEbGY1eTdhQURVQUhZSl8wQzFUV25Lc0M5QmdlOVFoQ05fVFFNSDdKdUptNEg0UWh2d0pUeHZILWplSW10UGdNaGh0ZC1WYjNHZDhMLWxybjk0TEM5VUhSZ0poQTUxUDdOeXk?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Everyeye Cinema",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcVF6VUMwRkxYWTNUME13djZyMXVYdkpiekE0cE5oYXVWQTNJNFg0MFEzeHhUSXZyS2ExbFVHc2tjdHFqMC12UHh1dTQ0UV9vcTlEbGY1eTdhQURVQUhZSl8wQzFUV25Lc0M5QmdlOVFoQ05fVFFNSDdKdUptNEg0UWh2d0pUeHZILWplSW10UGdNaGh0ZC1WYjNHZDhMLWxybjk0TEM5VUhSZ0poQTUxUDdOeXk?oc=5"
+    }
+   ],
+   "_k": [
+    "e613a54d0f73"
    ],
    "_t": 55,
    "_f": {
@@ -1391,13 +1508,13 @@
   },
   {
    "id": "72fa5253f546",
-   "title": "”Avengers: Doomsday” di Anthony e Joe Russo",
+   "title": "Avengers: Doomsday di Anthony Russo e Joe Russo (2026) - Close-up",
    "summary": "",
-   "published": "2026-12-16T00:33:22.000Z",
+   "published": "2026-12-15T23:18:29.000Z",
    "updated": "2026-12-16T23:32:23.000Z",
    "firstSeen": "2026-12-16T05:45:21.613Z",
-   "source": "NonSoloCinema",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNUxYRVJBNmxabjRWUHpoUGtyRVBjNzYxd0w5cWoxYzlJd2hPNmpxcXZjNkFZSloyMjRvVnVsLVpzazRwUWRXVWNaV0RxX1VmdVVNQWJUOWFrVzFRQ25rQlZmNUJtVHNiZThTRXNHRzhIY0xLRUplbV9XM0lyT2lHVdIBiAFBVV95cUxNRFVFaHdyTkhzVTN0Q2F2cEZjWkhncFByVzJiVGhQa3hhQnhRYkpZR24wRDJTcTVaR3dhaEIxcFJQWE5Sc0NNNnhzcEhwYXJPcmRuaTNVTm9jdDVDZGxDWkVxelNTQ1NFb2trWkM2SzlWUUxYbzV1YzVrd1Q3bm1EZ2ZFTm1XeC1Y?oc=5",
+   "source": "Close-up - Storie della visione",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4YUw5aENqZnh0YjNvWUozczduNXhRMUZ2LVBKR1J0Ymp5T211ajdsaWp0Q0tCOTNkVDMzSGxkMldOQkdKYnlIaFZJZHZHbmJIMHc?oc=5",
    "label": "RUMOR",
    "score": 65,
    "sourcesCount": 5,
@@ -6123,123 +6240,6 @@
      "tier": 65
     }
    ]
-  },
-  {
-   "id": "1e3ae0818d59",
-   "title": "Avengers Doomsday: alla fine Cillian Murphy è davvero Destino o no?",
-   "summary": "",
-   "published": "2026-12-16T10:00:00.000Z",
-   "updated": "2026-12-16T10:00:00.000Z",
-   "firstSeen": "2026-12-16T13:40:50.427Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWVFU2RpWmQ5Mmxab3p1OU0wM2RpQVNWTWxfS0haTzV0YUlqbElkenNzX2d2VG1HaDZCWGJQQ0R4V1pkZ0NENElKSkNUSFVMWm83aGdvS3U2UE5kQzQ5cEZDNVVNZEM1cE54Y05ucldEa0NOMXdaaVY1aTgxV21ZTUFNNzJGM2o5anlRMmw3bTNhQjZWU2NEMlJTeDdiaXc?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWVFU2RpWmQ5Mmxab3p1OU0wM2RpQVNWTWxfS0haTzV0YUlqbElkenNzX2d2VG1HaDZCWGJQQ0R4V1pkZ0NENElKSkNUSFVMWm83aGdvS3U2UE5kQzQ5cEZDNVVNZEM1cE54Y05ucldEa0NOMXdaaVY1aTgxV21ZTUFNNzJGM2o5anlRMmw3bTNhQjZWU2NEMlJTeDdiaXc?oc=5"
-    }
-   ],
-   "_k": [
-    "1e3ae0818d59"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWVFU2RpWmQ5Mmxab3p1OU0wM2RpQVNWTWxfS0haTzV0YUlqbElkenNzX2d2VG1HaDZCWGJQQ0R4V1pkZ0NENElKSkNUSFVMWm83aGdvS3U2UE5kQzQ5cEZDNVVNZEM1cE54Y05ucldEa0NOMXdaaVY1aTgxV21ZTUFNNzJGM2o5anlRMmw3bTNhQjZWU2NEMlJTeDdiaXc?oc=5",
-     "tier": 55
-    }
-   ]
-  },
-  {
-   "id": "0ee73c45a8f9",
-   "title": "RaiNews. . I fratelli Russo e Robert Downey Jr. su \"Avengers: Doomsday\": un finale impossibile da prevedere. A sette anni da Endgame, la saga torna con nuovi eroi, vecchie glorie e un mistero: cosa si nasconde dietro la maschera di Victor Von Doom? (Interviste di Francesco Gatti) Tutti gli aggiornamenti su RaiNews.it",
-   "summary": "",
-   "published": "2026-12-16T09:54:59.000Z",
-   "updated": "2026-12-16T09:54:59.000Z",
-   "firstSeen": "2026-12-16T10:34:09.014Z",
-   "source": "Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY3pyZTZYWXZKdnh3a3Rsam9lQ3NLeDNOdnYwbFhsZ1JraGdlczdPY0cxMEpVOWdzYVhZeTljX01LZjBIaERjckFxYXFSY1oyWnJHTlloVFFlZmNSRzJGRzZlSGZGbFdVd2hnTzl6b1V2MVE3YkJnZ3NyR1JBZ3hGZWhoODhnRnJ6TVAxaVdWN3FXcW9PSFJWT3JkaXRXUWhNdmdEUGF6QzA0QUZUN21IZmtvMFBVUjl3NDZsLWxnUmNUTGQzdU9ZaTh5MG84d0MyTEJHTA?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Facebook",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY3pyZTZYWXZKdnh3a3Rsam9lQ3NLeDNOdnYwbFhsZ1JraGdlczdPY0cxMEpVOWdzYVhZeTljX01LZjBIaERjckFxYXFSY1oyWnJHTlloVFFlZmNSRzJGRzZlSGZGbFdVd2hnTzl6b1V2MVE3YkJnZ3NyR1JBZ3hGZWhoODhnRnJ6TVAxaVdWN3FXcW9PSFJWT3JkaXRXUWhNdmdEUGF6QzA0QUZUN21IZmtvMFBVUjl3NDZsLWxnUmNUTGQzdU9ZaTh5MG84d0MyTEJHTA?oc=5"
-    }
-   ],
-   "_k": [
-    "0ee73c45a8f9"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Facebook",
-     "domain": "facebook.com",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY3pyZTZYWXZKdnh3a3Rsam9lQ3NLeDNOdnYwbFhsZ1JraGdlczdPY0cxMEpVOWdzYVhZeTljX01LZjBIaERjckFxYXFSY1oyWnJHTlloVFFlZmNSRzJGRzZlSGZGbFdVd2hnTzl6b1V2MVE3YkJnZ3NyR1JBZ3hGZWhoODhnRnJ6TVAxaVdWN3FXcW9PSFJWT3JkaXRXUWhNdmdEUGF6QzA0QUZUN21IZmtvMFBVUjl3NDZsLWxnUmNUTGQzdU9ZaTh5MG84d0MyTEJHTA?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "fdfcdfd6ff1a",
-   "title": "\"Avengers: Doomsday\", il giorno del giudizio è arrivato",
-   "summary": "",
-   "published": "2026-12-16T09:50:00.000Z",
-   "updated": "2026-12-16T09:50:00.000Z",
-   "firstSeen": "2026-12-16T10:34:09.014Z",
-   "source": "TV Sorrisi e Canzoni",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdjV2a0hObVFxenQxckJGeThCN2J3eFUwTXpGOUo2UXN4cXZYQ0l4WUFTaWJ3eTgwNWpvZWhQRUVTSEg5YVdKQ2g1Q3U1TGVhbzduQ3UweU9OZHd5UkNQQmQ2dzNuQ3dJUzNKMHN6cE1Xc3JnakFCb3JrYUppcW5maE5Lb1FmZUlZRl9FOTU1VVhfTUIxVmF2NWRDRXVwUWM?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "TV Sorrisi e Canzoni",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdjV2a0hObVFxenQxckJGeThCN2J3eFUwTXpGOUo2UXN4cXZYQ0l4WUFTaWJ3eTgwNWpvZWhQRUVTSEg5YVdKQ2g1Q3U1TGVhbzduQ3UweU9OZHd5UkNQQmQ2dzNuQ3dJUzNKMHN6cE1Xc3JnakFCb3JrYUppcW5maE5Lb1FmZUlZRl9FOTU1VVhfTUIxVmF2NWRDRXVwUWM?oc=5"
-    }
-   ],
-   "_k": [
-    "fdfcdfd6ff1a"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "TV Sorrisi e Canzoni",
-     "domain": "sorrisi.com",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdjV2a0hObVFxenQxckJGeThCN2J3eFUwTXpGOUo2UXN4cXZYQ0l4WUFTaWJ3eTgwNWpvZWhQRUVTSEg5YVdKQ2g1Q3U1TGVhbzduQ3UweU9OZHd5UkNQQmQ2dzNuQ3dJUzNKMHN6cE1Xc3JnakFCb3JrYUppcW5maE5Lb1FmZUlZRl9FOTU1VVhfTUIxVmF2NWRDRXVwUWM?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6276,17 +6276,17 @@
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 98
+   "kept": 97
   },
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
@@ -6298,7 +6298,7 @@
    "name": "The Hollywood Reporter",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Variety",
