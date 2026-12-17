@@ -1,26 +1,31 @@
 {
- "generatedAt": "2026-12-16T23:57:28.163Z",
+ "generatedAt": "2026-12-17T00:59:02.098Z",
  "items": [
   {
    "id": "4de42bfc3c56",
    "title": "‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes",
-   "summary": "“Avengers: Doomsday” is already making history for the Marvel Cinematic Universe ahead of opening in theaters, albeit not in the way Marvel Studios was probably hoping. The comic book tentpole’s Rotten Tomatoes score has sunk to a 45% on the eve of Thursday preview screenings, ma",
-   "published": "2026-12-16T23:45:09.000Z",
+   "summary": "",
+   "published": "2026-12-16T23:45:00.000Z",
    "updated": "2026-12-16T23:45:09.000Z",
    "firstSeen": "2026-12-16T23:57:28.163Z",
    "source": "Variety",
-   "link": "https://variety.com/2026/film/news/avengers-doomsday-mcu-lowest-rotten-tomatoes-score-1236977243/",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaG5HMTdIV3JvS3ZXQmtHWHNYdEpraFkwRVBYZ3dXdWZSYVU2RXo4ckhsMVgwdmk3VG9QY2ZCQm5BRE5DWkRURzl5dVpZTTRpalBDUkhESERBX3FhMVFEZWtzcjdCQWt1OHJsZms4RU9KVGlUTEpuQnNkaFVaWk1CNGdHbzl0QUtxVGMtV3QybE4zMTcwd3Z5ckpkNGxrUQ?oc=5",
    "label": "RUMOR",
    "score": 56,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "Variety",
      "link": "https://variety.com/2026/film/news/avengers-doomsday-mcu-lowest-rotten-tomatoes-score-1236977243/"
+    },
+    {
+     "name": "Variety",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaG5HMTdIV3JvS3ZXQmtHWHNYdEpraFkwRVBYZ3dXdWZSYVU2RXo4ckhsMVgwdmk3VG9QY2ZCQm5BRE5DWkRURzl5dVpZTTRpalBDUkhESERBX3FhMVFEZWtzcjdCQWt1OHJsZms4RU9KVGlUTEpuQnNkaFVaWk1CNGdHbzl0QUtxVGMtV3QybE4zMTcwd3Z5ckpkNGxrUQ?oc=5"
     }
    ],
    "_k": [
-    "4de42bfc3c56"
+    "4de42bfc3c56",
+    "1b8bf8cf7a34"
    ],
    "_t": 80,
    "_f": {
@@ -36,6 +41,12 @@
      "name": "Variety",
      "domain": "variety.com",
      "link": "https://variety.com/2026/film/news/avengers-doomsday-mcu-lowest-rotten-tomatoes-score-1236977243/",
+     "tier": 80
+    },
+    {
+     "name": "Variety",
+     "domain": "variety.com",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaG5HMTdIV3JvS3ZXQmtHWHNYdEpraFkwRVBYZ3dXdWZSYVU2RXo4ckhsMVgwdmk3VG9QY2ZCQm5BRE5DWkRURzl5dVpZTTRpalBDUkhESERBX3FhMVFEZWtzcjdCQWt1OHJsZms4RU9KVGlUTEpuQnNkaFVaWk1CNGdHbzl0QUtxVGMtV3QybE4zMTcwd3Z5ckpkNGxrUQ?oc=5",
      "tier": 80
     }
    ]
@@ -119,6 +130,45 @@
      "name": "Close-up - Storie della visione",
      "domain": "close-up.info",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4YUw5aENqZnh0YjNvWUozczduNXhRMUZ2LVBKR1J0Ymp5T211ajdsaWp0Q0tCOTNkVDMzSGxkMldOQkdKYnlIaFZJZHZHbmJIMHc?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "91716d2460f5",
+   "title": "“Avengers: Doomsday” Is an Apocalyptic Slog",
+   "summary": "",
+   "published": "2026-12-16T23:13:57.000Z",
+   "updated": "2026-12-16T23:13:57.000Z",
+   "firstSeen": "2026-12-17T00:59:02.098Z",
+   "source": "The New Yorker",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OOGprUDZ6UVljLVFDa2ZaOFF0OGxpeXRpRURGZEJhemo2X1ZabTE3UlU4QlpKellCSXQ4UTl0OWFHdWw3ZkNUdkR5cnYyOV8zbFVyUVAtYWt4cVhCMWZBRHEwVGFaWUJBVzZqMjN6S3B3TWJi?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "The New Yorker",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OOGprUDZ6UVljLVFDa2ZaOFF0OGxpeXRpRURGZEJhemo2X1ZabTE3UlU4QlpKellCSXQ4UTl0OWFHdWw3ZkNUdkR5cnYyOV8zbFVyUVAtYWt4cVhCMWZBRHEwVGFaWUJBVzZqMjN6S3B3TWJi?oc=5"
+    }
+   ],
+   "_k": [
+    "91716d2460f5"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "The New Yorker",
+     "domain": "newyorker.com",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OOGprUDZ6UVljLVFDa2ZaOFF0OGxpeXRpRURGZEJhemo2X1ZabTE3UlU4QlpKellCSXQ4UTl0OWFHdWw3ZkNUdkR5cnYyOV8zbFVyUVAtYWt4cVhCMWZBRHEwVGFaWUJBVzZqMjN6S3B3TWJi?oc=5",
      "tier": 50
     }
    ]
@@ -433,7 +483,7 @@
    "title": "‘Avengers: Doomsday’ Review: Everything the Russo Brothers Learned on the Unexpectedly Satisfying ‘Endgame’ Has Been Discarded in Another Universe",
    "summary": "",
    "published": "2026-12-15T18:31:34.000Z",
-   "updated": "2026-12-16T20:55:24.000Z",
+   "updated": "2026-12-16T20:55:33.000Z",
    "firstSeen": "2026-12-15T23:58:27.401Z",
    "source": "The Hollywood Reporter",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd1FkMXZGeWFUQ2JwUEtpdFNsT0stSHJObURlS2FFYUFGRkFrY2hjTFZvRmtuS1FOUHFpZVIzZXRMcnd3dENVUmx0ZlROUnBFNHdYTC1LRV9tWmxFdGMxOXZZUWZuZ0FSX29mbl9Ham9VVUZHTDg0VjVROGl0UDF6blBzaXJaR2lYdGFFWENueVFaWTd5OVFJcFVxSUtZeTdyczY2cVktemJrRkVUbWh2ZmNNcURQQmFsUVcxYw?oc=5",
@@ -5439,6 +5489,45 @@
    ]
   },
   {
+   "id": "eee2c82359f1",
+   "title": "Al cinema fino alla vigilia di Natale, arriva Doomsday: il capitolo finale della saga Avengers",
+   "summary": "",
+   "published": "2026-12-16T08:04:00.000Z",
+   "updated": "2026-12-16T08:04:00.000Z",
+   "firstSeen": "2026-12-17T00:59:02.098Z",
+   "source": "MilanoToday",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTlRNVHRkaUZyaUVxWEFkazFOc3pWR3BDM0FCbkxUQjNiR3JwSHVQY0V0Wk5JVlVmQkg3aVVYRzZtaHh5M1JkTG5HMDZyY0lRa2NLS3MyWHVBYUt2QjExa25WdlVwNDA1SFpYcFF6cXBaRGJpSFhxYzlqQk8tUVljQkYxME5NeE9KTTB4Tm01cTMwaW96SXRQLURsMng?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "MilanoToday",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTlRNVHRkaUZyaUVxWEFkazFOc3pWR3BDM0FCbkxUQjNiR3JwSHVQY0V0Wk5JVlVmQkg3aVVYRzZtaHh5M1JkTG5HMDZyY0lRa2NLS3MyWHVBYUt2QjExa25WdlVwNDA1SFpYcFF6cXBaRGJpSFhxYzlqQk8tUVljQkYxME5NeE9KTTB4Tm01cTMwaW96SXRQLURsMng?oc=5"
+    }
+   ],
+   "_k": [
+    "eee2c82359f1"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "MilanoToday",
+     "domain": "milanotoday.it",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTlRNVHRkaUZyaUVxWEFkazFOc3pWR3BDM0FCbkxUQjNiR3JwSHVQY0V0Wk5JVlVmQkg3aVVYRzZtaHh5M1JkTG5HMDZyY0lRa2NLS3MyWHVBYUt2QjExa25WdlVwNDA1SFpYcFF6cXBaRGJpSFhxYzlqQk8tUVljQkYxME5NeE9KTTB4Tm01cTMwaW96SXRQLURsMng?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "752e57a3a385",
    "title": "Avengers Doomsday, chi muore nel nuovo film Marvel per mano di Destino?",
    "summary": "",
@@ -6148,84 +6237,6 @@
      "domain": "eksukoon.com",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FM0loX2ZINlA4Q1d5VlZmZmdVYW5FSmZfQjAydjRZVVpHTEd6V3VvNk1BUjk5dXYxdlE3LTNQRW1wZHVrWm5KZi1LSmRhQU1lM29DLWk0QklibE1HM0tpT1RLVEs1OFVMT05IYWJTWFpUbG15dm5n?oc=5",
      "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "a9bf0819ed86",
-   "title": "Avengers: Doomsday – Recensione del film Marvel",
-   "summary": "",
-   "published": "2026-12-16T03:23:30.000Z",
-   "updated": "2026-12-16T03:23:30.000Z",
-   "firstSeen": "2026-12-16T03:49:36.428Z",
-   "source": "Sugarpulp",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fUjBrMV8zUm5icXhJMFNJVm1TOS1HeHc2a2ZRWkdHYU5uazUyQTAxT0lraVUxUlEtUVhlcVpLTUdUeVp6RklFSUI2MlNpejU5cE1wWEF6TVV5SWZjczRn?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Sugarpulp",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fUjBrMV8zUm5icXhJMFNJVm1TOS1HeHc2a2ZRWkdHYU5uazUyQTAxT0lraVUxUlEtUVhlcVpLTUdUeVp6RklFSUI2MlNpejU5cE1wWEF6TVV5SWZjczRn?oc=5"
-    }
-   ],
-   "_k": [
-    "a9bf0819ed86"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Sugarpulp",
-     "domain": "sugarpulp.it",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fUjBrMV8zUm5icXhJMFNJVm1TOS1HeHc2a2ZRWkdHYU5uazUyQTAxT0lraVUxUlEtUVhlcVpLTUdUeVp6RklFSUI2MlNpejU5cE1wWEF6TVV5SWZjczRn?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "eb9b899ac8da",
-   "title": "How 15 Years In The MCU Has Changed Sebastian Stan's View Of Bucky Barnes Going Into Avengers: Doomsday",
-   "summary": "Exclusive: Sebastian Stan unpacks his 15-year tenure as Bucky Barnes/the Winter Soldier, revealing how he has evolved alongside his Marvel alter ego.",
-   "published": "2026-12-16T03:12:03.000Z",
-   "updated": "2026-12-16T03:12:03.000Z",
-   "firstSeen": "2026-12-16T03:49:36.428Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-sebastian-stan-bucky-barnes-mcu-evolution/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-sebastian-stan-bucky-barnes-mcu-evolution/"
-    }
-   ],
-   "_k": [
-    "eb9b899ac8da"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-sebastian-stan-bucky-barnes-mcu-evolution/",
-     "tier": 60
     }
    ]
   }
