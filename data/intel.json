@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-12-18T02:28:39.580Z",
+ "generatedAt": "2026-12-18T03:27:24.239Z",
  "items": [
+  {
+   "id": "2a944b8da6db",
+   "title": "‘Avengers: Doomsday’ Just Made This MCU Time-Travel Sci-Fi Series Required Viewing",
+   "summary": "Avengers: Doomsday just made Marvel’s time-travel sci-fi series Loki required viewing for the MCU’s newest chapter.",
+   "published": "2026-12-18T02:36:12.000Z",
+   "updated": "2026-12-18T02:36:12.000Z",
+   "firstSeen": "2026-12-18T03:27:24.239Z",
+   "source": "Collider",
+   "link": "https://collider.com/avengers-doomsday-loki-disney-plus-time-travel-sci-fi-required-viewing/",
+   "label": "RUMOR",
+   "score": 46,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/avengers-doomsday-loki-disney-plus-time-travel-sci-fi-required-viewing/"
+    }
+   ],
+   "_k": [
+    "2a944b8da6db"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/avengers-doomsday-loki-disney-plus-time-travel-sci-fi-required-viewing/",
+     "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "650bfcb63a6a",
+   "title": "James Marsden Reacts To New Cyclops Casting For MCU’s X-Men Reboot",
+   "summary": "Following his return in Avengers: Doomsday, James Marsden reacts to the new Cyclops actor who will star as Scott Summers in the X-Men reboot.",
+   "published": "2026-12-18T02:34:15.000Z",
+   "updated": "2026-12-18T02:34:15.000Z",
+   "firstSeen": "2026-12-18T03:27:24.239Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/xmen-reboot-movie-kit-connors-cyclops-james-marsden-response/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/xmen-reboot-movie-kit-connors-cyclops-james-marsden-response/"
+    }
+   ],
+   "_k": [
+    "650bfcb63a6a"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/xmen-reboot-movie-kit-connors-cyclops-james-marsden-response/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "c29d5b1055a3",
    "title": "How [SPOILER] Is Back In Avengers: Doomsday",
@@ -119,6 +197,45 @@
    ]
   },
   {
+   "id": "7d6a5abe4d47",
+   "title": "Avengers: Doomsday Is Disney's Worst-Rated Marvel Movie, What Does That Mean for Theme Parks Projects?",
+   "summary": "",
+   "published": "2026-12-17T21:08:54.000Z",
+   "updated": "2026-12-18T01:49:35.000Z",
+   "firstSeen": "2026-12-18T01:30:25.650Z",
+   "source": "Disney Tourist Blog",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWDFLYXZ2MmlzV29QSEpKWjM0THBEU3k2Nkdqclo5cHlBZDVneGVadlBYRnZFaUFOd1k3NVgwQTdyVncwOVJNZU53QXoydGc2X1BkT0xJVlpfS2NfbmVESzA4Rl9BeEFwTFlaVDBGeXZqMFNaNm1fTlRnZVVSSjdjZVp1RmFtYVREbmt6anRnMkVORndobEowTFp5STk4QjRPM3h5elVIM2k1Ty1hWThHZU84WGJ3TnlQVng1M1doaGNFVzA?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Disney Tourist Blog",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWDFLYXZ2MmlzV29QSEpKWjM0THBEU3k2Nkdqclo5cHlBZDVneGVadlBYRnZFaUFOd1k3NVgwQTdyVncwOVJNZU53QXoydGc2X1BkT0xJVlpfS2NfbmVESzA4Rl9BeEFwTFlaVDBGeXZqMFNaNm1fTlRnZVVSSjdjZVp1RmFtYVREbmt6anRnMkVORndobEowTFp5STk4QjRPM3h5elVIM2k1Ty1hWThHZU84WGJ3TnlQVng1M1doaGNFVzA?oc=5"
+    }
+   ],
+   "_k": [
+    "7d6a5abe4d47"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Disney Tourist Blog",
+     "domain": "disneytouristblog.com",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWDFLYXZ2MmlzV29QSEpKWjM0THBEU3k2Nkdqclo5cHlBZDVneGVadlBYRnZFaUFOd1k3NVgwQTdyVncwOVJNZU53QXoydGc2X1BkT0xJVlpfS2NfbmVESzA4Rl9BeEFwTFlaVDBGeXZqMFNaNm1fTlRnZVVSSjdjZVp1RmFtYVREbmt6anRnMkVORndobEowTFp5STk4QjRPM3h5elVIM2k1Ty1hWThHZU84WGJ3TnlQVng1M1doaGNFVzA?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "df33833e7f1c",
    "title": "‘Avengers: Doomsday’ Ending Explained: [SPOILER] Returns and What That Credits Scene Means for ‘Secret Wars’",
    "summary": "SPOILER ALERT: This article contains major spoilers for “Avengers: Doomsday,” now playing in theaters. The ending of “Avengers: Doomsday” has a high bar to pass after “Infinity War” wiped out half the universe and “Endgame” brought together every MCU hero in an epic battle. Just ",
@@ -129,15 +246,20 @@
    "link": "https://variety.com/lists/avengers-doomsday-ending-tony-stark-red-hulk-credits-scene-explained/",
    "label": "LEAK",
    "score": 52,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "Variety",
      "link": "https://variety.com/lists/avengers-doomsday-ending-tony-stark-red-hulk-credits-scene-explained/"
+    },
+    {
+     "name": "Variety",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVlh0YW9lbk9DSmJ5YmVhbDFabHdoY1dralc1eFZNTC13djhMdFRtOUJXU282T0U1QTJmYU94WmVHUXVBS2JEc0RBTkNkbk00Zy1jTFNyQmdWeGVoUE5oZHBqWVZwUmFwUUNxUm9ZUmFhR0lfc0tkRl9QQzltOVVGYUE0anFjTHNVbWRNWXJWVVQyUXV1eGQwX0dzTQ?oc=5"
     }
    ],
    "_k": [
-    "df33833e7f1c"
+    "df33833e7f1c",
+    "c2b1f009592e"
    ],
    "_t": 80,
    "_f": {
@@ -154,6 +276,51 @@
      "domain": "variety.com",
      "link": "https://variety.com/lists/avengers-doomsday-ending-tony-stark-red-hulk-credits-scene-explained/",
      "tier": 80
+    },
+    {
+     "name": "Variety",
+     "domain": "variety.com",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVlh0YW9lbk9DSmJ5YmVhbDFabHdoY1dralc1eFZNTC13djhMdFRtOUJXU282T0U1QTJmYU94WmVHUXVBS2JEc0RBTkNkbk00Zy1jTFNyQmdWeGVoUE5oZHBqWVZwUmFwUUNxUm9ZUmFhR0lfc0tkRl9QQzltOVVGYUE0anFjTHNVbWRNWXJWVVQyUXV1eGQwX0dzTQ?oc=5",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "4634c6814903",
+   "title": "Column | Don’t listen to other reviews. ‘Avengers: Doomsday’ is great.",
+   "summary": "",
+   "published": "2026-12-18T01:18:51.000Z",
+   "updated": "2026-12-18T01:18:51.000Z",
+   "firstSeen": "2026-12-18T03:27:24.239Z",
+   "source": "The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR055X1hvSVdoT2k3ekFKR3QyVk8xUEdFbVdsb0lkWVdSQTlTcWd1OG5SN2xOekxrMUJqR3RiTFZkX29vcEJSTXVZdjNfT0phWW1CdWxwUGJHY3JyamZXdGk0dlN1RElwRFoyT3BKclk5MlhUVDRBRVl4OWhkb0FBaEhoMDNwRkgyU2NxbmxTZ1dxUkJnR2Ntd19jQlk2UUdUQjhfVkJ4T2w?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "The Washington Post",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR055X1hvSVdoT2k3ekFKR3QyVk8xUEdFbVdsb0lkWVdSQTlTcWd1OG5SN2xOekxrMUJqR3RiTFZkX29vcEJSTXVZdjNfT0phWW1CdWxwUGJHY3JyamZXdGk0dlN1RElwRFoyT3BKclk5MlhUVDRBRVl4OWhkb0FBaEhoMDNwRkgyU2NxbmxTZ1dxUkJnR2Ntd19jQlk2UUdUQjhfVkJ4T2w?oc=5"
+    }
+   ],
+   "_k": [
+    "4634c6814903"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "The Washington Post",
+     "domain": "washingtonpost.com",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR055X1hvSVdoT2k3ekFKR3QyVk8xUEdFbVdsb0lkWVdSQTlTcWd1OG5SN2xOekxrMUJqR3RiTFZkX29vcEJSTXVZdjNfT0phWW1CdWxwUGJHY3JyamZXdGk0dlN1RElwRFoyT3BKclk5MlhUVDRBRVl4OWhkb0FBaEhoMDNwRkgyU2NxbmxTZ1dxUkJnR2Ntd19jQlk2UUdUQjhfVkJ4T2w?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -566,45 +733,6 @@
      "domain": "collider.com",
      "link": "https://collider.com/avengers-doomsday-paul-mccartney-magneto-song/",
      "tier": 65
-    }
-   ]
-  },
-  {
-   "id": "7d6a5abe4d47",
-   "title": "Avengers: Doomsday Is Disney's Worst-Rated Marvel Movie, What Does That Mean for Theme Parks Projects?",
-   "summary": "",
-   "published": "2026-12-17T21:08:54.000Z",
-   "updated": "2026-12-17T21:08:54.000Z",
-   "firstSeen": "2026-12-18T01:30:25.650Z",
-   "source": "Disney Tourist Blog",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWDFLYXZ2MmlzV29QSEpKWjM0THBEU3k2Nkdqclo5cHlBZDVneGVadlBYRnZFaUFOd1k3NVgwQTdyVncwOVJNZU53QXoydGc2X1BkT0xJVlpfS2NfbmVESzA4Rl9BeEFwTFlaVDBGeXZqMFNaNm1fTlRnZVVSSjdjZVp1RmFtYVREbmt6anRnMkVORndobEowTFp5STk4QjRPM3h5elVIM2k1Ty1hWThHZU84WGJ3TnlQVng1M1doaGNFVzA?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Disney Tourist Blog",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWDFLYXZ2MmlzV29QSEpKWjM0THBEU3k2Nkdqclo5cHlBZDVneGVadlBYRnZFaUFOd1k3NVgwQTdyVncwOVJNZU53QXoydGc2X1BkT0xJVlpfS2NfbmVESzA4Rl9BeEFwTFlaVDBGeXZqMFNaNm1fTlRnZVVSSjdjZVp1RmFtYVREbmt6anRnMkVORndobEowTFp5STk4QjRPM3h5elVIM2k1Ty1hWThHZU84WGJ3TnlQVng1M1doaGNFVzA?oc=5"
-    }
-   ],
-   "_k": [
-    "7d6a5abe4d47"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Disney Tourist Blog",
-     "domain": "disneytouristblog.com",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWDFLYXZ2MmlzV29QSEpKWjM0THBEU3k2Nkdqclo5cHlBZDVneGVadlBYRnZFaUFOd1k3NVgwQTdyVncwOVJNZU53QXoydGc2X1BkT0xJVlpfS2NfbmVESzA4Rl9BeEFwTFlaVDBGeXZqMFNaNm1fTlRnZVVSSjdjZVp1RmFtYVREbmt6anRnMkVORndobEowTFp5STk4QjRPM3h5elVIM2k1Ty1hWThHZU84WGJ3TnlQVng1M1doaGNFVzA?oc=5",
-     "tier": 50
     }
    ]
   },
@@ -6040,123 +6168,6 @@
      "tier": 55
     }
    ]
-  },
-  {
-   "id": "d0bad12c8835",
-   "title": "Will ‘Avengers: Doomsday’ Reviews Delay ‘Avengers: Secret Wars’?",
-   "summary": "",
-   "published": "2026-12-16T16:37:25.000Z",
-   "updated": "2026-12-16T17:50:47.000Z",
-   "firstSeen": "2026-12-16T17:11:22.204Z",
-   "source": "Forbes",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaExyby1HRHRHTFR0UFZ6T0tqWjhncUJEbXo0UDZ2eTI0aVVTQk1tdDNOdEVlSTNzZ1BhcFlySk8wTy1IM0Y2YkZyVGUxeEs1NzAwRWpUWGNWRVkyTlNSSEN4Zzg1bHRVRFl0VmhDekdqVWZWb0F4Q1d4OUVjMkRIWkhxUElpMWdOc0RlSGhQSmxCcWlQY0YybG1jZ3hxZTBGbXBJbG9MWGxRYlRZ?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Forbes",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaExyby1HRHRHTFR0UFZ6T0tqWjhncUJEbXo0UDZ2eTI0aVVTQk1tdDNOdEVlSTNzZ1BhcFlySk8wTy1IM0Y2YkZyVGUxeEs1NzAwRWpUWGNWRVkyTlNSSEN4Zzg1bHRVRFl0VmhDekdqVWZWb0F4Q1d4OUVjMkRIWkhxUElpMWdOc0RlSGhQSmxCcWlQY0YybG1jZ3hxZTBGbXBJbG9MWGxRYlRZ?oc=5"
-    }
-   ],
-   "_k": [
-    "d0bad12c8835"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Forbes",
-     "domain": "forbes.com",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaExyby1HRHRHTFR0UFZ6T0tqWjhncUJEbXo0UDZ2eTI0aVVTQk1tdDNOdEVlSTNzZ1BhcFlySk8wTy1IM0Y2YkZyVGUxeEs1NzAwRWpUWGNWRVkyTlNSSEN4Zzg1bHRVRFl0VmhDekdqVWZWb0F4Q1d4OUVjMkRIWkhxUElpMWdOc0RlSGhQSmxCcWlQY0YybG1jZ3hxZTBGbXBJbG9MWGxRYlRZ?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "2d8ec2dc0df3",
-   "title": "15 MF DOOM Songs for Your ‘Avengers: Doomsday’ Playlist",
-   "summary": "",
-   "published": "2026-12-16T17:48:40.000Z",
-   "updated": "2026-12-16T17:48:40.000Z",
-   "firstSeen": "2026-12-16T21:48:48.536Z",
-   "source": "Billboard",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtcmdHaXI2WUdOTlIxVXN1SktEaWpNdTNOalZqUFMydUJ6VEFhbV9vUFlXVVFxalZsQnprNDFfYUlyY2NseHIzdlRlQzdzVVdVOGQ1Q0tlNWVXTk1xbUU3d3RMTUxfc2xFeEdlRFBLNklPTG1fZkk2NEw2NGZOZw?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Billboard",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtcmdHaXI2WUdOTlIxVXN1SktEaWpNdTNOalZqUFMydUJ6VEFhbV9vUFlXVVFxalZsQnprNDFfYUlyY2NseHIzdlRlQzdzVVdVOGQ1Q0tlNWVXTk1xbUU3d3RMTUxfc2xFeEdlRFBLNklPTG1fZkk2NEw2NGZOZw?oc=5"
-    }
-   ],
-   "_k": [
-    "2d8ec2dc0df3"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Billboard",
-     "domain": "billboard.com",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtcmdHaXI2WUdOTlIxVXN1SktEaWpNdTNOalZqUFMydUJ6VEFhbV9vUFlXVVFxalZsQnprNDFfYUlyY2NseHIzdlRlQzdzVVdVOGQ1Q0tlNWVXTk1xbUU3d3RMTUxfc2xFeEdlRFBLNklPTG1fZkk2NEw2NGZOZw?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "a43d23dcf248",
-   "title": "'Avengers: Doomsday' is bad, one of the worst movies I saw in 2026",
-   "summary": "",
-   "published": "2026-12-16T17:47:00.000Z",
-   "updated": "2026-12-16T17:47:00.000Z",
-   "firstSeen": "2026-12-16T21:48:48.536Z",
-   "source": "azcentral.com and The Arizona Republic",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNzBKMUlUdkwyeGZRLTJvWUhaZTlFRldvYmlTakdSQ2tCYXg0ODJsdTdxQ1gwY2VhUTltYmYtSmp1SkVwcHU1cU84eWwtU2RpUDd3eTNjb2VsTjFMeXNMSmp2Q2ZMZC1GRFA1MjBOTVQydmhOMXVEeFJjU3ZWTUlKZ3VxYkdkMXpORWYyaTQySHVTa2FQR01VUGxBdm95VVphUGxjQmpLQjk3M1E4MS03clln?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "azcentral.com and The Arizona Republic",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNzBKMUlUdkwyeGZRLTJvWUhaZTlFRldvYmlTakdSQ2tCYXg0ODJsdTdxQ1gwY2VhUTltYmYtSmp1SkVwcHU1cU84eWwtU2RpUDd3eTNjb2VsTjFMeXNMSmp2Q2ZMZC1GRFA1MjBOTVQydmhOMXVEeFJjU3ZWTUlKZ3VxYkdkMXpORWYyaTQySHVTa2FQR01VUGxBdm95VVphUGxjQmpLQjk3M1E4MS03clln?oc=5"
-    }
-   ],
-   "_k": [
-    "a43d23dcf248"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "azcentral.com and The Arizona Republic",
-     "domain": "azcentral.com",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNzBKMUlUdkwyeGZRLTJvWUhaZTlFRldvYmlTakdSQ2tCYXg0ODJsdTdxQ1gwY2VhUTltYmYtSmp1SkVwcHU1cU84eWwtU2RpUDd3eTNjb2VsTjFMeXNMSmp2Q2ZMZC1GRFA1MjBOTVQydmhOMXVEeFJjU3ZWTUlKZ3VxYkdkMXpORWYyaTQySHVTa2FQR01VUGxBdm95VVphUGxjQmpLQjk3M1E4MS03clln?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6169,7 +6180,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Deadline",
@@ -6187,23 +6198,23 @@
    "name": "Google News EN leak",
    "ok": true,
    "read": 92,
-   "kept": 80
+   "kept": 79
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 95
+   "kept": 96
   },
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
