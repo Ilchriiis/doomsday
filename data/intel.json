@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T12:57:19.123Z",
+ "generatedAt": "2026-12-18T13:56:01.774Z",
  "items": [
   {
    "id": "6682a484ca30",
@@ -239,7 +239,7 @@
    "id": "b709a80d77d4",
    "title": "Here's what happens in 'Avengers: Doomsday's exclusive post-credits scene",
    "summary": "",
-   "published": "2026-12-18T03:11:09.000Z",
+   "published": "2026-12-16T10:00:00.000Z",
    "updated": "2026-12-18T10:33:49.000Z",
    "firstSeen": "2026-12-18T09:29:03.120Z",
    "source": "Mashable",
@@ -6115,7 +6115,7 @@
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Google News EN",
@@ -6131,25 +6131,24 @@
   },
   {
    "name": "Google News IT",
-   "ok": true,
-   "read": 100,
-   "kept": 95
-  },
-  {
-   "name": "r/marvelstudios",
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "name": "r/MarvelStudiosSpoilers",
+   "name": "r/marvelstudios",
    "ok": false,
    "error": "HTTP 404"
+  },
+  {
+   "name": "r/MarvelStudiosSpoilers",
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
