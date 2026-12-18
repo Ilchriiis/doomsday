@@ -1,6 +1,123 @@
 {
- "generatedAt": "2026-12-18T04:29:28.512Z",
+ "generatedAt": "2026-12-18T05:26:12.584Z",
  "items": [
+  {
+   "id": "e07a4f480e19",
+   "title": "Every MCU Movie Directed by the Russo Brothers, Ranked",
+   "summary": "The Russo brothers have directed five MCU movies to date, including Avengers: Doomsday and Captain America: Civil War, but which one’s the best?",
+   "published": "2026-12-18T05:05:12.000Z",
+   "updated": "2026-12-18T05:05:12.000Z",
+   "firstSeen": "2026-12-18T05:26:12.584Z",
+   "source": "Collider",
+   "link": "https://collider.com/mcu-movies-directed-by-russo-brothers-ranked/",
+   "label": "RUMOR",
+   "score": 46,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/mcu-movies-directed-by-russo-brothers-ranked/"
+    }
+   ],
+   "_k": [
+    "e07a4f480e19"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/mcu-movies-directed-by-russo-brothers-ranked/",
+     "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "378f8abf539b",
+   "title": "'Avengers: Doomsday': A Complete Accounting of Everyone Who Dies",
+   "summary": "",
+   "published": "2026-12-18T05:00:05.000Z",
+   "updated": "2026-12-18T05:00:05.000Z",
+   "firstSeen": "2026-12-18T05:26:12.584Z",
+   "source": "Time Magazine",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa2x0TU5sdXlocHpFSXEtcDZSeFk4c3B0c0F0MjN4YlJmNHdyMWUteDd2SUtvQ1RiX1l2bEZ0dVhIajZQX25OWW1OTG9uZ0IwaVZSOThCSkJjV2JybGppSVNDY1l6clZMcmVIaGtPbjcwQWdyLVB0VGRmbWZ2VVFLMg?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Time Magazine",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa2x0TU5sdXlocHpFSXEtcDZSeFk4c3B0c0F0MjN4YlJmNHdyMWUteDd2SUtvQ1RiX1l2bEZ0dVhIajZQX25OWW1OTG9uZ0IwaVZSOThCSkJjV2JybGppSVNDY1l6clZMcmVIaGtPbjcwQWdyLVB0VGRmbWZ2VVFLMg?oc=5"
+    }
+   ],
+   "_k": [
+    "378f8abf539b"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Time Magazine",
+     "domain": "time.com",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa2x0TU5sdXlocHpFSXEtcDZSeFk4c3B0c0F0MjN4YlJmNHdyMWUteDd2SUtvQ1RiX1l2bEZ0dVhIajZQX25OWW1OTG9uZ0IwaVZSOThCSkJjV2JybGppSVNDY1l6clZMcmVIaGtPbjcwQWdyLVB0VGRmbWZ2VVFLMg?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "674d45ed77eb",
+   "title": "‘Avengers: Doomsday’ Conquers All-Time Preview Record With $72M+ U.S.; ‘Dune 3’ Rises To $19M+ – Box Office Update",
+   "summary": "EXCLUSIVE: Disney/Marvel Studio’s Avengers: Doomsday has broken its first major domestic record at the box office according to sources tonight with the Russo Brothers directed movie counting the best preview night ever with $72M+. While Sony/Marvel Studio’s Spider-Man: Brand New ",
+   "published": "2026-12-18T04:48:24.000Z",
+   "updated": "2026-12-18T04:48:24.000Z",
+   "firstSeen": "2026-12-18T05:26:12.584Z",
+   "source": "Deadline",
+   "link": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Deadline",
+     "link": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/"
+    }
+   ],
+   "_k": [
+    "674d45ed77eb"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
+     "tier": 80
+    }
+   ]
+  },
   {
    "id": "a36c659b193e",
    "title": "'Avengers: Doomsday’ Reinforces a Major Doom Fan Theory With This Important Reveal",
@@ -37,6 +154,45 @@
      "domain": "collider.com",
      "link": "https://collider.com/avengers-doomsday-dr-doom-tony-stark-variant-theory-marvel/",
      "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "9ce26209f657",
+   "title": "The Russo Brothers Address Avengers: Doomsday Backlash",
+   "summary": "",
+   "published": "2026-12-18T03:54:38.000Z",
+   "updated": "2026-12-18T03:54:38.000Z",
+   "firstSeen": "2026-12-18T05:26:12.584Z",
+   "source": "Consequence of Sound",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zWTVrbkNmRXQ1dW9hZUF6VG85T01XOTN3Wk9tZ2t4elFOMk9tZXVCZ3FJQUhyam9vdU10ejFlam1Pem03eXMzVXNDQlZTZ3pxdXdDTjJUZFlnRFJZdGVWRF91MU1BZE1iYTZQZHNrbW9kVHJDXzhINS1wOFFwR28?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Consequence of Sound",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zWTVrbkNmRXQ1dW9hZUF6VG85T01XOTN3Wk9tZ2t4elFOMk9tZXVCZ3FJQUhyam9vdU10ejFlam1Pem03eXMzVXNDQlZTZ3pxdXdDTjJUZFlnRFJZdGVWRF91MU1BZE1iYTZQZHNrbW9kVHJDXzhINS1wOFFwR28?oc=5"
+    }
+   ],
+   "_k": [
+    "9ce26209f657"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Consequence of Sound",
+     "domain": "consequence.net",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zWTVrbkNmRXQ1dW9hZUF6VG85T01XOTN3Wk9tZ2t4elFOMk9tZXVCZ3FJQUhyam9vdU10ejFlam1Pem03eXMzVXNDQlZTZ3pxdXdDTjJUZFlnRFJZdGVWRF91MU1BZE1iYTZQZHNrbW9kVHJDXzhINS1wOFFwR28?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -5962,173 +6118,6 @@
      "tier": 55
     }
    ]
-  },
-  {
-   "id": "4454b6f543a3",
-   "title": "Avengers Doomsday Faces Criticism Ahead of Record Box Office Weekend",
-   "summary": "",
-   "published": "2026-12-16T18:55:00.000Z",
-   "updated": "2026-12-16T18:55:00.000Z",
-   "firstSeen": "2026-12-16T19:43:19.003Z",
-   "source": "Demokratis.co.id",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zYnVLQnhYWnB5WXE1SXlHSVRQQ010Qmh1QWJld0JUdTdDbG5BeGUxdjRBTDl3c2JYQjZJYmJYSW5fMmpwMkhCdF9LT0Y5M3JIdnp6RFFYNXJRR0xTTlptQzJaUHBvNlU?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Demokratis.co.id",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zYnVLQnhYWnB5WXE1SXlHSVRQQ010Qmh1QWJld0JUdTdDbG5BeGUxdjRBTDl3c2JYQjZJYmJYSW5fMmpwMkhCdF9LT0Y5M3JIdnp6RFFYNXJRR0xTTlptQzJaUHBvNlU?oc=5"
-    }
-   ],
-   "_k": [
-    "4454b6f543a3"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Demokratis.co.id",
-     "domain": "demokratis.co.id",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zYnVLQnhYWnB5WXE1SXlHSVRQQ010Qmh1QWJld0JUdTdDbG5BeGUxdjRBTDl3c2JYQjZJYmJYSW5fMmpwMkhCdF9LT0Y5M3JIdnp6RFFYNXJRR0xTTlptQzJaUHBvNlU?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "6ba15e606156",
-   "title": "Avengers: Doomsday Interviews with Sebastian Stan, Vanessa Kirby, Ebon Moss-Bachrach, Rebecca Romijn & More",
-   "summary": "Sebastian Stan, Vanessa Kirby, Ebon Moss-Bachrach, Channing Tatum, James Marsden, Rebecca Romijn & more answer burning Avengers: Doomsday questions.",
-   "published": "2026-12-16T18:36:31.000Z",
-   "updated": "2026-12-16T18:36:31.000Z",
-   "firstSeen": "2026-12-16T18:48:12.275Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/video/avengers-doomsday-sebastian-stan-vanessa-kirby-rebecca-romijn-winston-duke-interview/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/video/avengers-doomsday-sebastian-stan-vanessa-kirby-rebecca-romijn-winston-duke-interview/"
-    }
-   ],
-   "_k": [
-    "6ba15e606156"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/video/avengers-doomsday-sebastian-stan-vanessa-kirby-rebecca-romijn-winston-duke-interview/",
-     "tier": 60
-    }
-   ]
-  },
-  {
-   "id": "12369bf7f2c0",
-   "title": "‘Avengers: Doomsday’ A “Misfire” That May “Further Diminish The Marvel Brand,” Wall Street Analyst Warns",
-   "summary": "",
-   "published": "2026-12-16T18:30:00.000Z",
-   "updated": "2026-12-16T18:30:49.000Z",
-   "firstSeen": "2026-12-16T18:48:12.275Z",
-   "source": "Deadline",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRWhCcDRydzF4RjlwT3NqbVdZcG9kZEtwbWp0bUw2S3luTzh4TTBtZ3lDV3I4X2RmdU93eFRVV0JQeDBzdHFGMnVhb1ZwOFpma1EyNlBZOEU4VXRwT0ltUWpySnZMdm9RZ3Nwdi1aQ0lkRlhndndjMmFEYzQ3N1FDendubnNId1hvaXVITGxwd0J5MldUNWs0?oc=5",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "Deadline",
-     "link": "https://deadline.com/2026/12/avengers-doomsday-disney-marvel-critics-wall-street-1237252106/"
-    },
-    {
-     "name": "Deadline",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRWhCcDRydzF4RjlwT3NqbVdZcG9kZEtwbWp0bUw2S3luTzh4TTBtZ3lDV3I4X2RmdU93eFRVV0JQeDBzdHFGMnVhb1ZwOFpma1EyNlBZOEU4VXRwT0ltUWpySnZMdm9RZ3Nwdi1aQ0lkRlhndndjMmFEYzQ3N1FDendubnNId1hvaXVITGxwd0J5MldUNWs0?oc=5"
-    }
-   ],
-   "_k": [
-    "12369bf7f2c0",
-    "f8c5373b293b"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://deadline.com/2026/12/avengers-doomsday-disney-marvel-critics-wall-street-1237252106/",
-     "tier": 80
-    },
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRWhCcDRydzF4RjlwT3NqbVdZcG9kZEtwbWp0bUw2S3luTzh4TTBtZ3lDV3I4X2RmdU93eFRVV0JQeDBzdHFGMnVhb1ZwOFpma1EyNlBZOEU4VXRwT0ltUWpySnZMdm9RZ3Nwdi1aQ0lkRlhndndjMmFEYzQ3N1FDendubnNId1hvaXVITGxwd0J5MldUNWs0?oc=5",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "18ee305ebb3a",
-   "title": "‘Avengers: Doomsday’ Review: The MCU’s attitude on self-destruct",
-   "summary": "",
-   "published": "2026-12-16T18:26:18.000Z",
-   "updated": "2026-12-16T18:26:18.000Z",
-   "firstSeen": "2026-12-16T19:43:19.003Z",
-   "source": "Vanyaland",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSVQ3TzRlNmhVUmNLdERSZXY1N1VwLU5tOC1jUG1VRXp3V1lQdFBIb0RFSWVlZmNBZHB0QzA4M2wtd2pLQkJnbGZ3SExOOGpBUjFhRkY4ZlJqenNFZ0NrTF9wdnl5UmE4c3hVSHdRSXUtTEV3dGx4WnFFOWYtelBVZ2pKMFF5Vlg2SXFoNEI0dHZrd1lYMWlZTg?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Vanyaland",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSVQ3TzRlNmhVUmNLdERSZXY1N1VwLU5tOC1jUG1VRXp3V1lQdFBIb0RFSWVlZmNBZHB0QzA4M2wtd2pLQkJnbGZ3SExOOGpBUjFhRkY4ZlJqenNFZ0NrTF9wdnl5UmE4c3hVSHdRSXUtTEV3dGx4WnFFOWYtelBVZ2pKMFF5Vlg2SXFoNEI0dHZrd1lYMWlZTg?oc=5"
-    }
-   ],
-   "_k": [
-    "18ee305ebb3a"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Vanyaland",
-     "domain": "vanyaland.com",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSVQ3TzRlNmhVUmNLdERSZXY1N1VwLU5tOC1jUG1VRXp3V1lQdFBIb0RFSWVlZmNBZHB0QzA4M2wtd2pLQkJnbGZ3SExOOGpBUjFhRkY4ZlJqenNFZ0NrTF9wdnl5UmE4c3hVSHdRSXUtTEV3dGx4WnFFOWYtelBVZ2pKMFF5Vlg2SXFoNEI0dHZrd1lYMWlZTg?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6147,7 +6136,7 @@
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "Google News EN",
@@ -6158,8 +6147,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 94,
-   "kept": 81
+   "read": 91,
+   "kept": 78
   },
   {
    "name": "Google News IT",
@@ -6181,7 +6170,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
