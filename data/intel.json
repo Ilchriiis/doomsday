@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-18T00:15:33.360Z",
+ "generatedAt": "2026-12-18T01:30:25.650Z",
  "items": [
+  {
+   "id": "df33833e7f1c",
+   "title": "‘Avengers: Doomsday’ Ending Explained: [SPOILER] Returns and What That Credits Scene Means for ‘Secret Wars’",
+   "summary": "SPOILER ALERT: This article contains major spoilers for “Avengers: Doomsday,” now playing in theaters. The ending of “Avengers: Doomsday” has a high bar to pass after “Infinity War” wiped out half the universe and “Endgame” brought together every MCU hero in an epic battle. Just ",
+   "published": "2026-12-18T01:30:00.000Z",
+   "updated": "2026-12-18T01:30:00.000Z",
+   "firstSeen": "2026-12-18T01:30:25.650Z",
+   "source": "Variety",
+   "link": "https://variety.com/lists/avengers-doomsday-ending-tony-stark-red-hulk-credits-scene-explained/",
+   "label": "LEAK",
+   "score": 52,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Variety",
+     "link": "https://variety.com/lists/avengers-doomsday-ending-tony-stark-red-hulk-credits-scene-explained/"
+    }
+   ],
+   "_k": [
+    "df33833e7f1c"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": true,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Variety",
+     "domain": "variety.com",
+     "link": "https://variety.com/lists/avengers-doomsday-ending-tony-stark-red-hulk-credits-scene-explained/",
+     "tier": 80
+    }
+   ]
+  },
   {
    "id": "71c5a05a765f",
    "title": "Letitia Wright Says Marvel Cut “Hella Fight Scenes” From ‘Avengers: Doomsday’",
@@ -399,6 +438,45 @@
      "domain": "collider.com",
      "link": "https://collider.com/avengers-doomsday-paul-mccartney-magneto-song/",
      "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "7d6a5abe4d47",
+   "title": "Avengers: Doomsday Is Disney's Worst-Rated Marvel Movie, What Does That Mean for Theme Parks Projects?",
+   "summary": "",
+   "published": "2026-12-17T21:08:54.000Z",
+   "updated": "2026-12-17T21:08:54.000Z",
+   "firstSeen": "2026-12-18T01:30:25.650Z",
+   "source": "Disney Tourist Blog",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWDFLYXZ2MmlzV29QSEpKWjM0THBEU3k2Nkdqclo5cHlBZDVneGVadlBYRnZFaUFOd1k3NVgwQTdyVncwOVJNZU53QXoydGc2X1BkT0xJVlpfS2NfbmVESzA4Rl9BeEFwTFlaVDBGeXZqMFNaNm1fTlRnZVVSSjdjZVp1RmFtYVREbmt6anRnMkVORndobEowTFp5STk4QjRPM3h5elVIM2k1Ty1hWThHZU84WGJ3TnlQVng1M1doaGNFVzA?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Disney Tourist Blog",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWDFLYXZ2MmlzV29QSEpKWjM0THBEU3k2Nkdqclo5cHlBZDVneGVadlBYRnZFaUFOd1k3NVgwQTdyVncwOVJNZU53QXoydGc2X1BkT0xJVlpfS2NfbmVESzA4Rl9BeEFwTFlaVDBGeXZqMFNaNm1fTlRnZVVSSjdjZVp1RmFtYVREbmt6anRnMkVORndobEowTFp5STk4QjRPM3h5elVIM2k1Ty1hWThHZU84WGJ3TnlQVng1M1doaGNFVzA?oc=5"
+    }
+   ],
+   "_k": [
+    "7d6a5abe4d47"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Disney Tourist Blog",
+     "domain": "disneytouristblog.com",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWDFLYXZ2MmlzV29QSEpKWjM0THBEU3k2Nkdqclo5cHlBZDVneGVadlBYRnZFaUFOd1k3NVgwQTdyVncwOVJNZU53QXoydGc2X1BkT0xJVlpfS2NfbmVESzA4Rl9BeEFwTFlaVDBGeXZqMFNaNm1fTlRnZVVSSjdjZVp1RmFtYVREbmt6anRnMkVORndobEowTFp5STk4QjRPM3h5elVIM2k1Ty1hWThHZU84WGJ3TnlQVng1M1doaGNFVzA?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -2109,6 +2187,45 @@
      "name": "Sky TG24",
      "domain": "tg24.sky.it",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTjBkcGE5R1ZaRkUzaE85ZFk1ZVNwR1M1UjUxc0gwcC1GaE5zTWpOb203dEFHQnFSX0J0OXp5QUNoRG9Qd1U3bEp5MVBnTDZfbTh3UzVFTTVIU2dsTXB6bkVXdElBYmZNWlUyWkFDRW9UN1kzZ0p4ajZ1TWgtRER5M2F1ZEpZLXR0RHJpVmNB?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "7f85da1c494d",
+   "title": "“Il peggior film della storia Marvel”. Così la critica sta stroncando Avengers Doomsday",
+   "summary": "",
+   "published": "2026-12-17T12:17:01.000Z",
+   "updated": "2026-12-17T12:17:01.000Z",
+   "firstSeen": "2026-12-18T01:30:25.650Z",
+   "source": "Quotidiano Nazionale",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUW1KaG04cm4tckI5Z1BRdDFERXRRU0xNQ0VtbGxFZFdJNmJOdHNlWE1FeExPNGN3dGhIbnZFaUJXblJUaXFUblMyei1aRXBwRVJ0Q09PUm5DOW5lSnVuZUZFQU5RZTFvRUpfQUM2b0xTSUlNU1l5VWhkZUQ3MFpBZWFCMExfYUJpWkRER3BvMW9fdkswbDA2a2daSk9sSW1Cc1lzMmdjYXE0NG9jN2gzdGg2bm1SWVdjQU4yYlIzVXhRSnlnZUs3TQ?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Quotidiano Nazionale",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUW1KaG04cm4tckI5Z1BRdDFERXRRU0xNQ0VtbGxFZFdJNmJOdHNlWE1FeExPNGN3dGhIbnZFaUJXblJUaXFUblMyei1aRXBwRVJ0Q09PUm5DOW5lSnVuZUZFQU5RZTFvRUpfQUM2b0xTSUlNU1l5VWhkZUQ3MFpBZWFCMExfYUJpWkRER3BvMW9fdkswbDA2a2daSk9sSW1Cc1lzMmdjYXE0NG9jN2gzdGg2bm1SWVdjQU4yYlIzVXhRSnlnZUs3TQ?oc=5"
+    }
+   ],
+   "_k": [
+    "7f85da1c494d"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Quotidiano Nazionale",
+     "domain": "quotidiano.net",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUW1KaG04cm4tckI5Z1BRdDFERXRRU0xNQ0VtbGxFZFdJNmJOdHNlWE1FeExPNGN3dGhIbnZFaUJXblJUaXFUblMyei1aRXBwRVJ0Q09PUm5DOW5lSnVuZUZFQU5RZTFvRUpfQUM2b0xTSUlNU1l5VWhkZUQ3MFpBZWFCMExfYUJpWkRER3BvMW9fdkswbDA2a2daSk9sSW1Cc1lzMmdjYXE0NG9jN2gzdGg2bm1SWVdjQU4yYlIzVXhRSnlnZUs3TQ?oc=5",
      "tier": 50
     }
    ]
@@ -3853,7 +3970,7 @@
    "id": "544f9ccf4b55",
    "title": "‘Avengers: Doomsday’ Review: Doomed To Repeat History",
    "summary": "",
-   "published": "2026-12-17T03:14:26.000Z",
+   "published": "2026-12-16T00:45:25.000Z",
    "updated": "2026-12-17T03:14:26.000Z",
    "firstSeen": "2026-12-17T17:59:21.812Z",
    "source": "Forbes",
@@ -6039,123 +6156,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "591aeeaa3ef7",
-   "title": "Avengers: Doomsday, attenzione alla sala che scegliete per vedere il film! I fan furiosi: 'Come un DLC a pagamento'",
-   "summary": "",
-   "published": "2026-12-16T17:30:00.000Z",
-   "updated": "2026-12-16T17:30:00.000Z",
-   "firstSeen": "2026-12-16T20:20:23.480Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZVZFemNIcEVKd2Y5SURLbXpHR25PWUVBbmVQTmI5SlhBUmFkZnh5TVZEX3Y0QVp0UC1CZ0l0X3dzWmNmdVlfdDFzRF9xcTVGTDhLZG5zbGs5VnZad1I5aHE3VDY0aWxDcUVFT3lrNnNRakN5bDROZnl0aGZ1LXVQakV2MWp1U1FQS2lwQ0JYWHExNDNFR21pbHdHOXBLS3NjNEVxWnR4Rkhrb2hqU2FlaGRZQmlSWEY0X3g5VGliMTBZdHVZcUFPZEp6bGVVQQ?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZVZFemNIcEVKd2Y5SURLbXpHR25PWUVBbmVQTmI5SlhBUmFkZnh5TVZEX3Y0QVp0UC1CZ0l0X3dzWmNmdVlfdDFzRF9xcTVGTDhLZG5zbGs5VnZad1I5aHE3VDY0aWxDcUVFT3lrNnNRakN5bDROZnl0aGZ1LXVQakV2MWp1U1FQS2lwQ0JYWHExNDNFR21pbHdHOXBLS3NjNEVxWnR4Rkhrb2hqU2FlaGRZQmlSWEY0X3g5VGliMTBZdHVZcUFPZEp6bGVVQQ?oc=5"
-    }
-   ],
-   "_k": [
-    "591aeeaa3ef7"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZVZFemNIcEVKd2Y5SURLbXpHR25PWUVBbmVQTmI5SlhBUmFkZnh5TVZEX3Y0QVp0UC1CZ0l0X3dzWmNmdVlfdDFzRF9xcTVGTDhLZG5zbGs5VnZad1I5aHE3VDY0aWxDcUVFT3lrNnNRakN5bDROZnl0aGZ1LXVQakV2MWp1U1FQS2lwQ0JYWHExNDNFR21pbHdHOXBLS3NjNEVxWnR4Rkhrb2hqU2FlaGRZQmlSWEY0X3g5VGliMTBZdHVZcUFPZEp6bGVVQQ?oc=5",
-     "tier": 55
-    }
-   ]
-  },
-  {
-   "id": "f5ba2df2de44",
-   "title": "‘Avengers: Doomsday’ streaming release date: What to know",
-   "summary": "",
-   "published": "2026-12-16T17:30:00.000Z",
-   "updated": "2026-12-16T17:30:00.000Z",
-   "firstSeen": "2026-12-16T23:57:28.163Z",
-   "source": "Decider",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVUNLVFFKazdjbHdYekhzNFRnSUloZEZ4b05kSzBtZ21jQ3c3RTdrRFRaYmM4ZWdsQnRsRzRJRm5rNUlyVEdpQWpJWndDZHA2UUM2WldjcFR6NS1RcXI2UldNRWl2SWRoZEhhODBqQWFWS204QVpHdTdqWVl1a1FiQlo1YzNnTl9ibU9JN2dQUk4wUmswLUhEWUFDYWc5cVdJeVVuS212TnVjaTJibDhXTl9qUnUyZ3c?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Decider",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVUNLVFFKazdjbHdYekhzNFRnSUloZEZ4b05kSzBtZ21jQ3c3RTdrRFRaYmM4ZWdsQnRsRzRJRm5rNUlyVEdpQWpJWndDZHA2UUM2WldjcFR6NS1RcXI2UldNRWl2SWRoZEhhODBqQWFWS204QVpHdTdqWVl1a1FiQlo1YzNnTl9ibU9JN2dQUk4wUmswLUhEWUFDYWc5cVdJeVVuS212TnVjaTJibDhXTl9qUnUyZ3c?oc=5"
-    }
-   ],
-   "_k": [
-    "f5ba2df2de44"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Decider",
-     "domain": "decider.com",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVUNLVFFKazdjbHdYekhzNFRnSUloZEZ4b05kSzBtZ21jQ3c3RTdrRFRaYmM4ZWdsQnRsRzRJRm5rNUlyVEdpQWpJWndDZHA2UUM2WldjcFR6NS1RcXI2UldNRWl2SWRoZEhhODBqQWFWS204QVpHdTdqWVl1a1FiQlo1YzNnTl9ibU9JN2dQUk4wUmswLUhEWUFDYWc5cVdJeVVuS212TnVjaTJibDhXTl9qUnUyZ3c?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "3e3e4c844c79",
-   "title": "Avengers: Doomsday, i titoli da rivedere su Disney+ prima di andare al cinema",
-   "summary": "",
-   "published": "2026-12-16T17:20:42.000Z",
-   "updated": "2026-12-16T17:20:42.000Z",
-   "firstSeen": "2026-12-17T04:28:41.432Z",
-   "source": "Punto Informatico",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUm1xM2VSdUpKTEV3QThMSjh0dG1IWkRKemhDQWtQd0JxemRZLWp1bGtETjYxUlo5UElJN19TZGtJUjRoVWU5S3haUDRNTzZpS1daS1ZLOHdZOGxvMTllVUtzb1VNcVVzWjRhWDJ3SmFrT05sYXZyS09QTlZEWmRlcEVQaGJXUEVkOFNDMlVB?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Punto Informatico",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUm1xM2VSdUpKTEV3QThMSjh0dG1IWkRKemhDQWtQd0JxemRZLWp1bGtETjYxUlo5UElJN19TZGtJUjRoVWU5S3haUDRNTzZpS1daS1ZLOHdZOGxvMTllVUtzb1VNcVVzWjRhWDJ3SmFrT05sYXZyS09QTlZEWmRlcEVQaGJXUEVkOFNDMlVB?oc=5"
-    }
-   ],
-   "_k": [
-    "3e3e4c844c79"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Punto Informatico",
-     "domain": "punto-informatico.it",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUm1xM2VSdUpKTEV3QThMSjh0dG1IWkRKemhDQWtQd0JxemRZLWp1bGtETjYxUlo5UElJN19TZGtJUjRoVWU5S3haUDRNTzZpS1daS1ZLOHdZOGxvMTllVUtzb1VNcVVzWjRhWDJ3SmFrT05sYXZyS09QTlZEWmRlcEVQaGJXUEVkOFNDMlVB?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6168,7 +6168,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Deadline",
@@ -6185,14 +6185,14 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 93,
-   "kept": 81
+   "read": 91,
+   "kept": 79
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 96
+   "kept": 95
   },
   {
    "name": "r/marvelstudios",
@@ -6208,7 +6208,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "The Hollywood Reporter",
