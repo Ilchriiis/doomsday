@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-18T05:26:12.584Z",
+ "generatedAt": "2026-12-18T06:12:31.965Z",
  "items": [
+  {
+   "id": "c0b658faf392",
+   "title": "5 Years Later, Florence Pugh’s 133-Minute Spy Thriller Is Still an Action Masterclass",
+   "summary": "Avengers: Doomsday star Florence Pugh was introduced to the MCU in 2021's spy thriller Black Widow, now streaming on Disney+.",
+   "published": "2026-12-18T05:28:12.000Z",
+   "updated": "2026-12-18T05:28:12.000Z",
+   "firstSeen": "2026-12-18T06:12:31.965Z",
+   "source": "Collider",
+   "link": "https://collider.com/florence-pugh-doomsday-dune-black-widow-thriller-marvel-streaming-disney-plus-december-2026/",
+   "label": "RUMOR",
+   "score": 46,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/florence-pugh-doomsday-dune-black-widow-thriller-marvel-streaming-disney-plus-december-2026/"
+    }
+   ],
+   "_k": [
+    "c0b658faf392"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/florence-pugh-doomsday-dune-black-widow-thriller-marvel-streaming-disney-plus-december-2026/",
+     "tier": 65
+    }
+   ]
+  },
   {
    "id": "e07a4f480e19",
    "title": "Every MCU Movie Directed by the Russo Brothers, Ranked",
@@ -1432,15 +1471,20 @@
    "link": "https://collider.com/avengers-doomsday-global-box-office-100-million/",
    "label": "RUMOR",
    "score": 56,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "Collider",
      "link": "https://collider.com/avengers-doomsday-global-box-office-100-million/"
+    },
+    {
+     "name": "Collider",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1yNzNRVnBfN21IUE4wYUNpbkQ0b2JnZm9CMUNYZWEyN3FNRVEzVzFiajNLQTBWN0VpTFdUZmtPSkxqRDBFZVF2ekdvWGNOR3htTUpjdzJvQnpHb2VaVnJjLVJtLWVWWm43dEx1ZE5HTF9wSHBxU21iTg?oc=5"
     }
    ],
    "_k": [
-    "bdb9a5e5775e"
+    "bdb9a5e5775e",
+    "d738ac36ec14"
    ],
    "_t": 65,
    "_f": {
@@ -1456,6 +1500,12 @@
      "name": "Collider",
      "domain": "collider.com",
      "link": "https://collider.com/avengers-doomsday-global-box-office-100-million/",
+     "tier": 65
+    },
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1yNzNRVnBfN21IUE4wYUNpbkQ0b2JnZm9CMUNYZWEyN3FNRVEzVzFiajNLQTBWN0VpTFdUZmtPSkxqRDBFZVF2ekdvWGNOR3htTUpjdzJvQnpHb2VaVnJjLVJtLWVWWm43dEx1ZE5HTF9wSHBxU21iTg?oc=5",
      "tier": 65
     }
    ]
@@ -6079,45 +6129,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "8ac27139e4af",
-   "title": "Avengers Doomsday: cosa succede esattamente a Steve Rogers in quella scena finale?",
-   "summary": "",
-   "published": "2026-12-16T19:00:00.000Z",
-   "updated": "2026-12-16T19:00:00.000Z",
-   "firstSeen": "2026-12-16T21:48:48.536Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTjhHZk9sMzR1VDR4YV9DU2FDcnV2RndQQ0VrQUNkV1JrY1NjWThaYkhtNlFHZ2JFUGpxdEVvam5lOVhPaFE1S0ZoV3gyeURoWkRNTHA4U0gtYWJNVDJjTk9VQ0l4M3NmYUEyc1k5cEZqS0w3ZDR1VEI4MEx2ZDFYNU9rWTh1NXpGOGlhU3NuQnNmS1ZiVDktSWlGQ2ptLVpjd1BMR3psWDNJN3RRaTVTVjFFTHhsQQ?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTjhHZk9sMzR1VDR4YV9DU2FDcnV2RndQQ0VrQUNkV1JrY1NjWThaYkhtNlFHZ2JFUGpxdEVvam5lOVhPaFE1S0ZoV3gyeURoWkRNTHA4U0gtYWJNVDJjTk9VQ0l4M3NmYUEyc1k5cEZqS0w3ZDR1VEI4MEx2ZDFYNU9rWTh1NXpGOGlhU3NuQnNmS1ZiVDktSWlGQ2ptLVpjd1BMR3psWDNJN3RRaTVTVjFFTHhsQQ?oc=5"
-    }
-   ],
-   "_k": [
-    "8ac27139e4af"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTjhHZk9sMzR1VDR4YV9DU2FDcnV2RndQQ0VrQUNkV1JrY1NjWThaYkhtNlFHZ2JFUGpxdEVvam5lOVhPaFE1S0ZoV3gyeURoWkRNTHA4U0gtYWJNVDJjTk9VQ0l4M3NmYUEyc1k5cEZqS0w3ZDR1VEI4MEx2ZDFYNU9rWTh1NXpGOGlhU3NuQnNmS1ZiVDktSWlGQ2ptLVpjd1BMR3psWDNJN3RRaTVTVjFFTHhsQQ?oc=5",
-     "tier": 55
-    }
-   ]
   }
  ],
  "status": [
@@ -6142,19 +6153,19 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 98
+   "kept": 97
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 91,
-   "kept": 78
+   "read": 90,
+   "kept": 77
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 95
+   "kept": 96
   },
   {
    "name": "r/marvelstudios",
@@ -6170,7 +6181,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
