@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T21:13:41.866Z",
+ "generatedAt": "2026-12-19T21:55:36.826Z",
  "items": [
   {
    "id": "9b6fe5f683fe",
@@ -199,6 +199,45 @@
      "link": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
      "tier": 80
     },
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "c7c40f115820",
+   "title": "Box Office Global: 'Avengers: Doomsday' Currently Counts $533M+ WW",
+   "summary": "",
+   "published": "2026-12-19T19:00:00.000Z",
+   "updated": "2026-12-19T19:00:00.000Z",
+   "firstSeen": "2026-12-19T21:55:36.826Z",
+   "source": "Deadline",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Deadline",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5"
+    }
+   ],
+   "_k": [
+    "c7c40f115820"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
     {
      "name": "Deadline",
      "domain": "deadline.com",
@@ -2341,6 +2380,45 @@
    ]
   },
   {
+   "id": "cb85be3a2689",
+   "title": "'Avengers: Doomsday' ending explained: Yes, the MCU really just did that",
+   "summary": "",
+   "published": "2026-12-19T06:13:52.000Z",
+   "updated": "2026-12-19T06:13:52.000Z",
+   "firstSeen": "2026-12-19T21:55:36.826Z",
+   "source": "Mashable",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1sbTV4ZGpZTWhaX0s1bDBJMDRPQ2J1WEppbmNaYl9VSDAxOVh2Wi15TWR1NUlOeFBOLVlDMEZ3N3dkNnpUNnpYNFM0SHhsZWdXX3ZLRWRTMFg1ZGdTUG9BX1VPalNCYzNseGQydWw4QTRkc2tEWmRiT1hMWTdUdFAzeG0tRTA?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Mashable",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1sbTV4ZGpZTWhaX0s1bDBJMDRPQ2J1WEppbmNaYl9VSDAxOVh2Wi15TWR1NUlOeFBOLVlDMEZ3N3dkNnpUNnpYNFM0SHhsZWdXX3ZLRWRTMFg1ZGdTUG9BX1VPalNCYzNseGQydWw4QTRkc2tEWmRiT1hMWTdUdFAzeG0tRTA?oc=5"
+    }
+   ],
+   "_k": [
+    "cb85be3a2689"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Mashable",
+     "domain": "mashable.com",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1sbTV4ZGpZTWhaX0s1bDBJMDRPQ2J1WEppbmNaYl9VSDAxOVh2Wi15TWR1NUlOeFBOLVlDMEZ3N3dkNnpUNnpYNFM0SHhsZWdXX3ZLRWRTMFg1ZGdTUG9BX1VPalNCYzNseGQydWw4QTRkc2tEWmRiT1hMWTdUdFAzeG0tRTA?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "ccf21f9237e2",
    "title": "Avengers: Doomsday's CinemaScore Revealed — And It Could Spell Trouble For Latest MCU Movie",
    "summary": "",
@@ -3831,6 +3909,45 @@
      "name": "Vulture",
      "domain": "vulture.com",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSU5kdHBhWGxmbnpsQ2dMWXhfM3d5R3AxLWU5dTAxS0JZYklrS3hXY2VuODhxTVhGRVpqdUw5VGd4SlpjaWxZampOM1pHNjRHdXFfdFFPYS1DTnFENlJJdWxTVFZIVHczOS1ES19KZG9LbndhQVdvN2RYT0lIaVNXcVIyMWJJREh0MEk0T2pxT1c1cG8ySWNHbjhtTWo?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "cfa6fffb76e3",
+   "title": "10 titoli da recuperare su Disney+ prima di guardare Avengers Doomsday al cinema",
+   "summary": "",
+   "published": "2026-12-18T20:04:00.000Z",
+   "updated": "2026-12-18T20:04:00.000Z",
+   "firstSeen": "2026-12-19T21:55:36.826Z",
+   "source": "HDblog.it",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWmdDWjVpZWxYSlVqUlR1cXZDSzJsTXpaNVhNYlNfajAyZElpZzc1SUp0MFl0Q2pGYjFXV0NuRF9GT1RZbnNqWEcweS0xT1o5bVlWMkhoSVh0M2hNYlVvOWtnZzE2M05QdzlwbnBGX3NhOEFsdGpsUVdIZFZWV181eHNvSGxGX3d5WHJOeHVvVDdvaTdWM1pWM2NSSW5mcENxSFZWLXA5U3RxdDh2R2c3UTZQUjlRaGpXcWhXSlNYeU1EUkdBcklZNA?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "HDblog.it",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWmdDWjVpZWxYSlVqUlR1cXZDSzJsTXpaNVhNYlNfajAyZElpZzc1SUp0MFl0Q2pGYjFXV0NuRF9GT1RZbnNqWEcweS0xT1o5bVlWMkhoSVh0M2hNYlVvOWtnZzE2M05QdzlwbnBGX3NhOEFsdGpsUVdIZFZWV181eHNvSGxGX3d5WHJOeHVvVDdvaTdWM1pWM2NSSW5mcENxSFZWLXA5U3RxdDh2R2c3UTZQUjlRaGpXcWhXSlNYeU1EUkdBcklZNA?oc=5"
+    }
+   ],
+   "_k": [
+    "cfa6fffb76e3"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "HDblog.it",
+     "domain": "hdblog.it",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWmdDWjVpZWxYSlVqUlR1cXZDSzJsTXpaNVhNYlNfajAyZElpZzc1SUp0MFl0Q2pGYjFXV0NuRF9GT1RZbnNqWEcweS0xT1o5bVlWMkhoSVh0M2hNYlVvOWtnZzE2M05QdzlwbnBGX3NhOEFsdGpsUVdIZFZWV181eHNvSGxGX3d5WHJOeHVvVDdvaTdWM1pWM2NSSW5mcENxSFZWLXA5U3RxdDh2R2c3UTZQUjlRaGpXcWhXSlNYeU1EUkdBcklZNA?oc=5",
      "tier": 50
     }
    ]
@@ -5976,123 +6093,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "469e378a0838",
-   "title": "Every Hero Doctor Doom Takes in ‘Avengers: Doomsday’ (and Who’s Missing)",
-   "summary": "Here’s every Marvel hero Doctor Doom captures in Avengers: Doomsday and who's missing from his collection.",
-   "published": "2026-12-18T15:00:15.000Z",
-   "updated": "2026-12-18T15:00:15.000Z",
-   "firstSeen": "2026-12-18T15:41:32.708Z",
-   "source": "Collider",
-   "link": "https://collider.com/avengers-doomsday-doctor-doom-dungeon-missing-characters-death/",
-   "label": "RUMOR",
-   "score": 46,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/avengers-doomsday-doctor-doom-dungeon-missing-characters-death/"
-    }
-   ],
-   "_k": [
-    "469e378a0838"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/avengers-doomsday-doctor-doom-dungeon-missing-characters-death/",
-     "tier": 65
-    }
-   ]
-  },
-  {
-   "id": "faa5397895e5",
-   "title": "'Avengers: Doomsday' is pure superhero slop",
-   "summary": "",
-   "published": "2026-12-18T14:45:10.000Z",
-   "updated": "2026-12-18T14:45:10.000Z",
-   "firstSeen": "2026-12-18T16:21:55.136Z",
-   "source": "Reason Magazine",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxMmFqb2wzbHRwVlhlbS1YMmhjN2FQcXJmT2piSGI5ak4tUG52bWViSzNlT0c3NVdkRWotME9zQjl5RnlKZk5wZS15Y0dyZmJWUm1vekdXNFQ1d1dZU0REOGQyUGpCdnNqcVFBZlZJM3dWZzJyQmQ3V09tMA?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Reason Magazine",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxMmFqb2wzbHRwVlhlbS1YMmhjN2FQcXJmT2piSGI5ak4tUG52bWViSzNlT0c3NVdkRWotME9zQjl5RnlKZk5wZS15Y0dyZmJWUm1vekdXNFQ1d1dZU0REOGQyUGpCdnNqcVFBZlZJM3dWZzJyQmQ3V09tMA?oc=5"
-    }
-   ],
-   "_k": [
-    "faa5397895e5"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Reason Magazine",
-     "domain": "reason.com",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxMmFqb2wzbHRwVlhlbS1YMmhjN2FQcXJmT2piSGI5ak4tUG52bWViSzNlT0c3NVdkRWotME9zQjl5RnlKZk5wZS15Y0dyZmJWUm1vekdXNFQ1d1dZU0REOGQyUGpCdnNqcVFBZlZJM3dWZzJyQmQ3V09tMA?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "22d3d28c9250",
-   "title": "Avengers: Doomsday Box Office Beats Spider-Man: Brand New Day’s First Big Record In Just 1 Day",
-   "summary": "During its first day at the box office, Avengers: Doomsday breaks the first big all-time record set by Marvel's Spider-Man: Brand New Day.",
-   "published": "2026-12-18T14:37:43.000Z",
-   "updated": "2026-12-18T14:37:43.000Z",
-   "firstSeen": "2026-12-18T14:50:34.358Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-box-office-domestic-preview-total/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-box-office-domestic-preview-total/"
-    }
-   ],
-   "_k": [
-    "22d3d28c9250"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-box-office-domestic-preview-total/",
-     "tier": 60
-    }
-   ]
   }
  ],
  "status": [
@@ -6122,8 +6122,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 88,
-   "kept": 73
+   "read": 90,
+   "kept": 74
   },
   {
    "name": "Google News IT",
