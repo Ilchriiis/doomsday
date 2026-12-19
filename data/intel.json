@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-19T10:15:54.957Z",
+ "generatedAt": "2026-12-19T10:56:55.611Z",
  "items": [
+  {
+   "id": "d503e368211c",
+   "title": "'Avengers: Doomsday': Every MCU hero we spotted in Doctor Doom's prison",
+   "summary": "",
+   "published": "2026-12-19T10:03:09.000Z",
+   "updated": "2026-12-19T10:03:09.000Z",
+   "firstSeen": "2026-12-19T10:56:55.611Z",
+   "source": "Mashable",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnJ2SDJQMy1vQXpuZFkxU21kMWNDamgxdk9ZZzJoOGVhREwxa3dkVWtpaWt4SGVjSXBySmVPb0cwUVVZdy1RS2RNdEt2azJ0aElZeEd1WnFOZDVudDBwTjhlRHp0NUp4Q1c2LTJEV3ZZWHY5R1ZFM2V4U0M4eEgzRkVDekp0MHlLZVpSQ2l2RHJkWmtmNXFlazkxaGxOYXJTRml6VVFiTnA?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Mashable",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnJ2SDJQMy1vQXpuZFkxU21kMWNDamgxdk9ZZzJoOGVhREwxa3dkVWtpaWt4SGVjSXBySmVPb0cwUVVZdy1RS2RNdEt2azJ0aElZeEd1WnFOZDVudDBwTjhlRHp0NUp4Q1c2LTJEV3ZZWHY5R1ZFM2V4U0M4eEgzRkVDekp0MHlLZVpSQ2l2RHJkWmtmNXFlazkxaGxOYXJTRml6VVFiTnA?oc=5"
+    }
+   ],
+   "_k": [
+    "d503e368211c"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Mashable",
+     "domain": "mashable.com",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnJ2SDJQMy1vQXpuZFkxU21kMWNDamgxdk9ZZzJoOGVhREwxa3dkVWtpaWt4SGVjSXBySmVPb0cwUVVZdy1RS2RNdEt2azJ0aElZeEd1WnFOZDVudDBwTjhlRHp0NUp4Q1c2LTJEV3ZZWHY5R1ZFM2V4U0M4eEgzRkVDekp0MHlLZVpSQ2l2RHJkWmtmNXFlazkxaGxOYXJTRml6VVFiTnA?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "b3efdacf91d0",
    "title": "James Marsden Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’ Movie",
@@ -78,6 +117,45 @@
      "domain": "imdb.com",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52OWVmQzJqU3pQNkI4SW5IbUtBdmEweDh6b0hCZlQ5QnpoWV91eHZCTnI5ZmRfaml3YllZUUxycGsxVDJHcEdxbjR1dkVBZDhnY1M4Y1l6cEpPNnZ5aUpoWVk2Uzhfd0NBbFE?oc=5",
      "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "25ffe56c5de7",
+   "title": "Avengers: Doomsday, ecco i personaggi tagliati! Un leak svela scene e immagini escluse dal film",
+   "summary": "",
+   "published": "2026-12-19T09:00:00.000Z",
+   "updated": "2026-12-19T09:00:00.000Z",
+   "firstSeen": "2026-12-19T10:56:55.611Z",
+   "source": "Everyeye Cinema",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNGRMVmg0OFhjYkd5SFdzbk5MdlJwRkJtMzAtM1UzMGNua1hqcWRUQWE1ZlBndURqalc1SUV0SXRoUG1hWlY1Z1V4Si0wcE0yNnpiakQwU3NkRUVHOEFNU2lWLWg2am1obTMxUWgtYW9lZFpYQVNPQzl1T3hmdUw1aDZUSUlIdmw4LVRZbUV5VWhQa1dsOWhjR3FvY1NqWjZ1NG9LUGd5TUNBa0dTYXROaUhoX3NuN2dVeWNDTG0zQlA?oc=5",
+   "label": "LEAK",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Everyeye Cinema",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNGRMVmg0OFhjYkd5SFdzbk5MdlJwRkJtMzAtM1UzMGNua1hqcWRUQWE1ZlBndURqalc1SUV0SXRoUG1hWlY1Z1V4Si0wcE0yNnpiakQwU3NkRUVHOEFNU2lWLWg2am1obTMxUWgtYW9lZFpYQVNPQzl1T3hmdUw1aDZUSUlIdmw4LVRZbUV5VWhQa1dsOWhjR3FvY1NqWjZ1NG9LUGd5TUNBa0dTYXROaUhoX3NuN2dVeWNDTG0zQlA?oc=5"
+    }
+   ],
+   "_k": [
+    "25ffe56c5de7"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": true,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Everyeye Cinema",
+     "domain": "cinema.everyeye.it",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNGRMVmg0OFhjYkd5SFdzbk5MdlJwRkJtMzAtM1UzMGNua1hqcWRUQWE1ZlBndURqalc1SUV0SXRoUG1hWlY1Z1V4Si0wcE0yNnpiakQwU3NkRUVHOEFNU2lWLWg2am1obTMxUWgtYW9lZFpYQVNPQzl1T3hmdUw1aDZUSUlIdmw4LVRZbUV5VWhQa1dsOWhjR3FvY1NqWjZ1NG9LUGd5TUNBa0dTYXROaUhoX3NuN2dVeWNDTG0zQlA?oc=5",
+     "tier": 55
     }
    ]
   },
@@ -233,6 +311,45 @@
      "name": "The Guardian",
      "domain": "theguardian.com",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHBucU1RbW0waGliazhGVzJvUlRjZjdoOHBVYWhqSHBTRERFNm90V183aVdMSjJWMXRCQndHVWJwRTExTTBWUGVzcEZ4R1pHSldhSjhBRV9NNHNBZGQtdldsa01xZHhrTE43bVlPQlZpY1JGZklpLVp6QkxKQkZOaWxSVGVCN1phaFY0Vw?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "01967f99b0f5",
+   "title": "Numeri straordinari per Avengers - Doomsday: 1 milione di presenze in soli 3 giorni al cinema",
+   "summary": "",
+   "published": "2026-12-19T07:29:00.000Z",
+   "updated": "2026-12-19T07:29:00.000Z",
+   "firstSeen": "2026-12-19T10:56:55.611Z",
+   "source": "MYmovies",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53RGFMNnRyVG1vRl9HNjUyN0hsZHZzVGpTZHlrbDljUGp5SU9PWkF3eHRUVUtaUGxJa1ljc3VKZEZXdl94cmZTa1dHMWRQM1dQdmJXdzMzbmZYYWfSAWBBVV95cUxNMi1Wa0FkVzhfa1BtaTZDU1U0d2F2MUZSSktLRWdUSVRPajNDUzhIVEFHZ00tVnIybjlncU9IUVBzUWNyc0FydmFETU50bXRHWFYydHowbTdPR1VUNURVa04?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "MYmovies",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53RGFMNnRyVG1vRl9HNjUyN0hsZHZzVGpTZHlrbDljUGp5SU9PWkF3eHRUVUtaUGxJa1ljc3VKZEZXdl94cmZTa1dHMWRQM1dQdmJXdzMzbmZYYWfSAWBBVV95cUxNMi1Wa0FkVzhfa1BtaTZDU1U0d2F2MUZSSktLRWdUSVRPajNDUzhIVEFHZ00tVnIybjlncU9IUVBzUWNyc0FydmFETU50bXRHWFYydHowbTdPR1VUNURVa04?oc=5"
+    }
+   ],
+   "_k": [
+    "01967f99b0f5"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "MYmovies",
+     "domain": "mymovies.it",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53RGFMNnRyVG1vRl9HNjUyN0hsZHZzVGpTZHlrbDljUGp5SU9PWkF3eHRUVUtaUGxJa1ljc3VKZEZXdl94cmZTa1dHMWRQM1dQdmJXdzMzbmZYYWfSAWBBVV95cUxNMi1Wa0FkVzhfa1BtaTZDU1U0d2F2MUZSSktLRWdUSVRPajNDUzhIVEFHZ00tVnIybjlncU9IUVBzUWNyc0FydmFETU50bXRHWFYydHowbTdPR1VUNURVa04?oc=5",
      "tier": 50
     }
    ]
@@ -962,6 +1079,45 @@
      "link": "https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/",
      "tier": 80
     },
+    {
+     "name": "Variety",
+     "domain": "variety.com",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3QteTQ4WWFobG5odFJkU3VLNnh4QThwVHJqWEdvc01sdTdSc0plSTlOVmd1NTNlMkp3Vm9JQm5vUU5ERkxXZ05VMW0yYjRSLXdwVXYzLV9ZcEtVRm5LYVlUblZvMlNJcmM5OW1uT2RneXRnSy1hVEJYbVBXX1B4WnBzWU4za1MzbkYyVzY1VGRjUGxoRDltMDNZM1B6a3V0dDhDVkNFRnRrRnNXX1YyOG5kRGs?oc=5",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "6388215b8277",
+   "title": "Samuel L. Jackson on Missing 'Avengers: Doomsday' and 'Endgame': WTF",
+   "summary": "",
+   "published": "2026-12-18T23:11:00.000Z",
+   "updated": "2026-12-18T23:11:00.000Z",
+   "firstSeen": "2026-12-19T10:56:55.611Z",
+   "source": "Variety",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3QteTQ4WWFobG5odFJkU3VLNnh4QThwVHJqWEdvc01sdTdSc0plSTlOVmd1NTNlMkp3Vm9JQm5vUU5ERkxXZ05VMW0yYjRSLXdwVXYzLV9ZcEtVRm5LYVlUblZvMlNJcmM5OW1uT2RneXRnSy1hVEJYbVBXX1B4WnBzWU4za1MzbkYyVzY1VGRjUGxoRDltMDNZM1B6a3V0dDhDVkNFRnRrRnNXX1YyOG5kRGs?oc=5",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Variety",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3QteTQ4WWFobG5odFJkU3VLNnh4QThwVHJqWEdvc01sdTdSc0plSTlOVmd1NTNlMkp3Vm9JQm5vUU5ERkxXZ05VMW0yYjRSLXdwVXYzLV9ZcEtVRm5LYVlUblZvMlNJcmM5OW1uT2RneXRnSy1hVEJYbVBXX1B4WnBzWU4za1MzbkYyVzY1VGRjUGxoRDltMDNZM1B6a3V0dDhDVkNFRnRrRnNXX1YyOG5kRGs?oc=5"
+    }
+   ],
+   "_k": [
+    "6388215b8277"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
     {
      "name": "Variety",
      "domain": "variety.com",
@@ -5921,173 +6077,6 @@
      "tier": 80
     }
    ]
-  },
-  {
-   "id": "ab06ade525ce",
-   "title": "Review: 'Avengers: Doomsday' is a soulless mashup of superhero slop",
-   "summary": "",
-   "published": "2026-12-18T00:09:17.000Z",
-   "updated": "2026-12-18T03:33:00.000Z",
-   "firstSeen": "2026-12-18T09:29:03.120Z",
-   "source": "The Detroit News",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQTN1SDRydVU5c2hUMTkyMi1jSHM3X1ZWZnoxV0ZQQ3JjTFhLX3JtT3FvMm1udldnQ3FLcDR6bG1MejBwX1pTa2Z6bVV5eU5hN0NTUVltaDk0MU9HXzlMNXhCdUowUFVuVVg0dmtBWl9TS3VLZjRRbXZCaEVESGo1bnlIYXpoOTZSQVBuNkxOQmNWTXloTGYzV3RoWk9LelVQN1pYMjdDUmswbzZiU3lsdUNjTW1qMk41TkEtVVlQMW9pU3VBaUlrNzc3NUJZcmxnMTFLNkZGRzZEanlO?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "The Detroit News",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQTN1SDRydVU5c2hUMTkyMi1jSHM3X1ZWZnoxV0ZQQ3JjTFhLX3JtT3FvMm1udldnQ3FLcDR6bG1MejBwX1pTa2Z6bVV5eU5hN0NTUVltaDk0MU9HXzlMNXhCdUowUFVuVVg0dmtBWl9TS3VLZjRRbXZCaEVESGo1bnlIYXpoOTZSQVBuNkxOQmNWTXloTGYzV3RoWk9LelVQN1pYMjdDUmswbzZiU3lsdUNjTW1qMk41TkEtVVlQMW9pU3VBaUlrNzc3NUJZcmxnMTFLNkZGRzZEanlO?oc=5"
-    }
-   ],
-   "_k": [
-    "ab06ade525ce"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "The Detroit News",
-     "domain": "detroitnews.com",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQTN1SDRydVU5c2hUMTkyMi1jSHM3X1ZWZnoxV0ZQQ3JjTFhLX3JtT3FvMm1udldnQ3FLcDR6bG1MejBwX1pTa2Z6bVV5eU5hN0NTUVltaDk0MU9HXzlMNXhCdUowUFVuVVg0dmtBWl9TS3VLZjRRbXZCaEVESGo1bnlIYXpoOTZSQVBuNkxOQmNWTXloTGYzV3RoWk9LelVQN1pYMjdDUmswbzZiU3lsdUNjTW1qMk41TkEtVVlQMW9pU3VBaUlrNzc3NUJZcmxnMTFLNkZGRzZEanlO?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "bca0a46e28a1",
-   "title": "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
-   "summary": "SPOILER ALERT: This article contains major spoilers for “Avengers: Doomsday,” now playing in theaters. “Avengers: Doomsday” raises the death tolls significantly from “Infinity War” and “Endgame.” As always, death isn’t permanent in the MCU, but some of these fatalities in “Doomsd",
-   "published": "2026-12-18T03:30:00.000Z",
-   "updated": "2026-12-18T03:30:00.000Z",
-   "firstSeen": "2026-12-18T04:29:28.512Z",
-   "source": "Variety",
-   "link": "https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/",
-   "label": "LEAK",
-   "score": 52,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "Variety",
-     "link": "https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/"
-    },
-    {
-     "name": "Variety",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3YktrX1BPM212RDZmcUhvRm1mYWRHaE1peDkzUjRuNDdvbnlydnhQWTg4WklCOFphNjNhZDQ0VWpka1pwQmdOdlJhcWFQcjFVUUR0MmJTQlhfYms4Zk13eXNmMDZGTFFrdzVScmdvd2VMWElfZ1R2bA?oc=5"
-    }
-   ],
-   "_k": [
-    "bca0a46e28a1",
-    "a9e9f4076da6"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/",
-     "tier": 80
-    },
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3YktrX1BPM212RDZmcUhvRm1mYWRHaE1peDkzUjRuNDdvbnlydnhQWTg4WklCOFphNjNhZDQ0VWpka1pwQmdOdlJhcWFQcjFVUUR0MmJTQlhfYms4Zk13eXNmMDZGTFFrdzVScmdvd2VMWElfZ1R2bA?oc=5",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "ba85e50c3ee7",
-   "title": "Avengers: Doomsday is more ‘comic book event’ than ‘movie’ - which explains the mixed reviews",
-   "summary": "",
-   "published": "2026-12-18T03:17:18.000Z",
-   "updated": "2026-12-18T03:17:18.000Z",
-   "firstSeen": "2026-12-18T07:37:29.244Z",
-   "source": "Substack",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zTlJjRUhZYlJhMnhsRnRwTEd3bkQzdk9lck42YXZJbkVaSkZsdlhGOG9CRXV1MDVaNG1kN183ckRSbHFZYnJ5RkJlbjZIU0d5VWRPLW85WVFyOFJuWTdYTUh6WU5aVVluNkE4Z1MtNHF2OVVqTGtfeWhlUTEyUQ?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Substack",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zTlJjRUhZYlJhMnhsRnRwTEd3bkQzdk9lck42YXZJbkVaSkZsdlhGOG9CRXV1MDVaNG1kN183ckRSbHFZYnJ5RkJlbjZIU0d5VWRPLW85WVFyOFJuWTdYTUh6WU5aVVluNkE4Z1MtNHF2OVVqTGtfeWhlUTEyUQ?oc=5"
-    }
-   ],
-   "_k": [
-    "ba85e50c3ee7"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Substack",
-     "domain": "staticonthetv.substack.com",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zTlJjRUhZYlJhMnhsRnRwTEd3bkQzdk9lck42YXZJbkVaSkZsdlhGOG9CRXV1MDVaNG1kN183ckRSbHFZYnJ5RkJlbjZIU0d5VWRPLW85WVFyOFJuWTdYTUh6WU5aVVluNkE4Z1MtNHF2OVVqTGtfeWhlUTEyUQ?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "db309135ee7c",
-   "title": "Review: ‘Avengers: Doomsday’ Is an Unapologetic Superhero Crowd-Pleaser",
-   "summary": "",
-   "published": "2026-12-18T03:15:00.000Z",
-   "updated": "2026-12-18T03:15:00.000Z",
-   "firstSeen": "2026-12-19T08:47:35.736Z",
-   "source": "Men's Journal",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBna3FDa0RlcFlJYTBKT1ZhZzcwZ0xqVVBRa28yb3VrX3B6a052RTI3WXFvS3YzN2tMdEtZcDM4bVZld1ZSd3ZxT0pIdl9aSFRuZV9XSzVBZjlwakxXX3VtVWsyclJxQTdtUm1EdkJsQUZDU1o2bGdkTmVyMA?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Men's Journal",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBna3FDa0RlcFlJYTBKT1ZhZzcwZ0xqVVBRa28yb3VrX3B6a052RTI3WXFvS3YzN2tMdEtZcDM4bVZld1ZSd3ZxT0pIdl9aSFRuZV9XSzVBZjlwakxXX3VtVWsyclJxQTdtUm1EdkJsQUZDU1o2bGdkTmVyMA?oc=5"
-    }
-   ],
-   "_k": [
-    "db309135ee7c"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Men's Journal",
-     "domain": "mensjournal.com",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBna3FDa0RlcFlJYTBKT1ZhZzcwZ0xqVVBRa28yb3VrX3B6a052RTI3WXFvS3YzN2tMdEtZcDM4bVZld1ZSd3ZxT0pIdl9aSFRuZV9XSzVBZjlwakxXX3VtVWsyclJxQTdtUm1EdkJsQUZDU1o2bGdkTmVyMA?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6129,12 +6118,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
