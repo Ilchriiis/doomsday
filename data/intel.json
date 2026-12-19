@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-19T14:37:29.876Z",
+ "generatedAt": "2026-12-19T15:14:24.899Z",
  "items": [
+  {
+   "id": "cd5e841fbfdd",
+   "title": "‘Avengers: Doomsday’ Officially Makes Box Office History With a Record-Breaking Debut",
+   "summary": "Marvel’s Avengers: Doomsday officially sets a new domestic opening weekend box office record, delivering the biggest debut in history.",
+   "published": "2026-12-19T15:00:12.000Z",
+   "updated": "2026-12-19T15:00:12.000Z",
+   "firstSeen": "2026-12-19T15:14:24.899Z",
+   "source": "Collider",
+   "link": "https://collider.com/avengers-doomsday-box-office-biggest-domestic-opening-weekend-record/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/avengers-doomsday-box-office-biggest-domestic-opening-weekend-record/"
+    }
+   ],
+   "_k": [
+    "cd5e841fbfdd"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": true,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/avengers-doomsday-box-office-biggest-domestic-opening-weekend-record/",
+     "tier": 65
+    }
+   ]
+  },
   {
    "id": "7c88f52a913a",
    "title": "Why Steve Rogers Gets Called Nomad",
@@ -701,6 +740,45 @@
      "name": "Il Sole 24 ORE",
      "domain": "infodata.ilsole24ore.com",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX09hMGpORy1RS1dNU3h4SHpVSW9OX2FnUDJPVmEtaHE5cURhNTZMUzI5REJDdklaZG9CVGR2V21KU3VjU2NGTFMyVDROYzlZZkZRNjZsN2NiUWR3SWd1QUExNWNsMWplRmstRU1kdVRaOWZLOFFHY2hDVDRyZWRUOFZoemZHUnZsak9hR0RFSC1vN1NsLXRhclVpRDNrb256WHc?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "c78e3c0ba2e1",
+   "title": "AVENGERS: DOOMSDAY a 75 milioni di dollari nelle anteprime USA",
+   "summary": "",
+   "published": "2026-12-19T08:15:00.000Z",
+   "updated": "2026-12-19T08:15:00.000Z",
+   "firstSeen": "2026-12-19T15:14:24.899Z",
+   "source": "Sugarpulp",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16b3pCb0dwQ0xSQjdyc002MXBxV0swWHNINGotUnd5UC1fRlZ0bU0yUnBuV014bE1NVlJOWFB6bGl1RmFyYVY3UWREOS1pMkd6bWNZWE91M2otaV92UHRmRTZSMXRhQVFjaWs2SDI5NA?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Sugarpulp",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16b3pCb0dwQ0xSQjdyc002MXBxV0swWHNINGotUnd5UC1fRlZ0bU0yUnBuV014bE1NVlJOWFB6bGl1RmFyYVY3UWREOS1pMkd6bWNZWE91M2otaV92UHRmRTZSMXRhQVFjaWs2SDI5NA?oc=5"
+    }
+   ],
+   "_k": [
+    "c78e3c0ba2e1"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Sugarpulp",
+     "domain": "sugarpulp.it",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16b3pCb0dwQ0xSQjdyc002MXBxV0swWHNINGotUnd5UC1fRlZ0bU0yUnBuV014bE1NVlJOWFB6bGl1RmFyYVY3UWREOS1pMkd6bWNZWE91M2otaV92UHRmRTZSMXRhQVFjaWs2SDI5NA?oc=5",
      "tier": 50
     }
    ]
@@ -5977,84 +6055,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "4fcee40c9c7c",
-   "title": "Due kolossal al cinema: «Dune – Parte Tre» e «Avengers: Doomsday»",
-   "summary": "",
-   "published": "2026-12-18T08:27:25.000Z",
-   "updated": "2026-12-18T08:27:25.000Z",
-   "firstSeen": "2026-12-18T14:50:34.358Z",
-   "source": "L'Eco di Bergamo",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNFN2SDkydGJTbW4yTFBJQWFwenZpVExOaDB0OHBBRDJOd01hNUJ5ZGJiQnJqY2x6NC1OdGFTUG12b1VLdHlpQnlUOG56U0NBdXJNSUhGbE1hcUtnS0VOVU5XWUhjcGdOYURiSkxlQ2ZPb3ZXR3VnakhrZS1md0JNZGpWTEZwbjhjclUyQ1JoYVB0TlhJOGJyMWRkMHIzUlp4M250S2dfV3Z0RWlEcmJ4dVE3ekljeW5QX2NVUE1QX2VQVzdjT0JwVWhRY2kxWjN6SkE?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "L'Eco di Bergamo",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNFN2SDkydGJTbW4yTFBJQWFwenZpVExOaDB0OHBBRDJOd01hNUJ5ZGJiQnJqY2x6NC1OdGFTUG12b1VLdHlpQnlUOG56U0NBdXJNSUhGbE1hcUtnS0VOVU5XWUhjcGdOYURiSkxlQ2ZPb3ZXR3VnakhrZS1md0JNZGpWTEZwbjhjclUyQ1JoYVB0TlhJOGJyMWRkMHIzUlp4M250S2dfV3Z0RWlEcmJ4dVE3ekljeW5QX2NVUE1QX2VQVzdjT0JwVWhRY2kxWjN6SkE?oc=5"
-    }
-   ],
-   "_k": [
-    "4fcee40c9c7c"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "L'Eco di Bergamo",
-     "domain": "ecodibergamo.it",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNFN2SDkydGJTbW4yTFBJQWFwenZpVExOaDB0OHBBRDJOd01hNUJ5ZGJiQnJqY2x6NC1OdGFTUG12b1VLdHlpQnlUOG56U0NBdXJNSUhGbE1hcUtnS0VOVU5XWUhjcGdOYURiSkxlQ2ZPb3ZXR3VnakhrZS1md0JNZGpWTEZwbjhjclUyQ1JoYVB0TlhJOGJyMWRkMHIzUlp4M250S2dfV3Z0RWlEcmJ4dVE3ekljeW5QX2NVUE1QX2VQVzdjT0JwVWhRY2kxWjN6SkE?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "5c05b616ff34",
-   "title": "‘Avengers: Doomsday’ is a crisis of infinite patience : Pop Culture Happy Hour",
-   "summary": "",
-   "published": "2026-12-18T08:00:00.000Z",
-   "updated": "2026-12-18T08:00:00.000Z",
-   "firstSeen": "2026-12-18T09:29:03.120Z",
-   "source": "NPR",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcUJaTEdGbmJnaUQzRkZOQi1zWndqODE4d0V0VVRPVk5OZHZjUkM5Z19hdUdZNHJMVFRUR08wM01yUkRNUjI2RGZ5WVBNdzY0MUN5YWhBZWY3T3FsOHZ0dWF1VHoyRFptaW9NWkhnZ0xKWVIwUHl2U1ZzdEVwVncwc3g2QlVOSkJGMThLQjVhWWFmcklzYmR2X1pZdw?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "NPR",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcUJaTEdGbmJnaUQzRkZOQi1zWndqODE4d0V0VVRPVk5OZHZjUkM5Z19hdUdZNHJMVFRUR08wM01yUkRNUjI2RGZ5WVBNdzY0MUN5YWhBZWY3T3FsOHZ0dWF1VHoyRFptaW9NWkhnZ0xKWVIwUHl2U1ZzdEVwVncwc3g2QlVOSkJGMThLQjVhWWFmcklzYmR2X1pZdw?oc=5"
-    }
-   ],
-   "_k": [
-    "5c05b616ff34"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "NPR",
-     "domain": "npr.org",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcUJaTEdGbmJnaUQzRkZOQi1zWndqODE4d0V0VVRPVk5OZHZjUkM5Z19hdUdZNHJMVFRUR08wM01yUkRNUjI2RGZ5WVBNdzY0MUN5YWhBZWY3T3FsOHZ0dWF1VHoyRFptaW9NWkhnZ0xKWVIwUHl2U1ZzdEVwVncwc3g2QlVOSkJGMThLQjVhWWFmcklzYmR2X1pZdw?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6067,7 +6067,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Deadline",
@@ -6085,7 +6085,7 @@
    "name": "Google News EN leak",
    "ok": true,
    "read": 90,
-   "kept": 74
+   "kept": 73
   },
   {
    "name": "Google News IT",
@@ -6096,18 +6096,18 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
