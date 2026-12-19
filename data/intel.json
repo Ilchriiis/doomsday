@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-12-19T16:40:32.322Z",
+ "generatedAt": "2026-12-19T17:14:23.575Z",
  "items": [
+  {
+   "id": "0390eadccd49",
+   "title": "‘Fallout’ Meets the MCU in Pedro Pascal’s Latest Streaming Sensation",
+   "summary": "Pedro Pascal's The Fantastic Four: First Steps is a streaming hit as Avengers: Doomsday makes its box office debut.",
+   "published": "2026-12-19T17:00:12.000Z",
+   "updated": "2026-12-19T17:00:12.000Z",
+   "firstSeen": "2026-12-19T17:14:23.575Z",
+   "source": "Collider",
+   "link": "https://collider.com/the-fantastic-four-first-steps-streaming-hit-disney-plus-december-2026/",
+   "label": "RUMOR",
+   "score": 46,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/the-fantastic-four-first-steps-streaming-hit-disney-plus-december-2026/"
+    }
+   ],
+   "_k": [
+    "0390eadccd49"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/the-fantastic-four-first-steps-streaming-hit-disney-plus-december-2026/",
+     "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "4ac5c5bcc677",
+   "title": "Dune 3 Box Office On Track For No. 2 Debut Nearly $300 Million Behind Avengers: Doomsday",
+   "summary": "While Dune: Part Three is projected to earn a domestic box office debut that falls roughly $300 million behind its rival Avengers: Doomsday.",
+   "published": "2026-12-19T16:45:19.000Z",
+   "updated": "2026-12-19T16:45:19.000Z",
+   "firstSeen": "2026-12-19T17:14:23.575Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/dune-part-three-box-office-opening-weekend-domestic-projections/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/dune-part-three-box-office-opening-weekend-domestic-projections/"
+    }
+   ],
+   "_k": [
+    "4ac5c5bcc677"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/dune-part-three-box-office-opening-weekend-domestic-projections/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "0e34c22e9f28",
    "title": "Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record with $180 Million on Friday to Kick Off ‘Dunesday’ Weekend",
@@ -960,6 +1038,45 @@
    ]
   },
   {
+   "id": "7d9f7fdb9fcf",
+   "title": "Avengers: Doomsday, cosa significa davvero il finale? La guida al ponte verso Secret Wars",
+   "summary": "",
+   "published": "2026-12-19T10:20:00.000Z",
+   "updated": "2026-12-19T10:20:00.000Z",
+   "firstSeen": "2026-12-19T17:14:23.575Z",
+   "source": "ComingSoon.it",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWHMtdUZ3VGhicDI1cDZzQXRhLVdLQVM3Z2VoMV9HaDBlLXVFcm1sUmRsVXRlTnRLTUlWalhrMlMwUnA4ZEJ2TnNiMy1zZFc2NDYyWjBfWTY2cUxjVGN3NlFHSmhMRG9EN0xqREZPY3gzY01jcVBlV1ItYWQ4TFg3Z0RLdUZvRS1Zb2lqbkY0VTNUcmxId2RZbUNUT3M0T3NmUFRHdmRzY3dqUDlZVXhmZE1Wakx0dkN4RmRibHpB?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ComingSoon.it",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWHMtdUZ3VGhicDI1cDZzQXRhLVdLQVM3Z2VoMV9HaDBlLXVFcm1sUmRsVXRlTnRLTUlWalhrMlMwUnA4ZEJ2TnNiMy1zZFc2NDYyWjBfWTY2cUxjVGN3NlFHSmhMRG9EN0xqREZPY3gzY01jcVBlV1ItYWQ4TFg3Z0RLdUZvRS1Zb2lqbkY0VTNUcmxId2RZbUNUT3M0T3NmUFRHdmRzY3dqUDlZVXhmZE1Wakx0dkN4RmRibHpB?oc=5"
+    }
+   ],
+   "_k": [
+    "7d9f7fdb9fcf"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ComingSoon.it",
+     "domain": "comingsoon.it",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWHMtdUZ3VGhicDI1cDZzQXRhLVdLQVM3Z2VoMV9HaDBlLXVFcm1sUmRsVXRlTnRLTUlWalhrMlMwUnA4ZEJ2TnNiMy1zZFc2NDYyWjBfWTY2cUxjVGN3NlFHSmhMRG9EN0xqREZPY3gzY01jcVBlV1ItYWQ4TFg3Z0RLdUZvRS1Zb2lqbkY0VTNUcmxId2RZbUNUT3M0T3NmUFRHdmRzY3dqUDlZVXhmZE1Wakx0dkN4RmRibHpB?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "ddf9d5459d35",
    "title": "5 film che devi vedere prima di Avengers: Doomsday, ma Disney+ non te li suggerisce",
    "summary": "",
@@ -1597,16 +1714,16 @@
   },
   {
    "id": "a5295e03c415",
-   "title": "Avengers - Doomsday",
+   "title": "Avengers: Doomsday",
    "summary": "",
-   "published": "2026-12-16T08:00:00.000Z",
+   "published": "2026-12-15T23:00:41.000Z",
    "updated": "2026-12-19T05:00:00.000Z",
    "firstSeen": "2026-12-19T05:41:18.885Z",
-   "source": "MYmovies",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sM010Z3h2YlhLNWUtQ1k3R1lqcnRWZFJsUS12YUt6dUp1aU5mMEh0UnhfQmlNLVh5Q3ZhQ2tCVWR3akR2VFBQN0hCLVRPVU14ekFfYTJCOVFpNmNlU1dpbEJR?oc=5",
+   "source": "The Film Verdict",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NS2Itd0VlakY2b0F5WFFIRUpseU9aTkpqS3ZtVVdSREhHcVpZa0lnRUYzbG8wMFJHSnYyN1hILTJOT0w2OENfb25XMWtnN1NsNW1VR2dORnlpbmM2U2liUVlzNVpxdzRf?oc=5",
    "label": "RUMOR",
-   "score": 55,
-   "sourcesCount": 3,
+   "score": 65,
+   "sourcesCount": 4,
    "sources": [
     {
      "name": "MYmovies",
@@ -1619,6 +1736,10 @@
     {
      "name": "Plugged In",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wUFRjOFpkLUNBc3ktM3E5ckpHQzA0Yk14TXRXVGw5U1VoTGtxMFFVc2tKXzBMWHJVX2NvdG9fUmVBMHpoMHloNEI3OVlzaDZXUjdlTlQ4NnZraDhIVWctNmdvU3lTN2taUmNsY3kxUlM?oc=5"
+    },
+    {
+     "name": "The Film Verdict",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NS2Itd0VlakY2b0F5WFFIRUpseU9aTkpqS3ZtVVdSREhHcVpZa0lnRUYzbG8wMFJHSnYyN1hILTJOT0w2OENfb25XMWtnN1NsNW1VR2dORnlpbmM2U2liUVlzNVpxdzRf?oc=5"
     }
    ],
    "_k": [
@@ -1650,6 +1771,12 @@
      "name": "Plugged In",
      "domain": "pluggedin.com",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wUFRjOFpkLUNBc3ktM3E5ckpHQzA0Yk14TXRXVGw5U1VoTGtxMFFVc2tKXzBMWHJVX2NvdG9fUmVBMHpoMHloNEI3OVlzaDZXUjdlTlQ4NnZraDhIVWctNmdvU3lTN2taUmNsY3kxUlM?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "The Film Verdict",
+     "domain": "thefilmverdict.com",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NS2Itd0VlakY2b0F5WFFIRUpseU9aTkpqS3ZtVVdSREhHcVpZa0lnRUYzbG8wMFJHSnYyN1hILTJOT0w2OENfb25XMWtnN1NsNW1VR2dORnlpbmM2U2liUVlzNVpxdzRf?oc=5",
      "tier": 50
     }
    ]
@@ -5957,123 +6084,6 @@
      "tier": 60
     }
    ]
-  },
-  {
-   "id": "25e06c2accae",
-   "title": "Tutti i personaggi a sorpresa di Avengers: Doomsday",
-   "summary": "",
-   "published": "2026-12-18T11:17:45.000Z",
-   "updated": "2026-12-18T11:17:45.000Z",
-   "firstSeen": "2026-12-18T12:03:44.708Z",
-   "source": "Fumettologica",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWHlhR2dLbnh6aDV3ZnRnbDhWN04tZlRTdEhMOFliekdqNVUxRkF5VERWVk5udWFESWd6M2JXdHN2Mzg2a0NNNlFfd3ljaWQ3LTZIRXkzTjVxQ2V6Sk9raVdCOXZDaEJiTDhITEpubGd5NGxUUUVSd0dqelFRQl9zWlR0ZVpMNXp4Y1Z1bGJ3?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Fumettologica",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWHlhR2dLbnh6aDV3ZnRnbDhWN04tZlRTdEhMOFliekdqNVUxRkF5VERWVk5udWFESWd6M2JXdHN2Mzg2a0NNNlFfd3ljaWQ3LTZIRXkzTjVxQ2V6Sk9raVdCOXZDaEJiTDhITEpubGd5NGxUUUVSd0dqelFRQl9zWlR0ZVpMNXp4Y1Z1bGJ3?oc=5"
-    }
-   ],
-   "_k": [
-    "25e06c2accae"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Fumettologica",
-     "domain": "fumettologica.it",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWHlhR2dLbnh6aDV3ZnRnbDhWN04tZlRTdEhMOFliekdqNVUxRkF5VERWVk5udWFESWd6M2JXdHN2Mzg2a0NNNlFfd3ljaWQ3LTZIRXkzTjVxQ2V6Sk9raVdCOXZDaEJiTDhITEpubGd5NGxUUUVSd0dqelFRQl9zWlR0ZVpMNXp4Y1Z1bGJ3?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "2606854a3364",
-   "title": "‘Avengers: Doomsday’ Post-Credit Scene Officially Removed From Thousands of Screens",
-   "summary": "Disney has confirmed that Marvel fans attending standard screenings of Avengers: Doomsday will miss out on the movie's post-credits scene.",
-   "published": "2026-12-18T11:01:12.000Z",
-   "updated": "2026-12-18T11:01:12.000Z",
-   "firstSeen": "2026-12-18T11:14:14.038Z",
-   "source": "Collider",
-   "link": "https://collider.com/avengers-doomsday-post-credits-scene-infinity-vision-exclusive/",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/avengers-doomsday-post-credits-scene-infinity-vision-exclusive/"
-    }
-   ],
-   "_k": [
-    "2606854a3364"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": true,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/avengers-doomsday-post-credits-scene-infinity-vision-exclusive/",
-     "tier": 65
-    }
-   ]
-  },
-  {
-   "id": "ca491405c11b",
-   "title": "AVENGERS: DOOMSDAY a 1 milione di ingressi in Corea del Sud",
-   "summary": "",
-   "published": "2026-12-18T11:00:00.000Z",
-   "updated": "2026-12-18T11:00:00.000Z",
-   "firstSeen": "2026-12-18T16:21:55.136Z",
-   "source": "Sugarpulp",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE14MzJ6V2YzeGpVcGFqM05RVnBVY3k5TnRSX1RpZGdPc2F6VDRtZ1hSeE9xM0Y3OHU4MkdMbVRURzZ6bFdXU0FMbWtHR2ZUd2JSV19ibXdWM3F4Skx5MWVCZHNkZUFwMjFaVExHT0J2N2l6dw?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Sugarpulp",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE14MzJ6V2YzeGpVcGFqM05RVnBVY3k5TnRSX1RpZGdPc2F6VDRtZ1hSeE9xM0Y3OHU4MkdMbVRURzZ6bFdXU0FMbWtHR2ZUd2JSV19ibXdWM3F4Skx5MWVCZHNkZUFwMjFaVExHT0J2N2l6dw?oc=5"
-    }
-   ],
-   "_k": [
-    "ca491405c11b"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Sugarpulp",
-     "domain": "sugarpulp.it",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE14MzJ6V2YzeGpVcGFqM05RVnBVY3k5TnRSX1RpZGdPc2F6VDRtZ1hSeE9xM0Y3OHU4MkdMbVRURzZ6bFdXU0FMbWtHR2ZUd2JSV19ibXdWM3F4Skx5MWVCZHNkZUFwMjFaVExHT0J2N2l6dw?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6086,7 +6096,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Deadline",
@@ -6104,7 +6114,7 @@
    "name": "Google News EN leak",
    "ok": true,
    "read": 92,
-   "kept": 75
+   "kept": 76
   },
   {
    "name": "Google News IT",
@@ -6126,7 +6136,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 4
+   "kept": 2
   },
   {
    "name": "The Hollywood Reporter",
