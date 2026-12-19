@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-12-19T03:24:48.568Z",
+ "generatedAt": "2026-12-19T04:11:05.236Z",
  "items": [
+  {
+   "id": "7833cd78e51e",
+   "title": "Movie Theater Finds Hilarious Loophole To Avengers: Doomsday’s Post-Credits Scene Controversy",
+   "summary": "Marvel's 'Avengers: Doomsday' post-credits controversy took an unexpected turn after one movie theater found a hilarious way to respond.",
+   "published": "2026-12-19T04:00:48.000Z",
+   "updated": "2026-12-19T04:00:48.000Z",
+   "firstSeen": "2026-12-19T04:11:05.236Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-infinity-vision-post-credits-scene-loophole/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-infinity-vision-post-credits-scene-loophole/"
+    }
+   ],
+   "_k": [
+    "7833cd78e51e"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-infinity-vision-post-credits-scene-loophole/",
+     "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "0d26aa130515",
+   "title": "Over 70 Marvel Easter Eggs & MCU References In Avengers: Doomsday",
+   "summary": "Avengers: Doomsday is finally here, featuring an impressive number Marvel Easter eggs, MCU references, key comic book ties, cameos, and more.",
+   "published": "2026-12-19T03:53:32.000Z",
+   "updated": "2026-12-19T03:53:32.000Z",
+   "firstSeen": "2026-12-19T04:11:05.236Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-marvel-easter-eggs-mcu-references-cameos-comic-ties/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-marvel-easter-eggs-mcu-references-cameos-comic-ties/"
+    }
+   ],
+   "_k": [
+    "0d26aa130515"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-marvel-easter-eggs-mcu-references-cameos-comic-ties/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "9ad6c2624f7c",
    "title": "3 Years Later, This Is Still Robert Downey Jr.’s Best Movie",
@@ -207,7 +285,7 @@
    "link": "https://variety.com/2026/film/news/james-marsden-avengers-doomsday-cyclops-x-men-1236978808/",
    "label": "LEAK",
    "score": 62,
-   "sourcesCount": 4,
+   "sourcesCount": 5,
    "sources": [
     {
      "name": "Variety",
@@ -224,6 +302,10 @@
     {
      "name": "IMDb",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvbzJzV0JqNXdPZnZYdm9VeGlWQnhNTUh0RWtGZEZsNkdLSzhjUjVUYjllUDVfZ3NhZ1VKY01SOE5CQ0g1R0xVbWU5bTNJLUQxd1drWW55bUg0QVRidzVuWDAzeWhxc0lfSGc?oc=5"
+    },
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52OWVmQzJqU3pQNkI4SW5IbUtBdmEweDh6b0hCZlQ5QnpoWV91eHZCTnI5ZmRfaml3YllZUUxycGsxVDJHcEdxbjR1dkVBZDhnY1M4Y1l6cEpPNnZ5aUpoWVk2Uzhfd0NBbFE?oc=5"
     }
    ],
    "_k": [
@@ -262,6 +344,12 @@
      "name": "IMDb",
      "domain": "imdb.com",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvbzJzV0JqNXdPZnZYdm9VeGlWQnhNTUh0RWtGZEZsNkdLSzhjUjVUYjllUDVfZ3NhZ1VKY01SOE5CQ0g1R0xVbWU5bTNJLUQxd1drWW55bUg0QVRidzVuWDAzeWhxc0lfSGc?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52OWVmQzJqU3pQNkI4SW5IbUtBdmEweDh6b0hCZlQ5QnpoWV91eHZCTnI5ZmRfaml3YllZUUxycGsxVDJHcEdxbjR1dkVBZDhnY1M4Y1l6cEpPNnZ5aUpoWVk2Uzhfd0NBbFE?oc=5",
      "tier": 50
     }
    ]
@@ -379,6 +467,45 @@
      "name": "ComicBookMovie.com",
      "domain": "comicbookmovie.com",
      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdFc2aXF2cW9IM3pSaXJFTjdHaFhUSUZaN2dFWkpSRnRPYllFTVhlTmNuWm5FQ2VWR1l4UVc5WFFJZlVmMFJOWXhQbTV5aW9SaUdlRWV6RWdpTzgwZGhUZ3FRcXJHNUxhNHFIRnFMdEpwdmIyejZkbkJQV3lablp6d0huX1JxbTB6dklsUW1KMW5Ia2ROdVJCLTRSQW1lMVM1enF0THQ5S2k5dHRFa1gwaC0tTXU4cXJrLXY3bjdhRWt1b3BEbzF4dUhDT2FweDVPZS1JS2tkQ2UzNkJld0M5aTRabFRmZ1k?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "19d75134c4f5",
+   "title": "‘Avengers: Doomsday’ surprise superhero cameos: [SPOILER] as Spider-Man and more",
+   "summary": "",
+   "published": "2026-12-19T00:00:00.000Z",
+   "updated": "2026-12-19T00:00:00.000Z",
+   "firstSeen": "2026-12-19T04:11:05.236Z",
+   "source": "Entertainment Weekly",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10d0dveDl1SU1SVFdSWms4LWMwaW1KMVZyZy1sVWhDUTZNTk5vVnJTNnVVdE5ZcDdLS2JaRWJjem1sYzRhaGhjejVzTk5RMXY2NDFZeTVxODdkR2Z1a2VvVWlYc3lKdkFobjhLaGRjTm5fTUln?oc=5",
+   "label": "LEAK",
+   "score": 31,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Entertainment Weekly",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10d0dveDl1SU1SVFdSWms4LWMwaW1KMVZyZy1sVWhDUTZNTk5vVnJTNnVVdE5ZcDdLS2JaRWJjem1sYzRhaGhjejVzTk5RMXY2NDFZeTVxODdkR2Z1a2VvVWlYc3lKdkFobjhLaGRjTm5fTUln?oc=5"
+    }
+   ],
+   "_k": [
+    "19d75134c4f5"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": true,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Entertainment Weekly",
+     "domain": "ew.com",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10d0dveDl1SU1SVFdSWms4LWMwaW1KMVZyZy1sVWhDUTZNTk5vVnJTNnVVdE5ZcDdLS2JaRWJjem1sYzRhaGhjejVzTk5RMXY2NDFZeTVxODdkR2Z1a2VvVWlYc3lKdkFobjhLaGRjTm5fTUln?oc=5",
      "tier": 50
     }
    ]
@@ -5931,134 +6058,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "740ffeaad9b8",
-   "title": "‘Avengers: Doomsday’ Cameos: 14 Surprise Heroes From ‘X-Men,’ the MCU and Beyond",
-   "summary": "SPOILER ALERT: This article contains major spoilers for “Avengers: Doomsday,” now playing in theaters. The MCU’s Multiverse Saga has been bringing heroes in from different dimensions, and “Avengers: Doomsday” is no different. The major characters brought into the mainline MCU wor",
-   "published": "2026-12-17T23:30:00.000Z",
-   "updated": "2026-12-17T23:30:00.000Z",
-   "firstSeen": "2026-12-17T23:36:45.778Z",
-   "source": "Variety",
-   "link": "https://variety.com/lists/avengers-doomsday-cameos-wolverine-tobey-maguire/",
-   "label": "LEAK",
-   "score": 52,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "Variety",
-     "link": "https://variety.com/lists/avengers-doomsday-cameos-wolverine-tobey-maguire/"
-    },
-    {
-     "name": "Variety",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ3ZQOVkxYU4xTThqZFBjVGRodm9MVE5HNUh1d0hJRjRhYzNKM0ZSbWtpcm0wcW5Kaml3SFpsdkdSTGNWM0hIVVpPUjl0UHhhME43WWRBMTlTa3VxQ1NWd2pNX2VtNXo0SUMydmZ1YzVMR01yY29BVGJBdXN0c3dDTA?oc=5"
-    }
-   ],
-   "_k": [
-    "740ffeaad9b8",
-    "f54f678b8b69"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://variety.com/lists/avengers-doomsday-cameos-wolverine-tobey-maguire/",
-     "tier": 80
-    },
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ3ZQOVkxYU4xTThqZFBjVGRodm9MVE5HNUh1d0hJRjRhYzNKM0ZSbWtpcm0wcW5Kaml3SFpsdkdSTGNWM0hIVVpPUjl0UHhhME43WWRBMTlTa3VxQ1NWd2pNX2VtNXo0SUMydmZ1YzVMR01yY29BVGJBdXN0c3dDTA?oc=5",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "1b202f0bdef3",
-   "title": "'Avengers: Doomsday' ruins 'Endgame's legacy (spoiler-free review)",
-   "summary": "",
-   "published": "2026-12-17T23:00:55.000Z",
-   "updated": "2026-12-17T23:00:55.000Z",
-   "firstSeen": "2026-12-18T21:17:20.517Z",
-   "source": "Mashable",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92d3BvWWwyTkNUUGpCMjFGSFdlektWa2JtVFdYQklaM1hicWxvNnJha0d0V19IMlJ1R1RfUlktX1hScWx0dXgxdVczWnBocVdPNFpiaHlUTGJid2JJMzVLeF9GbUVRMmVKLVVDYTJjYU5PTkJrQ20xQU1yc1k?oc=5",
-   "label": "LEAK",
-   "score": 31,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Mashable",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92d3BvWWwyTkNUUGpCMjFGSFdlektWa2JtVFdYQklaM1hicWxvNnJha0d0V19IMlJ1R1RfUlktX1hScWx0dXgxdVczWnBocVdPNFpiaHlUTGJid2JJMzVLeF9GbUVRMmVKLVVDYTJjYU5PTkJrQ20xQU1yc1k?oc=5"
-    }
-   ],
-   "_k": [
-    "1b202f0bdef3"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Mashable",
-     "domain": "mashable.com",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92d3BvWWwyTkNUUGpCMjFGSFdlektWa2JtVFdYQklaM1hicWxvNnJha0d0V19IMlJ1R1RfUlktX1hScWx0dXgxdVczWnBocVdPNFpiaHlUTGJid2JJMzVLeF9GbUVRMmVKLVVDYTJjYU5PTkJrQ20xQU1yc1k?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "0e06dbe8e4df",
-   "title": "Marvel Officially Makes Controversial Change to Post-Credits Release",
-   "summary": "Marvel has officially confirmed that the Avengers: Doomsday post-credits scene will only play in select screenings available to 2.5% of viewers.",
-   "published": "2026-12-17T23:00:12.000Z",
-   "updated": "2026-12-17T23:00:12.000Z",
-   "firstSeen": "2026-12-17T23:36:45.778Z",
-   "source": "Collider",
-   "link": "https://collider.com/avengers-doomsday-post-credits-scene-only-for-infinity-vision/",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/avengers-doomsday-post-credits-scene-only-for-infinity-vision/"
-    }
-   ],
-   "_k": [
-    "0e06dbe8e4df"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": true,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/avengers-doomsday-post-credits-scene-only-for-infinity-vision/",
-     "tier": 65
-    }
-   ]
   }
  ],
  "status": [
@@ -6071,7 +6070,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Deadline",
@@ -6088,8 +6087,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 92,
-   "kept": 79
+   "read": 93,
+   "kept": 80
   },
   {
    "name": "Google News IT",
@@ -6100,18 +6099,18 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "The Hollywood Reporter",
