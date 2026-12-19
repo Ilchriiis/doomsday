@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-19T19:56:13.960Z",
+ "generatedAt": "2026-12-19T20:38:24.856Z",
  "items": [
+  {
+   "id": "37559181ffdd",
+   "title": "Avengers: Doomsday: deaths, disappointments and doppelgangers – discuss with spoilers",
+   "summary": "",
+   "published": "2026-12-19T07:00:00.000Z",
+   "updated": "2026-12-19T19:57:00.000Z",
+   "firstSeen": "2026-12-19T07:22:46.054Z",
+   "source": "The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHBucU1RbW0waGliazhGVzJvUlRjZjdoOHBVYWhqSHBTRERFNm90V183aVdMSjJWMXRCQndHVWJwRTExTTBWUGVzcEZ4R1pHSldhSjhBRV9NNHNBZGQtdldsa01xZHhrTE43bVlPQlZpY1JGZklpLVp6QkxKQkZOaWxSVGVCN1phaFY0Vw?oc=5",
+   "label": "LEAK",
+   "score": 31,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHBucU1RbW0waGliazhGVzJvUlRjZjdoOHBVYWhqSHBTRERFNm90V183aVdMSjJWMXRCQndHVWJwRTExTTBWUGVzcEZ4R1pHSldhSjhBRV9NNHNBZGQtdldsa01xZHhrTE43bVlPQlZpY1JGZklpLVp6QkxKQkZOaWxSVGVCN1phaFY0Vw?oc=5"
+    }
+   ],
+   "_k": [
+    "37559181ffdd"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": true,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "The Guardian",
+     "domain": "theguardian.com",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHBucU1RbW0waGliazhGVzJvUlRjZjdoOHBVYWhqSHBTRERFNm90V183aVdMSjJWMXRCQndHVWJwRTExTTBWUGVzcEZ4R1pHSldhSjhBRV9NNHNBZGQtdldsa01xZHhrTE43bVlPQlZpY1JGZklpLVp6QkxKQkZOaWxSVGVCN1phaFY0Vw?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "eb842532bbe9",
    "title": "Marvel's Failed Disney+ Series Had a Better Setup for the Avengers Than 'Doomsday'",
@@ -254,6 +293,45 @@
      "domain": "variety.com",
      "link": "https://variety.com/2026/film/news/avengers-doomsday-b-cinemascore-marvel-eternals-ant-man-1236979899/",
      "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "c5502ec6857a",
+   "title": "'Avengers: Doomsday' Production Sounds Like a Nightmare",
+   "summary": "",
+   "published": "2026-12-19T17:25:01.000Z",
+   "updated": "2026-12-19T17:25:01.000Z",
+   "firstSeen": "2026-12-19T20:38:24.856Z",
+   "source": "Gizmodo",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeFA1ZHRxS1drcmZvUzFOVHViSnh0U0tJcVFkUXpJdE5wU2daTWtpSE1DTFNXLWZrVVBnNTJkOXBPWHV6WjdjbkktZ1o4cWdRREpqd1JKQ0lyMjB4a3EyZDBOLXdBWkw5WXN4Um9DRTBrcEdwV2RvclNHTno1Um5JNE51N3hHRUlPZHk0ODZia0lYMVpQbXpB?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Gizmodo",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeFA1ZHRxS1drcmZvUzFOVHViSnh0U0tJcVFkUXpJdE5wU2daTWtpSE1DTFNXLWZrVVBnNTJkOXBPWHV6WjdjbkktZ1o4cWdRREpqd1JKQ0lyMjB4a3EyZDBOLXdBWkw5WXN4Um9DRTBrcEdwV2RvclNHTno1Um5JNE51N3hHRUlPZHk0ODZia0lYMVpQbXpB?oc=5"
+    }
+   ],
+   "_k": [
+    "c5502ec6857a"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Gizmodo",
+     "domain": "gizmodo.com",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeFA1ZHRxS1drcmZvUzFOVHViSnh0U0tJcVFkUXpJdE5wU2daTWtpSE1DTFNXLWZrVVBnNTJkOXBPWHV6WjdjbkktZ1o4cWdRREpqd1JKQ0lyMjB4a3EyZDBOLXdBWkw5WXN4Um9DRTBrcEdwV2RvclNHTno1Um5JNE51N3hHRUlPZHk0ODZia0lYMVpQbXpB?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -1289,45 +1367,6 @@
      "name": "Fumettologica",
      "domain": "fumettologica.it",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcTZPU1lWclBPZVdKVVJ0S0tNUElxZ3ZPcEtrdDJGeHg4M2h1RGUyZ085RTJEWmNTakpZbXZnQkFQeEExbFpMd3JfTUVONEY5SnFFRGlFZVBzS2NhTlFGRlJCb3BEb0l2MEVQVFFfOGx1d2NaMEN2VDl0MDZ5MkdMWHo1S244SmRI?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "37559181ffdd",
-   "title": "Avengers: Doomsday: deaths, disappointments and doppelgangers – discuss with spoilers",
-   "summary": "",
-   "published": "2026-12-19T07:00:00.000Z",
-   "updated": "2026-12-19T11:47:00.000Z",
-   "firstSeen": "2026-12-19T07:22:46.054Z",
-   "source": "The Guardian",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHBucU1RbW0waGliazhGVzJvUlRjZjdoOHBVYWhqSHBTRERFNm90V183aVdMSjJWMXRCQndHVWJwRTExTTBWUGVzcEZ4R1pHSldhSjhBRV9NNHNBZGQtdldsa01xZHhrTE43bVlPQlZpY1JGZklpLVp6QkxKQkZOaWxSVGVCN1phaFY0Vw?oc=5",
-   "label": "LEAK",
-   "score": 31,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHBucU1RbW0waGliazhGVzJvUlRjZjdoOHBVYWhqSHBTRERFNm90V183aVdMSjJWMXRCQndHVWJwRTExTTBWUGVzcEZ4R1pHSldhSjhBRV9NNHNBZGQtdldsa01xZHhrTE43bVlPQlZpY1JGZklpLVp6QkxKQkZOaWxSVGVCN1phaFY0Vw?oc=5"
-    }
-   ],
-   "_k": [
-    "37559181ffdd"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "The Guardian",
-     "domain": "theguardian.com",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHBucU1RbW0waGliazhGVzJvUlRjZjdoOHBVYWhqSHBTRERFNm90V183aVdMSjJWMXRCQndHVWJwRTExTTBWUGVzcEZ4R1pHSldhSjhBRV9NNHNBZGQtdldsa01xZHhrTE43bVlPQlZpY1JGZklpLVp6QkxKQkZOaWxSVGVCN1phaFY0Vw?oc=5",
      "tier": 50
     }
    ]
@@ -3758,6 +3797,45 @@
    ]
   },
   {
+   "id": "6e6caa73b29f",
+   "title": "Opinion: AVENGERS: DOOMSDAY Infinity Vision exclusive post-credits is a slap in the face to fans",
+   "summary": "",
+   "published": "2026-12-18T19:45:46.000Z",
+   "updated": "2026-12-18T19:45:46.000Z",
+   "firstSeen": "2026-12-19T20:38:24.856Z",
+   "source": "Comics Beat",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFNYVFgwX1ZBTkNNRDUwZjZzUW0xNmdURmNSSEp2VWFyU0JLQjFGNWFEOUFrTF80TlBWNE9ZeHZQdWpHZ1pSeDk4TUxfdjlMc3VxV1BBQWM4WjMzajNwYlVyQlB2VXc3a1dOVXl0ejlLbFEwYmc1WUdoODVBbHhjWnNxcmxBVzdVdUE?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Comics Beat",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFNYVFgwX1ZBTkNNRDUwZjZzUW0xNmdURmNSSEp2VWFyU0JLQjFGNWFEOUFrTF80TlBWNE9ZeHZQdWpHZ1pSeDk4TUxfdjlMc3VxV1BBQWM4WjMzajNwYlVyQlB2VXc3a1dOVXl0ejlLbFEwYmc1WUdoODVBbHhjWnNxcmxBVzdVdUE?oc=5"
+    }
+   ],
+   "_k": [
+    "6e6caa73b29f"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Comics Beat",
+     "domain": "comicsbeat.com",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFNYVFgwX1ZBTkNNRDUwZjZzUW0xNmdURmNSSEp2VWFyU0JLQjFGNWFEOUFrTF80TlBWNE9ZeHZQdWpHZ1pSeDk4TUxfdjlMc3VxV1BBQWM4WjMzajNwYlVyQlB2VXc3a1dOVXl0ejlLbFEwYmc1WUdoODVBbHhjWnNxcmxBVzdVdUE?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "d15037b2ef71",
    "title": "Avengers: Doomsday Is Fantastic For The First 15 Minutes",
    "summary": "",
@@ -6016,95 +6094,6 @@
      "tier": 60
     }
    ]
-  },
-  {
-   "id": "ed598fca72a7",
-   "title": "Avengers Doomsday chi muore e chi sopravvive davvero",
-   "summary": "",
-   "published": "2026-12-18T14:24:27.000Z",
-   "updated": "2026-12-18T14:24:27.000Z",
-   "firstSeen": "2026-12-19T00:58:30.895Z",
-   "source": "Top Games Italia",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjU1IxNUtwbDJ2TXkwQjk5SFF2UHVEcmZMLU85T2djek1pM09rRDhSdEp1Rk9GcVNhUWQ1M0lSd1JUVjdEMFhWakl5QQ?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Top Games Italia",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjU1IxNUtwbDJ2TXkwQjk5SFF2UHVEcmZMLU85T2djek1pM09rRDhSdEp1Rk9GcVNhUWQ1M0lSd1JUVjdEMFhWakl5QQ?oc=5"
-    }
-   ],
-   "_k": [
-    "ed598fca72a7"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Top Games Italia",
-     "domain": "topgamesitalia.com",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjU1IxNUtwbDJ2TXkwQjk5SFF2UHVEcmZMLU85T2djek1pM09rRDhSdEp1Rk9GcVNhUWQ1M0lSd1JUVjdEMFhWakl5QQ?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "1c2707561709",
-   "title": "‘Avengers: Doomsday’ Movie Marketing: The Most Expansive Studio Promo Push Ever Assembled",
-   "summary": "A Sphere takeover, a Kai Cenat livestream, a slew of corporate partners and Disney synergy powered the campaign (which totaled in the hundreds of millions of dollars) for Marvel's biggest bet yet.",
-   "published": "2026-12-18T14:14:12.000Z",
-   "updated": "2026-12-18T14:19:26.000Z",
-   "firstSeen": "2026-12-18T14:50:34.358Z",
-   "source": "The Hollywood Reporter",
-   "link": "https://www.hollywoodreporter.com/business/business-news/inside-marvel-avengers-doomsday-marketing-blitz-1236777569/",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "link": "https://www.hollywoodreporter.com/business/business-news/inside-marvel-avengers-doomsday-marketing-blitz-1236777569/"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOEpNVXVuQ21TNHNtMWI3VTBOQ3dJYy1BODgzYUZpUlpSeDBITUJmZXJuci16RTFubk5fbEwxUmNxQTFadXBVZENXU1haVHZxcVh3Y3VGUWhGZ2F2T0FEV201dFI4cTlnWnItMUREWW1QdWZ2amFzQjVJQmloUlJqS1lReHVKNWxJeDhCRlJnckpMdXJySmVlbm5kajdYdjhUenFjYUprR3VpZU9TZmx2R3Bad0RyRzg?oc=5"
-    }
-   ],
-   "_k": [
-    "1c2707561709",
-    "64dad739ce5b"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "The Hollywood Reporter",
-     "domain": "hollywoodreporter.com",
-     "link": "https://www.hollywoodreporter.com/business/business-news/inside-marvel-avengers-doomsday-marketing-blitz-1236777569/",
-     "tier": 80
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "domain": "hollywoodreporter.com",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOEpNVXVuQ21TNHNtMWI3VTBOQ3dJYy1BODgzYUZpUlpSeDBITUJmZXJuci16RTFubk5fbEwxUmNxQTFadXBVZENXU1haVHZxcVh3Y3VGUWhGZ2F2T0FEV201dFI4cTlnWnItMUREWW1QdWZ2amFzQjVJQmloUlJqS1lReHVKNWxJeDhCRlJnckpMdXJySmVlbm5kajdYdjhUenFjYUprR3VpZU9TZmx2R3Bad0RyRzg?oc=5",
-     "tier": 80
-    }
-   ]
   }
  ],
  "status": [
@@ -6117,7 +6106,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Deadline",
@@ -6134,7 +6123,7 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 91,
+   "read": 90,
    "kept": 75
   },
   {
@@ -6146,12 +6135,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
