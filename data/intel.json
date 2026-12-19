@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-19T11:36:51.877Z",
+ "generatedAt": "2026-12-19T12:15:41.854Z",
  "items": [
+  {
+   "id": "68eac0e8ff20",
+   "title": "Il nuovo potere di Thor in Avengers: Doomsday, spiegato",
+   "summary": "",
+   "published": "2026-12-19T12:00:00.000Z",
+   "updated": "2026-12-19T12:00:00.000Z",
+   "firstSeen": "2026-12-19T12:15:41.854Z",
+   "source": "Fumettologica",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcTZPU1lWclBPZVdKVVJ0S0tNUElxZ3ZPcEtrdDJGeHg4M2h1RGUyZ085RTJEWmNTakpZbXZnQkFQeEExbFpMd3JfTUVONEY5SnFFRGlFZVBzS2NhTlFGRlJCb3BEb0l2MEVQVFFfOGx1d2NaMEN2VDl0MDZ5MkdMWHo1S244SmRI?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Fumettologica",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcTZPU1lWclBPZVdKVVJ0S0tNUElxZ3ZPcEtrdDJGeHg4M2h1RGUyZ085RTJEWmNTakpZbXZnQkFQeEExbFpMd3JfTUVONEY5SnFFRGlFZVBzS2NhTlFGRlJCb3BEb0l2MEVQVFFfOGx1d2NaMEN2VDl0MDZ5MkdMWHo1S244SmRI?oc=5"
+    }
+   ],
+   "_k": [
+    "68eac0e8ff20"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Fumettologica",
+     "domain": "fumettologica.it",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcTZPU1lWclBPZVdKVVJ0S0tNUElxZ3ZPcEtrdDJGeHg4M2h1RGUyZ085RTJEWmNTakpZbXZnQkFQeEExbFpMd3JfTUVONEY5SnFFRGlFZVBzS2NhTlFGRlJCb3BEb0l2MEVQVFFfOGx1d2NaMEN2VDl0MDZ5MkdMWHo1S244SmRI?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "641d4703c2ef",
    "title": "Avengers: Doomsday - Every Cut & Deleted Scene We Know About (Will We Get Them In The Re-Release?)",
@@ -37,6 +76,45 @@
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-doomsday-deleted-scenes/",
      "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "f87cafbcb6a6",
+   "title": "Who Dies in ‘Avengers: Doomsday’? See the List of Fallen Characters",
+   "summary": "",
+   "published": "2026-12-19T11:15:00.000Z",
+   "updated": "2026-12-19T11:15:00.000Z",
+   "firstSeen": "2026-12-19T12:15:41.854Z",
+   "source": "People.com",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uZkRfekxrMy1RQXZzV2xIWnJMSl9VTW1EbUdvR0xGb3Z6T2lwOENrUWVhRjEwVkFSZnBic20yQ0w3R3podzNvS1Fna3ZIN05pRVdqQ3k1eDM2WWdyNkttdjF1eExjRTRH?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "People.com",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uZkRfekxrMy1RQXZzV2xIWnJMSl9VTW1EbUdvR0xGb3Z6T2lwOENrUWVhRjEwVkFSZnBic20yQ0w3R3podzNvS1Fna3ZIN05pRVdqQ3k1eDM2WWdyNkttdjF1eExjRTRH?oc=5"
+    }
+   ],
+   "_k": [
+    "f87cafbcb6a6"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "People.com",
+     "domain": "people.com",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uZkRfekxrMy1RQXZzV2xIWnJMSl9VTW1EbUdvR0xGb3Z6T2lwOENrUWVhRjEwVkFSZnBic20yQ0w3R3podzNvS1Fna3ZIN05pRVdqQ3k1eDM2WWdyNkttdjF1eExjRTRH?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -1837,6 +1915,45 @@
      "domain": "hollywoodreporter.com",
      "link": "https://www.hollywoodreporter.com/movies/movie-news/spaceballs-2-avengers-doomsday-post-credits-controversy-1236780174/",
      "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "8361e83f0e73",
+   "title": "Avengers: Doomsday Is a Mess Because Its Production Was a Mess",
+   "summary": "",
+   "published": "2026-12-18T20:05:12.000Z",
+   "updated": "2026-12-18T20:05:12.000Z",
+   "firstSeen": "2026-12-19T12:15:41.854Z",
+   "source": "Vulture",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSU5kdHBhWGxmbnpsQ2dMWXhfM3d5R3AxLWU5dTAxS0JZYklrS3hXY2VuODhxTVhGRVpqdUw5VGd4SlpjaWxZampOM1pHNjRHdXFfdFFPYS1DTnFENlJJdWxTVFZIVHczOS1ES19KZG9LbndhQVdvN2RYT0lIaVNXcVIyMWJJREh0MEk0T2pxT1c1cG8ySWNHbjhtTWo?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Vulture",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSU5kdHBhWGxmbnpsQ2dMWXhfM3d5R3AxLWU5dTAxS0JZYklrS3hXY2VuODhxTVhGRVpqdUw5VGd4SlpjaWxZampOM1pHNjRHdXFfdFFPYS1DTnFENlJJdWxTVFZIVHczOS1ES19KZG9LbndhQVdvN2RYT0lIaVNXcVIyMWJJREh0MEk0T2pxT1c1cG8ySWNHbjhtTWo?oc=5"
+    }
+   ],
+   "_k": [
+    "8361e83f0e73"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Vulture",
+     "domain": "vulture.com",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSU5kdHBhWGxmbnpsQ2dMWXhfM3d5R3AxLWU5dTAxS0JZYklrS3hXY2VuODhxTVhGRVpqdUw5VGd4SlpjaWxZampOM1pHNjRHdXFfdFFPYS1DTnFENlJJdWxTVFZIVHczOS1ES19KZG9LbndhQVdvN2RYT0lIaVNXcVIyMWJJREh0MEk0T2pxT1c1cG8ySWNHbjhtTWo?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -5316,6 +5433,45 @@
    ]
   },
   {
+   "id": "c70e66efc956",
+   "title": "Cook review: ‘Avengers: Doomsday’ is an overstuffed disappointment",
+   "summary": "",
+   "published": "2026-12-18T08:56:25.000Z",
+   "updated": "2026-12-18T08:56:25.000Z",
+   "firstSeen": "2026-12-19T12:15:41.854Z",
+   "source": "OurQuadCities",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV0RvRFl2eXRzVFhSWG1lSXNoM3habGowb2pfa1o1UGVDd2drUURUTXJGQTF3ajNhYXJ4YjlhdDVTWUhnRmtxMXMwR0N4RW5vb2JPRVVySG9GaFV6cjZWRzByOG0tN3hiaGFiTWtFRWY4MlpFMWJpODdaVThZNTFUVWhLeUNXN25HZzhRNzVIQlgwUWpObzMxY0MyVDlURF9TaWhxeWZWS2NvVkZrOHfSAbMBQVVfeXFMUGxDT0pvZDNxcnVqbUZ6WmNmdVp0RDFGc2J4MHQtSUwwM21zMWtqVjkxTHJEUUNsUk5vNXVLRktJVTV5NlRaZ1RzMU9zaDcxQVZHUG42NExJWXdLYjZJa21XV3hVN3JFTzJJNHN5M3pFeDl2SkRIajBDMGtaTnlYdzNyRk5DYVdsa3RoanotTm8xZkxHTmZZVDJMdXkwZWwtTWtEVEhmUlJTZkpwOURPa3ZRVjA?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "OurQuadCities",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV0RvRFl2eXRzVFhSWG1lSXNoM3habGowb2pfa1o1UGVDd2drUURUTXJGQTF3ajNhYXJ4YjlhdDVTWUhnRmtxMXMwR0N4RW5vb2JPRVVySG9GaFV6cjZWRzByOG0tN3hiaGFiTWtFRWY4MlpFMWJpODdaVThZNTFUVWhLeUNXN25HZzhRNzVIQlgwUWpObzMxY0MyVDlURF9TaWhxeWZWS2NvVkZrOHfSAbMBQVVfeXFMUGxDT0pvZDNxcnVqbUZ6WmNmdVp0RDFGc2J4MHQtSUwwM21zMWtqVjkxTHJEUUNsUk5vNXVLRktJVTV5NlRaZ1RzMU9zaDcxQVZHUG42NExJWXdLYjZJa21XV3hVN3JFTzJJNHN5M3pFeDl2SkRIajBDMGtaTnlYdzNyRk5DYVdsa3RoanotTm8xZkxHTmZZVDJMdXkwZWwtTWtEVEhmUlJTZkpwOURPa3ZRVjA?oc=5"
+    }
+   ],
+   "_k": [
+    "c70e66efc956"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "OurQuadCities",
+     "domain": "ourquadcities.com",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV0RvRFl2eXRzVFhSWG1lSXNoM3habGowb2pfa1o1UGVDd2drUURUTXJGQTF3ajNhYXJ4YjlhdDVTWUhnRmtxMXMwR0N4RW5vb2JPRVVySG9GaFV6cjZWRzByOG0tN3hiaGFiTWtFRWY4MlpFMWJpODdaVThZNTFUVWhLeUNXN25HZzhRNzVIQlgwUWpObzMxY0MyVDlURF9TaWhxeWZWS2NvVkZrOHfSAbMBQVVfeXFMUGxDT0pvZDNxcnVqbUZ6WmNmdVp0RDFGc2J4MHQtSUwwM21zMWtqVjkxTHJEUUNsUk5vNXVLRktJVTV5NlRaZ1RzMU9zaDcxQVZHUG42NExJWXdLYjZJa21XV3hVN3JFTzJJNHN5M3pFeDl2SkRIajBDMGtaTnlYdzNyRk5DYVdsa3RoanotTm8xZkxHTmZZVDJMdXkwZWwtTWtEVEhmUlJTZkpwOURPa3ZRVjA?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "083660652474",
    "title": "«Avengers: Doomsday», la distruzione creatrice dei supereroi",
    "summary": "",
@@ -5921,162 +6077,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "c0b658faf392",
-   "title": "5 Years Later, Florence Pugh’s 133-Minute Spy Thriller Is Still an Action Masterclass",
-   "summary": "Avengers: Doomsday star Florence Pugh was introduced to the MCU in 2021's spy thriller Black Widow, now streaming on Disney+.",
-   "published": "2026-12-18T05:28:12.000Z",
-   "updated": "2026-12-18T05:28:12.000Z",
-   "firstSeen": "2026-12-18T06:12:31.965Z",
-   "source": "Collider",
-   "link": "https://collider.com/florence-pugh-doomsday-dune-black-widow-thriller-marvel-streaming-disney-plus-december-2026/",
-   "label": "RUMOR",
-   "score": 46,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/florence-pugh-doomsday-dune-black-widow-thriller-marvel-streaming-disney-plus-december-2026/"
-    }
-   ],
-   "_k": [
-    "c0b658faf392"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/florence-pugh-doomsday-dune-black-widow-thriller-marvel-streaming-disney-plus-december-2026/",
-     "tier": 65
-    }
-   ]
-  },
-  {
-   "id": "e07a4f480e19",
-   "title": "Every MCU Movie Directed by the Russo Brothers, Ranked",
-   "summary": "The Russo brothers have directed five MCU movies to date, including Avengers: Doomsday and Captain America: Civil War, but which one’s the best?",
-   "published": "2026-12-18T05:05:12.000Z",
-   "updated": "2026-12-18T05:05:12.000Z",
-   "firstSeen": "2026-12-18T05:26:12.584Z",
-   "source": "Collider",
-   "link": "https://collider.com/mcu-movies-directed-by-russo-brothers-ranked/",
-   "label": "RUMOR",
-   "score": 46,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/mcu-movies-directed-by-russo-brothers-ranked/"
-    }
-   ],
-   "_k": [
-    "e07a4f480e19"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/mcu-movies-directed-by-russo-brothers-ranked/",
-     "tier": 65
-    }
-   ]
-  },
-  {
-   "id": "378f8abf539b",
-   "title": "'Avengers: Doomsday': A Complete Accounting of Everyone Who Dies",
-   "summary": "",
-   "published": "2026-12-18T05:00:00.000Z",
-   "updated": "2026-12-18T05:00:05.000Z",
-   "firstSeen": "2026-12-18T05:26:12.584Z",
-   "source": "Time Magazine",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa2x0TU5sdXlocHpFSXEtcDZSeFk4c3B0c0F0MjN4YlJmNHdyMWUteDd2SUtvQ1RiX1l2bEZ0dVhIajZQX25OWW1OTG9uZ0IwaVZSOThCSkJjV2JybGppSVNDY1l6clZMcmVIaGtPbjcwQWdyLVB0VGRmbWZ2VVFLMg?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Time Magazine",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa2x0TU5sdXlocHpFSXEtcDZSeFk4c3B0c0F0MjN4YlJmNHdyMWUteDd2SUtvQ1RiX1l2bEZ0dVhIajZQX25OWW1OTG9uZ0IwaVZSOThCSkJjV2JybGppSVNDY1l6clZMcmVIaGtPbjcwQWdyLVB0VGRmbWZ2VVFLMg?oc=5"
-    }
-   ],
-   "_k": [
-    "378f8abf539b"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Time Magazine",
-     "domain": "time.com",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa2x0TU5sdXlocHpFSXEtcDZSeFk4c3B0c0F0MjN4YlJmNHdyMWUteDd2SUtvQ1RiX1l2bEZ0dVhIajZQX25OWW1OTG9uZ0IwaVZSOThCSkJjV2JybGppSVNDY1l6clZMcmVIaGtPbjcwQWdyLVB0VGRmbWZ2VVFLMg?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "a36c659b193e",
-   "title": "'Avengers: Doomsday’ Reinforces a Major Doom Fan Theory With This Important Reveal",
-   "summary": "Avengers: Doomsday seems to support a major fan theory regarding its chief villain, Doctor Doom, following a huge reveal at the film's end.",
-   "published": "2026-12-18T04:03:12.000Z",
-   "updated": "2026-12-18T04:03:12.000Z",
-   "firstSeen": "2026-12-18T04:29:28.512Z",
-   "source": "Collider",
-   "link": "https://collider.com/avengers-doomsday-dr-doom-tony-stark-variant-theory-marvel/",
-   "label": "RUMOR",
-   "score": 46,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/avengers-doomsday-dr-doom-tony-stark-variant-theory-marvel/"
-    }
-   ],
-   "_k": [
-    "a36c659b193e"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/avengers-doomsday-dr-doom-tony-stark-variant-theory-marvel/",
-     "tier": 65
-    }
-   ]
   }
  ],
  "status": [
@@ -6101,7 +6101,7 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 97
+   "kept": 98
   },
   {
    "name": "Google News EN leak",
@@ -6118,12 +6118,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
