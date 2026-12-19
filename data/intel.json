@@ -1,6 +1,65 @@
 {
- "generatedAt": "2026-12-19T05:03:36.325Z",
+ "generatedAt": "2026-12-19T05:41:18.885Z",
  "items": [
+  {
+   "id": "a5295e03c415",
+   "title": "Avengers - Doomsday",
+   "summary": "",
+   "published": "2026-12-16T08:00:00.000Z",
+   "updated": "2026-12-19T05:00:00.000Z",
+   "firstSeen": "2026-12-19T05:41:18.885Z",
+   "source": "MYmovies",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sM010Z3h2YlhLNWUtQ1k3R1lqcnRWZFJsUS12YUt6dUp1aU5mMEh0UnhfQmlNLVh5Q3ZhQ2tCVWR3akR2VFBQN0hCLVRPVU14ekFfYTJCOVFpNmNlU1dpbEJR?oc=5",
+   "label": "RUMOR",
+   "score": 55,
+   "sourcesCount": 3,
+   "sources": [
+    {
+     "name": "MYmovies",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sM010Z3h2YlhLNWUtQ1k3R1lqcnRWZFJsUS12YUt6dUp1aU5mMEh0UnhfQmlNLVh5Q3ZhQ2tCVWR3akR2VFBQN0hCLVRPVU14ekFfYTJCOVFpNmNlU1dpbEJR?oc=5"
+    },
+    {
+     "name": "Il Foglio",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBySWx0S1JZYVNIaUUtaXdoNjZyS0FrdXU4TDlUelgtaEkxYWdxTXdGZzBrV3pTNnBhSUNzc2M4bEJTTTF2TEVNQmNTTXVhVE1YcC1FTEhodExXNjR6eHZsb3dGQlR5ZDVMem1YTzNLRFdOcVpESU1BTEpEOXZzQQ?oc=5"
+    },
+    {
+     "name": "Plugged In",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wUFRjOFpkLUNBc3ktM3E5ckpHQzA0Yk14TXRXVGw5U1VoTGtxMFFVc2tKXzBMWHJVX2NvdG9fUmVBMHpoMHloNEI3OVlzaDZXUjdlTlQ4NnZraDhIVWctNmdvU3lTN2taUmNsY3kxUlM?oc=5"
+    }
+   ],
+   "_k": [
+    "a5295e03c415"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "MYmovies",
+     "domain": "mymovies.it",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sM010Z3h2YlhLNWUtQ1k3R1lqcnRWZFJsUS12YUt6dUp1aU5mMEh0UnhfQmlNLVh5Q3ZhQ2tCVWR3akR2VFBQN0hCLVRPVU14ekFfYTJCOVFpNmNlU1dpbEJR?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Il Foglio",
+     "domain": "ilfoglio.it",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBySWx0S1JZYVNIaUUtaXdoNjZyS0FrdXU4TDlUelgtaEkxYWdxTXdGZzBrV3pTNnBhSUNzc2M4bEJTTTF2TEVNQmNTTXVhVE1YcC1FTEhodExXNjR6eHZsb3dGQlR5ZDVMem1YTzNLRFdOcVpESU1BTEpEOXZzQQ?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Plugged In",
+     "domain": "pluggedin.com",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wUFRjOFpkLUNBc3ktM3E5ckpHQzA0Yk14TXRXVGw5U1VoTGtxMFFVc2tKXzBMWHJVX2NvdG9fUmVBMHpoMHloNEI3OVlzaDZXUjdlTlQ4NnZraDhIVWctNmdvU3lTN2taUmNsY3kxUlM?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "cc46c77e345d",
    "title": "Who Played Avengers: Doomsday's 3 Latverian Witches Finally Revealed",
@@ -6019,45 +6078,6 @@
      "tier": 80
     }
    ]
-  },
-  {
-   "id": "91adf9352a34",
-   "title": "The MCU's Multiverse Saga Timeline Fully Explained, Including Avengers: Doomsday",
-   "summary": "The MCU's Multiverse Saga is coming to an end in Avengers: Doomsday and Secret Wars. But which stories are key to the Avengers epic..?",
-   "published": "2026-12-18T00:00:19.000Z",
-   "updated": "2026-12-18T00:00:19.000Z",
-   "firstSeen": "2026-12-18T00:15:33.360Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/mcu-multiverse-saga-timeline-doomsday-explained/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/mcu-multiverse-saga-timeline-doomsday-explained/"
-    }
-   ],
-   "_k": [
-    "91adf9352a34"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/mcu-multiverse-saga-timeline-doomsday-explained/",
-     "tier": 60
-    }
-   ]
   }
  ],
  "status": [
@@ -6070,7 +6090,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 3
+   "kept": 0
   },
   {
    "name": "Deadline",
@@ -6087,8 +6107,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 92,
-   "kept": 79
+   "read": 91,
+   "kept": 78
   },
   {
    "name": "Google News IT",
@@ -6099,12 +6119,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
