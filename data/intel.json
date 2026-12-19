@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-12-19T21:55:36.826Z",
+ "generatedAt": "2026-12-19T22:35:51.400Z",
  "items": [
+  {
+   "id": "ae6cee86358e",
+   "title": "10 Burning Questions We Have After Watching ‘Avengers: Doomsday’",
+   "summary": "Fans have many questions after Avengers: Doomsday, including the fate of certain characters and whether Secret Wars will actually come out in 2027.",
+   "published": "2026-12-19T22:30:12.000Z",
+   "updated": "2026-12-19T22:30:12.000Z",
+   "firstSeen": "2026-12-19T22:35:51.400Z",
+   "source": "Collider",
+   "link": "https://collider.com/avengers-doomsday-burning-questions/",
+   "label": "RUMOR",
+   "score": 46,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/avengers-doomsday-burning-questions/"
+    }
+   ],
+   "_k": [
+    "ae6cee86358e"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/avengers-doomsday-burning-questions/",
+     "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "78dfe34c6fc1",
+   "title": "Marvel’s Best Series Officially Conquers the World Ahead of ‘Avengers: Doomsday’",
+   "summary": "As Avengers: Doomsday finally takes to the stage, Marvel's best series is a streaming hit once more. Read on for more details.",
+   "published": "2026-12-19T22:30:12.000Z",
+   "updated": "2026-12-19T22:30:12.000Z",
+   "firstSeen": "2026-12-19T22:35:51.400Z",
+   "source": "Collider",
+   "link": "https://collider.com/loki-streaming-hit-disney-plus-december-2026/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/loki-streaming-hit-disney-plus-december-2026/"
+    }
+   ],
+   "_k": [
+    "78dfe34c6fc1"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": true,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/loki-streaming-hit-disney-plus-december-2026/",
+     "tier": 65
+    }
+   ]
+  },
   {
    "id": "9b6fe5f683fe",
    "title": "'Avengers: Doomsday's Most Shocking Deaths, Ranked",
@@ -37,6 +115,45 @@
      "domain": "collider.com",
      "link": "https://collider.com/avengers-doomsday-deaths-ranked/",
      "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "0025af82d275",
+   "title": "‘Avengers Doomsday’ Boasts A Severe Body Count, With Some Fateful Cliffhangers",
+   "summary": "",
+   "published": "2026-12-19T20:15:00.000Z",
+   "updated": "2026-12-19T20:15:00.000Z",
+   "firstSeen": "2026-12-19T22:35:51.400Z",
+   "source": "Deadline",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTGs4ZEVONnZralhCZFJvVzU4TjFPbUQ0bjkxMXB0N0FxeXBPTUZMbjJFVUZ3cUIyUGF4SXdlajFRYW9tVTkwaVp4ZlVKZm9ld1hxRGRuNFk5ZjlSNTBmR3lNaGlsVVAyMlBfVTF6MTA1TFN3RndVdW5fclJ6ckhHeUtsVjg?oc=5",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Deadline",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTGs4ZEVONnZralhCZFJvVzU4TjFPbUQ0bjkxMXB0N0FxeXBPTUZMbjJFVUZ3cUIyUGF4SXdlajFRYW9tVTkwaVp4ZlVKZm9ld1hxRGRuNFk5ZjlSNTBmR3lNaGlsVVAyMlBfVTF6MTA1TFN3RndVdW5fclJ6ckhHeUtsVjg?oc=5"
+    }
+   ],
+   "_k": [
+    "0025af82d275"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTGs4ZEVONnZralhCZFJvVzU4TjFPbUQ0bjkxMXB0N0FxeXBPTUZMbjJFVUZ3cUIyUGF4SXdlajFRYW9tVTkwaVp4ZlVKZm9ld1hxRGRuNFk5ZjlSNTBmR3lNaGlsVVAyMlBfVTF6MTA1TFN3RndVdW5fclJ6ckhHeUtsVjg?oc=5",
+     "tier": 80
     }
    ]
   },
@@ -4070,6 +4187,45 @@
    ]
   },
   {
+   "id": "0496326807ec",
+   "title": "Avengers Doomsday Review: Don’t Believe the Hate",
+   "summary": "",
+   "published": "2026-12-18T19:40:33.000Z",
+   "updated": "2026-12-18T19:40:33.000Z",
+   "firstSeen": "2026-12-19T22:35:51.400Z",
+   "source": "Mortal Cinema",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rNEFhdmxPSU90NmZoTmlneTdCVUhuaEZZSFRmV2RKWHFkYnR3ZklfZWt6bVA2RHJCYTYxbXU5MTJWVktZaVI1T1YwMHdoSTRiNGNwbm1mOXNSUHNsRUFsRnZpOEc3QjJRbUV4Z0p5MWVhYl94N1VGZw?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Mortal Cinema",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rNEFhdmxPSU90NmZoTmlneTdCVUhuaEZZSFRmV2RKWHFkYnR3ZklfZWt6bVA2RHJCYTYxbXU5MTJWVktZaVI1T1YwMHdoSTRiNGNwbm1mOXNSUHNsRUFsRnZpOEc3QjJRbUV4Z0p5MWVhYl94N1VGZw?oc=5"
+    }
+   ],
+   "_k": [
+    "0496326807ec"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Mortal Cinema",
+     "domain": "lytrules.substack.com",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rNEFhdmxPSU90NmZoTmlneTdCVUhuaEZZSFRmV2RKWHFkYnR3ZklfZWt6bVA2RHJCYTYxbXU5MTJWVktZaVI1T1YwMHdoSTRiNGNwbm1mOXNSUHNsRUFsRnZpOEc3QjJRbUV4Z0p5MWVhYl94N1VGZw?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "d15037b2ef71",
    "title": "Avengers: Doomsday Is Fantastic For The First 15 Minutes",
    "summary": "",
@@ -5926,173 +6082,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "b58e656948fb",
-   "title": "Avengers: Doomsday Hides Its Biggest Twist In Plain Sight — And MCU Fans Are Convinced [Spoiler] Lives",
-   "summary": "",
-   "published": "2026-12-18T15:44:00.000Z",
-   "updated": "2026-12-18T15:44:00.000Z",
-   "firstSeen": "2026-12-19T00:58:30.895Z",
-   "source": "ComicBookMovie.com",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVTlSMEFJUzllTFlyak1uUFZvX3VmYklaNExrdXNqX0ZBTUR0blduUUdMTUpZOWdlWHlidmVpSUtsa20ta25ZcG1VeVRUV0w3aWx2Z0dLUHRxRVNucDVMeGE4eUllOVdOdE5Ca1R5LXpkYlQyU0ptdHZJSlJqSGlJbTU5eEo2S2l6bkhzeFlwOTdqdDllcGluUjRQZ2dXNEljd1RCUmtHWjMyQ1BPSFdnTlRqLWNTMFJLSVpyc0JDQkpUNXdqOV9sTm11Y0o4TzNXRy1mMU9SQ0F1dndXWV85U05GTnZyek9Sblh4ZURFVW0?oc=5",
-   "label": "LEAK",
-   "score": 31,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ComicBookMovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVTlSMEFJUzllTFlyak1uUFZvX3VmYklaNExrdXNqX0ZBTUR0blduUUdMTUpZOWdlWHlidmVpSUtsa20ta25ZcG1VeVRUV0w3aWx2Z0dLUHRxRVNucDVMeGE4eUllOVdOdE5Ca1R5LXpkYlQyU0ptdHZJSlJqSGlJbTU5eEo2S2l6bkhzeFlwOTdqdDllcGluUjRQZ2dXNEljd1RCUmtHWjMyQ1BPSFdnTlRqLWNTMFJLSVpyc0JDQkpUNXdqOV9sTm11Y0o4TzNXRy1mMU9SQ0F1dndXWV85U05GTnZyek9Sblh4ZURFVW0?oc=5"
-    }
-   ],
-   "_k": [
-    "b58e656948fb"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ComicBookMovie.com",
-     "domain": "comicbookmovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVTlSMEFJUzllTFlyak1uUFZvX3VmYklaNExrdXNqX0ZBTUR0blduUUdMTUpZOWdlWHlidmVpSUtsa20ta25ZcG1VeVRUV0w3aWx2Z0dLUHRxRVNucDVMeGE4eUllOVdOdE5Ca1R5LXpkYlQyU0ptdHZJSlJqSGlJbTU5eEo2S2l6bkhzeFlwOTdqdDllcGluUjRQZ2dXNEljd1RCUmtHWjMyQ1BPSFdnTlRqLWNTMFJLSVpyc0JDQkpUNXdqOV9sTm11Y0o4TzNXRy1mMU9SQ0F1dndXWV85U05GTnZyek9Sblh4ZURFVW0?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "45a76469f1d4",
-   "title": "Avengers: Doomsday Spoilers: Do We Learn The Identities Of Doctor Doom's Latverian Witches?",
-   "summary": "",
-   "published": "2026-12-18T15:15:00.000Z",
-   "updated": "2026-12-18T15:15:00.000Z",
-   "firstSeen": "2026-12-19T00:58:30.895Z",
-   "source": "ComicBookMovie.com",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQnpWakRGZ1p0eTc3RXZSTVdCdFhoOXpjYlJoUGhjOHlVZzBoa0I1ZUt4WlJFYzkzWUxXaHZwLUVCb29QRm9HNkdLT0NseHFtclpfbW5Ld3ZqSnVZV0s1M3JLYzZndlo2SkJfVFZpNy1WR2lMak9oM0h6NXFJMHpyb2RaZU01MVMtQ0piaFQyMzY0V2R1amg0Uk54ZWpickpWaEE2UWNHcTVyTU9FOUhZc0hiS1pLTzNaNzA5NEVLQTNRNnpKOVJ5a2JjOW1IOEN6aUZRcm9jR3hDVFJuQlJrbG1TQQ?oc=5",
-   "label": "LEAK",
-   "score": 31,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ComicBookMovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQnpWakRGZ1p0eTc3RXZSTVdCdFhoOXpjYlJoUGhjOHlVZzBoa0I1ZUt4WlJFYzkzWUxXaHZwLUVCb29QRm9HNkdLT0NseHFtclpfbW5Ld3ZqSnVZV0s1M3JLYzZndlo2SkJfVFZpNy1WR2lMak9oM0h6NXFJMHpyb2RaZU01MVMtQ0piaFQyMzY0V2R1amg0Uk54ZWpickpWaEE2UWNHcTVyTU9FOUhZc0hiS1pLTzNaNzA5NEVLQTNRNnpKOVJ5a2JjOW1IOEN6aUZRcm9jR3hDVFJuQlJrbG1TQQ?oc=5"
-    }
-   ],
-   "_k": [
-    "45a76469f1d4"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ComicBookMovie.com",
-     "domain": "comicbookmovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQnpWakRGZ1p0eTc3RXZSTVdCdFhoOXpjYlJoUGhjOHlVZzBoa0I1ZUt4WlJFYzkzWUxXaHZwLUVCb29QRm9HNkdLT0NseHFtclpfbW5Ld3ZqSnVZV0s1M3JLYzZndlo2SkJfVFZpNy1WR2lMak9oM0h6NXFJMHpyb2RaZU01MVMtQ0piaFQyMzY0V2R1amg0Uk54ZWpickpWaEE2UWNHcTVyTU9FOUhZc0hiS1pLTzNaNzA5NEVLQTNRNnpKOVJ5a2JjOW1IOEN6aUZRcm9jR3hDVFJuQlJrbG1TQQ?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "353c99e409b0",
-   "title": "Avengers: Doomsday, chi è morto e chi si è salvato",
-   "summary": "",
-   "published": "2026-12-18T15:06:10.000Z",
-   "updated": "2026-12-18T15:06:10.000Z",
-   "firstSeen": "2026-12-18T19:16:57.574Z",
-   "source": "Next Gen Magazine",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YTmh3WU9nOXh3eHYxR21nRGplN0ZQS1NpclB5NmNzb1hTRkRSaGk1em14c0hsVW40OG9CMExoZVpSQ0lqZVYxU2hWbmdETEtMekU1OE52Nm1DYzRCUkhlYmtTMm9USEZrekpNVC1fSkdGR0lMT2c?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Next Gen Magazine",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YTmh3WU9nOXh3eHYxR21nRGplN0ZQS1NpclB5NmNzb1hTRkRSaGk1em14c0hsVW40OG9CMExoZVpSQ0lqZVYxU2hWbmdETEtMekU1OE52Nm1DYzRCUkhlYmtTMm9USEZrekpNVC1fSkdGR0lMT2c?oc=5"
-    }
-   ],
-   "_k": [
-    "353c99e409b0"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Next Gen Magazine",
-     "domain": "nextgenmagazine.it",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YTmh3WU9nOXh3eHYxR21nRGplN0ZQS1NpclB5NmNzb1hTRkRSaGk1em14c0hsVW40OG9CMExoZVpSQ0lqZVYxU2hWbmdETEtMekU1OE52Nm1DYzRCUkhlYmtTMm9USEZrekpNVC1fSkdGR0lMT2c?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "cd730eb3e22e",
-   "title": "Does Avengers: Doomsday Reveal What Happened To Kang The Conqueror? Here's What You Need To Know — Spoilers",
-   "summary": "",
-   "published": "2026-12-16T23:11:00.000Z",
-   "updated": "2026-12-18T15:02:00.000Z",
-   "firstSeen": "2026-12-19T00:58:30.895Z",
-   "source": "ComicBookMovie.com",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQLWYtdjY4UllwRHI5S2RzVTloSk5PZXRWbWZvVUVSZ1RkMDI2dWl6VHZuSGpYU18xRjU0QkI4R3BRQl9sWkJFVVhXMzdxbC1wZlZkZVQwMzM0NjQxRGVRTGcxVkRmbV8xTGlwSTRZQ0J4YS1DcEI4R1RNTXh5NEhyazVJVEItMU1WUGw3S0g2dkNsLWxUSTFROFpZemdIVUtLNWhacHRUQjB3Nk1wYU9sOVk5ckE3VGdUcUJxODlmZkNLMTZCakczS3FTRWVvdnBNLV9lYmdsSXNRMFJfdDFKU2VUazNZLVpFYm13TkxWR1JJT3dnLXI0?oc=5",
-   "label": "LEAK",
-   "score": 31,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "ComicBookMovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPRnZKQkFUUVg3b3RIa3Q5TUxPU3E4WlI2cldLWVF3OWpHLW9sY1lGUE9Eak16dk94VUhaanVmcHlQQ1dEYm5ELVF4SDMyVHRxTVVGaWJkbVBoRTc4ZWtZUmVjMUwyUlZTMkdZem1PSHctWDlRVGpZa3BBVHFqbnlBUnpaQ21NQWVuSGtvNlZXUTI5a1pVb0JPQVFmZXNiVDJ0dEVMa1FCUkpfMlVZUHpWY093T0hDN25qSmhudEVlSmRnaVhxajBpYWNJOGlWOTNiN2c4ZmlvVk5kRTZfUnMxNEcwSWIxYWItdTlOaVVIcTM0NkhVaHc?oc=5"
-    },
-    {
-     "name": "ComicBookMovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQLWYtdjY4UllwRHI5S2RzVTloSk5PZXRWbWZvVUVSZ1RkMDI2dWl6VHZuSGpYU18xRjU0QkI4R3BRQl9sWkJFVVhXMzdxbC1wZlZkZVQwMzM0NjQxRGVRTGcxVkRmbV8xTGlwSTRZQ0J4YS1DcEI4R1RNTXh5NEhyazVJVEItMU1WUGw3S0g2dkNsLWxUSTFROFpZemdIVUtLNWhacHRUQjB3Nk1wYU9sOVk5ckE3VGdUcUJxODlmZkNLMTZCakczS3FTRWVvdnBNLV9lYmdsSXNRMFJfdDFKU2VUazNZLVpFYm13TkxWR1JJT3dnLXI0?oc=5"
-    }
-   ],
-   "_k": [
-    "cd730eb3e22e",
-    "235f040d69c3"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ComicBookMovie.com",
-     "domain": "comicbookmovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPRnZKQkFUUVg3b3RIa3Q5TUxPU3E4WlI2cldLWVF3OWpHLW9sY1lGUE9Eak16dk94VUhaanVmcHlQQ1dEYm5ELVF4SDMyVHRxTVVGaWJkbVBoRTc4ZWtZUmVjMUwyUlZTMkdZem1PSHctWDlRVGpZa3BBVHFqbnlBUnpaQ21NQWVuSGtvNlZXUTI5a1pVb0JPQVFmZXNiVDJ0dEVMa1FCUkpfMlVZUHpWY093T0hDN25qSmhudEVlSmRnaVhxajBpYWNJOGlWOTNiN2c4ZmlvVk5kRTZfUnMxNEcwSWIxYWItdTlOaVVIcTM0NkhVaHc?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "ComicBookMovie.com",
-     "domain": "comicbookmovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQLWYtdjY4UllwRHI5S2RzVTloSk5PZXRWbWZvVUVSZ1RkMDI2dWl6VHZuSGpYU18xRjU0QkI4R3BRQl9sWkJFVVhXMzdxbC1wZlZkZVQwMzM0NjQxRGVRTGcxVkRmbV8xTGlwSTRZQ0J4YS1DcEI4R1RNTXh5NEhyazVJVEItMU1WUGw3S0g2dkNsLWxUSTFROFpZemdIVUtLNWhacHRUQjB3Nk1wYU9sOVk5ckE3VGdUcUJxODlmZkNLMTZCakczS3FTRWVvdnBNLV9lYmdsSXNRMFJfdDFKU2VUazNZLVpFYm13TkxWR1JJT3dnLXI0?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6105,7 +6094,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Deadline",
@@ -6122,8 +6111,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 90,
-   "kept": 74
+   "read": 88,
+   "kept": 72
   },
   {
    "name": "Google News IT",
