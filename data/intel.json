@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-19T04:11:05.236Z",
+ "generatedAt": "2026-12-19T05:03:36.325Z",
  "items": [
+  {
+   "id": "cc46c77e345d",
+   "title": "Who Played Avengers: Doomsday's 3 Latverian Witches Finally Revealed",
+   "summary": "After months of speculation, the identities of the three Latverian Witches have been revealed, now that Avengers: Doomsday is in theaters.",
+   "published": "2026-12-19T04:52:21.000Z",
+   "updated": "2026-12-19T04:52:21.000Z",
+   "firstSeen": "2026-12-19T05:03:36.325Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-three-latverian-witches-actors-confirmed/",
+   "label": "RUMOR",
+   "score": 34,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-three-latverian-witches-actors-confirmed/"
+    }
+   ],
+   "_k": [
+    "cc46c77e345d"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": true,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-three-latverian-witches-actors-confirmed/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "7833cd78e51e",
    "title": "Movie Theater Finds Hilarious Loophole To Avengers: Doomsday’s Post-Credits Scene Controversy",
@@ -2630,6 +2669,45 @@
      "domain": "screenrant.com",
      "link": "https://screenrant.com/which-spider-man-doctor-doom-captured-avengers-doomsday-holland-maguire/",
      "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "384738cd0d65",
+   "title": "'Avengers: Doomsday' Movie Review: Marvel's Darkest Avengers Film Can't Escape Its Own Crowd",
+   "summary": "",
+   "published": "2026-12-18T16:28:03.000Z",
+   "updated": "2026-12-18T16:28:03.000Z",
+   "firstSeen": "2026-12-19T05:03:36.325Z",
+   "source": "Movies We Texted About",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMHZkdDlJbS1QTFY1ek5ldGZtT0hxZEVWVFd6NnZ3b2cxUXoxSVRvS0FTcGRPb3p1Yld4ZXJTYzRXeW9NbmtDcS1PSy1qSUtfOG1ibE5nQ2pzOFdKQ2JkX3VaUEwtTnVKRU9CYXozREhCc2xKZ0J4bG5qRElISERIQWtrZUZHYWw5dUY0azN6dW1oWWpFc1FKQnlBT09SY3BHRXJTTGN0RlRuMTMtalBtYWRkWlVWUEQzRnhr?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Movies We Texted About",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMHZkdDlJbS1QTFY1ek5ldGZtT0hxZEVWVFd6NnZ3b2cxUXoxSVRvS0FTcGRPb3p1Yld4ZXJTYzRXeW9NbmtDcS1PSy1qSUtfOG1ibE5nQ2pzOFdKQ2JkX3VaUEwtTnVKRU9CYXozREhCc2xKZ0J4bG5qRElISERIQWtrZUZHYWw5dUY0azN6dW1oWWpFc1FKQnlBT09SY3BHRXJTTGN0RlRuMTMtalBtYWRkWlVWUEQzRnhr?oc=5"
+    }
+   ],
+   "_k": [
+    "384738cd0d65"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Movies We Texted About",
+     "domain": "movieswetextedabout.com",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMHZkdDlJbS1QTFY1ek5ldGZtT0hxZEVWVFd6NnZ3b2cxUXoxSVRvS0FTcGRPb3p1Yld4ZXJTYzRXeW9NbmtDcS1PSy1qSUtfOG1ibE5nQ2pzOFdKQ2JkX3VaUEwtTnVKRU9CYXozREhCc2xKZ0J4bG5qRElISERIQWtrZUZHYWw5dUY0azN6dW1oWWpFc1FKQnlBT09SY3BHRXJTTGN0RlRuMTMtalBtYWRkWlVWUEQzRnhr?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -5980,84 +6058,6 @@
      "tier": 60
     }
    ]
-  },
-  {
-   "id": "4f5a53aecc8b",
-   "title": "Avengers: Doomsday’s Post-Credits Scene Explained: What That Wild Final Moment Means For Secret Wars",
-   "summary": "Avengers: Doomsday is finally here, and along with bringing fan-favorite heroes back to the big screen, the movie had some major post-credits reveals.",
-   "published": "2026-12-18T00:00:18.000Z",
-   "updated": "2026-12-18T00:00:18.000Z",
-   "firstSeen": "2026-12-18T00:15:33.360Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-post-credits-scene-explained/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-post-credits-scene-explained/"
-    }
-   ],
-   "_k": [
-    "4f5a53aecc8b"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-post-credits-scene-explained/",
-     "tier": 60
-    }
-   ]
-  },
-  {
-   "id": "a2374f296b9b",
-   "title": "Kelsey Grammer’s Ex-Wife Defends Him Against AVENGERS: DOOMSDAY Feud Rumors: “Is He Tone-Deaf? Absolutely”",
-   "summary": "",
-   "published": "2026-12-17T23:31:00.000Z",
-   "updated": "2026-12-17T23:31:00.000Z",
-   "firstSeen": "2026-12-19T00:58:30.895Z",
-   "source": "GeekTyrant",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdUlhZktXOF9iVmhval9ianlaSzFsekFsb091UmFpcW5nLU40M3JsUlVUS2dxRGZiVEpNVXE5MkZzZllPdlpFUHptS211V3VmVTFVSzk3OXZhaTMza0FadC1vUWxKWmtfRHJsb1BHWVVFaTlib203ZVl1a202SkFrR185TUo4ZWItc2wtNEpxMXloWXM5cjZ3THRyR0VuN05vMHJkUHQ2R0FFODN3MlJTbGFKWEZsWlZUWnMwNFJVTnAyWTY4LXZr?oc=5",
-   "label": "RUMOR",
-   "score": 27,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "GeekTyrant",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdUlhZktXOF9iVmhval9ianlaSzFsekFsb091UmFpcW5nLU40M3JsUlVUS2dxRGZiVEpNVXE5MkZzZllPdlpFUHptS211V3VmVTFVSzk3OXZhaTMza0FadC1vUWxKWmtfRHJsb1BHWVVFaTlib203ZVl1a202SkFrR185TUo4ZWItc2wtNEpxMXloWXM5cjZ3THRyR0VuN05vMHJkUHQ2R0FFODN3MlJTbGFKWEZsWlZUWnMwNFJVTnAyWTY4LXZr?oc=5"
-    }
-   ],
-   "_k": [
-    "a2374f296b9b"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": true,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "GeekTyrant",
-     "domain": "geektyrant.com",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdUlhZktXOF9iVmhval9ianlaSzFsekFsb091UmFpcW5nLU40M3JsUlVUS2dxRGZiVEpNVXE5MkZzZllPdlpFUHptS211V3VmVTFVSzk3OXZhaTMza0FadC1vUWxKWmtfRHJsb1BHWVVFaTlib203ZVl1a202SkFrR185TUo4ZWItc2wtNEpxMXloWXM5cjZ3THRyR0VuN05vMHJkUHQ2R0FFODN3MlJTbGFKWEZsWlZUWnMwNFJVTnAyWTY4LXZr?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6087,8 +6087,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 93,
-   "kept": 80
+   "read": 92,
+   "kept": 79
   },
   {
    "name": "Google News IT",
@@ -6099,12 +6099,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
