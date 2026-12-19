@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-19T13:15:35.748Z",
+ "generatedAt": "2026-12-19T13:59:05.329Z",
  "items": [
+  {
+   "id": "4a0cea3ea349",
+   "title": "Avengers: Doomsday Report Unveils Problematic Filming Methods That Doomed MCU Movie",
+   "summary": "Following the massive negative reviews for Avengers: Doomsday, a new Marvel Studios report reveals the many troubling issues during production.",
+   "published": "2026-12-19T13:36:55.000Z",
+   "updated": "2026-12-19T13:36:55.000Z",
+   "firstSeen": "2026-12-19T13:59:05.329Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-filming-problems-negative-reviews-report/",
+   "label": "RUMOR",
+   "score": 52,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-filming-problems-negative-reviews-report/"
+    }
+   ],
+   "_k": [
+    "4a0cea3ea349"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": true,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-filming-problems-negative-reviews-report/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "f6c4ddedd65e",
    "title": "Has the Avengers: Doomsday post-credits scene leaked? Clips are circulating, none confirmed",
@@ -589,6 +628,45 @@
    ]
   },
   {
+   "id": "969b9725aa06",
+   "title": "James Marsden Shares Cyclops’ Avengers: Doomsday Return 26 Years Later & Poses With Captain America’s Shield",
+   "summary": "",
+   "published": "2026-12-19T07:31:56.000Z",
+   "updated": "2026-12-19T07:31:56.000Z",
+   "firstSeen": "2026-12-19T13:59:05.329Z",
+   "source": "MEAWW News",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nVVR6ZHdSLVVZUjBadEkxeEdOVGk1SHNWc3BFR1NndFpaRGtvSVVXUWJCU0hlMnVrOTkzVmJvRkdCY2pDdTVlcUxQbTR4LUV4X2J5OTZn?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "MEAWW News",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nVVR6ZHdSLVVZUjBadEkxeEdOVGk1SHNWc3BFR1NndFpaRGtvSVVXUWJCU0hlMnVrOTkzVmJvRkdCY2pDdTVlcUxQbTR4LUV4X2J5OTZn?oc=5"
+    }
+   ],
+   "_k": [
+    "969b9725aa06"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "MEAWW News",
+     "domain": "news.meaww.com",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nVVR6ZHdSLVVZUjBadEkxeEdOVGk1SHNWc3BFR1NndFpaRGtvSVVXUWJCU0hlMnVrOTkzVmJvRkdCY2pDdTVlcUxQbTR4LUV4X2J5OTZn?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "01967f99b0f5",
    "title": "Numeri straordinari per Avengers - Doomsday: 1 milione di presenze in soli 3 giorni al cinema",
    "summary": "",
@@ -1111,6 +1189,45 @@
      "name": "玩具人 TOY PEOPLE",
      "domain": "toy-people.com",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FdTJWLWVFbGhmS1lub05reHNUUkNMOXM2b29uM3RYT1Q4ZXV2cWJYakFmQnR2ZWQ1OEpLUElkaEJjSEIzUDd4SlM3dVU0MERY?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "de4270579016",
+   "title": "'Avengers: Doomsday' Easter Eggs: What Happened in The End Credits Scene None of Us Paid For?",
+   "summary": "",
+   "published": "2026-12-19T02:01:03.000Z",
+   "updated": "2026-12-19T02:01:03.000Z",
+   "firstSeen": "2026-12-19T13:59:05.329Z",
+   "source": "Complex",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcWJJQjZzUHhCV2YyUmh2TVROOUQya0ZBX3IwM1Q5TkU0RXNYYTdmYU9aSldOVGJmcF9VUWhqeE5CLXEwN0VxVmtUZUlOSC0xYjNWWG8xMDItV2d3dE9XWklUT0ZEWnZfajVqSXJtaTRLRUplOEZHcVc1SXJYNU1hVmxIZzA?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Complex",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcWJJQjZzUHhCV2YyUmh2TVROOUQya0ZBX3IwM1Q5TkU0RXNYYTdmYU9aSldOVGJmcF9VUWhqeE5CLXEwN0VxVmtUZUlOSC0xYjNWWG8xMDItV2d3dE9XWklUT0ZEWnZfajVqSXJtaTRLRUplOEZHcVc1SXJYNU1hVmxIZzA?oc=5"
+    }
+   ],
+   "_k": [
+    "de4270579016"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Complex",
+     "domain": "complex.com",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcWJJQjZzUHhCV2YyUmh2TVROOUQya0ZBX3IwM1Q5TkU0RXNYYTdmYU9aSldOVGJmcF9VUWhqeE5CLXEwN0VxVmtUZUlOSC0xYjNWWG8xMDItV2d3dE9XWklUT0ZEWnZfajVqSXJtaTRLRUplOEZHcVc1SXJYNU1hVmxIZzA?oc=5",
      "tier": 50
     }
    ]
@@ -5960,123 +6077,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "39138f6dd8cb",
-   "title": "What Avengers: Doomsday's Ending Means Ahead of Avengers: Secret Wars",
-   "summary": "",
-   "published": "2026-12-18T07:00:02.000Z",
-   "updated": "2026-12-18T07:00:02.000Z",
-   "firstSeen": "2026-12-18T07:37:29.244Z",
-   "source": "SYFY",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdjc3Y2VZT2hwOE40VllWUFl5V09HVmU2ckh2bkJHVUR0R0p1RXFFM2F5WFByNDZzNFNmTVZzTXdqbWlPMWphZ3BwU0pVTWlFdllhYWxady1CaDJaUGlCNzdLb29hQ2gwa0hidHBKeFVFUjBFWERFWEFYNXkwV1h4LTlwMjVnM2xtd21TeHV2VGlWemJTb0YwdU02RGFGdw?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "SYFY",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdjc3Y2VZT2hwOE40VllWUFl5V09HVmU2ckh2bkJHVUR0R0p1RXFFM2F5WFByNDZzNFNmTVZzTXdqbWlPMWphZ3BwU0pVTWlFdllhYWxady1CaDJaUGlCNzdLb29hQ2gwa0hidHBKeFVFUjBFWERFWEFYNXkwV1h4LTlwMjVnM2xtd21TeHV2VGlWemJTb0YwdU02RGFGdw?oc=5"
-    }
-   ],
-   "_k": [
-    "39138f6dd8cb"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "SYFY",
-     "domain": "syfy.com",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdjc3Y2VZT2hwOE40VllWUFl5V09HVmU2ckh2bkJHVUR0R0p1RXFFM2F5WFByNDZzNFNmTVZzTXdqbWlPMWphZ3BwU0pVTWlFdllhYWxady1CaDJaUGlCNzdLb29hQ2gwa0hidHBKeFVFUjBFWERFWEFYNXkwV1h4LTlwMjVnM2xtd21TeHV2VGlWemJTb0YwdU02RGFGdw?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "7d6a5abe4d47",
-   "title": "Avengers: Doomsday Is Disney's Worst-Rated Marvel Movie, What Does That Mean for Theme Parks Projects?",
-   "summary": "",
-   "published": "2026-12-17T21:08:54.000Z",
-   "updated": "2026-12-18T06:51:08.000Z",
-   "firstSeen": "2026-12-18T01:30:25.650Z",
-   "source": "Disney Tourist Blog",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWDFLYXZ2MmlzV29QSEpKWjM0THBEU3k2Nkdqclo5cHlBZDVneGVadlBYRnZFaUFOd1k3NVgwQTdyVncwOVJNZU53QXoydGc2X1BkT0xJVlpfS2NfbmVESzA4Rl9BeEFwTFlaVDBGeXZqMFNaNm1fTlRnZVVSSjdjZVp1RmFtYVREbmt6anRnMkVORndobEowTFp5STk4QjRPM3h5elVIM2k1Ty1hWThHZU84WGJ3TnlQVng1M1doaGNFVzA?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Disney Tourist Blog",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWDFLYXZ2MmlzV29QSEpKWjM0THBEU3k2Nkdqclo5cHlBZDVneGVadlBYRnZFaUFOd1k3NVgwQTdyVncwOVJNZU53QXoydGc2X1BkT0xJVlpfS2NfbmVESzA4Rl9BeEFwTFlaVDBGeXZqMFNaNm1fTlRnZVVSSjdjZVp1RmFtYVREbmt6anRnMkVORndobEowTFp5STk4QjRPM3h5elVIM2k1Ty1hWThHZU84WGJ3TnlQVng1M1doaGNFVzA?oc=5"
-    }
-   ],
-   "_k": [
-    "7d6a5abe4d47"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Disney Tourist Blog",
-     "domain": "disneytouristblog.com",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWDFLYXZ2MmlzV29QSEpKWjM0THBEU3k2Nkdqclo5cHlBZDVneGVadlBYRnZFaUFOd1k3NVgwQTdyVncwOVJNZU53QXoydGc2X1BkT0xJVlpfS2NfbmVESzA4Rl9BeEFwTFlaVDBGeXZqMFNaNm1fTlRnZVVSSjdjZVp1RmFtYVREbmt6anRnMkVORndobEowTFp5STk4QjRPM3h5elVIM2k1Ty1hWThHZU84WGJ3TnlQVng1M1doaGNFVzA?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "2917982edd76",
-   "title": "Avengers: Doomsday supera i 6,4 milioni - Il box office di giovedì 17 dicembre",
-   "summary": "",
-   "published": "2026-12-18T06:36:45.000Z",
-   "updated": "2026-12-18T06:36:45.000Z",
-   "firstSeen": "2026-12-18T14:50:34.358Z",
-   "source": "CineGuru",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXlRNE5Na0Z6VGY3clhpWHU2R0lZS1F4bGlVNzFZRWRRY1lvdGplOEs4bmhlcnVDOHR6c3BFWDRRRy1FdnNodUdjUVR2eDN1bmFkTWZkZGpCX2xEVjVJUEVONmF5bVJWaUtLQjlBTEg3MmVVeTVzZzQwY0x5d1oyb3lYTUgxdGU2V0pocE9jbDh6MVZHUTNITlVzLUZJZ0ty0gGmAUFVX3lxTE5tMnQwU0t0VWlxTGU1SkE1WDlkemp0NTFoMHpHUFIzSzc5bkJ5UFZ2NzZHdF9tbU1zSXRSeVRVWEJfaFdjdnU1a2hIdFJIaVgyUGprS3ZDY2FLd3pyS2llem5vdWpOdjRMUGlWOHRBWUFmeFItTGV4VlY4SkY4VTBnVEQtamw2cDc1a0VPUDlYYUlhMEhrNFFPNEZvWG96UDk2M1A5SFE?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "CineGuru",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXlRNE5Na0Z6VGY3clhpWHU2R0lZS1F4bGlVNzFZRWRRY1lvdGplOEs4bmhlcnVDOHR6c3BFWDRRRy1FdnNodUdjUVR2eDN1bmFkTWZkZGpCX2xEVjVJUEVONmF5bVJWaUtLQjlBTEg3MmVVeTVzZzQwY0x5d1oyb3lYTUgxdGU2V0pocE9jbDh6MVZHUTNITlVzLUZJZ0ty0gGmAUFVX3lxTE5tMnQwU0t0VWlxTGU1SkE1WDlkemp0NTFoMHpHUFIzSzc5bkJ5UFZ2NzZHdF9tbU1zSXRSeVRVWEJfaFdjdnU1a2hIdFJIaVgyUGprS3ZDY2FLd3pyS2llem5vdWpOdjRMUGlWOHRBWUFmeFItTGV4VlY4SkY4VTBnVEQtamw2cDc1a0VPUDlYYUlhMEhrNFFPNEZvWG96UDk2M1A5SFE?oc=5"
-    }
-   ],
-   "_k": [
-    "2917982edd76"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "CineGuru",
-     "domain": "cineguru.it",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXlRNE5Na0Z6VGY3clhpWHU2R0lZS1F4bGlVNzFZRWRRY1lvdGplOEs4bmhlcnVDOHR6c3BFWDRRRy1FdnNodUdjUVR2eDN1bmFkTWZkZGpCX2xEVjVJUEVONmF5bVJWaUtLQjlBTEg3MmVVeTVzZzQwY0x5d1oyb3lYTUgxdGU2V0pocE9jbDh6MVZHUTNITlVzLUZJZ0ty0gGmAUFVX3lxTE5tMnQwU0t0VWlxTGU1SkE1WDlkemp0NTFoMHpHUFIzSzc5bkJ5UFZ2NzZHdF9tbU1zSXRSeVRVWEJfaFdjdnU1a2hIdFJIaVgyUGprS3ZDY2FLd3pyS2llem5vdWpOdjRMUGlWOHRBWUFmeFItTGV4VlY4SkY4VTBnVEQtamw2cDc1a0VPUDlYYUlhMEhrNFFPNEZvWG96UDk2M1A5SFE?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6106,7 +6106,7 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 91,
+   "read": 90,
    "kept": 74
   },
   {
@@ -6129,7 +6129,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
