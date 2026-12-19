@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-19T19:23:14.122Z",
+ "generatedAt": "2026-12-19T19:56:13.960Z",
  "items": [
+  {
+   "id": "eb842532bbe9",
+   "title": "Marvel's Failed Disney+ Series Had a Better Setup for the Avengers Than 'Doomsday'",
+   "summary": "Secret Invasion reintroduced the Skrulls as a shapeshifting threat to Earth and could have been a better setup than Doctor Doom in Avengers: Doomsday.",
+   "published": "2026-12-19T19:38:12.000Z",
+   "updated": "2026-12-19T19:38:12.000Z",
+   "firstSeen": "2026-12-19T19:56:13.960Z",
+   "source": "Collider",
+   "link": "https://collider.com/disney-plus-marvel-secret-invasion-better-setup-avengers-doomsday/",
+   "label": "RUMOR",
+   "score": 46,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/disney-plus-marvel-secret-invasion-better-setup-avengers-doomsday/"
+    }
+   ],
+   "_k": [
+    "eb842532bbe9"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/disney-plus-marvel-secret-invasion-better-setup-avengers-doomsday/",
+     "tier": 65
+    }
+   ]
+  },
   {
    "id": "85a61a57c040",
    "title": "‘Avengers: Doomsday’ Has Already Crossed $101M At Overseas Box Office",
@@ -134,7 +173,7 @@
    "title": "‘Avengers: Doomsday’ Flies to Record $180M Opening Day, Topping ‘Spider-Man: Brand New Day’",
    "summary": "Dunesday is living up to expectations, as 'Dune: Part Three' also launches as part of the historic weekend.",
    "published": "2026-12-19T16:23:54.000Z",
-   "updated": "2026-12-19T17:48:45.000Z",
+   "updated": "2026-12-19T17:53:20.000Z",
    "firstSeen": "2026-12-19T16:40:32.322Z",
    "source": "The Hollywood Reporter",
    "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-day-record-spider-man-1236780686/",
@@ -1461,6 +1500,106 @@
    ]
   },
   {
+   "id": "b3efdacf91d0",
+   "title": "James Marsden Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’ Movie",
+   "summary": "It took 26 years, but James Marsden is finally getting to show off how cool Cyclops is in “Avengers: Doomsday.” Marsden debuted as the laser-shooting X-Men leader in Fox’s original 2000 movie, but he was unceremoniously killed off midway through 2006’s “X-Men: The Last Stand.” No",
+   "published": "2026-12-18T16:26:08.000Z",
+   "updated": "2026-12-19T10:36:35.000Z",
+   "firstSeen": "2026-12-18T17:03:24.405Z",
+   "source": "Variety",
+   "link": "https://variety.com/2026/film/news/james-marsden-avengers-doomsday-cyclops-x-men-1236978808/",
+   "label": "LEAK",
+   "score": 72,
+   "sourcesCount": 7,
+   "sources": [
+    {
+     "name": "Variety",
+     "link": "https://variety.com/2026/film/news/james-marsden-avengers-doomsday-cyclops-x-men-1236978808/"
+    },
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUOEtMbmNObVlpTXpKQWwyRUJqcXQxa1E3WkxPV3FFN09DSWdNU1V6elJCRmtVakp6WDUyVFl1U0k0RUtvS3U2NndyNEIyU3dRa1VjQkNGdURuTDQ3d2JqSGdzYUZJdw?oc=5"
+    },
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XTjNHVnl0cHdpdFJaQWNwYXhnOFVzSHJiTU1fcjh4anJnN1dZRDFHRXNXdmVyZUxDUS10WmxXLWYwNXBQWUc1WUkybVVJUk1USGo3TmVSdlVxUm1oblYwUWRn?oc=5"
+    },
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvbzJzV0JqNXdPZnZYdm9VeGlWQnhNTUh0RWtGZEZsNkdLSzhjUjVUYjllUDVfZ3NhZ1VKY01SOE5CQ0g1R0xVbWU5bTNJLUQxd1drWW55bUg0QVRidzVuWDAzeWhxc0lfSGc?oc=5"
+    },
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52OWVmQzJqU3pQNkI4SW5IbUtBdmEweDh6b0hCZlQ5QnpoWV91eHZCTnI5ZmRfaml3YllZUUxycGsxVDJHcEdxbjR1dkVBZDhnY1M4Y1l6cEpPNnZ5aUpoWVk2Uzhfd0NBbFE?oc=5"
+    },
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYRkp5OVh6Q2diUVphRndRU2lsTlQzQzhDMDhNNTBtY2p3NzJtUWo2TXVjMmYwUHdqMWkzTEg2d2RhZkROb2ZjSlQ1UGpMQ0xIQlBkbTVDTV9PLXEyc09xYlN3MXNUU0U?oc=5"
+    },
+    {
+     "name": "www.wtyefm.com",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNODZBODhKNDNhMEhrTEIyM2hDX1EyZEVmcXZJMDluY0RBUld4TU9GX3dBc0gtcTRWdWlGRFl3c21PNE1mdzdYdHNBMEFNdjhNTElQa3RJeGp2RTV1QjJkUXIzeUkyWmxsazZ0Y2l6TVplTEtNUlkzN3hxNXhEZGt4OEtSTEt1dXVfekpYQzllT2VuVWFBNlV3LS1kbEJqYmx4MU91SFZ0Tkx1OGF5dUwxSVVybzZZbDhUODIzRW15LWlyRmgyNUltUmhjaTVBd2VWd1VyVVhVSURZdC1BRHFTdXdhU09kekdNOUk4MGNn?oc=5"
+    }
+   ],
+   "_k": [
+    "b3efdacf91d0",
+    "db5ab42f3a52"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": true,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Variety",
+     "domain": "variety.com",
+     "link": "https://variety.com/2026/film/news/james-marsden-avengers-doomsday-cyclops-x-men-1236978808/",
+     "tier": 80
+    },
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUOEtMbmNObVlpTXpKQWwyRUJqcXQxa1E3WkxPV3FFN09DSWdNU1V6elJCRmtVakp6WDUyVFl1U0k0RUtvS3U2NndyNEIyU3dRa1VjQkNGdURuTDQ3d2JqSGdzYUZJdw?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XTjNHVnl0cHdpdFJaQWNwYXhnOFVzSHJiTU1fcjh4anJnN1dZRDFHRXNXdmVyZUxDUS10WmxXLWYwNXBQWUc1WUkybVVJUk1USGo3TmVSdlVxUm1oblYwUWRn?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvbzJzV0JqNXdPZnZYdm9VeGlWQnhNTUh0RWtGZEZsNkdLSzhjUjVUYjllUDVfZ3NhZ1VKY01SOE5CQ0g1R0xVbWU5bTNJLUQxd1drWW55bUg0QVRidzVuWDAzeWhxc0lfSGc?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52OWVmQzJqU3pQNkI4SW5IbUtBdmEweDh6b0hCZlQ5QnpoWV91eHZCTnI5ZmRfaml3YllZUUxycGsxVDJHcEdxbjR1dkVBZDhnY1M4Y1l6cEpPNnZ5aUpoWVk2Uzhfd0NBbFE?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYRkp5OVh6Q2diUVphRndRU2lsTlQzQzhDMDhNNTBtY2p3NzJtUWo2TXVjMmYwUHdqMWkzTEg2d2RhZkROb2ZjSlQ1UGpMQ0xIQlBkbTVDTV9PLXEyc09xYlN3MXNUU0U?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "www.wtyefm.com",
+     "domain": "wtyefm.com",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNODZBODhKNDNhMEhrTEIyM2hDX1EyZEVmcXZJMDluY0RBUld4TU9GX3dBc0gtcTRWdWlGRFl3c21PNE1mdzdYdHNBMEFNdjhNTElQa3RJeGp2RTV1QjJkUXIzeUkyWmxsazZ0Y2l6TVplTEtNUlkzN3hxNXhEZGt4OEtSTEt1dXVfekpYQzllT2VuVWFBNlV3LS1kbEJqYmx4MU91SFZ0Tkx1OGF5dUwxSVVybzZZbDhUODIzRW15LWlyRmgyNUltUmhjaTVBd2VWd1VyVVhVSURZdC1BRHFTdXdhU09kekdNOUk4MGNn?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "7d9f7fdb9fcf",
    "title": "Avengers: Doomsday, cosa significa davvero il finale? La guida al ponte verso Secret Wars",
    "summary": "",
@@ -1690,96 +1829,6 @@
      "name": "Recenserie",
      "domain": "recenserie.com",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNazFGNXpEQzlTYld3WVNDXzM2VHVxcTRIcmFkbUZ6anVhUE5DY0R2RVYtSnVZbkNRbnhVaE1IZHNEejB0WXNGbm5kVWpnUmJFM3VqaXFDdmV4SkstTFJ3dGpuNW82OXhFVDFYeUliS0lMZERseWN0VGYyc3VzMV9YT1pab0pXQlF5bVo5LVZhSF9qamlCcEtpbmFzUURwQlpzcXk2czB5UDFCVy1xZ0VR?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "b3efdacf91d0",
-   "title": "James Marsden Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’ Movie",
-   "summary": "It took 26 years, but James Marsden is finally getting to show off how cool Cyclops is in “Avengers: Doomsday.” Marsden debuted as the laser-shooting X-Men leader in Fox’s original 2000 movie, but he was unceremoniously killed off midway through 2006’s “X-Men: The Last Stand.” No",
-   "published": "2026-12-18T16:26:08.000Z",
-   "updated": "2026-12-19T09:29:55.000Z",
-   "firstSeen": "2026-12-18T17:03:24.405Z",
-   "source": "Variety",
-   "link": "https://variety.com/2026/film/news/james-marsden-avengers-doomsday-cyclops-x-men-1236978808/",
-   "label": "LEAK",
-   "score": 62,
-   "sourcesCount": 6,
-   "sources": [
-    {
-     "name": "Variety",
-     "link": "https://variety.com/2026/film/news/james-marsden-avengers-doomsday-cyclops-x-men-1236978808/"
-    },
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUOEtMbmNObVlpTXpKQWwyRUJqcXQxa1E3WkxPV3FFN09DSWdNU1V6elJCRmtVakp6WDUyVFl1U0k0RUtvS3U2NndyNEIyU3dRa1VjQkNGdURuTDQ3d2JqSGdzYUZJdw?oc=5"
-    },
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XTjNHVnl0cHdpdFJaQWNwYXhnOFVzSHJiTU1fcjh4anJnN1dZRDFHRXNXdmVyZUxDUS10WmxXLWYwNXBQWUc1WUkybVVJUk1USGo3TmVSdlVxUm1oblYwUWRn?oc=5"
-    },
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvbzJzV0JqNXdPZnZYdm9VeGlWQnhNTUh0RWtGZEZsNkdLSzhjUjVUYjllUDVfZ3NhZ1VKY01SOE5CQ0g1R0xVbWU5bTNJLUQxd1drWW55bUg0QVRidzVuWDAzeWhxc0lfSGc?oc=5"
-    },
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52OWVmQzJqU3pQNkI4SW5IbUtBdmEweDh6b0hCZlQ5QnpoWV91eHZCTnI5ZmRfaml3YllZUUxycGsxVDJHcEdxbjR1dkVBZDhnY1M4Y1l6cEpPNnZ5aUpoWVk2Uzhfd0NBbFE?oc=5"
-    },
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYRkp5OVh6Q2diUVphRndRU2lsTlQzQzhDMDhNNTBtY2p3NzJtUWo2TXVjMmYwUHdqMWkzTEg2d2RhZkROb2ZjSlQ1UGpMQ0xIQlBkbTVDTV9PLXEyc09xYlN3MXNUU0U?oc=5"
-    }
-   ],
-   "_k": [
-    "b3efdacf91d0",
-    "db5ab42f3a52"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://variety.com/2026/film/news/james-marsden-avengers-doomsday-cyclops-x-men-1236978808/",
-     "tier": 80
-    },
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUOEtMbmNObVlpTXpKQWwyRUJqcXQxa1E3WkxPV3FFN09DSWdNU1V6elJCRmtVakp6WDUyVFl1U0k0RUtvS3U2NndyNEIyU3dRa1VjQkNGdURuTDQ3d2JqSGdzYUZJdw?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XTjNHVnl0cHdpdFJaQWNwYXhnOFVzSHJiTU1fcjh4anJnN1dZRDFHRXNXdmVyZUxDUS10WmxXLWYwNXBQWUc1WUkybVVJUk1USGo3TmVSdlVxUm1oblYwUWRn?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvbzJzV0JqNXdPZnZYdm9VeGlWQnhNTUh0RWtGZEZsNkdLSzhjUjVUYjllUDVfZ3NhZ1VKY01SOE5CQ0g1R0xVbWU5bTNJLUQxd1drWW55bUg0QVRidzVuWDAzeWhxc0lfSGc?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52OWVmQzJqU3pQNkI4SW5IbUtBdmEweDh6b0hCZlQ5QnpoWV91eHZCTnI5ZmRfaml3YllZUUxycGsxVDJHcEdxbjR1dkVBZDhnY1M4Y1l6cEpPNnZ5aUpoWVk2Uzhfd0NBbFE?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYRkp5OVh6Q2diUVphRndRU2lsTlQzQzhDMDhNNTBtY2p3NzJtUWo2TXVjMmYwUHdqMWkzTEg2d2RhZkROb2ZjSlQ1UGpMQ0xIQlBkbTVDTV9PLXEyc09xYlN3MXNUU0U?oc=5",
      "tier": 50
     }
    ]
@@ -2824,6 +2873,56 @@
      "name": "ComicBookMovie.com",
      "domain": "comicbookmovie.com",
      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdFc2aXF2cW9IM3pSaXJFTjdHaFhUSUZaN2dFWkpSRnRPYllFTVhlTmNuWm5FQ2VWR1l4UVc5WFFJZlVmMFJOWXhQbTV5aW9SaUdlRWV6RWdpTzgwZGhUZ3FRcXJHNUxhNHFIRnFMdEpwdmIyejZkbkJQV3lablp6d0huX1JxbTB6dklsUW1KMW5Ia2ROdVJCLTRSQW1lMVM1enF0THQ5S2k5dHRFa1gwaC0tTXU4cXJrLXY3bjdhRWt1b3BEbzF4dUhDT2FweDVPZS1JS2tkQ2UzNkJld0M5aTRabFRmZ1k?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "591141401909",
+   "title": "‘Avengers: Doomsday’ Ending Explained – And What It Means for ‘Secret Wars’",
+   "summary": "",
+   "published": "2026-12-19T00:08:24.000Z",
+   "updated": "2026-12-19T00:08:24.000Z",
+   "firstSeen": "2026-12-19T19:56:13.960Z",
+   "source": "TheWrap",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd1l0RmxQek81dUVQLXQ1c3hSYUt3eXZvRm0wdUluOXhBU0NYWGFMQWh1bFByaW1XZV9wUWNPS2NSOG5QMXFLcjRyblR3Q3BseUcyNFpscHVfT2xHUlRtdTE0Y3J6UTRoNUdmVUZmRDNhQk1DMzREZ0w5Z245ZW4xSkFPdzJoWnRtajA0QmhfRXVkV2R0aDJrN0h4TQ?oc=5",
+   "label": "RUMOR",
+   "score": 63,
+   "sourcesCount": 2,
+   "sources": [
+    {
+     "name": "TheWrap",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd1l0RmxQek81dUVQLXQ1c3hSYUt3eXZvRm0wdUluOXhBU0NYWGFMQWh1bFByaW1XZV9wUWNPS2NSOG5QMXFLcjRyblR3Q3BseUcyNFpscHVfT2xHUlRtdTE0Y3J6UTRoNUdmVUZmRDNhQk1DMzREZ0w5Z245ZW4xSkFPdzJoWnRtajA0QmhfRXVkV2R0aDJrN0h4TQ?oc=5"
+    },
+    {
+     "name": "Tom's Guide",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUU04R3pYckxHWWlEeVdwZ3pOS3lldDgzcndVZFlnZThTVkc1RURWNkJCeFhXeThqNEhlWV9fRGJwOFNQeW1aUVBqVUF0TjJzZGdpcE9pNFNoTnMxNTVKME5veFpJUjh4eHBvYkJlNmZyZXlDWTlFR0h0YlV0bVVfMHFHQ2lvRHNhYnhvS0hpbWduMmdlc1E3WDFROHhzcV9CSUlnSHBWOEk0QS1VS0lFZHBtU0VJZkpWRGo3WEhuUlpiMDZSLUlMLWJuekpkVzQ?oc=5"
+    }
+   ],
+   "_k": [
+    "591141401909",
+    "884fe9c5ec6c"
+   ],
+   "_t": 75,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "TheWrap",
+     "domain": "thewrap.com",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd1l0RmxQek81dUVQLXQ1c3hSYUt3eXZvRm0wdUluOXhBU0NYWGFMQWh1bFByaW1XZV9wUWNPS2NSOG5QMXFLcjRyblR3Q3BseUcyNFpscHVfT2xHUlRtdTE0Y3J6UTRoNUdmVUZmRDNhQk1DMzREZ0w5Z245ZW4xSkFPdzJoWnRtajA0QmhfRXVkV2R0aDJrN0h4TQ?oc=5",
+     "tier": 75
+    },
+    {
+     "name": "Tom's Guide",
+     "domain": "tomsguide.com",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUU04R3pYckxHWWlEeVdwZ3pOS3lldDgzcndVZFlnZThTVkc1RURWNkJCeFhXeThqNEhlWV9fRGJwOFNQeW1aUVBqVUF0TjJzZGdpcE9pNFNoTnMxNTVKME5veFpJUjh4eHBvYkJlNmZyZXlDWTlFR0h0YlV0bVVfMHFHQ2lvRHNhYnhvS0hpbWduMmdlc1E3WDFROHhzcV9CSUlnSHBWOEk0QS1VS0lFZHBtU0VJZkpWRGo3WEhuUlpiMDZSLUlMLWJuekpkVzQ?oc=5",
      "tier": 50
     }
    ]
@@ -6006,95 +6105,6 @@
      "tier": 80
     }
    ]
-  },
-  {
-   "id": "dd9c55831d54",
-   "title": "Avengers: Doomsday’s Audience Verdict Unveiled Following Historical MCU Rotten Tomatoes Record",
-   "summary": "Following the historical rating for the Marvel Cinematic Universe on Rotten Tomatoes, the audience score has now been revealed for Avengers: Doomsday.",
-   "published": "2026-12-18T14:08:20.000Z",
-   "updated": "2026-12-18T14:08:20.000Z",
-   "firstSeen": "2026-12-18T14:50:34.358Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-rotten-tomatoes-audience-score/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-rotten-tomatoes-audience-score/"
-    }
-   ],
-   "_k": [
-    "dd9c55831d54"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-rotten-tomatoes-audience-score/",
-     "tier": 60
-    }
-   ]
-  },
-  {
-   "id": "df05228e01ed",
-   "title": "‘Avengers: Doomsday’ Star Confirms Disney Cut Major Scenes",
-   "summary": "Avengers: Doomsday star Letitia Wright took to Instagram to reveal that Disney cut several major fight scenes.",
-   "published": "2026-12-18T14:02:31.000Z",
-   "updated": "2026-12-18T14:02:31.000Z",
-   "firstSeen": "2026-12-17T22:18:39.874Z",
-   "source": "Collider",
-   "link": "https://collider.com/avengers-doomsday-cut-fight-scene-letitia-wright/",
-   "label": "RUMOR",
-   "score": 66,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-cut-fight-scenes-letitia-wright/"
-    },
-    {
-     "name": "Collider",
-     "link": "https://collider.com/avengers-doomsday-cut-fight-scene-letitia-wright/"
-    }
-   ],
-   "_k": [
-    "df05228e01ed",
-    "f3bbabb20b12"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": true,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-cut-fight-scenes-letitia-wright/",
-     "tier": 60
-    },
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/avengers-doomsday-cut-fight-scene-letitia-wright/",
-     "tier": 65
-    }
-   ]
   }
  ],
  "status": [
@@ -6107,7 +6117,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Deadline",
@@ -6119,13 +6129,13 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 98
+   "kept": 99
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 89,
-   "kept": 73
+   "read": 91,
+   "kept": 75
   },
   {
    "name": "Google News IT",
@@ -6136,12 +6146,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
