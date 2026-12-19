@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T22:35:51.400Z",
+ "generatedAt": "2026-12-19T23:11:26.724Z",
  "items": [
   {
    "id": "ae6cee86358e",
@@ -76,6 +76,45 @@
      "domain": "collider.com",
      "link": "https://collider.com/loki-streaming-hit-disney-plus-december-2026/",
      "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "b33a598f16cd",
+   "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
+   "summary": "",
+   "published": "2026-12-19T19:29:36.000Z",
+   "updated": "2026-12-19T21:38:35.000Z",
+   "firstSeen": "2026-12-19T21:13:41.866Z",
+   "source": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlAxRDdLTUZyVFN3WFg3ZEZFQTNTN0hUcW1QZ1VBTHdtcHJfV21XM1ZrbVBxZWk5SUhJQTlXX1h4RnZfOU9ZcGxJZ21XREh3N21yRTU3a0RtTWE2bXVxVFhTNFdJUFgyNlhXQmhweHNkY2R1b2I5aER3TVJCS3dZVXgxeENVTGF0TzFCc2lJRnpaczJod05lOURocHE1dldS?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlAxRDdLTUZyVFN3WFg3ZEZFQTNTN0hUcW1QZ1VBTHdtcHJfV21XM1ZrbVBxZWk5SUhJQTlXX1h4RnZfOU9ZcGxJZ21XREh3N21yRTU3a0RtTWE2bXVxVFhTNFdJUFgyNlhXQmhweHNkY2R1b2I5aER3TVJCS3dZVXgxeENVTGF0TzFCc2lJRnpaczJod05lOURocHE1dldS?oc=5"
+    }
+   ],
+   "_k": [
+    "b33a598f16cd"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "The New York Times",
+     "domain": "nytimes.com",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlAxRDdLTUZyVFN3WFg3ZEZFQTNTN0hUcW1QZ1VBTHdtcHJfV21XM1ZrbVBxZWk5SUhJQTlXX1h4RnZfOU9ZcGxJZ21XREh3N21yRTU3a0RtTWE2bXVxVFhTNFdJUFgyNlhXQmhweHNkY2R1b2I5aER3TVJCS3dZVXgxeENVTGF0TzFCc2lJRnpaczJod05lOURocHE1dldS?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -232,45 +271,6 @@
      "domain": "collider.com",
      "link": "https://collider.com/disney-plus-marvel-secret-invasion-better-setup-avengers-doomsday/",
      "tier": 65
-    }
-   ]
-  },
-  {
-   "id": "b33a598f16cd",
-   "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
-   "summary": "",
-   "published": "2026-12-19T19:29:36.000Z",
-   "updated": "2026-12-19T19:29:36.000Z",
-   "firstSeen": "2026-12-19T21:13:41.866Z",
-   "source": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlAxRDdLTUZyVFN3WFg3ZEZFQTNTN0hUcW1QZ1VBTHdtcHJfV21XM1ZrbVBxZWk5SUhJQTlXX1h4RnZfOU9ZcGxJZ21XREh3N21yRTU3a0RtTWE2bXVxVFhTNFdJUFgyNlhXQmhweHNkY2R1b2I5aER3TVJCS3dZVXgxeENVTGF0TzFCc2lJRnpaczJod05lOURocHE1dldS?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "The New York Times",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlAxRDdLTUZyVFN3WFg3ZEZFQTNTN0hUcW1QZ1VBTHdtcHJfV21XM1ZrbVBxZWk5SUhJQTlXX1h4RnZfOU9ZcGxJZ21XREh3N21yRTU3a0RtTWE2bXVxVFhTNFdJUFgyNlhXQmhweHNkY2R1b2I5aER3TVJCS3dZVXgxeENVTGF0TzFCc2lJRnpaczJod05lOURocHE1dldS?oc=5"
-    }
-   ],
-   "_k": [
-    "b33a598f16cd"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "The New York Times",
-     "domain": "nytimes.com",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlAxRDdLTUZyVFN3WFg3ZEZFQTNTN0hUcW1QZ1VBTHdtcHJfV21XM1ZrbVBxZWk5SUhJQTlXX1h4RnZfOU9ZcGxJZ21XREh3N21yRTU3a0RtTWE2bXVxVFhTNFdJUFgyNlhXQmhweHNkY2R1b2I5aER3TVJCS3dZVXgxeENVTGF0TzFCc2lJRnpaczJod05lOURocHE1dldS?oc=5",
-     "tier": 50
     }
    ]
   },
@@ -6094,7 +6094,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Deadline",
@@ -6106,13 +6106,13 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 99
+   "kept": 98
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 88,
-   "kept": 72
+   "read": 91,
+   "kept": 74
   },
   {
    "name": "Google News IT",
