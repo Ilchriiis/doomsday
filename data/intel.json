@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-19T15:14:24.899Z",
+ "generatedAt": "2026-12-19T15:57:23.166Z",
  "items": [
+  {
+   "id": "7e36884f0d59",
+   "title": "10 Strongest MCU Characters In Avengers: Doomsday, Ranked By Power",
+   "summary": "Avengers: Doomsday may be missing some major MCU characters, but the upcoming sequel still has a stunning array of powerful Marvel icons on display.",
+   "published": "2026-12-19T15:30:19.000Z",
+   "updated": "2026-12-19T15:30:19.000Z",
+   "firstSeen": "2026-12-19T15:57:23.166Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-most-powerful-characters-ranked/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-most-powerful-characters-ranked/"
+    }
+   ],
+   "_k": [
+    "7e36884f0d59"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-most-powerful-characters-ranked/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "cd5e841fbfdd",
    "title": "‘Avengers: Doomsday’ Officially Makes Box Office History With a Record-Breaking Debut",
@@ -270,6 +309,45 @@
      "name": "Nacionale",
      "domain": "nacionale.com",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYTNqaDQxaGZxS0xRWmpRZURpQnVZZWtSa1JZLXhhalFXNVlrUmlUaU1ENkdZTFZSVmZJUElzV2VTZzJpck5ETUZfU0VxRllIc1ZNV1JkcEZoMXpPdTB4QjZSYzRvWlQyUTVfRnk3M3VjNjhYMmQycUh0QzBEZ250Vk11T0xidUZ5RUJqX1l6SXdFeXdKeWNZTlBxSVV6UXJMdEwzSlc5Nng5Ymc0c3FPVg?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "c8de63c2b71d",
+   "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+   "summary": "",
+   "published": "2026-12-19T12:00:01.000Z",
+   "updated": "2026-12-19T12:00:01.000Z",
+   "firstSeen": "2026-12-19T15:57:23.166Z",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObkFVV0V5OEhtNmFUUkx2WTlwUjJNTk93ZEo4LXpqS2hvVGg5RzNiemVuQ1VESElaY0F5WFZ1UnF3UlVQV2FXTGdFZkhTVUpORm1kSWtBWGc2a0YyM20yeHVhZFQwYlBrZUJaUzFMTkpGbmFPTVB6WVN6QjhWU0htNF92REnSAYoBQVVfeXFMT3FkUkZVVkJtaUFOODR5WG1BaEdCbG9RdmNOTXV2UDJva0kwQWNyaEtTTnNldjZNZUstRlRQRG02b0xsRFJfUEFjQnRzU0xITnFnY2g4ZDRIMG1Mak92V1ZRSFNBU2RsM05pcXlPbEhmOFN5MHRMNWpxeUNuVDNMQXFJMG5mYzhIOWN3?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "CNBC",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObkFVV0V5OEhtNmFUUkx2WTlwUjJNTk93ZEo4LXpqS2hvVGg5RzNiemVuQ1VESElaY0F5WFZ1UnF3UlVQV2FXTGdFZkhTVUpORm1kSWtBWGc2a0YyM20yeHVhZFQwYlBrZUJaUzFMTkpGbmFPTVB6WVN6QjhWU0htNF92REnSAYoBQVVfeXFMT3FkUkZVVkJtaUFOODR5WG1BaEdCbG9RdmNOTXV2UDJva0kwQWNyaEtTTnNldjZNZUstRlRQRG02b0xsRFJfUEFjQnRzU0xITnFnY2g4ZDRIMG1Mak92V1ZRSFNBU2RsM05pcXlPbEhmOFN5MHRMNWpxeUNuVDNMQXFJMG5mYzhIOWN3?oc=5"
+    }
+   ],
+   "_k": [
+    "c8de63c2b71d"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "CNBC",
+     "domain": "cnbc.com",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObkFVV0V5OEhtNmFUUkx2WTlwUjJNTk93ZEo4LXpqS2hvVGg5RzNiemVuQ1VESElaY0F5WFZ1UnF3UlVQV2FXTGdFZkhTVUpORm1kSWtBWGc2a0YyM20yeHVhZFQwYlBrZUJaUzFMTkpGbmFPTVB6WVN6QjhWU0htNF92REnSAYoBQVVfeXFMT3FkUkZVVkJtaUFOODR5WG1BaEdCbG9RdmNOTXV2UDJva0kwQWNyaEtTTnNldjZNZUstRlRQRG02b0xsRFJfUEFjQnRzU0xITnFnY2g4ZDRIMG1Mak92V1ZRSFNBU2RsM05pcXlPbEhmOFN5MHRMNWpxeUNuVDNMQXFJMG5mYzhIOWN3?oc=5",
      "tier": 50
     }
    ]
@@ -5977,84 +6055,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "083660652474",
-   "title": "«Avengers: Doomsday», la distruzione creatrice dei supereroi",
-   "summary": "",
-   "published": "2026-12-18T08:50:00.000Z",
-   "updated": "2026-12-18T08:50:00.000Z",
-   "firstSeen": "2026-12-18T10:26:57.214Z",
-   "source": "La Stampa",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVG5sREZBam9mMlkwM3VOY05Jb0V2MEo4ejkzUkN5T0ZrZWNvbEhlLXp2UjJhVEhxc3dKb3I5MkkwcEl5SThQVVpmOWpvaE5pdzc0aWh0QU1EOE9URmoyUXJqU21SbzJhbXV3R29KaEtHbnVEYWxuTjFkclotak1rUEo5VEZQS1IyZjhmMFVTazhubEtjM2FpQnZIeVRQbTdoNGl6Q3RyYzk2Y3RCODQ5dzRRLWtwWURK?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "La Stampa",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVG5sREZBam9mMlkwM3VOY05Jb0V2MEo4ejkzUkN5T0ZrZWNvbEhlLXp2UjJhVEhxc3dKb3I5MkkwcEl5SThQVVpmOWpvaE5pdzc0aWh0QU1EOE9URmoyUXJqU21SbzJhbXV3R29KaEtHbnVEYWxuTjFkclotak1rUEo5VEZQS1IyZjhmMFVTazhubEtjM2FpQnZIeVRQbTdoNGl6Q3RyYzk2Y3RCODQ5dzRRLWtwWURK?oc=5"
-    }
-   ],
-   "_k": [
-    "083660652474"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "La Stampa",
-     "domain": "lastampa.it",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVG5sREZBam9mMlkwM3VOY05Jb0V2MEo4ejkzUkN5T0ZrZWNvbEhlLXp2UjJhVEhxc3dKb3I5MkkwcEl5SThQVVpmOWpvaE5pdzc0aWh0QU1EOE9URmoyUXJqU21SbzJhbXV3R29KaEtHbnVEYWxuTjFkclotak1rUEo5VEZQS1IyZjhmMFVTazhubEtjM2FpQnZIeVRQbTdoNGl6Q3RyYzk2Y3RCODQ5dzRRLWtwWURK?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "8ea74811d242",
-   "title": "“Avengers: Doomsday”, la reunion dei supereroi",
-   "summary": "",
-   "published": "2026-12-18T08:50:00.000Z",
-   "updated": "2026-12-18T08:50:00.000Z",
-   "firstSeen": "2026-12-18T14:50:34.358Z",
-   "source": "La Stampa",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVG5sREZBam9mMlkwM3VOY05Jb0V2MEo4ejkzUkN5T0ZrZWNvbEhlLXp2UjJhVEhxc3dKb3I5MkkwcEl5SThQVVpmOWpvaE5pdzc0aWh0QU1EOE9URmoyUXJqU21SbzJhbXV3R29KaEtHbnVEYWxuTjFkclotak1rUEo5VEZQS1IyZjhmMFVTazhubEtjM2FpQnZIeVRQbTdoNGl6Q3RyYzk2Y3RCODQ5dzRRLWtwWURK?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "La Stampa",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVG5sREZBam9mMlkwM3VOY05Jb0V2MEo4ejkzUkN5T0ZrZWNvbEhlLXp2UjJhVEhxc3dKb3I5MkkwcEl5SThQVVpmOWpvaE5pdzc0aWh0QU1EOE9URmoyUXJqU21SbzJhbXV3R29KaEtHbnVEYWxuTjFkclotak1rUEo5VEZQS1IyZjhmMFVTazhubEtjM2FpQnZIeVRQbTdoNGl6Q3RyYzk2Y3RCODQ5dzRRLWtwWURK?oc=5"
-    }
-   ],
-   "_k": [
-    "8ea74811d242"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "La Stampa",
-     "domain": "lastampa.it",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVG5sREZBam9mMlkwM3VOY05Jb0V2MEo4ejkzUkN5T0ZrZWNvbEhlLXp2UjJhVEhxc3dKb3I5MkkwcEl5SThQVVpmOWpvaE5pdzc0aWh0QU1EOE9URmoyUXJqU21SbzJhbXV3R29KaEtHbnVEYWxuTjFkclotak1rUEo5VEZQS1IyZjhmMFVTazhubEtjM2FpQnZIeVRQbTdoNGl6Q3RyYzk2Y3RCODQ5dzRRLWtwWURK?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6085,7 +6085,7 @@
    "name": "Google News EN leak",
    "ok": true,
    "read": 90,
-   "kept": 73
+   "kept": 74
   },
   {
    "name": "Google News IT",
@@ -6096,12 +6096,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
