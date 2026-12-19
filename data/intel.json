@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-19T06:18:34.202Z",
+ "generatedAt": "2026-12-19T07:22:46.054Z",
  "items": [
+  {
+   "id": "37559181ffdd",
+   "title": "Avengers: Doomsday: deaths, disappointments and doppelgangers – discuss with spoilers",
+   "summary": "",
+   "published": "2026-12-19T07:00:00.000Z",
+   "updated": "2026-12-19T07:00:00.000Z",
+   "firstSeen": "2026-12-19T07:22:46.054Z",
+   "source": "The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHBucU1RbW0waGliazhGVzJvUlRjZjdoOHBVYWhqSHBTRERFNm90V183aVdMSjJWMXRCQndHVWJwRTExTTBWUGVzcEZ4R1pHSldhSjhBRV9NNHNBZGQtdldsa01xZHhrTE43bVlPQlZpY1JGZklpLVp6QkxKQkZOaWxSVGVCN1phaFY0Vw?oc=5",
+   "label": "LEAK",
+   "score": 31,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHBucU1RbW0waGliazhGVzJvUlRjZjdoOHBVYWhqSHBTRERFNm90V183aVdMSjJWMXRCQndHVWJwRTExTTBWUGVzcEZ4R1pHSldhSjhBRV9NNHNBZGQtdldsa01xZHhrTE43bVlPQlZpY1JGZklpLVp6QkxKQkZOaWxSVGVCN1phaFY0Vw?oc=5"
+    }
+   ],
+   "_k": [
+    "37559181ffdd"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": true,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "The Guardian",
+     "domain": "theguardian.com",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHBucU1RbW0waGliazhGVzJvUlRjZjdoOHBVYWhqSHBTRERFNm90V183aVdMSjJWMXRCQndHVWJwRTExTTBWUGVzcEZ4R1pHSldhSjhBRV9NNHNBZGQtdldsa01xZHhrTE43bVlPQlZpY1JGZklpLVp6QkxKQkZOaWxSVGVCN1phaFY0Vw?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "a5295e03c415",
    "title": "Avengers - Doomsday",
@@ -96,6 +135,45 @@
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-doomsday-three-latverian-witches-actors-confirmed/",
      "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "62b372660ad1",
+   "title": "Rumor of the 'Most Difficult Actor' on Avengers: Doomsday Set — Simu Liu Rushes to Clarify at Toronto Premiere",
+   "summary": "",
+   "published": "2026-12-19T04:13:10.000Z",
+   "updated": "2026-12-19T04:13:10.000Z",
+   "firstSeen": "2026-12-19T07:22:46.054Z",
+   "source": "VOCO News",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GUHRUVUJfQzQwME45dVhNSGZwTHpqVlRHaHoyR3pTX1RxQzF0VF96ZVZ2UDQtYThGZTRKMGdabzRoazlrVDZESDBmU0Y4NUNKVHU1Sng3SXVfNVJIeDdDVXVicmRvaUhvdXJLTE4tX3BibG9nd1hfX1c0SQ?oc=5",
+   "label": "RUMOR",
+   "score": 27,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "VOCO News",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GUHRUVUJfQzQwME45dVhNSGZwTHpqVlRHaHoyR3pTX1RxQzF0VF96ZVZ2UDQtYThGZTRKMGdabzRoazlrVDZESDBmU0Y4NUNKVHU1Sng3SXVfNVJIeDdDVXVicmRvaUhvdXJLTE4tX3BibG9nd1hfX1c0SQ?oc=5"
+    }
+   ],
+   "_k": [
+    "62b372660ad1"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": true,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "VOCO News",
+     "domain": "news.vocofm.com",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GUHRUVUJfQzQwME45dVhNSGZwTHpqVlRHaHoyR3pTX1RxQzF0VF96ZVZ2UDQtYThGZTRKMGdabzRoazlrVDZESDBmU0Y4NUNKVHU1Sng3SXVfNVJIeDdDVXVicmRvaUhvdXJLTE4tX3BibG9nd1hfX1c0SQ?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -488,6 +566,45 @@
      "domain": "collider.com",
      "link": "https://collider.com/avengers-doomsday-audience-rotten-tomatoes-score/",
      "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "5e95540122fa",
+   "title": "Who dies in ‘Avengers: Doomsday’? All the MCU souls lost to Robert Downey Jr.",
+   "summary": "",
+   "published": "2026-12-19T01:29:46.000Z",
+   "updated": "2026-12-19T01:29:46.000Z",
+   "firstSeen": "2026-12-19T07:22:46.054Z",
+   "source": "Entertainment Weekly",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqQktJQmpkSFEwWWJ4OFlPXzFFU0huWDYtMlVIbmdmV1ZWZ201ZmNOeW5kOFU4N2NJLXlNV3ZZOV9Bb1B2QUlMcUVFcTVQbkVTcVpjeUtSeGVWRzJSM2g4?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Entertainment Weekly",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqQktJQmpkSFEwWWJ4OFlPXzFFU0huWDYtMlVIbmdmV1ZWZ201ZmNOeW5kOFU4N2NJLXlNV3ZZOV9Bb1B2QUlMcUVFcTVQbkVTcVpjeUtSeGVWRzJSM2g4?oc=5"
+    }
+   ],
+   "_k": [
+    "5e95540122fa"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Entertainment Weekly",
+     "domain": "ew.com",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqQktJQmpkSFEwWWJ4OFlPXzFFU0huWDYtMlVIbmdmV1ZWZ201ZmNOeW5kOFU4N2NJLXlNV3ZZOV9Bb1B2QUlMcUVFcTVQbkVTcVpjeUtSeGVWRzJSM2g4?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -1642,6 +1759,45 @@
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-doomsday-battleworld-new-universe-explained/",
      "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "2bc69813f049",
+   "title": "Avengers: Doomsday segna la definitiva trasformazione della Marvel da produttore cinematografico a organizzatore di eventi",
+   "summary": "",
+   "published": "2026-12-18T18:30:15.000Z",
+   "updated": "2026-12-18T18:30:15.000Z",
+   "firstSeen": "2026-12-19T07:22:46.054Z",
+   "source": "Rivista Studio",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oR2VFSFhXOVpkUnlkV1Y3cTZyYmoxd3lNZ3U1ZnlkYVcybHRRTk1PNVNZWEtrN2VKbmxHS184WUZMUEN6SldVdldFcEw1eUt5VU5BYkxnT1N2SGJPOVFkLVVvbjFPTHlKNGVUZTJRLU9IMVBZUXhtTVd3?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Rivista Studio",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oR2VFSFhXOVpkUnlkV1Y3cTZyYmoxd3lNZ3U1ZnlkYVcybHRRTk1PNVNZWEtrN2VKbmxHS184WUZMUEN6SldVdldFcEw1eUt5VU5BYkxnT1N2SGJPOVFkLVVvbjFPTHlKNGVUZTJRLU9IMVBZUXhtTVd3?oc=5"
+    }
+   ],
+   "_k": [
+    "2bc69813f049"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Rivista Studio",
+     "domain": "rivistastudio.com",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oR2VFSFhXOVpkUnlkV1Y3cTZyYmoxd3lNZ3U1ZnlkYVcybHRRTk1PNVNZWEtrN2VKbmxHS184WUZMUEN6SldVdldFcEw1eUt5VU5BYkxnT1N2SGJPOVFkLVVvbjFPTHlKNGVUZTJRLU9IMVBZUXhtTVd3?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -5922,162 +6078,6 @@
      "tier": 80
     }
    ]
-  },
-  {
-   "id": "a9f4f36df740",
-   "title": "Avengers: Doomsday Cast Plays Hilarious \"Most Likely To\" Game Ahead Of Tonight's Previews",
-   "summary": "",
-   "published": "2026-12-18T01:55:00.000Z",
-   "updated": "2026-12-18T01:55:00.000Z",
-   "firstSeen": "2026-12-19T00:58:30.895Z",
-   "source": "ComicBookMovie.com",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSzdKWnREenJqMFBvWW9aSjhzUkcwbUVkbTFfR1VmYnFTOGVfd3RVTkV0TkQ1Q2JrdThhWTUxSjUzWW9CSnhGdEZXR2R3MjJfRnpYbDlob0hoUFhhNmZlZXBVMUZUWTBrZXItYUd1VVlJcS1HaDhRVlVhUDZKeG40U3JKVklfcHhWSUxqRTVnRnhwclVlYTBJSFpEZG9SU2E3M0Z4LW56SC1ITkd1TFJrSjQ1eC0wUTV3SlVka2I0czZyejFvVVJCZ1Z2QURld3ZaREdWMlJvaFBxaGdpalJZSw?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ComicBookMovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSzdKWnREenJqMFBvWW9aSjhzUkcwbUVkbTFfR1VmYnFTOGVfd3RVTkV0TkQ1Q2JrdThhWTUxSjUzWW9CSnhGdEZXR2R3MjJfRnpYbDlob0hoUFhhNmZlZXBVMUZUWTBrZXItYUd1VVlJcS1HaDhRVlVhUDZKeG40U3JKVklfcHhWSUxqRTVnRnhwclVlYTBJSFpEZG9SU2E3M0Z4LW56SC1ITkd1TFJrSjQ1eC0wUTV3SlVka2I0czZyejFvVVJCZ1Z2QURld3ZaREdWMlJvaFBxaGdpalJZSw?oc=5"
-    }
-   ],
-   "_k": [
-    "a9f4f36df740"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ComicBookMovie.com",
-     "domain": "comicbookmovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSzdKWnREenJqMFBvWW9aSjhzUkcwbUVkbTFfR1VmYnFTOGVfd3RVTkV0TkQ1Q2JrdThhWTUxSjUzWW9CSnhGdEZXR2R3MjJfRnpYbDlob0hoUFhhNmZlZXBVMUZUWTBrZXItYUd1VVlJcS1HaDhRVlVhUDZKeG40U3JKVklfcHhWSUxqRTVnRnhwclVlYTBJSFpEZG9SU2E3M0Z4LW56SC1ITkd1TFJrSjQ1eC0wUTV3SlVka2I0czZyejFvVVJCZ1Z2QURld3ZaREdWMlJvaFBxaGdpalJZSw?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "42bee3edd9b5",
-   "title": "Avengers: Doomsday Audience Score Hits 84% After Critics Went Rotten",
-   "summary": "",
-   "published": "2026-12-18T01:21:17.000Z",
-   "updated": "2026-12-18T01:21:17.000Z",
-   "firstSeen": "2026-12-19T00:58:30.895Z",
-   "source": "Cosmic Book News",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVNmhKV1hCWkhaUGE2VHBGa3V5ZUJ6aTZlWno3RlYySmt2NURwaFJZNUhJSjE4WEYwVF92WTVDWnItNU4ycHdrVnhoVjIyS2hxVGtqZWFuR1YzQmM?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Cosmic Book News",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVNmhKV1hCWkhaUGE2VHBGa3V5ZUJ6aTZlWno3RlYySmt2NURwaFJZNUhJSjE4WEYwVF92WTVDWnItNU4ycHdrVnhoVjIyS2hxVGtqZWFuR1YzQmM?oc=5"
-    }
-   ],
-   "_k": [
-    "42bee3edd9b5"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Cosmic Book News",
-     "domain": "cosmicbook.news",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVNmhKV1hCWkhaUGE2VHBGa3V5ZUJ6aTZlWno3RlYySmt2NURwaFJZNUhJSjE4WEYwVF92WTVDWnItNU4ycHdrVnhoVjIyS2hxVGtqZWFuR1YzQmM?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "4634c6814903",
-   "title": "Column | Don’t listen to other reviews. ‘Avengers: Doomsday’ is great.",
-   "summary": "",
-   "published": "2026-12-18T01:18:51.000Z",
-   "updated": "2026-12-18T01:18:51.000Z",
-   "firstSeen": "2026-12-18T03:27:24.239Z",
-   "source": "The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR055X1hvSVdoT2k3ekFKR3QyVk8xUEdFbVdsb0lkWVdSQTlTcWd1OG5SN2xOekxrMUJqR3RiTFZkX29vcEJSTXVZdjNfT0phWW1CdWxwUGJHY3JyamZXdGk0dlN1RElwRFoyT3BKclk5MlhUVDRBRVl4OWhkb0FBaEhoMDNwRkgyU2NxbmxTZ1dxUkJnR2Ntd19jQlk2UUdUQjhfVkJ4T2w?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "The Washington Post",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR055X1hvSVdoT2k3ekFKR3QyVk8xUEdFbVdsb0lkWVdSQTlTcWd1OG5SN2xOekxrMUJqR3RiTFZkX29vcEJSTXVZdjNfT0phWW1CdWxwUGJHY3JyamZXdGk0dlN1RElwRFoyT3BKclk5MlhUVDRBRVl4OWhkb0FBaEhoMDNwRkgyU2NxbmxTZ1dxUkJnR2Ntd19jQlk2UUdUQjhfVkJ4T2w?oc=5"
-    }
-   ],
-   "_k": [
-    "4634c6814903"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "The Washington Post",
-     "domain": "washingtonpost.com",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR055X1hvSVdoT2k3ekFKR3QyVk8xUEdFbVdsb0lkWVdSQTlTcWd1OG5SN2xOekxrMUJqR3RiTFZkX29vcEJSTXVZdjNfT0phWW1CdWxwUGJHY3JyamZXdGk0dlN1RElwRFoyT3BKclk5MlhUVDRBRVl4OWhkb0FBaEhoMDNwRkgyU2NxbmxTZ1dxUkJnR2Ntd19jQlk2UUdUQjhfVkJ4T2w?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "c9dbf92cf304",
-   "title": "Avengers: Doomsday's Audience Score Revealed — But Do Fans Agree With The Critics?",
-   "summary": "",
-   "published": "2026-12-18T00:11:00.000Z",
-   "updated": "2026-12-18T00:11:00.000Z",
-   "firstSeen": "2026-12-19T00:58:30.895Z",
-   "source": "ComicBookMovie.com",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMUlIM1VjbExqMV9OUjdnMjFuOXdLNGNhZDNScnlQS09nZGJDUWVTQTNKSFFpTFNlVnhHNVNNRDEwQ1U0NENNblFnN2NydkNnRTAza213ZWdKN3dXaUs2Y3RfNkViNXBWaUlCcGtDWGFJLVd6c3dGekhzLW81UkxnWjVKcndYX2RNY0VKWmpWSFphWXlyOThfUGVWWHJDbU5IeG04bEF1VjdTS3FmZVhNcHBmZmtyQjltWk9oMmR3Tm1fUmxCSVhrRUVaWTFPY3lDTW9fd3hn?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ComicBookMovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMUlIM1VjbExqMV9OUjdnMjFuOXdLNGNhZDNScnlQS09nZGJDUWVTQTNKSFFpTFNlVnhHNVNNRDEwQ1U0NENNblFnN2NydkNnRTAza213ZWdKN3dXaUs2Y3RfNkViNXBWaUlCcGtDWGFJLVd6c3dGekhzLW81UkxnWjVKcndYX2RNY0VKWmpWSFphWXlyOThfUGVWWHJDbU5IeG04bEF1VjdTS3FmZVhNcHBmZmtyQjltWk9oMmR3Tm1fUmxCSVhrRUVaWTFPY3lDTW9fd3hn?oc=5"
-    }
-   ],
-   "_k": [
-    "c9dbf92cf304"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ComicBookMovie.com",
-     "domain": "comicbookmovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMUlIM1VjbExqMV9OUjdnMjFuOXdLNGNhZDNScnlQS09nZGJDUWVTQTNKSFFpTFNlVnhHNVNNRDEwQ1U0NENNblFnN2NydkNnRTAza213ZWdKN3dXaUs2Y3RfNkViNXBWaUlCcGtDWGFJLVd6c3dGekhzLW81UkxnWjVKcndYX2RNY0VKWmpWSFphWXlyOThfUGVWWHJDbU5IeG04bEF1VjdTS3FmZVhNcHBmZmtyQjltWk9oMmR3Tm1fUmxCSVhrRUVaWTFPY3lDTW9fd3hn?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6107,8 +6107,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 90,
-   "kept": 77
+   "read": 94,
+   "kept": 78
   },
   {
    "name": "Google News IT",
@@ -6119,18 +6119,18 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
