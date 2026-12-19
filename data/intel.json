@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T05:41:18.885Z",
+ "generatedAt": "2026-12-19T06:18:34.202Z",
  "items": [
   {
    "id": "a5295e03c415",
@@ -650,23 +650,28 @@
   {
    "id": "0ac17f1c56a5",
    "title": "Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’",
-   "summary": "Samuel L. Jackson gave rise to the birth of the Avengers on the big screen when he made his Marvel debut as S.H.I.E.L.D. director Nick Fury in the credits scene of 2008’s “Iron Man,” where his character approaches Robert Downey Jr.’s Tony Stark to discuss the “Avengers Initiative",
-   "published": "2026-12-18T23:11:35.000Z",
+   "summary": "",
+   "published": "2026-12-18T23:11:00.000Z",
    "updated": "2026-12-18T23:11:35.000Z",
    "firstSeen": "2026-12-18T23:13:37.837Z",
    "source": "Variety",
-   "link": "https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3QteTQ4WWFobG5odFJkU3VLNnh4QThwVHJqWEdvc01sdTdSc0plSTlOVmd1NTNlMkp3Vm9JQm5vUU5ERkxXZ05VMW0yYjRSLXdwVXYzLV9ZcEtVRm5LYVlUblZvMlNJcmM5OW1uT2RneXRnSy1hVEJYbVBXX1B4WnBzWU4za1MzbkYyVzY1VGRjUGxoRDltMDNZM1B6a3V0dDhDVkNFRnRrRnNXX1YyOG5kRGs?oc=5",
    "label": "RUMOR",
    "score": 56,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "Variety",
      "link": "https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/"
+    },
+    {
+     "name": "Variety",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3QteTQ4WWFobG5odFJkU3VLNnh4QThwVHJqWEdvc01sdTdSc0plSTlOVmd1NTNlMkp3Vm9JQm5vUU5ERkxXZ05VMW0yYjRSLXdwVXYzLV9ZcEtVRm5LYVlUblZvMlNJcmM5OW1uT2RneXRnSy1hVEJYbVBXX1B4WnBzWU4za1MzbkYyVzY1VGRjUGxoRDltMDNZM1B6a3V0dDhDVkNFRnRrRnNXX1YyOG5kRGs?oc=5"
     }
    ],
    "_k": [
-    "0ac17f1c56a5"
+    "0ac17f1c56a5",
+    "67800d5e2a1d"
    ],
    "_t": 80,
    "_f": {
@@ -682,6 +687,12 @@
      "name": "Variety",
      "domain": "variety.com",
      "link": "https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/",
+     "tier": 80
+    },
+    {
+     "name": "Variety",
+     "domain": "variety.com",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3QteTQ4WWFobG5odFJkU3VLNnh4QThwVHJqWEdvc01sdTdSc0plSTlOVmd1NTNlMkp3Vm9JQm5vUU5ERkxXZ05VMW0yYjRSLXdwVXYzLV9ZcEtVRm5LYVlUblZvMlNJcmM5OW1uT2RneXRnSy1hVEJYbVBXX1B4WnBzWU4za1MzbkYyVzY1VGRjUGxoRDltMDNZM1B6a3V0dDhDVkNFRnRrRnNXX1YyOG5kRGs?oc=5",
      "tier": 80
     }
    ]
@@ -1837,6 +1848,45 @@
      "domain": "deadline.com",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUTN3ZVVvQ0RmZjZMSnc4ZldYTDVuU1FNOVBUMHU5TFY5Vm5qd2RIOGI3X2pFTDNnMnd0VjNKa3FqVHFMd2tvNU1GN2EwZTdiYThMLXJweGNRaVl0QmFPa01YQlRkYTBvRnQxcUxvV003TUhoTWpkX09OYW5TenItZVZxREZhUQ?oc=5",
      "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "1ef1d78ba121",
+   "title": "Is ‘Avengers: Doomsday’ the Most Star-Studded Movie Ever?",
+   "summary": "",
+   "published": "2026-12-18T18:14:58.000Z",
+   "updated": "2026-12-18T18:14:58.000Z",
+   "firstSeen": "2026-12-19T06:18:34.202Z",
+   "source": "The Ringer",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRmQ4MV9RbHZZOTRRUGdXYUhDR0N4ZGpac01KUGoydEd4UlRiSE1jRFZMS2cyeW5ERk4xbFgtS2J6SzNOWDNqSlF1WHZteHpMRDZubUg2X3pwQTA2NDJES3R5ZVR4S3RiWmxuUURqX2pkdkVZZUpYUF9CTDJhWV9vdEs0ZE5FM3NTeGdTbEJYMFl6LWc3Y3NQU1NGU1lqTGJZTERjQlN1ZTRxMW9qcUhnNExQaDZlVDVLanc?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "The Ringer",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRmQ4MV9RbHZZOTRRUGdXYUhDR0N4ZGpac01KUGoydEd4UlRiSE1jRFZMS2cyeW5ERk4xbFgtS2J6SzNOWDNqSlF1WHZteHpMRDZubUg2X3pwQTA2NDJES3R5ZVR4S3RiWmxuUURqX2pkdkVZZUpYUF9CTDJhWV9vdEs0ZE5FM3NTeGdTbEJYMFl6LWc3Y3NQU1NGU1lqTGJZTERjQlN1ZTRxMW9qcUhnNExQaDZlVDVLanc?oc=5"
+    }
+   ],
+   "_k": [
+    "1ef1d78ba121"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "The Ringer",
+     "domain": "theringer.com",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRmQ4MV9RbHZZOTRRUGdXYUhDR0N4ZGpac01KUGoydEd4UlRiSE1jRFZMS2cyeW5ERk4xbFgtS2J6SzNOWDNqSlF1WHZteHpMRDZubUg2X3pwQTA2NDJES3R5ZVR4S3RiWmxuUURqX2pkdkVZZUpYUF9CTDJhWV9vdEs0ZE5FM3NTeGdTbEJYMFl6LWc3Y3NQU1NGU1lqTGJZTERjQlN1ZTRxMW9qcUhnNExQaDZlVDVLanc?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -6028,56 +6078,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "71c5a05a765f",
-   "title": "Letitia Wright Says Marvel Cut “Hella Fight Scenes” From ‘Avengers: Doomsday’",
-   "summary": "",
-   "published": "2026-12-18T00:10:00.000Z",
-   "updated": "2026-12-18T00:10:19.000Z",
-   "firstSeen": "2026-12-18T00:15:33.360Z",
-   "source": "Deadline",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcmVzMkFTWGVvWjFMOHBXQkRMMnA0YzQ1dmFQQmtoc3ZsbktlUFd2N05OWVJYR2RncFAtRHJUQ2ZueEp1R1cwX1g1QVEwbkc2UndBSFhvcHZWSXVRQ0xKV2F2WWVTbkNRck8zdHJOMVo5bGtjemVPQ1pZWWZnRHBvV21yeFBNUFd3Z0V0QnNqWkFfM29YaXNoVXFsMWVxbG9zcFA5a3BB?oc=5",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "Deadline",
-     "link": "https://deadline.com/2026/12/letitia-wright-marvel-cut-hella-fight-scenes-avengers-doomsday-1237253735/"
-    },
-    {
-     "name": "Deadline",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcmVzMkFTWGVvWjFMOHBXQkRMMnA0YzQ1dmFQQmtoc3ZsbktlUFd2N05OWVJYR2RncFAtRHJUQ2ZueEp1R1cwX1g1QVEwbkc2UndBSFhvcHZWSXVRQ0xKV2F2WWVTbkNRck8zdHJOMVo5bGtjemVPQ1pZWWZnRHBvV21yeFBNUFd3Z0V0QnNqWkFfM29YaXNoVXFsMWVxbG9zcFA5a3BB?oc=5"
-    }
-   ],
-   "_k": [
-    "71c5a05a765f",
-    "d482f22d7ce9"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://deadline.com/2026/12/letitia-wright-marvel-cut-hella-fight-scenes-avengers-doomsday-1237253735/",
-     "tier": 80
-    },
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcmVzMkFTWGVvWjFMOHBXQkRMMnA0YzQ1dmFQQmtoc3ZsbktlUFd2N05OWVJYR2RncFAtRHJUQ2ZueEp1R1cwX1g1QVEwbkc2UndBSFhvcHZWSXVRQ0xKV2F2WWVTbkNRck8zdHJOMVo5bGtjemVPQ1pZWWZnRHBvV21yeFBNUFd3Z0V0QnNqWkFfM29YaXNoVXFsMWVxbG9zcFA5a3BB?oc=5",
-     "tier": 80
-    }
-   ]
   }
  ],
  "status": [
@@ -6107,8 +6107,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 91,
-   "kept": 78
+   "read": 90,
+   "kept": 77
   },
   {
    "name": "Google News IT",
@@ -6130,7 +6130,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
