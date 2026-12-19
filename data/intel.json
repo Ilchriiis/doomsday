@@ -1,6 +1,95 @@
 {
- "generatedAt": "2026-12-19T18:42:43.212Z",
+ "generatedAt": "2026-12-19T19:23:14.122Z",
  "items": [
+  {
+   "id": "85a61a57c040",
+   "title": "‘Avengers: Doomsday’ Has Already Crossed $101M At Overseas Box Office",
+   "summary": "",
+   "published": "2026-12-17T17:46:00.000Z",
+   "updated": "2026-12-19T19:00:00.000Z",
+   "firstSeen": "2026-12-17T17:59:21.812Z",
+   "source": "Deadline",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 2,
+   "sources": [
+    {
+     "name": "Deadline",
+     "link": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/"
+    },
+    {
+     "name": "Deadline",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5"
+    }
+   ],
+   "_k": [
+    "85a61a57c040",
+    "7aaa17e9130f"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
+     "tier": 80
+    },
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "e6f734de4d2e",
+   "title": "‘Avengers: Doomsday’ Just Broke a 14-Year Franchise Streak",
+   "summary": "Avengers: Doomsday earned a B CinemaScore, ending a 14-year streak of A grades for the Avengers movies.",
+   "published": "2026-12-19T18:59:58.000Z",
+   "updated": "2026-12-19T18:59:58.000Z",
+   "firstSeen": "2026-12-19T19:23:14.122Z",
+   "source": "Collider",
+   "link": "https://collider.com/avengers-doomsday-cinemascore/",
+   "label": "RUMOR",
+   "score": 46,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/avengers-doomsday-cinemascore/"
+    }
+   ],
+   "_k": [
+    "e6f734de4d2e"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/avengers-doomsday-cinemascore/",
+     "tier": 65
+    }
+   ]
+  },
   {
    "id": "f5124c34ee59",
    "title": "‘Avengers: Doomsday’ Sends Marvel’s Best Recent Action Thriller Back Up the Streaming Charts",
@@ -4538,56 +4627,6 @@
    ]
   },
   {
-   "id": "85a61a57c040",
-   "title": "‘Avengers: Doomsday’ Has Already Crossed $101M At Overseas Box Office",
-   "summary": "",
-   "published": "2026-12-17T17:46:00.000Z",
-   "updated": "2026-12-18T17:25:00.000Z",
-   "firstSeen": "2026-12-17T17:59:21.812Z",
-   "source": "Deadline",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "Deadline",
-     "link": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/"
-    },
-    {
-     "name": "Deadline",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5"
-    }
-   ],
-   "_k": [
-    "85a61a57c040",
-    "7aaa17e9130f"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
-     "tier": 80
-    },
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5",
-     "tier": 80
-    }
-   ]
-  },
-  {
    "id": "4e65abbe8b28",
    "title": "‘Avengers: Doomsday’ Currently Lording Over $318M+ At Global Box Office",
    "summary": "",
@@ -6056,45 +6095,6 @@
      "tier": 65
     }
    ]
-  },
-  {
-   "id": "c7d1eff4143a",
-   "title": "‘Digger,’ ‘Avengers: Doomsday’ Score Costume Designers Guild Awards Nominations",
-   "summary": "Films like 'The Odyssey,' 'The Devil Wears Prada 2' and 'Dune: Part Three' also received nods.",
-   "published": "2026-12-18T14:00:00.000Z",
-   "updated": "2026-12-18T14:00:00.000Z",
-   "firstSeen": "2026-12-18T14:50:34.358Z",
-   "source": "The Hollywood Reporter",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/costume-designers-guild-awards-nominations-digger-avengers-1236779878/",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/costume-designers-guild-awards-nominations-digger-avengers-1236779878/"
-    }
-   ],
-   "_k": [
-    "c7d1eff4143a"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "The Hollywood Reporter",
-     "domain": "hollywoodreporter.com",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/costume-designers-guild-awards-nominations-digger-avengers-1236779878/",
-     "tier": 80
-    }
-   ]
   }
  ],
  "status": [
@@ -6107,25 +6107,25 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 99
+   "kept": 98
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 92,
-   "kept": 76
+   "read": 89,
+   "kept": 73
   },
   {
    "name": "Google News IT",
