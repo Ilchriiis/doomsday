@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-19T20:38:24.856Z",
+ "generatedAt": "2026-12-19T21:13:41.866Z",
  "items": [
+  {
+   "id": "9b6fe5f683fe",
+   "title": "'Avengers: Doomsday's Most Shocking Deaths, Ranked",
+   "summary": "Marvel’s greatest heroes battled Doctor Doom in Avengers: Doomsday, and unfortunately, many beloved MCU characters didn’t survive the fight.",
+   "published": "2026-12-19T20:49:12.000Z",
+   "updated": "2026-12-19T20:49:12.000Z",
+   "firstSeen": "2026-12-19T21:13:41.866Z",
+   "source": "Collider",
+   "link": "https://collider.com/avengers-doomsday-deaths-ranked/",
+   "label": "RUMOR",
+   "score": 46,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/avengers-doomsday-deaths-ranked/"
+    }
+   ],
+   "_k": [
+    "9b6fe5f683fe"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/avengers-doomsday-deaths-ranked/",
+     "tier": 65
+    }
+   ]
+  },
   {
    "id": "37559181ffdd",
    "title": "Avengers: Doomsday: deaths, disappointments and doppelgangers – discuss with spoilers",
@@ -76,6 +115,45 @@
      "domain": "collider.com",
      "link": "https://collider.com/disney-plus-marvel-secret-invasion-better-setup-avengers-doomsday/",
      "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "b33a598f16cd",
+   "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
+   "summary": "",
+   "published": "2026-12-19T19:29:36.000Z",
+   "updated": "2026-12-19T19:29:36.000Z",
+   "firstSeen": "2026-12-19T21:13:41.866Z",
+   "source": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlAxRDdLTUZyVFN3WFg3ZEZFQTNTN0hUcW1QZ1VBTHdtcHJfV21XM1ZrbVBxZWk5SUhJQTlXX1h4RnZfOU9ZcGxJZ21XREh3N21yRTU3a0RtTWE2bXVxVFhTNFdJUFgyNlhXQmhweHNkY2R1b2I5aER3TVJCS3dZVXgxeENVTGF0TzFCc2lJRnpaczJod05lOURocHE1dldS?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlAxRDdLTUZyVFN3WFg3ZEZFQTNTN0hUcW1QZ1VBTHdtcHJfV21XM1ZrbVBxZWk5SUhJQTlXX1h4RnZfOU9ZcGxJZ21XREh3N21yRTU3a0RtTWE2bXVxVFhTNFdJUFgyNlhXQmhweHNkY2R1b2I5aER3TVJCS3dZVXgxeENVTGF0TzFCc2lJRnpaczJod05lOURocHE1dldS?oc=5"
+    }
+   ],
+   "_k": [
+    "b33a598f16cd"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "The New York Times",
+     "domain": "nytimes.com",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlAxRDdLTUZyVFN3WFg3ZEZFQTNTN0hUcW1QZ1VBTHdtcHJfV21XM1ZrbVBxZWk5SUhJQTlXX1h4RnZfOU9ZcGxJZ21XREh3N21yRTU3a0RtTWE2bXVxVFhTNFdJUFgyNlhXQmhweHNkY2R1b2I5aER3TVJCS3dZVXgxeENVTGF0TzFCc2lJRnpaczJod05lOURocHE1dldS?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -410,6 +488,45 @@
      "domain": "collider.com",
      "link": "https://collider.com/the-fantastic-four-first-steps-streaming-hit-disney-plus-december-2026/",
      "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "c04e8e1213bb",
+   "title": "Avengers: Doomsday polverizza il record di Spider-Man: Brand New Day nel primo giorno di apertura",
+   "summary": "",
+   "published": "2026-12-19T16:56:17.000Z",
+   "updated": "2026-12-19T16:56:17.000Z",
+   "firstSeen": "2026-12-19T21:13:41.866Z",
+   "source": "Lo Spazio Bianco",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUlRrU25fMmU2dldQX1JNTzN5UU9mOTNmOUtZVUVvOWpvaTVVMkx4T2pLMUhfdUREYUJ6YXdEeXZUYldZcEpBa3BuYmg0Wks2RTcxNUFUYlpXdUdMdXcxWERRQjV3U3E2Wms3M3pQVFY0YmFSQ050THZnX3l2enNLVFdzQWE0RnQwUWR1Y1Y4NU5Rd0ZFT2V2UVBmeW5XVjJDU2JHWFVCcEhBbzlZSU1nUGZHNk4ta2hzMmpfd2d2M1pGY3Mz?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Lo Spazio Bianco",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUlRrU25fMmU2dldQX1JNTzN5UU9mOTNmOUtZVUVvOWpvaTVVMkx4T2pLMUhfdUREYUJ6YXdEeXZUYldZcEpBa3BuYmg0Wks2RTcxNUFUYlpXdUdMdXcxWERRQjV3U3E2Wms3M3pQVFY0YmFSQ050THZnX3l2enNLVFdzQWE0RnQwUWR1Y1Y4NU5Rd0ZFT2V2UVBmeW5XVjJDU2JHWFVCcEhBbzlZSU1nUGZHNk4ta2hzMmpfd2d2M1pGY3Mz?oc=5"
+    }
+   ],
+   "_k": [
+    "c04e8e1213bb"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Lo Spazio Bianco",
+     "domain": "lospaziobianco.it",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUlRrU25fMmU2dldQX1JNTzN5UU9mOTNmOUtZVUVvOWpvaTVVMkx4T2pLMUhfdUREYUJ6YXdEeXZUYldZcEpBa3BuYmg0Wks2RTcxNUFUYlpXdUdMdXcxWERRQjV3U3E2Wms3M3pQVFY0YmFSQ050THZnX3l2enNLVFdzQWE0RnQwUWR1Y1Y4NU5Rd0ZFT2V2UVBmeW5XVjJDU2JHWFVCcEhBbzlZSU1nUGZHNk4ta2hzMmpfd2d2M1pGY3Mz?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -5976,124 +6093,6 @@
      "tier": 60
     }
    ]
-  },
-  {
-   "id": "27783a44277d",
-   "title": "Avengers Doomsday fa già la storia: il nuovo film Marvel batte un record e conquista un primato incredibile in un solo giorno",
-   "summary": "",
-   "published": "2026-12-18T14:35:00.000Z",
-   "updated": "2026-12-18T14:35:00.000Z",
-   "firstSeen": "2026-12-18T15:41:32.708Z",
-   "source": "Libero",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa1JTSkdVSXJkZ2NJY052M29Xbk1hcXJfY19tZTNBaHMxUXZzMm01MFM2cTJEUDNVaTI4QXVpemo2eTBXdFBTQlMzdkJvWm1xT2VQWkhsZHQzTkNSdHR4SFU2TnF2Qk02X20tWnZxZVQ3SXRrNEowaEVwX2dVUWota191Q094S1JZVkR6Y2s1WkV2emF3Zk1aOFVWOW00WGZYUkU0UDhrQ2dhSk5fa2fSAbMBQVVfeXFMT3BqVnVWaGluWEJoODRMWjktd1dwZml1Tno0R1pNMDJFR2x6eWo3NHloMUJidnBhc0wtc0NKWDF5R2tOUnJka25BN09LTVdWTUlrLXdBUFVudnA3Z3NrcEJxZXVGblhTYkRJb0RTX01qYWVoZkZsWnByOHA0WUVOX0U4UWhBVFkzZXZqSWVxcVBtMkdkS19TbThvMkEyWUdUS1pLdldMdTc4aWNVZGVLcmtpYmc?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Libero",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa1JTSkdVSXJkZ2NJY052M29Xbk1hcXJfY19tZTNBaHMxUXZzMm01MFM2cTJEUDNVaTI4QXVpemo2eTBXdFBTQlMzdkJvWm1xT2VQWkhsZHQzTkNSdHR4SFU2TnF2Qk02X20tWnZxZVQ3SXRrNEowaEVwX2dVUWota191Q094S1JZVkR6Y2s1WkV2emF3Zk1aOFVWOW00WGZYUkU0UDhrQ2dhSk5fa2fSAbMBQVVfeXFMT3BqVnVWaGluWEJoODRMWjktd1dwZml1Tno0R1pNMDJFR2x6eWo3NHloMUJidnBhc0wtc0NKWDF5R2tOUnJka25BN09LTVdWTUlrLXdBUFVudnA3Z3NrcEJxZXVGblhTYkRJb0RTX01qYWVoZkZsWnByOHA0WUVOX0U4UWhBVFkzZXZqSWVxcVBtMkdkS19TbThvMkEyWUdUS1pLdldMdTc4aWNVZGVLcmtpYmc?oc=5"
-    }
-   ],
-   "_k": [
-    "27783a44277d",
-    "07b144844a56"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Libero",
-     "domain": "libero.it",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa1JTSkdVSXJkZ2NJY052M29Xbk1hcXJfY19tZTNBaHMxUXZzMm01MFM2cTJEUDNVaTI4QXVpemo2eTBXdFBTQlMzdkJvWm1xT2VQWkhsZHQzTkNSdHR4SFU2TnF2Qk02X20tWnZxZVQ3SXRrNEowaEVwX2dVUWota191Q094S1JZVkR6Y2s1WkV2emF3Zk1aOFVWOW00WGZYUkU0UDhrQ2dhSk5fa2fSAbMBQVVfeXFMT3BqVnVWaGluWEJoODRMWjktd1dwZml1Tno0R1pNMDJFR2x6eWo3NHloMUJidnBhc0wtc0NKWDF5R2tOUnJka25BN09LTVdWTUlrLXdBUFVudnA3Z3NrcEJxZXVGblhTYkRJb0RTX01qYWVoZkZsWnByOHA0WUVOX0U4UWhBVFkzZXZqSWVxcVBtMkdkS19TbThvMkEyWUdUS1pLdldMdTc4aWNVZGVLcmtpYmc?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "cb85be3a2689",
-   "title": "'Avengers: Doomsday' ending explained: Yes, the MCU really just did that",
-   "summary": "",
-   "published": "2026-12-16T10:00:00.000Z",
-   "updated": "2026-12-18T14:34:12.000Z",
-   "firstSeen": "2026-12-18T09:29:03.120Z",
-   "source": "Mashable",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1sbTV4ZGpZTWhaX0s1bDBJMDRPQ2J1WEppbmNaYl9VSDAxOVh2Wi15TWR1NUlOeFBOLVlDMEZ3N3dkNnpUNnpYNFM0SHhsZWdXX3ZLRWRTMFg1ZGdTUG9BX1VPalNCYzNseGQydWw4QTRkc2tEWmRiT1hMWTdUdFAzeG0tRTA?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Mashable",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1sbTV4ZGpZTWhaX0s1bDBJMDRPQ2J1WEppbmNaYl9VSDAxOVh2Wi15TWR1NUlOeFBOLVlDMEZ3N3dkNnpUNnpYNFM0SHhsZWdXX3ZLRWRTMFg1ZGdTUG9BX1VPalNCYzNseGQydWw4QTRkc2tEWmRiT1hMWTdUdFAzeG0tRTA?oc=5"
-    }
-   ],
-   "_k": [
-    "cb85be3a2689"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Mashable",
-     "domain": "mashable.com",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1sbTV4ZGpZTWhaX0s1bDBJMDRPQ2J1WEppbmNaYl9VSDAxOVh2Wi15TWR1NUlOeFBOLVlDMEZ3N3dkNnpUNnpYNFM0SHhsZWdXX3ZLRWRTMFg1ZGdTUG9BX1VPalNCYzNseGQydWw4QTRkc2tEWmRiT1hMWTdUdFAzeG0tRTA?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "b3951ea9fbd9",
-   "title": "Every Marvel Cameo & Secret Character In Avengers: Doomsday, Ranked",
-   "summary": "Avengers: Doomsday directors The Russos promised secrets and shocks, and they delivered a gallery of characters and cameos to delight Marvel fans.",
-   "published": "2026-12-18T14:30:19.000Z",
-   "updated": "2026-12-18T14:30:19.000Z",
-   "firstSeen": "2026-12-18T14:50:34.358Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-cameos-secret-characters-explained-ranked/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-cameos-secret-characters-explained-ranked/"
-    }
-   ],
-   "_k": [
-    "b3951ea9fbd9"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-cameos-secret-characters-explained-ranked/",
-     "tier": 60
-    }
-   ]
   }
  ],
  "status": [
@@ -6123,14 +6122,14 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 90,
-   "kept": 75
+   "read": 88,
+   "kept": 73
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 96
+   "kept": 95
   },
   {
    "name": "r/marvelstudios",
