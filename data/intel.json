@@ -1,11 +1,50 @@
 {
- "generatedAt": "2026-12-20T03:22:09.129Z",
+ "generatedAt": "2026-12-20T05:04:54.937Z",
  "items": [
+  {
+   "id": "fd66cae7bade",
+   "title": "Avengers: Doomsday's Divided Reviews Worsen As IMDb Score Sets MCU Record",
+   "summary": "Avengers: Doomsday continues to polarize audiences, as the new Marvel movie has set an unexpected IMDb record for the MCU franchise.",
+   "published": "2026-12-20T04:56:58.000Z",
+   "updated": "2026-12-20T04:56:58.000Z",
+   "firstSeen": "2026-12-20T05:04:54.937Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-imdb-mcu-franchise-record/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-imdb-mcu-franchise-record/"
+    }
+   ],
+   "_k": [
+    "fd66cae7bade"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-imdb-mcu-franchise-record/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "5ea1c4981841",
    "title": "‘Avengers: Doomsday’ Review: Marvel’s Multiverse Pageant",
    "summary": "",
-   "published": "2026-12-20T00:59:53.000Z",
+   "published": "2026-12-15T23:00:00.000Z",
    "updated": "2026-12-20T00:59:53.000Z",
    "firstSeen": "2026-12-20T02:43:45.507Z",
    "source": "WSJ",
@@ -2080,6 +2119,45 @@
      "name": "SpazioGames",
      "domain": "spaziogames.it",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd19GblgyZU5Na1BoMTI4ei1jUVNrS1ZGOXJxOTlCdVIyLU54V2wzd2k4NVVBbHE1Z2FHdzJpdFIwNHBMbUhNWlluOVVHci1QV3VrajRKLUM3a3RxYWxxWjJvTlk2VVBQTk12cTFmaG5kXzJ5aGdqa1c3X0pxSmFlNXZnT2FScjNoaXZRVmItWFRPWFRuTk5JcGo1TV9hYXRQT2EtWjR2X1dzbGs?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "c8af0c550bb1",
+   "title": "I saw 'Avengers: Doomsday' the night it came out. As a father, I did not expect to feel what I did.",
+   "summary": "",
+   "published": "2026-12-19T10:46:00.000Z",
+   "updated": "2026-12-19T10:46:00.000Z",
+   "firstSeen": "2026-12-20T05:04:54.937Z",
+   "source": "Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQVE4ZGV4N0VzSWNXY2dWNjVwWVFwMmNReDNtWHI4MFVpd0JKWFZLdDJFa3BfNUNsQldDeVlxN1laUlAtbEVXYkdqUGFIT3BxUFZFUzMwQXR6QURIaUQ3SUJZZkpVZUswLTFKVWt4a2UxU082anhuSEdkTnVJZzkzZjRkNXdKdnp6dEx1NmQ2OHJITEtGeHhRa3pacFAxeE9GbW9DNXVnZXN0UjJfczNYRnlOWHUyaGo0dDlzSkYyYw?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Business Insider",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQVE4ZGV4N0VzSWNXY2dWNjVwWVFwMmNReDNtWHI4MFVpd0JKWFZLdDJFa3BfNUNsQldDeVlxN1laUlAtbEVXYkdqUGFIT3BxUFZFUzMwQXR6QURIaUQ3SUJZZkpVZUswLTFKVWt4a2UxU082anhuSEdkTnVJZzkzZjRkNXdKdnp6dEx1NmQ2OHJITEtGeHhRa3pacFAxeE9GbW9DNXVnZXN0UjJfczNYRnlOWHUyaGo0dDlzSkYyYw?oc=5"
+    }
+   ],
+   "_k": [
+    "c8af0c550bb1"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Business Insider",
+     "domain": "businessinsider.com",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQVE4ZGV4N0VzSWNXY2dWNjVwWVFwMmNReDNtWHI4MFVpd0JKWFZLdDJFa3BfNUNsQldDeVlxN1laUlAtbEVXYkdqUGFIT3BxUFZFUzMwQXR6QURIaUQ3SUJZZkpVZUswLTFKVWt4a2UxU082anhuSEdkTnVJZzkzZjRkNXdKdnp6dEx1NmQ2OHJITEtGeHhRa3pacFAxeE9GbW9DNXVnZXN0UjJfczNYRnlOWHUyaGo0dDlzSkYyYw?oc=5",
      "tier": 50
     }
    ]
@@ -6003,84 +6081,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "03e3ff0388ff",
-   "title": "James Marsden's Avengers Doomsday Photos 26 Years After Cyclops Debut",
-   "summary": "",
-   "published": "2026-12-18T16:26:00.000Z",
-   "updated": "2026-12-18T16:26:00.000Z",
-   "firstSeen": "2026-12-18T17:03:24.405Z",
-   "source": "Variety",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY1E0Y3lWQUY0SUJ4ZnJ3VmRvZjhQNFVmZG5scVZuUVd2MXFlbFR5V1pFWmczUUpGS1ZkTko2Q2k3QjQ0UWoxNXB0TjhUT2gzMlhDOVZBYURJOXBjM0FVNHlnN3Q1aUFPUi1Ed3dJM1lEQ3REMi1EQlVGRVA4bks4WUZ4Q2ZCRGctRWRzUHdCUHByVkNBMG0w?oc=5",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Variety",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY1E0Y3lWQUY0SUJ4ZnJ3VmRvZjhQNFVmZG5scVZuUVd2MXFlbFR5V1pFWmczUUpGS1ZkTko2Q2k3QjQ0UWoxNXB0TjhUT2gzMlhDOVZBYURJOXBjM0FVNHlnN3Q1aUFPUi1Ed3dJM1lEQ3REMi1EQlVGRVA4bks4WUZ4Q2ZCRGctRWRzUHdCUHByVkNBMG0w?oc=5"
-    }
-   ],
-   "_k": [
-    "03e3ff0388ff"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY1E0Y3lWQUY0SUJ4ZnJ3VmRvZjhQNFVmZG5scVZuUVd2MXFlbFR5V1pFWmczUUpGS1ZkTko2Q2k3QjQ0UWoxNXB0TjhUT2gzMlhDOVZBYURJOXBjM0FVNHlnN3Q1aUFPUi1Ed3dJM1lEQ3REMi1EQlVGRVA4bks4WUZ4Q2ZCRGctRWRzUHdCUHByVkNBMG0w?oc=5",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "1aa654dffb01",
-   "title": "‘Avengers: Doomsday’ Makes $75 Million From Thursday Previews—Setting A Record",
-   "summary": "",
-   "published": "2026-12-18T16:23:26.000Z",
-   "updated": "2026-12-18T16:23:26.000Z",
-   "firstSeen": "2026-12-19T02:47:08.831Z",
-   "source": "Forbes",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVkRsbzdWTDZCdHd3cXdlS2dwcGdpZ0ZmN21YdVB2Q05yTkRxSTBTSGZHVmxqQS1CLTl5NGNldUNwU0NqMVYzX04tdHBnWFFhNnpjcXZwbkIxYUY0TXV0U0RGTHE2N1RaVTFfcTdmWnRKc09rRGhkSEtkeWJDMnkyQjh2eWlnWGhqdUlKOWo4N2hpRTRGeFBBQVNTTG9rc3IybkplcW4ycHRrNXU5OW5QZ3ZqR3JTV29SblNQS2tVSzlDZU53S1E?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Forbes",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVkRsbzdWTDZCdHd3cXdlS2dwcGdpZ0ZmN21YdVB2Q05yTkRxSTBTSGZHVmxqQS1CLTl5NGNldUNwU0NqMVYzX04tdHBnWFFhNnpjcXZwbkIxYUY0TXV0U0RGTHE2N1RaVTFfcTdmWnRKc09rRGhkSEtkeWJDMnkyQjh2eWlnWGhqdUlKOWo4N2hpRTRGeFBBQVNTTG9rc3IybkplcW4ycHRrNXU5OW5QZ3ZqR3JTV29SblNQS2tVSzlDZU53S1E?oc=5"
-    }
-   ],
-   "_k": [
-    "1aa654dffb01"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Forbes",
-     "domain": "forbes.com",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVkRsbzdWTDZCdHd3cXdlS2dwcGdpZ0ZmN21YdVB2Q05yTkRxSTBTSGZHVmxqQS1CLTl5NGNldUNwU0NqMVYzX04tdHBnWFFhNnpjcXZwbkIxYUY0TXV0U0RGTHE2N1RaVTFfcTdmWnRKc09rRGhkSEtkeWJDMnkyQjh2eWlnWGhqdUlKOWo4N2hpRTRGeFBBQVNTTG9rc3IybkplcW4ycHRrNXU5OW5QZ3ZqR3JTV29SblNQS2tVSzlDZU53S1E?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6110,14 +6110,14 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 88,
-   "kept": 72
+   "read": 93,
+   "kept": 76
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 95
+   "kept": 94
   },
   {
    "name": "r/marvelstudios",
@@ -6133,7 +6133,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
@@ -6145,7 +6145,7 @@
    "name": "Variety",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 1
   }
  ]
 }
