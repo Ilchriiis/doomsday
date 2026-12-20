@@ -1,6 +1,123 @@
 {
- "generatedAt": "2026-12-20T23:07:08.702Z",
+ "generatedAt": "2026-12-20T23:47:02.925Z",
  "items": [
+  {
+   "id": "305380d79721",
+   "title": "Tom Cruise Supports ‘Dunesday’ With Cinema Double Feature: “I Am All In”",
+   "summary": "As the cinematic event of the year hits the theaters, the box office king Tom Cruise is showing his support. The 3x Golden Globe winner participated in the Dunesday opening weekend madness, posing at the entrances of Dune: Part Three and Avengers: Doomsday with his tickets in han",
+   "published": "2026-12-20T23:42:14.000Z",
+   "updated": "2026-12-20T23:42:14.000Z",
+   "firstSeen": "2026-12-20T23:47:02.925Z",
+   "source": "Deadline",
+   "link": "https://deadline.com/2026/12/tom-cruise-supports-dunesday-cinema-double-feature-1237255364/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Deadline",
+     "link": "https://deadline.com/2026/12/tom-cruise-supports-dunesday-cinema-double-feature-1237255364/"
+    }
+   ],
+   "_k": [
+    "305380d79721"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://deadline.com/2026/12/tom-cruise-supports-dunesday-cinema-double-feature-1237255364/",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "445e797cd70d",
+   "title": "New York Cinema Hilariously Re-Creates ‘Avengers: Doomsday’ Post-Credits Scene After Disney Draws Backlash From Moviegoers",
+   "summary": "Fans were upset at the revelation that the official post-credits scene would be shown only at Infinity Vision screenings, so one theater came up with an alternative.",
+   "published": "2026-12-20T23:26:47.000Z",
+   "updated": "2026-12-20T23:26:47.000Z",
+   "firstSeen": "2026-12-20T23:47:02.925Z",
+   "source": "The Hollywood Reporter",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/fake-avengers-doomsday-post-credits-scene-disney-backlash-1236781028/",
+   "label": "CONFERMATO",
+   "score": 75,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/fake-avengers-doomsday-post-credits-scene-disney-backlash-1236781028/"
+    }
+   ],
+   "_k": [
+    "445e797cd70d"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": true,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "The Hollywood Reporter",
+     "domain": "hollywoodreporter.com",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/fake-avengers-doomsday-post-credits-scene-disney-backlash-1236781028/",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "e276845eba1e",
+   "title": "Kevin Feige & Russo Brothers React To Avengers: Doomsday’s Record-Breaking Box Office",
+   "summary": "Kevin Feige and the Russo brothers have officially responded to Avengers: Doomsday's record-breaking opening weekend, celebrating the success.",
+   "published": "2026-12-20T23:17:12.000Z",
+   "updated": "2026-12-20T23:17:12.000Z",
+   "firstSeen": "2026-12-20T23:47:02.925Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-box-office-record-kevin-feige-russo-brothers-response/",
+   "label": "RUMOR",
+   "score": 52,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-box-office-record-kevin-feige-russo-brothers-response/"
+    }
+   ],
+   "_k": [
+    "e276845eba1e"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": true,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-box-office-record-kevin-feige-russo-brothers-response/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "aab4d31e8514",
    "title": "Why Avengers: Doomsday's Rotten Tomatoes Audience Score Is So Much Higher: 8 Things Fans Loved That Critics Didn't",
@@ -5988,134 +6105,6 @@
      "tier": 95
     }
    ]
-  },
-  {
-   "id": "0ac17f1c56a5",
-   "title": "Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’",
-   "summary": "",
-   "published": "2026-12-18T23:11:00.000Z",
-   "updated": "2026-12-18T23:11:35.000Z",
-   "firstSeen": "2026-12-18T23:13:37.837Z",
-   "source": "Variety",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3QteTQ4WWFobG5odFJkU3VLNnh4QThwVHJqWEdvc01sdTdSc0plSTlOVmd1NTNlMkp3Vm9JQm5vUU5ERkxXZ05VMW0yYjRSLXdwVXYzLV9ZcEtVRm5LYVlUblZvMlNJcmM5OW1uT2RneXRnSy1hVEJYbVBXX1B4WnBzWU4za1MzbkYyVzY1VGRjUGxoRDltMDNZM1B6a3V0dDhDVkNFRnRrRnNXX1YyOG5kRGs?oc=5",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "Variety",
-     "link": "https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/"
-    },
-    {
-     "name": "Variety",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3QteTQ4WWFobG5odFJkU3VLNnh4QThwVHJqWEdvc01sdTdSc0plSTlOVmd1NTNlMkp3Vm9JQm5vUU5ERkxXZ05VMW0yYjRSLXdwVXYzLV9ZcEtVRm5LYVlUblZvMlNJcmM5OW1uT2RneXRnSy1hVEJYbVBXX1B4WnBzWU4za1MzbkYyVzY1VGRjUGxoRDltMDNZM1B6a3V0dDhDVkNFRnRrRnNXX1YyOG5kRGs?oc=5"
-    }
-   ],
-   "_k": [
-    "0ac17f1c56a5",
-    "67800d5e2a1d"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/",
-     "tier": 80
-    },
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3QteTQ4WWFobG5odFJkU3VLNnh4QThwVHJqWEdvc01sdTdSc0plSTlOVmd1NTNlMkp3Vm9JQm5vUU5ERkxXZ05VMW0yYjRSLXdwVXYzLV9ZcEtVRm5LYVlUblZvMlNJcmM5OW1uT2RneXRnSy1hVEJYbVBXX1B4WnBzWU4za1MzbkYyVzY1VGRjUGxoRDltMDNZM1B6a3V0dDhDVkNFRnRrRnNXX1YyOG5kRGs?oc=5",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "6388215b8277",
-   "title": "Samuel L. Jackson on Missing 'Avengers: Doomsday' and 'Endgame': WTF",
-   "summary": "",
-   "published": "2026-12-18T23:11:00.000Z",
-   "updated": "2026-12-18T23:11:00.000Z",
-   "firstSeen": "2026-12-19T10:56:55.611Z",
-   "source": "Variety",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3QteTQ4WWFobG5odFJkU3VLNnh4QThwVHJqWEdvc01sdTdSc0plSTlOVmd1NTNlMkp3Vm9JQm5vUU5ERkxXZ05VMW0yYjRSLXdwVXYzLV9ZcEtVRm5LYVlUblZvMlNJcmM5OW1uT2RneXRnSy1hVEJYbVBXX1B4WnBzWU4za1MzbkYyVzY1VGRjUGxoRDltMDNZM1B6a3V0dDhDVkNFRnRrRnNXX1YyOG5kRGs?oc=5",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Variety",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3QteTQ4WWFobG5odFJkU3VLNnh4QThwVHJqWEdvc01sdTdSc0plSTlOVmd1NTNlMkp3Vm9JQm5vUU5ERkxXZ05VMW0yYjRSLXdwVXYzLV9ZcEtVRm5LYVlUblZvMlNJcmM5OW1uT2RneXRnSy1hVEJYbVBXX1B4WnBzWU4za1MzbkYyVzY1VGRjUGxoRDltMDNZM1B6a3V0dDhDVkNFRnRrRnNXX1YyOG5kRGs?oc=5"
-    }
-   ],
-   "_k": [
-    "6388215b8277"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3QteTQ4WWFobG5odFJkU3VLNnh4QThwVHJqWEdvc01sdTdSc0plSTlOVmd1NTNlMkp3Vm9JQm5vUU5ERkxXZ05VMW0yYjRSLXdwVXYzLV9ZcEtVRm5LYVlUblZvMlNJcmM5OW1uT2RneXRnSy1hVEJYbVBXX1B4WnBzWU4za1MzbkYyVzY1VGRjUGxoRDltMDNZM1B6a3V0dDhDVkNFRnRrRnNXX1YyOG5kRGs?oc=5",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "ef5825f89080",
-   "title": "In Just 24 Hours, ‘Avengers: Doomsday’ and ‘Dune: Part 3’ Have Demolished Box Office Expectations",
-   "summary": "The combination of Avengers: Doomsday and Dune: Part 3 has led to Regal’s biggest Thursday opening in the company’s entire history.",
-   "published": "2026-12-18T23:05:59.000Z",
-   "updated": "2026-12-18T23:05:59.000Z",
-   "firstSeen": "2026-12-18T23:13:37.837Z",
-   "source": "Collider",
-   "link": "https://collider.com/avengers-doomsday-dune-part-3-box-office-record-regal/",
-   "label": "RUMOR",
-   "score": 46,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/avengers-doomsday-dune-part-3-box-office-record-regal/"
-    }
-   ],
-   "_k": [
-    "ef5825f89080"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/avengers-doomsday-dune-part-3-box-office-record-regal/",
-     "tier": 65
-    }
-   ]
   }
  ],
  "status": [
@@ -6157,24 +6146,24 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Variety",
