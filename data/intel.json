@@ -1,6 +1,341 @@
 {
- "generatedAt": "2026-12-20T15:59:57.990Z",
+ "generatedAt": "2026-12-20T16:58:43.147Z",
  "items": [
+  {
+   "id": "f5e5d4d1aa19",
+   "title": "‘Avengers: Doomsday’ Scores Biggest Weekend Ever With $365M, Beating ‘Spider-Man: Brand New Day’",
+   "summary": "'Dune: Part Three' also drew audiences to the box office's record-setting Dunesday frame.",
+   "published": "2026-12-20T16:39:24.000Z",
+   "updated": "2026-12-20T16:39:24.000Z",
+   "firstSeen": "2026-12-20T16:58:43.147Z",
+   "source": "The Hollywood Reporter",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-record-opening-spider-man-dune-1236780889/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-record-opening-spider-man-dune-1236780889/"
+    }
+   ],
+   "_k": [
+    "f5e5d4d1aa19"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "The Hollywood Reporter",
+     "domain": "hollywoodreporter.com",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-record-opening-spider-man-dune-1236780889/",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "e3287418cc64",
+   "title": "Box Office: ‘Avengers: Doomsday’ Shatters Opening Weekend Records With $365 Million, ‘Dune 3’ Launches to $78 Million",
+   "summary": "The Avengers are rewriting box office record books… again. Over the weekend, Disney and Marvel’s “Avengers: Doomsday” delivered a staggering, unprecedented $365 million from 4,020 North American theaters. It’s the biggest debut in domestic box office history, beating the record s",
+   "published": "2026-12-20T16:38:43.000Z",
+   "updated": "2026-12-20T16:38:43.000Z",
+   "firstSeen": "2026-12-20T16:58:43.147Z",
+   "source": "Variety",
+   "link": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Variety",
+     "link": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/"
+    }
+   ],
+   "_k": [
+    "e3287418cc64"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Variety",
+     "domain": "variety.com",
+     "link": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "7a18ae8385f2",
+   "title": "Dune 3 & Avengers: Doomsday Dominate Box Office's Best Weekend In History",
+   "summary": "During Dunesday weekend, Dune: Part Three and Avengers: Doomsday dominate the charts and push the domestic box office to its best weekend ever.",
+   "published": "2026-12-20T16:36:20.000Z",
+   "updated": "2026-12-20T16:36:20.000Z",
+   "firstSeen": "2026-12-20T16:58:43.147Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/domestic-box-office-chart-report-dune-part-three-avengers-doomsday/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/domestic-box-office-chart-report-dune-part-three-avengers-doomsday/"
+    }
+   ],
+   "_k": [
+    "7a18ae8385f2"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/domestic-box-office-chart-report-dune-part-three-avengers-doomsday/",
+     "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "4e9f7a1fa95d",
+   "title": "Avengers: Doomsday Box Office Debut Shrinks, Could Miss Out On All-Time Record",
+   "summary": "Avengers: Doomsday was expected to earn the biggest domestic debut of all time, but its box office debut projections are dropping on Sunday.",
+   "published": "2026-12-20T16:31:36.000Z",
+   "updated": "2026-12-20T16:31:36.000Z",
+   "firstSeen": "2026-12-20T16:58:43.147Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-box-office-opening-weekend-domestic-result-update/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-box-office-opening-weekend-domestic-result-update/"
+    }
+   ],
+   "_k": [
+    "4e9f7a1fa95d"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-box-office-opening-weekend-domestic-result-update/",
+     "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "85a61a57c040",
+   "title": "‘Avengers: Doomsday’ Has Already Crossed $101M At Overseas Box Office",
+   "summary": "",
+   "published": "2026-12-17T17:46:00.000Z",
+   "updated": "2026-12-20T16:30:00.000Z",
+   "firstSeen": "2026-12-17T17:59:21.812Z",
+   "source": "Deadline",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 2,
+   "sources": [
+    {
+     "name": "Deadline",
+     "link": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/"
+    },
+    {
+     "name": "Deadline",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5"
+    }
+   ],
+   "_k": [
+    "85a61a57c040",
+    "7aaa17e9130f"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
+     "tier": 80
+    },
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "01e25037d134",
+   "title": "'Avengers: Doomsday’ Officially Grosses Nearly $1 Billion at the Box Office",
+   "summary": "Marvel’s Avengers: Doomsday officially crosses nearly $1 billion at the worldwide box office in its opening weekend despite mixed reviews.",
+   "published": "2026-12-20T16:26:22.000Z",
+   "updated": "2026-12-20T16:26:22.000Z",
+   "firstSeen": "2026-12-20T16:58:43.147Z",
+   "source": "Collider",
+   "link": "https://collider.com/avengers-doomsday-1-billion-global-box-office-opening-weekend/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/avengers-doomsday-1-billion-global-box-office-opening-weekend/"
+    }
+   ],
+   "_k": [
+    "01e25037d134"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": true,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/avengers-doomsday-1-billion-global-box-office-opening-weekend/",
+     "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "674d45ed77eb",
+   "title": "'Avengers: Doomsday' Conquers All-Time Preview Record With $72M+; 'Dune 3' At $19M+",
+   "summary": "",
+   "published": "2026-12-18T04:48:00.000Z",
+   "updated": "2026-12-20T16:17:00.000Z",
+   "firstSeen": "2026-12-18T05:26:12.584Z",
+   "source": "Deadline",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB?oc=5",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 2,
+   "sources": [
+    {
+     "name": "Deadline",
+     "link": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/"
+    },
+    {
+     "name": "Deadline",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB?oc=5"
+    }
+   ],
+   "_k": [
+    "674d45ed77eb",
+    "53292dad625a",
+    "b1890e7a9db4"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
+     "tier": 80
+    },
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB?oc=5",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "8c6db6876111",
+   "title": "‘Avengers: Doomsday’ $365M U.S. Opening Record, $975M WW 2nd Best; 'Dune 3' Opens To $181M WW",
+   "summary": "",
+   "published": "2026-12-20T16:17:00.000Z",
+   "updated": "2026-12-20T16:17:00.000Z",
+   "firstSeen": "2026-12-20T16:58:43.147Z",
+   "source": "Deadline",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB?oc=5",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Deadline",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB?oc=5"
+    }
+   ],
+   "_k": [
+    "8c6db6876111"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB?oc=5",
+     "tier": 80
+    }
+   ]
+  },
   {
    "id": "779b715f33e0",
    "title": "Every Incursion That's Happened In The MCU, Including Avengers: Doomsday",
@@ -782,56 +1117,6 @@
    ]
   },
   {
-   "id": "85a61a57c040",
-   "title": "‘Avengers: Doomsday’ Has Already Crossed $101M At Overseas Box Office",
-   "summary": "",
-   "published": "2026-12-17T17:46:00.000Z",
-   "updated": "2026-12-19T19:00:00.000Z",
-   "firstSeen": "2026-12-17T17:59:21.812Z",
-   "source": "Deadline",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "Deadline",
-     "link": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/"
-    },
-    {
-     "name": "Deadline",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5"
-    }
-   ],
-   "_k": [
-    "85a61a57c040",
-    "7aaa17e9130f"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
-     "tier": 80
-    },
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5",
-     "tier": 80
-    }
-   ]
-  },
-  {
    "id": "c7c40f115820",
    "title": "Box Office Global: 'Avengers: Doomsday' Currently Counts $533M+ WW",
    "summary": "",
@@ -1552,57 +1837,6 @@
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-doomsday-box-office-domestic-opening-friday-record/",
      "tier": 60
-    }
-   ]
-  },
-  {
-   "id": "674d45ed77eb",
-   "title": "'Avengers: Doomsday' Conquers All-Time Preview Record With $72M+; 'Dune 3' At $19M+",
-   "summary": "",
-   "published": "2026-12-18T04:48:00.000Z",
-   "updated": "2026-12-19T16:20:00.000Z",
-   "firstSeen": "2026-12-18T05:26:12.584Z",
-   "source": "Deadline",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB?oc=5",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "Deadline",
-     "link": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/"
-    },
-    {
-     "name": "Deadline",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB?oc=5"
-    }
-   ],
-   "_k": [
-    "674d45ed77eb",
-    "53292dad625a",
-    "b1890e7a9db4"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
-     "tier": 80
-    },
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB?oc=5",
-     "tier": 80
     }
    ]
   },
@@ -5826,251 +6060,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "7320a28590b9",
-   "title": "‘Avengers: Doomsday’ review: Is this the end?",
-   "summary": "",
-   "published": "2026-12-18T18:00:00.000Z",
-   "updated": "2026-12-18T18:00:00.000Z",
-   "firstSeen": "2026-12-18T18:17:42.710Z",
-   "source": "The Catholic Times",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONXctZFZDa1I3cFh2N0FQN0FyLTdNclAwTTZVcmktVUQwN0ZUaTVCQUxzNWZhN01xdFczRHFob1MxZEtiY3NkUGs0SlpFOURuV3pjblJCa1VuaXNsSkhOSkdwTUtKOE5ER3NHWEd4d3lBMEE1QUpvRWh4WjZCV25PNDFIZ0VBRWFIUm9v?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "The Catholic Times",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONXctZFZDa1I3cFh2N0FQN0FyLTdNclAwTTZVcmktVUQwN0ZUaTVCQUxzNWZhN01xdFczRHFob1MxZEtiY3NkUGs0SlpFOURuV3pjblJCa1VuaXNsSkhOSkdwTUtKOE5ER3NHWEd4d3lBMEE1QUpvRWh4WjZCV25PNDFIZ0VBRWFIUm9v?oc=5"
-    }
-   ],
-   "_k": [
-    "7320a28590b9"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "The Catholic Times",
-     "domain": "catholictimescolumbus.org",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONXctZFZDa1I3cFh2N0FQN0FyLTdNclAwTTZVcmktVUQwN0ZUaTVCQUxzNWZhN01xdFczRHFob1MxZEtiY3NkUGs0SlpFOURuV3pjblJCa1VuaXNsSkhOSkdwTUtKOE5ER3NHWEd4d3lBMEE1QUpvRWh4WjZCV25PNDFIZ0VBRWFIUm9v?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "0bcbc493bedb",
-   "title": "Avengers: Doomsday Earns Back More Than Half Its Budget 1 Day Into Dunesday Weekend",
-   "summary": "At the beginning of Dunesday weekend, Avengers: Doomsday hits a huge global box office milestone, making back more than half its reported budget.",
-   "published": "2026-12-18T17:59:40.000Z",
-   "updated": "2026-12-18T17:59:40.000Z",
-   "firstSeen": "2026-12-18T18:17:42.710Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-box-office-300-million-global-milestone/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-box-office-300-million-global-milestone/"
-    }
-   ],
-   "_k": [
-    "0bcbc493bedb"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-box-office-300-million-global-milestone/",
-     "tier": 60
-    }
-   ]
-  },
-  {
-   "id": "8921c9b734ce",
-   "title": "‘Avengers: Doomsday’ Summons Record $75M in Previews, Besting ‘Spider-Man: Brand New Day’",
-   "summary": "'Dune: Part Three' notched $20 million in Thursday previews as the two films power the box office's supercharged Dunesday weekend.",
-   "published": "2026-12-18T16:28:02.000Z",
-   "updated": "2026-12-18T17:49:45.000Z",
-   "firstSeen": "2026-12-18T17:03:24.405Z",
-   "source": "The Hollywood Reporter",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-previews-record-dune-1236780067/",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-previews-record-dune-1236780067/"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ2FVeDVqdzNEU20ydmx4bEM0blZDcDA3SnBXVXNZYVpjUWJtcFJvcTQxOWdMQ3l2QlRyekZwa0FzZndDUEM3OWljc1E0X181VWhaeExoMnMwZXQ0N0hrcW1la2ROQXZqYWRVNWEyYVB3emxkMW9ocURNazFoMjhuMm9EQl9PM19oci1CVG5LN003dV9VU2s5OFRXaDNBMlk2eERWQURFdjZoM2c2bWpFSkpLcFM1eWcwZFhhWmhR?oc=5"
-    }
-   ],
-   "_k": [
-    "8921c9b734ce",
-    "cbb158577c22"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "The Hollywood Reporter",
-     "domain": "hollywoodreporter.com",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-previews-record-dune-1236780067/",
-     "tier": 80
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "domain": "hollywoodreporter.com",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ2FVeDVqdzNEU20ydmx4bEM0blZDcDA3SnBXVXNZYVpjUWJtcFJvcTQxOWdMQ3l2QlRyekZwa0FzZndDUEM3OWljc1E0X181VWhaeExoMnMwZXQ0N0hrcW1la2ROQXZqYWRVNWEyYVB3emxkMW9ocURNazFoMjhuMm9EQl9PM19oci1CVG5LN003dV9VU2s5OFRXaDNBMlk2eERWQURFdjZoM2c2bWpFSkpLcFM1eWcwZFhhWmhR?oc=5",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "eaa0e0470998",
-   "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
-   "summary": "",
-   "published": "2026-12-18T17:34:21.000Z",
-   "updated": "2026-12-18T17:34:21.000Z",
-   "firstSeen": "2026-12-18T19:16:57.574Z",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRHp0RXJ0U1JndGNQTXlOLVpMUGc3cy1lOW5EdGNfRHBaNGZCb0FhbFNQeU42NzFvSGtSLWxmRVZTc3FtN2FVUldES3JNSDhXMnVEWFNLRE9sWlYxNzFxYVp6M0JCTURvLUtVbkMwbXR3MjQ3V0hSRTl0WkFaS1FCTlFtVFd4MUE0MHFIcVRGblRsTVHSAZgBQVVfeXFMTndzOWI2WHJXNTBubUt2eE5vaE5uYmNmU3dJWUllbXc5YjE0MmptMDZ2Q3F3Yldxckg1OVlmdWhMMkxZU1B2Z1BLbVVmYzVxellUTWFoUDlNNEVzdDROV0hqeFFGbHN1VW5FbUNtRGJyczg3clNnWTF4SHU3dkVRVFJBd2h6Slp4anZrTzFfaEVlNEtqa2R4OWU?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "CNBC",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRHp0RXJ0U1JndGNQTXlOLVpMUGc3cy1lOW5EdGNfRHBaNGZCb0FhbFNQeU42NzFvSGtSLWxmRVZTc3FtN2FVUldES3JNSDhXMnVEWFNLRE9sWlYxNzFxYVp6M0JCTURvLUtVbkMwbXR3MjQ3V0hSRTl0WkFaS1FCTlFtVFd4MUE0MHFIcVRGblRsTVHSAZgBQVVfeXFMTndzOWI2WHJXNTBubUt2eE5vaE5uYmNmU3dJWUllbXc5YjE0MmptMDZ2Q3F3Yldxckg1OVlmdWhMMkxZU1B2Z1BLbVVmYzVxellUTWFoUDlNNEVzdDROV0hqeFFGbHN1VW5FbUNtRGJyczg3clNnWTF4SHU3dkVRVFJBd2h6Slp4anZrTzFfaEVlNEtqa2R4OWU?oc=5"
-    }
-   ],
-   "_k": [
-    "eaa0e0470998"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "CNBC",
-     "domain": "cnbc.com",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRHp0RXJ0U1JndGNQTXlOLVpMUGc3cy1lOW5EdGNfRHBaNGZCb0FhbFNQeU42NzFvSGtSLWxmRVZTc3FtN2FVUldES3JNSDhXMnVEWFNLRE9sWlYxNzFxYVp6M0JCTURvLUtVbkMwbXR3MjQ3V0hSRTl0WkFaS1FCTlFtVFd4MUE0MHFIcVRGblRsTVHSAZgBQVVfeXFMTndzOWI2WHJXNTBubUt2eE5vaE5uYmNmU3dJWUllbXc5YjE0MmptMDZ2Q3F3Yldxckg1OVlmdWhMMkxZU1B2Z1BLbVVmYzVxellUTWFoUDlNNEVzdDROV0hqeFFGbHN1VW5FbUNtRGJyczg3clNnWTF4SHU3dkVRVFJBd2h6Slp4anZrTzFfaEVlNEtqa2R4OWU?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "f24d2e2f79fe",
-   "title": "“Avengers: Doomsday” – le collezioni dedicate al nuovo film Marvel Studios",
-   "summary": "",
-   "published": "2026-12-18T17:30:20.000Z",
-   "updated": "2026-12-18T17:30:20.000Z",
-   "firstSeen": "2026-12-18T17:40:19.360Z",
-   "source": "The Soundcheck",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRG8za29Wa2dERWxKNmN5OWRCRG9hY3ZkSkhlRVVXbTd5SVFJN1lfTGNFSWF5WlhDakZoN21yMjctc2UxMGhZTmNrUTYyc2ZYRmItTzZpX01Xb2FvdFViY0lITGxES3RmYkJMUXc4dXN5aEdJNk9jWXI0bHVSODBBX0d0SXQ2aG9yWGxkalZCV05Ib1I0TEpuR0ZRSDhNbXZNaGZ3YnNzTXBrUQ?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "The Soundcheck",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRG8za29Wa2dERWxKNmN5OWRCRG9hY3ZkSkhlRVVXbTd5SVFJN1lfTGNFSWF5WlhDakZoN21yMjctc2UxMGhZTmNrUTYyc2ZYRmItTzZpX01Xb2FvdFViY0lITGxES3RmYkJMUXc4dXN5aEdJNk9jWXI0bHVSODBBX0d0SXQ2aG9yWGxkalZCV05Ib1I0TEpuR0ZRSDhNbXZNaGZ3YnNzTXBrUQ?oc=5"
-    }
-   ],
-   "_k": [
-    "f24d2e2f79fe"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "The Soundcheck",
-     "domain": "thesoundcheck.it",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRG8za29Wa2dERWxKNmN5OWRCRG9hY3ZkSkhlRVVXbTd5SVFJN1lfTGNFSWF5WlhDakZoN21yMjctc2UxMGhZTmNrUTYyc2ZYRmItTzZpX01Xb2FvdFViY0lITGxES3RmYkJMUXc4dXN5aEdJNk9jWXI0bHVSODBBX0d0SXQ2aG9yWGxkalZCV05Ib1I0TEpuR0ZRSDhNbXZNaGZ3YnNzTXBrUQ?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "4e65abbe8b28",
-   "title": "‘Avengers: Doomsday’ Currently Lording Over $318M+ At Global Box Office",
-   "summary": "",
-   "published": "2026-12-18T17:25:00.000Z",
-   "updated": "2026-12-18T17:25:00.000Z",
-   "firstSeen": "2026-12-18T18:17:42.710Z",
-   "source": "Deadline",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Deadline",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5"
-    }
-   ],
-   "_k": [
-    "4e65abbe8b28"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5",
-     "tier": 80
-    }
-   ]
   }
  ],
  "status": [
@@ -6083,13 +6072,13 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Google News EN",
@@ -6100,8 +6089,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 89,
-   "kept": 74
+   "read": 88,
+   "kept": 73
   },
   {
    "name": "Google News IT",
@@ -6112,12 +6101,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
@@ -6129,13 +6118,13 @@
    "name": "The Hollywood Reporter",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Variety",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   }
  ]
 }
