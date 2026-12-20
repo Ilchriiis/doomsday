@@ -1,26 +1,148 @@
 {
- "generatedAt": "2026-12-20T22:09:18.460Z",
+ "generatedAt": "2026-12-20T23:07:08.702Z",
  "items": [
   {
-   "id": "e4f8776f163b",
-   "title": "‘Avengers: Doomsday’: All The Box Office Records Broken & Milestones",
-   "summary": "Disney/Marvel Studio’s Avengers: Doomsday was bound to break records in its assembly of the Avengers, the Fantastic Four, the Thunderbolts and the X-Men in a multiverse war against Dr. Doom. Here’s what we currently have and note we’ll be updating and adjusting as it goes along. ",
-   "published": "2026-12-20T22:00:12.000Z",
-   "updated": "2026-12-20T22:00:12.000Z",
-   "firstSeen": "2026-12-20T22:09:18.460Z",
+   "id": "aab4d31e8514",
+   "title": "Why Avengers: Doomsday's Rotten Tomatoes Audience Score Is So Much Higher: 8 Things Fans Loved That Critics Didn't",
+   "summary": "Avengers: Doomsday's audience score on Rotten Tomatoes is much higher than critics', so here are the biggest reasons audiences clearly loved it more.",
+   "published": "2026-12-20T22:55:36.000Z",
+   "updated": "2026-12-20T22:55:36.000Z",
+   "firstSeen": "2026-12-20T23:07:08.702Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-rotten-tomatoes-audience-score-critics-divide-explained/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-rotten-tomatoes-audience-score-critics-divide-explained/"
+    }
+   ],
+   "_k": [
+    "aab4d31e8514"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-rotten-tomatoes-audience-score-critics-divide-explained/",
+     "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "dfb3aab9babf",
+   "title": "‘Doomsday’ Success: Marvel Boss Gives Shoutout To Theater Workers As “Heroes Behind The Scenes,” Congrats ‘Dune 3’; Russo Brothers Thank Fans",
+   "summary": "When you’re building to a milestone box office opening weekend, it takes a village. From crew, to studio executives to even every person working around the clock at every cinema on each continent. All of this wasn’t lost on Marvel Studios President and Producer Kevin Feige and Av",
+   "published": "2026-12-20T22:33:02.000Z",
+   "updated": "2026-12-20T22:33:02.000Z",
+   "firstSeen": "2026-12-20T23:07:08.702Z",
    "source": "Deadline",
-   "link": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+   "link": "https://deadline.com/2026/12/doomsday-kevin-feige-russo-brothers-theater-workers-1237255355/",
    "label": "RUMOR",
    "score": 56,
    "sourcesCount": 1,
    "sources": [
     {
      "name": "Deadline",
-     "link": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/"
+     "link": "https://deadline.com/2026/12/doomsday-kevin-feige-russo-brothers-theater-workers-1237255355/"
     }
    ],
    "_k": [
-    "e4f8776f163b"
+    "dfb3aab9babf"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://deadline.com/2026/12/doomsday-kevin-feige-russo-brothers-theater-workers-1237255355/",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "b0bf8165ad8f",
+   "title": "Avengers: Doomsday Reviewed By Marvel Comics Writers",
+   "summary": "Even Marvel writers are divided on Avengers: Doomsday, with some loving it and others calling it an uneven entry in the MCU canon.",
+   "published": "2026-12-20T22:14:56.000Z",
+   "updated": "2026-12-20T22:14:56.000Z",
+   "firstSeen": "2026-12-20T23:07:08.702Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-marvel-comics-writers-review/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-marvel-comics-writers-review/"
+    }
+   ],
+   "_k": [
+    "b0bf8165ad8f"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-marvel-comics-writers-review/",
+     "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "e4f8776f163b",
+   "title": "‘Avengers: Doomsday’: All The Box Office Records Broken & Milestones",
+   "summary": "",
+   "published": "2026-12-20T22:00:00.000Z",
+   "updated": "2026-12-20T22:00:12.000Z",
+   "firstSeen": "2026-12-20T22:09:18.460Z",
+   "source": "Deadline",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQVRUWGx6ZjhVd0E2SUZISzF3Tl9uS2RpQUM0TzVTMk5NbVd1aXE4VnNpZFRwR2JMX2pwSjBKYzlUQkh2Y1hrS0tPWnN5Q0U3dUVFT29pSlJXMEhqX0czSEpDdndpaEQtYkdTa0Q3b3RfTGZxUFJRbDJBcDk4anhsQ3RiYw?oc=5",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 2,
+   "sources": [
+    {
+     "name": "Deadline",
+     "link": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/"
+    },
+    {
+     "name": "Deadline",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQVRUWGx6ZjhVd0E2SUZISzF3Tl9uS2RpQUM0TzVTMk5NbVd1aXE4VnNpZFRwR2JMX2pwSjBKYzlUQkh2Y1hrS0tPWnN5Q0U3dUVFT29pSlJXMEhqX0czSEpDdndpaEQtYkdTa0Q3b3RfTGZxUFJRbDJBcDk4anhsQ3RiYw?oc=5"
+    }
+   ],
+   "_k": [
+    "e4f8776f163b",
+    "4cf415b588f8"
    ],
    "_t": 80,
    "_f": {
@@ -36,6 +158,12 @@
      "name": "Deadline",
      "domain": "deadline.com",
      "link": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+     "tier": 80
+    },
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQVRUWGx6ZjhVd0E2SUZISzF3Tl9uS2RpQUM0TzVTMk5NbVd1aXE4VnNpZFRwR2JMX2pwSjBKYzlUQkh2Y1hrS0tPWnN5Q0U3dUVFT29pSlJXMEhqX0czSEpDdndpaEQtYkdTa0Q3b3RfTGZxUFJRbDJBcDk4anhsQ3RiYw?oc=5",
      "tier": 80
     }
    ]
@@ -659,6 +787,45 @@
    ]
   },
   {
+   "id": "0c0e96880a8c",
+   "title": "7 ways in which Avengers: Doomsday could have been improved",
+   "summary": "",
+   "published": "2026-12-20T18:00:01.000Z",
+   "updated": "2026-12-20T18:00:01.000Z",
+   "firstSeen": "2026-12-20T23:07:08.702Z",
+   "source": "Winter is Coming",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeFpBUERTOExoZXZHdm9vSWlRZ3hBQi1WQjJ6TEQxaUZxclJTaTB5Y1ROaTZFTC1MWWcyZ1dleW85TGYxZVdKaFI2dXNsOGJDUGNGQjNHX01wMENZUkJoOXRvS1dtSkdFQ0ItZjM0N0xmZjFqN2NwRkItcjI3aEJKcS1B?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Winter is Coming",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeFpBUERTOExoZXZHdm9vSWlRZ3hBQi1WQjJ6TEQxaUZxclJTaTB5Y1ROaTZFTC1MWWcyZ1dleW85TGYxZVdKaFI2dXNsOGJDUGNGQjNHX01wMENZUkJoOXRvS1dtSkdFQ0ItZjM0N0xmZjFqN2NwRkItcjI3aEJKcS1B?oc=5"
+    }
+   ],
+   "_k": [
+    "0c0e96880a8c"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Winter is Coming",
+     "domain": "winteriscoming.net",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeFpBUERTOExoZXZHdm9vSWlRZ3hBQi1WQjJ6TEQxaUZxclJTaTB5Y1ROaTZFTC1MWWcyZ1dleW85TGYxZVdKaFI2dXNsOGJDUGNGQjNHX01wMENZUkJoOXRvS1dtSkdFQ0ItZjM0N0xmZjFqN2NwRkItcjI3aEJKcS1B?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "d2cdfbfd9cd4",
    "title": "Avengers: Doomsday's 12 Best Quotes, Ranked",
    "summary": "The best Avengers: Doomsday quotes capture its biggest confrontations, funniest exchanges, emotional moments, and Doctor Doom's arrival.",
@@ -1255,7 +1422,8 @@
     }
    ],
    "_k": [
-    "65706a7562f0"
+    "65706a7562f0",
+    "3f02a1c4017f"
    ],
    "_t": 80,
    "_f": {
@@ -5948,162 +6116,6 @@
      "tier": 65
     }
    ]
-  },
-  {
-   "id": "9f230ddc152c",
-   "title": "'Avengers: Doomsday' Biggest Questions Before 'Secret Wars'",
-   "summary": "",
-   "published": "2026-12-18T23:00:00.000Z",
-   "updated": "2026-12-18T23:00:00.000Z",
-   "firstSeen": "2026-12-19T00:58:30.895Z",
-   "source": "Deadline",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSXQ3S3ZxMVVtSGlFVk1vSGszNms5Q0NoZUU1T0UyZnlFNmxnemxiX3JXNUlaU0g0clJwOWNPckQwWUhGUGJaUGI0MVU4Y1lzQ2lLN0N0TlRZazlTQTBzV01hc1E0UlpONkF4WW0yZkNCRDA5b1hFc2d3X2dEMlVoZzhzUFRsM3hBRmc?oc=5",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Deadline",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSXQ3S3ZxMVVtSGlFVk1vSGszNms5Q0NoZUU1T0UyZnlFNmxnemxiX3JXNUlaU0g0clJwOWNPckQwWUhGUGJaUGI0MVU4Y1lzQ2lLN0N0TlRZazlTQTBzV01hc1E0UlpONkF4WW0yZkNCRDA5b1hFc2d3X2dEMlVoZzhzUFRsM3hBRmc?oc=5"
-    }
-   ],
-   "_k": [
-    "9f230ddc152c"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSXQ3S3ZxMVVtSGlFVk1vSGszNms5Q0NoZUU1T0UyZnlFNmxnemxiX3JXNUlaU0g0clJwOWNPckQwWUhGUGJaUGI0MVU4Y1lzQ2lLN0N0TlRZazlTQTBzV01hc1E0UlpONkF4WW0yZkNCRDA5b1hFc2d3X2dEMlVoZzhzUFRsM3hBRmc?oc=5",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "ad996fd795b7",
-   "title": "How Editor Jeffrey Ford Shaped ‘Avengers: Doomsday’",
-   "summary": "",
-   "published": "2026-12-18T22:54:10.000Z",
-   "updated": "2026-12-18T22:54:10.000Z",
-   "firstSeen": "2026-12-20T09:03:24.320Z",
-   "source": "Marvel.com",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdWNqV1pvaGJVdVZMTEJFNkxaMzZwdVhFQXF3V2hwWVVER0hyd3MwRWdkOFFCZnRhZFFkRVE0ZGR2QWJrS1EySjVXZ0VHMlNSUEhweVVjeTc4S2RJN255c0pKNU81U0IzbWhoVEotTXRwQ3BEOXhwRWhqVXJRYlFqSzlR?oc=5",
-   "label": "CONFERMATO",
-   "score": 90,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Marvel.com",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdWNqV1pvaGJVdVZMTEJFNkxaMzZwdVhFQXF3V2hwWVVER0hyd3MwRWdkOFFCZnRhZFFkRVE0ZGR2QWJrS1EySjVXZ0VHMlNSUEhweVVjeTc4S2RJN255c0pKNU81U0IzbWhoVEotTXRwQ3BEOXhwRWhqVXJRYlFqSzlR?oc=5"
-    }
-   ],
-   "_k": [
-    "ad996fd795b7"
-   ],
-   "_t": 95,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": true,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Marvel.com",
-     "domain": "marvel.com",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdWNqV1pvaGJVdVZMTEJFNkxaMzZwdVhFQXF3V2hwWVVER0hyd3MwRWdkOFFCZnRhZFFkRVE0ZGR2QWJrS1EySjVXZ0VHMlNSUEhweVVjeTc4S2RJN255c0pKNU81U0IzbWhoVEotTXRwQ3BEOXhwRWhqVXJRYlFqSzlR?oc=5",
-     "tier": 95
-    }
-   ]
-  },
-  {
-   "id": "03a2531194f5",
-   "title": "I didn’t hate Avengers: Doomsday. Though I understand why a lot of critics did.",
-   "summary": "",
-   "published": "2026-12-18T22:53:53.000Z",
-   "updated": "2026-12-18T22:53:53.000Z",
-   "firstSeen": "2026-12-19T02:47:08.831Z",
-   "source": "Substack",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41RmNpZzNhdzFzMUZreEhQLTJNMXpENzAtekc4OTVUaDZZSU9LSFliR09mSHhod0NUX3Z2VG1BVmF1Tzl2ZDItR3ROSWpVY1AtNmhqN3dwWkN6OWk3SWY1VTR4R3dqQXh5SkdpWGZQUmI0dDU0WUFsSnE0em4?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Substack",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41RmNpZzNhdzFzMUZreEhQLTJNMXpENzAtekc4OTVUaDZZSU9LSFliR09mSHhod0NUX3Z2VG1BVmF1Tzl2ZDItR3ROSWpVY1AtNmhqN3dwWkN6OWk3SWY1VTR4R3dqQXh5SkdpWGZQUmI0dDU0WUFsSnE0em4?oc=5"
-    }
-   ],
-   "_k": [
-    "03a2531194f5"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Substack",
-     "domain": "ericdeggans.substack.com",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41RmNpZzNhdzFzMUZreEhQLTJNMXpENzAtekc4OTVUaDZZSU9LSFliR09mSHhod0NUX3Z2VG1BVmF1Tzl2ZDItR3ROSWpVY1AtNmhqN3dwWkN6OWk3SWY1VTR4R3dqQXh5SkdpWGZQUmI0dDU0WUFsSnE0em4?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "138afc534d27",
-   "title": "Avengers: Doomsday Spoiler-Free Review: I Saw It Twice In 24 Hours, It’s Awesome",
-   "summary": "",
-   "published": "2026-12-18T22:53:21.000Z",
-   "updated": "2026-12-18T22:53:21.000Z",
-   "firstSeen": "2026-12-19T09:40:21.908Z",
-   "source": "Cosmic Book News",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2TXB6SWUyNkQxdnMtMXRWUTdmOFQzeWpSU0VGWERWQ2ZHMGdKUHgzYlFmQm5oS0dpWXdlZXZrblloMVJQbUxtOUFna1dXQ2JT?oc=5",
-   "label": "LEAK",
-   "score": 31,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Cosmic Book News",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2TXB6SWUyNkQxdnMtMXRWUTdmOFQzeWpSU0VGWERWQ2ZHMGdKUHgzYlFmQm5oS0dpWXdlZXZrblloMVJQbUxtOUFna1dXQ2JT?oc=5"
-    }
-   ],
-   "_k": [
-    "138afc534d27"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Cosmic Book News",
-     "domain": "cosmicbook.news",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2TXB6SWUyNkQxdnMtMXRWUTdmOFQzeWpSU0VGWERWQ2ZHMGdKUHgzYlFmQm5oS0dpWXdlZXZrblloMVJQbUxtOUFna1dXQ2JT?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6116,7 +6128,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 0
   },
   {
    "name": "Deadline",
@@ -6134,13 +6146,13 @@
    "name": "Google News EN leak",
    "ok": true,
    "read": 81,
-   "kept": 67
+   "kept": 66
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 94
+   "kept": 93
   },
   {
    "name": "r/marvelstudios",
@@ -6156,7 +6168,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 2
   },
   {
    "name": "The Hollywood Reporter",
@@ -6168,7 +6180,7 @@
    "name": "Variety",
    "ok": true,
    "read": 10,
-   "kept": 4
+   "kept": 3
   }
  ]
 }
