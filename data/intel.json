@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:15:30.112Z",
+ "generatedAt": "2026-12-20T14:21:52.433Z",
  "items": [
   {
    "id": "f8eec8179feb",
@@ -5597,7 +5597,7 @@
    "id": "f9e8c2aa4688",
    "title": "'Avengers: Doomsday' is here: Everything to know about the film - ABC News",
    "summary": "",
-   "published": "2026-12-18T15:04:11.000Z",
+   "published": "2026-12-18T08:00:00.000Z",
    "updated": "2026-12-18T18:09:33.000Z",
    "firstSeen": "2026-12-18T22:38:34.117Z",
    "source": "ABC News - Breaking News, Latest News and Videos",
@@ -6111,8 +6111,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 90,
-   "kept": 76
+   "read": 93,
+   "kept": 77
   },
   {
    "name": "Google News IT",
@@ -6123,12 +6123,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
