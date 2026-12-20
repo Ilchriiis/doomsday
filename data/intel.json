@@ -1,6 +1,123 @@
 {
- "generatedAt": "2026-12-20T21:20:00.601Z",
+ "generatedAt": "2026-12-20T22:09:18.460Z",
  "items": [
+  {
+   "id": "e4f8776f163b",
+   "title": "‘Avengers: Doomsday’: All The Box Office Records Broken & Milestones",
+   "summary": "Disney/Marvel Studio’s Avengers: Doomsday was bound to break records in its assembly of the Avengers, the Fantastic Four, the Thunderbolts and the X-Men in a multiverse war against Dr. Doom. Here’s what we currently have and note we’ll be updating and adjusting as it goes along. ",
+   "published": "2026-12-20T22:00:12.000Z",
+   "updated": "2026-12-20T22:00:12.000Z",
+   "firstSeen": "2026-12-20T22:09:18.460Z",
+   "source": "Deadline",
+   "link": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Deadline",
+     "link": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/"
+    }
+   ],
+   "_k": [
+    "e4f8776f163b"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "036336ef63c5",
+   "title": "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’",
+   "summary": "“Avengers: Doomsday” co-directors Joe and Anthony Russo may have helmed the film responsible for delivering the biggest domestic debut of all time, but according to some of the Marvel superhero epic’s stars, the two aren’t above behaving like any other non-famous siblings. In a r",
+   "published": "2026-12-20T21:47:02.000Z",
+   "updated": "2026-12-20T21:47:02.000Z",
+   "firstSeen": "2026-12-20T22:09:18.460Z",
+   "source": "Variety",
+   "link": "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Variety",
+     "link": "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/"
+    }
+   ],
+   "_k": [
+    "036336ef63c5"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Variety",
+     "domain": "variety.com",
+     "link": "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "bd5013cef564",
+   "title": "‘Avengers: Doomsday’ Is A Mess And I Liked It More Than ‘Endgame’",
+   "summary": "",
+   "published": "2026-12-20T21:03:45.000Z",
+   "updated": "2026-12-20T21:03:45.000Z",
+   "firstSeen": "2026-12-20T22:09:18.460Z",
+   "source": "Forbes",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUFFZX1dxZkluQkhPbVhJT1dUcFpVbS1SODJNdGFORmotSXVtZGQxZzl1MTJEOEd5anVKZTJPYUlOVWpyYU9aVlhuejVFRVJ4eDZVdGhvOE1TMWhIdlNyaDQwMXlucFd1ejFzQnBnRE9paTFnQzNYSGFta2oxekJKTjJsZ0RqX0ZRbkxncWtHTEkwOV8zMkp0eElR?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Forbes",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUFFZX1dxZkluQkhPbVhJT1dUcFpVbS1SODJNdGFORmotSXVtZGQxZzl1MTJEOEd5anVKZTJPYUlOVWpyYU9aVlhuejVFRVJ4eDZVdGhvOE1TMWhIdlNyaDQwMXlucFd1ejFzQnBnRE9paTFnQzNYSGFta2oxekJKTjJsZ0RqX0ZRbkxncWtHTEkwOV8zMkp0eElR?oc=5"
+    }
+   ],
+   "_k": [
+    "bd5013cef564"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Forbes",
+     "domain": "forbes.com",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUFFZX1dxZkluQkhPbVhJT1dUcFpVbS1SODJNdGFORmotSXVtZGQxZzl1MTJEOEd5anVKZTJPYUlOVWpyYU9aVlhuejVFRVJ4eDZVdGhvOE1TMWhIdlNyaDQwMXlucFd1ejFzQnBnRE9paTFnQzNYSGFta2oxekJKTjJsZ0RqX0ZRbkxncWtHTEkwOV8zMkp0eElR?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "b80931caa1d7",
    "title": "2 Years Later, Chris Evans’ $250 Million Fantasy Adventure Is Winning on Prime Video",
@@ -292,6 +409,45 @@
      "name": "Variety",
      "domain": "variety.com",
      "link": "https://variety.com/2026/film/news/avengers-doomsday-marvel-fans-rotten-tomatoes-reactions-1236980603/",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "7a541aa7427d",
+   "title": "'Avengers: Doomsday' Fans React to MCU's Lowest Rotten Tomatoes Score",
+   "summary": "",
+   "published": "2026-12-20T19:23:00.000Z",
+   "updated": "2026-12-20T19:23:00.000Z",
+   "firstSeen": "2026-12-20T22:09:18.460Z",
+   "source": "Variety",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTUNIVXNYc3hfdTR1NFNYRjZRTjV3LUVLanFIbVVyR1RLYkRtNFhPVG9ISG9kc2E1eUN3ZllQOXBNRlczQXpMeGs4U0pxSW1ScUhpWjZTZHNqcjg1Sm1BVFFWZjFacVM0REt6aGcxZ3ZkYzVmcF9uWU02MXBOZTVCZFVuWHpEbmdLSnJ4MGZGZWxhc1YxZnB5cDlManY4SVc0TjNwWQ?oc=5",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Variety",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTUNIVXNYc3hfdTR1NFNYRjZRTjV3LUVLanFIbVVyR1RLYkRtNFhPVG9ISG9kc2E1eUN3ZllQOXBNRlczQXpMeGs4U0pxSW1ScUhpWjZTZHNqcjg1Sm1BVFFWZjFacVM0REt6aGcxZ3ZkYzVmcF9uWU02MXBOZTVCZFVuWHpEbmdLSnJ4MGZGZWxhc1YxZnB5cDlManY4SVc0TjNwWQ?oc=5"
+    }
+   ],
+   "_k": [
+    "7a541aa7427d"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Variety",
+     "domain": "variety.com",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTUNIVXNYc3hfdTR1NFNYRjZRTjV3LUVLanFIbVVyR1RLYkRtNFhPVG9ISG9kc2E1eUN3ZllQOXBNRlczQXpMeGs4U0pxSW1ScUhpWjZTZHNqcjg1Sm1BVFFWZjFacVM0REt6aGcxZ3ZkYzVmcF9uWU02MXBOZTVCZFVuWHpEbmdLSnJ4MGZGZWxhc1YxZnB5cDlManY4SVc0TjNwWQ?oc=5",
      "tier": 80
     }
    ]
@@ -1795,6 +1951,56 @@
    ]
   },
   {
+   "id": "2917982edd76",
+   "title": "Avengers: Doomsday supera i 6,4 milioni - Il box office di giovedì 17 dicembre",
+   "summary": "",
+   "published": "2026-12-18T06:36:45.000Z",
+   "updated": "2026-12-20T06:25:12.000Z",
+   "firstSeen": "2026-12-20T22:09:18.460Z",
+   "source": "CineGuru",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXlRNE5Na0Z6VGY3clhpWHU2R0lZS1F4bGlVNzFZRWRRY1lvdGplOEs4bmhlcnVDOHR6c3BFWDRRRy1FdnNodUdjUVR2eDN1bmFkTWZkZGpCX2xEVjVJUEVONmF5bVJWaUtLQjlBTEg3MmVVeTVzZzQwY0x5d1oyb3lYTUgxdGU2V0pocE9jbDh6MVZHUTNITlVzLUZJZ0ty0gGmAUFVX3lxTE5tMnQwU0t0VWlxTGU1SkE1WDlkemp0NTFoMHpHUFIzSzc5bkJ5UFZ2NzZHdF9tbU1zSXRSeVRVWEJfaFdjdnU1a2hIdFJIaVgyUGprS3ZDY2FLd3pyS2llem5vdWpOdjRMUGlWOHRBWUFmeFItTGV4VlY4SkY4VTBnVEQtamw2cDc1a0VPUDlYYUlhMEhrNFFPNEZvWG96UDk2M1A5SFE?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 2,
+   "sources": [
+    {
+     "name": "CineGuru",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXlRNE5Na0Z6VGY3clhpWHU2R0lZS1F4bGlVNzFZRWRRY1lvdGplOEs4bmhlcnVDOHR6c3BFWDRRRy1FdnNodUdjUVR2eDN1bmFkTWZkZGpCX2xEVjVJUEVONmF5bVJWaUtLQjlBTEg3MmVVeTVzZzQwY0x5d1oyb3lYTUgxdGU2V0pocE9jbDh6MVZHUTNITlVzLUZJZ0ty0gGmAUFVX3lxTE5tMnQwU0t0VWlxTGU1SkE1WDlkemp0NTFoMHpHUFIzSzc5bkJ5UFZ2NzZHdF9tbU1zSXRSeVRVWEJfaFdjdnU1a2hIdFJIaVgyUGprS3ZDY2FLd3pyS2llem5vdWpOdjRMUGlWOHRBWUFmeFItTGV4VlY4SkY4VTBnVEQtamw2cDc1a0VPUDlYYUlhMEhrNFFPNEZvWG96UDk2M1A5SFE?oc=5"
+    },
+    {
+     "name": "CineGuru",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM1JOaTZHVnZSMFJNYmdON01HSlpFVm5ITkVCeGEtRHU0ZGdJaXpJTm01MU5yczhodzlHRkxDaFhicTQzNGxXSlNjUENqRUZLU3k3akpjb2ZLOFk3Y2xjVkthY0RXY2RsLW5sNUpVNmRoRC1SalFfV0l5Uks1el8zVVFKYkVCNkdwUmJuSnJRdVhHSFdycUY2V1Qzd19QTVnSAaQBQVVfeXFMTmxpZVNNUnZKUDZET2Y2UElncDFVOTJoVjVFLXhRV3J2bElacUdjeWZNcWRnZ2liMUh2amRaRFIwTkNrdzRGZnZYbDBmeGpnRnJqM084Yk1OUVJuQ1B4OE9ITW5teXRZc3E3VC1HU3puTm51N1FlX0YwNW1naURUR1hpR3pYS2FLZ0h0YUtSTEY0X3ZPUy1zRm5rd18yUW5TSE92d3I?oc=5"
+    }
+   ],
+   "_k": [
+    "2917982edd76",
+    "5afd34785bdf"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "CineGuru",
+     "domain": "cineguru.it",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXlRNE5Na0Z6VGY3clhpWHU2R0lZS1F4bGlVNzFZRWRRY1lvdGplOEs4bmhlcnVDOHR6c3BFWDRRRy1FdnNodUdjUVR2eDN1bmFkTWZkZGpCX2xEVjVJUEVONmF5bVJWaUtLQjlBTEg3MmVVeTVzZzQwY0x5d1oyb3lYTUgxdGU2V0pocE9jbDh6MVZHUTNITlVzLUZJZ0ty0gGmAUFVX3lxTE5tMnQwU0t0VWlxTGU1SkE1WDlkemp0NTFoMHpHUFIzSzc5bkJ5UFZ2NzZHdF9tbU1zSXRSeVRVWEJfaFdjdnU1a2hIdFJIaVgyUGprS3ZDY2FLd3pyS2llem5vdWpOdjRMUGlWOHRBWUFmeFItTGV4VlY4SkY4VTBnVEQtamw2cDc1a0VPUDlYYUlhMEhrNFFPNEZvWG96UDk2M1A5SFE?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "CineGuru",
+     "domain": "cineguru.it",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM1JOaTZHVnZSMFJNYmdON01HSlpFVm5ITkVCeGEtRHU0ZGdJaXpJTm01MU5yczhodzlHRkxDaFhicTQzNGxXSlNjUENqRUZLU3k3akpjb2ZLOFk3Y2xjVkthY0RXY2RsLW5sNUpVNmRoRC1SalFfV0l5Uks1el8zVVFKYkVCNkdwUmJuSnJRdVhHSFdycUY2V1Qzd19QTVnSAaQBQVVfeXFMTmxpZVNNUnZKUDZET2Y2UElncDFVOTJoVjVFLXhRV3J2bElacUdjeWZNcWRnZ2liMUh2amRaRFIwTkNrdzRGZnZYbDBmeGpnRnJqM084Yk1OUVJuQ1B4OE9ITW5teXRZc3E3VC1HU3puTm51N1FlX0YwNW1naURUR1hpR3pYS2FLZ0h0YUtSTEY0X3ZPUy1zRm5rd18yUW5TSE92d3I?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "30d5ae1d5dcd",
    "title": "Sabato da 3,5 milioni di euro per Avengers: Doomsday",
    "summary": "",
@@ -2831,6 +3037,45 @@
    ]
   },
   {
+   "id": "7500809efcfb",
+   "title": "'Avengers: Doomsday' Breaks Opening Day Record with $180 Million",
+   "summary": "",
+   "published": "2026-12-19T16:39:00.000Z",
+   "updated": "2026-12-19T16:39:33.000Z",
+   "firstSeen": "2026-12-19T17:53:15.609Z",
+   "source": "Variety",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhjQ0c2LVpvMXFHQlJVbDljczRtR1Z3R2s4MmJ1TFJOSm9xZnRFWGhGTGNjT2stT0pDZXJNRDY0ZkhmRXN4b2U3a0VRVTQ3Y2ZhQVNESzVIblNBWjA3WmhxLU81VlhNVG5KRGxLQ0lDNzZFTElCeHZiNVJkdmdNWEhWUkhpMDBuV2R2aVZZQy1CcGM3aThJMEE0MUEyaDFRNDk4d0lhSng0UzQ?oc=5",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Variety",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhjQ0c2LVpvMXFHQlJVbDljczRtR1Z3R2s4MmJ1TFJOSm9xZnRFWGhGTGNjT2stT0pDZXJNRDY0ZkhmRXN4b2U3a0VRVTQ3Y2ZhQVNESzVIblNBWjA3WmhxLU81VlhNVG5KRGxLQ0lDNzZFTElCeHZiNVJkdmdNWEhWUkhpMDBuV2R2aVZZQy1CcGM3aThJMEE0MUEyaDFRNDk4d0lhSng0UzQ?oc=5"
+    }
+   ],
+   "_k": [
+    "7500809efcfb"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Variety",
+     "domain": "variety.com",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhjQ0c2LVpvMXFHQlJVbDljczRtR1Z3R2s4MmJ1TFJOSm9xZnRFWGhGTGNjT2stT0pDZXJNRDY0ZkhmRXN4b2U3a0VRVTQ3Y2ZhQVNESzVIblNBWjA3WmhxLU81VlhNVG5KRGxLQ0lDNzZFTElCeHZiNVJkdmdNWEhWUkhpMDBuV2R2aVZZQy1CcGM3aThJMEE0MUEyaDFRNDk4d0lhSng0UzQ?oc=5",
+     "tier": 80
+    }
+   ]
+  },
+  {
    "id": "0e34c22e9f28",
    "title": "Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record with $180 Million on Friday to Kick Off ‘Dunesday’ Weekend",
    "summary": "The Avengers have assembled once again, and the result was a record-breaking opening day. Marvel and Disney’s long-awaited blockbuster took the top spot on Friday with $180 million from 4,020 North American locations, shattering the previous domestic opening-day record that “Spid",
@@ -2865,45 +3110,6 @@
      "name": "Variety",
      "domain": "variety.com",
      "link": "https://variety.com/2026/film/box-office/box-office-avengers-doomsday-breaks-opening-day-record-1236979886/",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "7500809efcfb",
-   "title": "'Avengers: Doomsday' Breaks Opening Day Record with $180 Million",
-   "summary": "",
-   "published": "2026-12-19T16:39:00.000Z",
-   "updated": "2026-12-19T16:39:00.000Z",
-   "firstSeen": "2026-12-19T17:53:15.609Z",
-   "source": "Variety",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhjQ0c2LVpvMXFHQlJVbDljczRtR1Z3R2s4MmJ1TFJOSm9xZnRFWGhGTGNjT2stT0pDZXJNRDY0ZkhmRXN4b2U3a0VRVTQ3Y2ZhQVNESzVIblNBWjA3WmhxLU81VlhNVG5KRGxLQ0lDNzZFTElCeHZiNVJkdmdNWEhWUkhpMDBuV2R2aVZZQy1CcGM3aThJMEE0MUEyaDFRNDk4d0lhSng0UzQ?oc=5",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Variety",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhjQ0c2LVpvMXFHQlJVbDljczRtR1Z3R2s4MmJ1TFJOSm9xZnRFWGhGTGNjT2stT0pDZXJNRDY0ZkhmRXN4b2U3a0VRVTQ3Y2ZhQVNESzVIblNBWjA3WmhxLU81VlhNVG5KRGxLQ0lDNzZFTElCeHZiNVJkdmdNWEhWUkhpMDBuV2R2aVZZQy1CcGM3aThJMEE0MUEyaDFRNDk4d0lhSng0UzQ?oc=5"
-    }
-   ],
-   "_k": [
-    "7500809efcfb"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhjQ0c2LVpvMXFHQlJVbDljczRtR1Z3R2s4MmJ1TFJOSm9xZnRFWGhGTGNjT2stT0pDZXJNRDY0ZkhmRXN4b2U3a0VRVTQ3Y2ZhQVNESzVIblNBWjA3WmhxLU81VlhNVG5KRGxLQ0lDNzZFTElCeHZiNVJkdmdNWEhWUkhpMDBuV2R2aVZZQy1CcGM3aThJMEE0MUEyaDFRNDk4d0lhSng0UzQ?oc=5",
      "tier": 80
     }
    ]
@@ -5898,201 +6104,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "2f48432c4a0f",
-   "title": "Samuel L. Jackson Questions Nick Fury’s Absence From ‘Avengers’: “How The F*** Did I Miss That?”",
-   "summary": "Samuel L. Jackson is questioning Marvel for not including Nick Fury in the Avengers movies. With Avengers: Doomsday finally in theaters, the Frisco King star doesn’t understand why his character didn’t appear in Endgame. “S***, I wasn’t in the last one,” the actor told Entertainm",
-   "published": "2026-12-18T22:40:46.000Z",
-   "updated": "2026-12-18T22:40:46.000Z",
-   "firstSeen": "2026-12-18T23:13:37.837Z",
-   "source": "Deadline",
-   "link": "https://deadline.com/2026/12/samuel-l-jackson-nick-fury-absence-avengers-1237254739/",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Deadline",
-     "link": "https://deadline.com/2026/12/samuel-l-jackson-nick-fury-absence-avengers-1237254739/"
-    }
-   ],
-   "_k": [
-    "2f48432c4a0f"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://deadline.com/2026/12/samuel-l-jackson-nick-fury-absence-avengers-1237254739/",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "802cde14d524",
-   "title": "Avengers: Doomsday Spoiler-Filled Review",
-   "summary": "",
-   "published": "2026-12-18T22:15:39.000Z",
-   "updated": "2026-12-18T22:15:39.000Z",
-   "firstSeen": "2026-12-20T06:18:21.910Z",
-   "source": "Comic Book Resources",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RdjRFWDU1UE9JTGdKb1J4QWJPS1c0cHBXejVseUIyTkhCY3l3ZkE2blZKSzAta3o2VUhQbkxNd0s4VUp2WVNnV25xbmdNYVZMbk1PcWxtaXBRWGlOc09KLVYzOFBQaHpDWjFMdw?oc=5",
-   "label": "LEAK",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Comic Book Resources",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RdjRFWDU1UE9JTGdKb1J4QWJPS1c0cHBXejVseUIyTkhCY3l3ZkE2blZKSzAta3o2VUhQbkxNd0s4VUp2WVNnV25xbmdNYVZMbk1PcWxtaXBRWGlOc09KLVYzOFBQaHpDWjFMdw?oc=5"
-    }
-   ],
-   "_k": [
-    "802cde14d524"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Comic Book Resources",
-     "domain": "cbr.com",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RdjRFWDU1UE9JTGdKb1J4QWJPS1c0cHBXejVseUIyTkhCY3l3ZkE2blZKSzAta3o2VUhQbkxNd0s4VUp2WVNnV25xbmdNYVZMbk1PcWxtaXBRWGlOc09KLVYzOFBQaHpDWjFMdw?oc=5",
-     "tier": 55
-    }
-   ]
-  },
-  {
-   "id": "e8396d098d1a",
-   "title": "Why Doctor Doom Looks Like Tony Stark (& Does It Make Sense?)",
-   "summary": "A major reveal in Avengers: Doomsday underscores Iron Man's potential connection to Doctor Doom, setting up a lingering mystery for Secret Wars.",
-   "published": "2026-12-18T22:00:18.000Z",
-   "updated": "2026-12-18T22:00:18.000Z",
-   "firstSeen": "2026-12-18T22:38:34.117Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/why-doctor-doom-looks-like-tony-stark-avengers-doomsday/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/why-doctor-doom-looks-like-tony-stark-avengers-doomsday/"
-    }
-   ],
-   "_k": [
-    "e8396d098d1a"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/why-doctor-doom-looks-like-tony-stark-avengers-doomsday/",
-     "tier": 60
-    }
-   ]
-  },
-  {
-   "id": "20cc3edaf340",
-   "title": "Box Office USA – Avengers: Doomsday verso nuovo record incasso d’apertura",
-   "summary": "",
-   "published": "2026-12-18T21:37:26.000Z",
-   "updated": "2026-12-18T21:37:26.000Z",
-   "firstSeen": "2026-12-19T01:56:02.831Z",
-   "source": "Lo Spazio Bianco",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYnA4VzVkdGlnWFBsbjBWemRuS25EWlQ5OGNZdXFDLU9FckpsNmlLVDI5U3c4ZFE5eVdGeUNYTTRTckRIbERueWdrbGQ2ekp1cWFkU2VZVU04Mk9LTDBZam1ybWZfTXJkVm0wSXEycjBIWjB2TkRjWjJvc0pmN0pIOTFLcnAwUlFZb2VIdlhzdEZHbTBOZDdYbXFDcU1IaXJOY3c?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Lo Spazio Bianco",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYnA4VzVkdGlnWFBsbjBWemRuS25EWlQ5OGNZdXFDLU9FckpsNmlLVDI5U3c4ZFE5eVdGeUNYTTRTckRIbERueWdrbGQ2ekp1cWFkU2VZVU04Mk9LTDBZam1ybWZfTXJkVm0wSXEycjBIWjB2TkRjWjJvc0pmN0pIOTFLcnAwUlFZb2VIdlhzdEZHbTBOZDdYbXFDcU1IaXJOY3c?oc=5"
-    }
-   ],
-   "_k": [
-    "20cc3edaf340"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Lo Spazio Bianco",
-     "domain": "lospaziobianco.it",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYnA4VzVkdGlnWFBsbjBWemRuS25EWlQ5OGNZdXFDLU9FckpsNmlLVDI5U3c4ZFE5eVdGeUNYTTRTckRIbERueWdrbGQ2ekp1cWFkU2VZVU04Mk9LTDBZam1ybWZfTXJkVm0wSXEycjBIWjB2TkRjWjJvc0pmN0pIOTFLcnAwUlFZb2VIdlhzdEZHbTBOZDdYbXFDcU1IaXJOY3c?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "4bf477011f26",
-   "title": "Avengers: Doomsday : The Kotaku Review",
-   "summary": "",
-   "published": "2026-12-18T21:32:41.000Z",
-   "updated": "2026-12-18T21:32:41.000Z",
-   "firstSeen": "2026-12-18T23:55:49.569Z",
-   "source": "Kotaku",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbXBNSkJObHJhc25UVWtXVGQ0WFlyZDZablVSVXI5cnYxWjB0QlI2VS1RRXdHb1FqeHhsSzlib2RyQlJQTHhXUzJ2ZHBycVFZeWNaMWxPc1VXWlh3SXY5eFVpa2xzQ2JzWlRjeFJ2ZkJ1VmU3Vk5oQ003dzB0NXJRSUZHZi1TS0V0TnR6YmpsUGVxWjl5OURVTG9idVFfS2NLVDB4UjBSVDZoSHlV?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Kotaku",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbXBNSkJObHJhc25UVWtXVGQ0WFlyZDZablVSVXI5cnYxWjB0QlI2VS1RRXdHb1FqeHhsSzlib2RyQlJQTHhXUzJ2ZHBycVFZeWNaMWxPc1VXWlh3SXY5eFVpa2xzQ2JzWlRjeFJ2ZkJ1VmU3Vk5oQ003dzB0NXJRSUZHZi1TS0V0TnR6YmpsUGVxWjl5OURVTG9idVFfS2NLVDB4UjBSVDZoSHlV?oc=5"
-    }
-   ],
-   "_k": [
-    "4bf477011f26"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Kotaku",
-     "domain": "kotaku.com",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbXBNSkJObHJhc25UVWtXVGQ0WFlyZDZablVSVXI5cnYxWjB0QlI2VS1RRXdHb1FqeHhsSzlib2RyQlJQTHhXUzJ2ZHBycVFZeWNaMWxPc1VXWlh3SXY5eFVpa2xzQ2JzWlRjeFJ2ZkJ1VmU3Vk5oQ003dzB0NXJRSUZHZi1TS0V0TnR6YmpsUGVxWjl5OURVTG9idVFfS2NLVDB4UjBSVDZoSHlV?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6111,7 +6122,7 @@
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "Google News EN",
@@ -6122,8 +6133,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 86,
-   "kept": 72
+   "read": 81,
+   "kept": 67
   },
   {
    "name": "Google News IT",
@@ -6145,7 +6156,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
