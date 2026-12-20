@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-20T01:50:00.170Z",
+ "generatedAt": "2026-12-20T02:43:45.507Z",
  "items": [
+  {
+   "id": "5ea1c4981841",
+   "title": "‘Avengers: Doomsday’ Review: Marvel’s Multiverse Pageant",
+   "summary": "",
+   "published": "2026-12-20T00:59:53.000Z",
+   "updated": "2026-12-20T00:59:53.000Z",
+   "firstSeen": "2026-12-20T02:43:45.507Z",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUldkUW01bjRfeWptR1IzcHZXNXBDbmVsTldfeTB1Z2FIVG5Qc1BVRC1iS0d2QTNWOG95RFV5T2w1aFNoVm5rSEhHeWNvUTVOUTRfVktOeTZHUERXMVMyZld1dmZkZDdNUERXQ1dFS1VPRVFCV1pRbEE4cmM4UFdhQTg4bGpoV09GVVdmS3NtLVR0ZnBFa3ljMzJVTlhBZEU?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "WSJ",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUldkUW01bjRfeWptR1IzcHZXNXBDbmVsTldfeTB1Z2FIVG5Qc1BVRC1iS0d2QTNWOG95RFV5T2w1aFNoVm5rSEhHeWNvUTVOUTRfVktOeTZHUERXMVMyZld1dmZkZDdNUERXQ1dFS1VPRVFCV1pRbEE4cmM4UFdhQTg4bGpoV09GVVdmS3NtLVR0ZnBFa3ljMzJVTlhBZEU?oc=5"
+    }
+   ],
+   "_k": [
+    "5ea1c4981841"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "WSJ",
+     "domain": "wsj.com",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUldkUW01bjRfeWptR1IzcHZXNXBDbmVsTldfeTB1Z2FIVG5Qc1BVRC1iS0d2QTNWOG95RFV5T2w1aFNoVm5rSEhHeWNvUTVOUTRfVktOeTZHUERXMVMyZld1dmZkZDdNUERXQ1dFS1VPRVFCV1pRbEE4cmM4UFdhQTg4bGpoV09GVVdmS3NtLVR0ZnBFa3ljMzJVTlhBZEU?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "53b98d6ba83f",
    "title": "14 Biggest Unanswered Questions After Avengers: Doomsday (& What We Think The Answers Are)",
@@ -44,7 +83,7 @@
    "id": "d4f026ea3ab7",
    "title": "Avengers: Doomsday batte Spider-Man: Brand New Day, è record al botteghino USA",
    "summary": "",
-   "published": "2026-12-19T23:50:30.000Z",
+   "published": "2026-12-19T23:45:57.000Z",
    "updated": "2026-12-19T23:50:30.000Z",
    "firstSeen": "2026-12-20T00:56:38.340Z",
    "source": "Multiplayer.it",
@@ -310,6 +349,45 @@
      "domain": "deadline.com",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTGs4ZEVONnZralhCZFJvVzU4TjFPbUQ0bjkxMXB0N0FxeXBPTUZMbjJFVUZ3cUIyUGF4SXdlajFRYW9tVTkwaVp4ZlVKZm9ld1hxRGRuNFk5ZjlSNTBmR3lNaGlsVVAyMlBfVTF6MTA1TFN3RndVdW5fclJ6ckhHeUtsVjg?oc=5",
      "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "c84de4d94fce",
+   "title": "Ci sarà una director’s cut di AVENGERS: DOOMSDAY? Tutti la chiedono!",
+   "summary": "",
+   "published": "2026-12-19T20:15:00.000Z",
+   "updated": "2026-12-19T20:15:00.000Z",
+   "firstSeen": "2026-12-20T02:43:45.507Z",
+   "source": "Sugarpulp",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wenMwWWdLMkp0TkMxbHRXWnJnQXFqeWVRUGNDMThKaWl2cm1aUGlsMGZhZGZ2eUJmNFMzTkpHUy0tY25NSGNBd01SaEpPeHk4VHFOY3dLRS1qQnR3SnZEQ2Fn?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Sugarpulp",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wenMwWWdLMkp0TkMxbHRXWnJnQXFqeWVRUGNDMThKaWl2cm1aUGlsMGZhZGZ2eUJmNFMzTkpHUy0tY25NSGNBd01SaEpPeHk4VHFOY3dLRS1qQnR3SnZEQ2Fn?oc=5"
+    }
+   ],
+   "_k": [
+    "c84de4d94fce"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Sugarpulp",
+     "domain": "sugarpulp.it",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wenMwWWdLMkp0TkMxbHRXWnJnQXFqeWVRUGNDMThKaWl2cm1aUGlsMGZhZGZ2eUJmNFMzTkpHUy0tY25NSGNBd01SaEpPeHk4VHFOY3dLRS1qQnR3SnZEQ2Fn?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -3389,7 +3467,7 @@
    "title": "When will ‘Avengers: Doomsday’ come out on streaming? How and where to watch",
    "summary": "",
    "published": "2026-12-19T00:32:00.000Z",
-   "updated": "2026-12-19T00:32:00.000Z",
+   "updated": "2026-12-19T00:44:00.000Z",
    "firstSeen": "2026-12-19T02:47:08.831Z",
    "source": "Cleveland.com",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRm8xZEYyUmZDaERPd2lBUXhlaUtDeGtESzhXelVHNm9Rc24tQklUd1Z5MDJabm4td3JIRkozOVZOSEM2TE1KR3U1MUFWei1oazZ2aFZ0Yi1tRHNucVBTX0xiT2gxREV3am1vYWNPVm5lUVJkOHBpVF82X1lrOHZ4UEFfUll3bklyTnVjdl83WnJ2NDdmbG9BUnUzT2E2MzU0dUtXcW5IQ3V5aEljdkpudWdRWUE?oc=5",
@@ -5993,84 +6071,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "62c5830c60a5",
-   "title": "‘Avengers: Doomsday’ Officially Tops ‘Spider-Man: Brand New Day’ at the Domestic Box Office",
-   "summary": "Avengers: Doomsday has topped Spider-Man: Brand New Day at the domestic box office for Thursday preview sales.",
-   "published": "2026-12-18T16:09:08.000Z",
-   "updated": "2026-12-18T16:09:08.000Z",
-   "firstSeen": "2026-12-18T16:21:55.136Z",
-   "source": "Collider",
-   "link": "https://collider.com/avengers-doomsday-beats-spider-man-brand-new-day-thursday-preview-domestic-box-office-75-million/",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/avengers-doomsday-beats-spider-man-brand-new-day-thursday-preview-domestic-box-office-75-million/"
-    }
-   ],
-   "_k": [
-    "62c5830c60a5"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": true,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/avengers-doomsday-beats-spider-man-brand-new-day-thursday-preview-domestic-box-office-75-million/",
-     "tier": 65
-    }
-   ]
-  },
-  {
-   "id": "5e6928ba0a94",
-   "title": "Avengers: Doomsday Incassi: Anteprime da 72M$, Dune 3 a 19M$",
-   "summary": "",
-   "published": "2026-12-18T16:06:04.000Z",
-   "updated": "2026-12-18T16:06:04.000Z",
-   "firstSeen": "2026-12-18T17:03:24.405Z",
-   "source": "FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5NGkwTFVweUdnSTh2UjNZTnFCdU1FWDhELW40UHFWSEd1Wkxvb0xIZVlJc19Gc0xRWDlNNmpEa1dUNTlXTzRtWnVEZnhtNjJoaERtV0hzLU1ObXNsN1RKWlI5cjNua2dBUks4TURjVWFFTE9ZT0pwSFZqSQ?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "FinanceFeeds",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5NGkwTFVweUdnSTh2UjNZTnFCdU1FWDhELW40UHFWSEd1Wkxvb0xIZVlJc19Gc0xRWDlNNmpEa1dUNTlXTzRtWnVEZnhtNjJoaERtV0hzLU1ObXNsN1RKWlI5cjNua2dBUks4TURjVWFFTE9ZT0pwSFZqSQ?oc=5"
-    }
-   ],
-   "_k": [
-    "5e6928ba0a94"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "FinanceFeeds",
-     "domain": "financefeeds.com",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5NGkwTFVweUdnSTh2UjNZTnFCdU1FWDhELW40UHFWSEd1Wkxvb0xIZVlJc19Gc0xRWDlNNmpEa1dUNTlXTzRtWnVEZnhtNjJoaERtV0hzLU1ObXNsN1RKWlI5cjNua2dBUks4TURjVWFFTE9ZT0pwSFZqSQ?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6095,13 +6095,13 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 98
+   "kept": 99
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 88,
-   "kept": 72
+   "read": 90,
+   "kept": 73
   },
   {
    "name": "Google News IT",
@@ -6123,13 +6123,13 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Variety",
