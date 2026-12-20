@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T05:41:03.762Z",
+ "generatedAt": "2026-12-20T06:18:21.910Z",
  "items": [
   {
    "id": "15ee52081e3c",
@@ -806,23 +806,28 @@
   {
    "id": "ce8c5172297b",
    "title": "‘Avengers: Doomsday’ Gets ‘B’ CinemaScore, Tying ‘The Marvels’ and ‘Ant-Man and the Wasp: Quantumania’",
-   "summary": "“Avengers: Doomsday” has earned a “B” CinemaScore, tying with “The Marvels,” “Eternals” and “Ant-Man and the Wasp: Quantumania” as the lowest-scoring Marvel film — and marking the first time an “Avengers” movie hasn’t earned an A-rank. In contrast to “Doomsday,” prior entries in ",
-   "published": "2026-12-19T17:47:39.000Z",
+   "summary": "",
+   "published": "2026-12-19T17:47:00.000Z",
    "updated": "2026-12-19T17:47:39.000Z",
    "firstSeen": "2026-12-19T17:53:15.609Z",
    "source": "Variety",
-   "link": "https://variety.com/2026/film/news/avengers-doomsday-b-cinemascore-marvel-eternals-ant-man-1236979899/",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdXcwTWdGcG5KYTBSU3RpNFRKT1FMVktqSWt5UTFMYV9ZWlZGS3FkZk9VZTZVa3hKaFJsdWhhck1OeGE3SjBWRDRFeFExN2ZjbF9FWXBJdDNwdlZEckFFb3hPeFdMSTdXQ1V5UDN0ZnN4QWlCNV9ieEtMNENyMEhOdzBKTnRZaDBLUWJiaURYcXZsai1kd3NHejI5NVNVVV9yVjhndw?oc=5",
    "label": "RUMOR",
    "score": 56,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "Variety",
      "link": "https://variety.com/2026/film/news/avengers-doomsday-b-cinemascore-marvel-eternals-ant-man-1236979899/"
+    },
+    {
+     "name": "Variety",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdXcwTWdGcG5KYTBSU3RpNFRKT1FMVktqSWt5UTFMYV9ZWlZGS3FkZk9VZTZVa3hKaFJsdWhhck1OeGE3SjBWRDRFeFExN2ZjbF9FWXBJdDNwdlZEckFFb3hPeFdMSTdXQ1V5UDN0ZnN4QWlCNV9ieEtMNENyMEhOdzBKTnRZaDBLUWJiaURYcXZsai1kd3NHejI5NVNVVV9yVjhndw?oc=5"
     }
    ],
    "_k": [
-    "ce8c5172297b"
+    "ce8c5172297b",
+    "4823f6970768"
    ],
    "_t": 80,
    "_f": {
@@ -838,6 +843,12 @@
      "name": "Variety",
      "domain": "variety.com",
      "link": "https://variety.com/2026/film/news/avengers-doomsday-b-cinemascore-marvel-eternals-ant-man-1236979899/",
+     "tier": 80
+    },
+    {
+     "name": "Variety",
+     "domain": "variety.com",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdXcwTWdGcG5KYTBSU3RpNFRKT1FMVktqSWt5UTFMYV9ZWlZGS3FkZk9VZTZVa3hKaFJsdWhhck1OeGE3SjBWRDRFeFExN2ZjbF9FWXBJdDNwdlZEckFFb3hPeFdMSTdXQ1V5UDN0ZnN4QWlCNV9ieEtMNENyMEhOdzBKTnRZaDBLUWJiaURYcXZsai1kd3NHejI5NVNVVV9yVjhndw?oc=5",
      "tier": 80
     }
    ]
@@ -4080,6 +4091,45 @@
    ]
   },
   {
+   "id": "802cde14d524",
+   "title": "Avengers: Doomsday Spoiler-Filled Review",
+   "summary": "",
+   "published": "2026-12-18T22:15:39.000Z",
+   "updated": "2026-12-18T22:15:39.000Z",
+   "firstSeen": "2026-12-20T06:18:21.910Z",
+   "source": "Comic Book Resources",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RdjRFWDU1UE9JTGdKb1J4QWJPS1c0cHBXejVseUIyTkhCY3l3ZkE2blZKSzAta3o2VUhQbkxNd0s4VUp2WVNnV25xbmdNYVZMbk1PcWxtaXBRWGlOc09KLVYzOFBQaHpDWjFMdw?oc=5",
+   "label": "LEAK",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Comic Book Resources",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RdjRFWDU1UE9JTGdKb1J4QWJPS1c0cHBXejVseUIyTkhCY3l3ZkE2blZKSzAta3o2VUhQbkxNd0s4VUp2WVNnV25xbmdNYVZMbk1PcWxtaXBRWGlOc09KLVYzOFBQaHpDWjFMdw?oc=5"
+    }
+   ],
+   "_k": [
+    "802cde14d524"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": true,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Comic Book Resources",
+     "domain": "cbr.com",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RdjRFWDU1UE9JTGdKb1J4QWJPS1c0cHBXejVseUIyTkhCY3l3ZkE2blZKSzAta3o2VUhQbkxNd0s4VUp2WVNnV25xbmdNYVZMbk1PcWxtaXBRWGlOc09KLVYzOFBQaHpDWjFMdw?oc=5",
+     "tier": 55
+    }
+   ]
+  },
+  {
    "id": "e8396d098d1a",
    "title": "Why Doctor Doom Looks Like Tony Stark (& Does It Make Sense?)",
    "summary": "A major reveal in Avengers: Doomsday underscores Iron Man's potential connection to Doctor Doom, setting up a lingering mystery for Secret Wars.",
@@ -6042,45 +6092,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "5889ccbb73f9",
-   "title": "Avengers: Doomsday Leaves Behind A Huge Spider-Man Question (& We Think We Know The Answer)",
-   "summary": "Avengers: Doomsday ends by leaving a major Spider-Man mystery up in the air, but it seems like the right answer for the MCU movie is already here.",
-   "published": "2026-12-18T16:30:19.000Z",
-   "updated": "2026-12-18T16:30:19.000Z",
-   "firstSeen": "2026-12-18T17:03:24.405Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/which-spider-man-doctor-doom-captured-avengers-doomsday-holland-maguire/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/which-spider-man-doctor-doom-captured-avengers-doomsday-holland-maguire/"
-    }
-   ],
-   "_k": [
-    "5889ccbb73f9"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/which-spider-man-doctor-doom-captured-avengers-doomsday-holland-maguire/",
-     "tier": 60
-    }
-   ]
   }
  ],
  "status": [
@@ -6099,7 +6110,7 @@
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Google News EN",
@@ -6110,8 +6121,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 93,
-   "kept": 76
+   "read": 94,
+   "kept": 78
   },
   {
    "name": "Google News IT",
@@ -6122,12 +6133,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
