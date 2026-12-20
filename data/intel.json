@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-20T19:41:47.627Z",
+ "generatedAt": "2026-12-20T20:21:48.367Z",
  "items": [
+  {
+   "id": "8cef093b6181",
+   "title": "10 Characters in 'Avengers: Doomsday' Who Were Wasted",
+   "summary": "Plenty of characters in Avengers: Doomsday weren't given nearly enough time to shine, with Cyclops, Nightcrawler, and Sam Wilson all being wasted.",
+   "published": "2026-12-20T20:19:12.000Z",
+   "updated": "2026-12-20T20:19:12.000Z",
+   "firstSeen": "2026-12-20T20:21:48.367Z",
+   "source": "Collider",
+   "link": "https://collider.com/avengers-doomsday-wasted-characters/",
+   "label": "RUMOR",
+   "score": 46,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/avengers-doomsday-wasted-characters/"
+    }
+   ],
+   "_k": [
+    "8cef093b6181"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/avengers-doomsday-wasted-characters/",
+     "tier": 65
+    }
+   ]
+  },
   {
    "id": "7cc6d3cf9f69",
    "title": "Marvel Fans Push Back Against ‘Avengers: Doomsday’ Earning the MCU’s Lowest Rotten Tomatoes Score: ‘Don’t Believe These Critics’",
@@ -36,6 +75,56 @@
      "name": "Variety",
      "domain": "variety.com",
      "link": "https://variety.com/2026/film/news/avengers-doomsday-marvel-fans-rotten-tomatoes-reactions-1236980603/",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "f5e5d4d1aa19",
+   "title": "‘Avengers: Doomsday’ Scores Biggest Weekend Ever With $365M, Beating ‘Spider-Man: Brand New Day’",
+   "summary": "'Dune: Part Three' also drew audiences to the box office's record-setting Dunesday frame.",
+   "published": "2026-12-20T16:39:24.000Z",
+   "updated": "2026-12-20T19:13:12.000Z",
+   "firstSeen": "2026-12-20T16:58:43.147Z",
+   "source": "The Hollywood Reporter",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-record-opening-spider-man-dune-1236780889/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 2,
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-record-opening-spider-man-dune-1236780889/"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUFExWFVEZUJvS0VPbDU4MmVCSU9lYWlROXR3ZFI4UEs4WWNrZG9QcmRqQzVkeHhYdEliaU5nSWFxRkVyZTllV2RLWXJrMUNXRThUUTBwaG5mQ3hSLU5MNmVIanIxaGJJU29HTDRqa25KV3MwMjY4aWtZakF4aXF1TnJQZG1JRm1rNTRaS3VpTlNKVFZTZkpYUVl3cFFZNVJfaVJ4b2JMNDd2YUFoV1JDYTI2dWQ1N2FqVlY2NGdoMFI?oc=5"
+    }
+   ],
+   "_k": [
+    "f5e5d4d1aa19",
+    "37c38e85dfe4"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "The Hollywood Reporter",
+     "domain": "hollywoodreporter.com",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-record-opening-spider-man-dune-1236780889/",
+     "tier": 80
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "domain": "hollywoodreporter.com",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUFExWFVEZUJvS0VPbDU4MmVCSU9lYWlROXR3ZFI4UEs4WWNrZG9QcmRqQzVkeHhYdEliaU5nSWFxRkVyZTllV2RLWXJrMUNXRThUUTBwaG5mQ3hSLU5MNmVIanIxaGJJU29HTDRqa25KV3MwMjY4aWtZakF4aXF1TnJQZG1JRm1rNTRaS3VpTlNKVFZTZkpYUVl3cFFZNVJfaVJ4b2JMNDd2YUFoV1JDYTI2dWQ1N2FqVlY2NGdoMFI?oc=5",
      "tier": 80
     }
    ]
@@ -158,32 +247,27 @@
    ]
   },
   {
-   "id": "f5e5d4d1aa19",
-   "title": "‘Avengers: Doomsday’ Scores Biggest Weekend Ever With $365M, Beating ‘Spider-Man: Brand New Day’",
-   "summary": "'Dune: Part Three' also drew audiences to the box office's record-setting Dunesday frame.",
-   "published": "2026-12-20T16:39:24.000Z",
-   "updated": "2026-12-20T18:03:29.000Z",
-   "firstSeen": "2026-12-20T16:58:43.147Z",
-   "source": "The Hollywood Reporter",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-record-opening-spider-man-dune-1236780889/",
+   "id": "62f3b531dbce",
+   "title": "Avengers: Doomsday fa numeri da record al Box Office",
+   "summary": "",
+   "published": "2026-12-20T18:01:52.000Z",
+   "updated": "2026-12-20T18:01:52.000Z",
+   "firstSeen": "2026-12-20T20:21:48.367Z",
+   "source": "Lo Spazio Bianco",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcmNjQmNMMFhYY1ZVaElubTJpYWhQcnV2SmFNY240ME5PeG5UNjE5MzBQZ0ZGVnQ3S0s0Q1UzOE91bUlwQWhZMzBfV0FhTjM3MUJjTTU0a0MySmFCOHVqalRZM0c4YnhJRV9icm84c2RIN0ZFQzlxUHE0TFQ2N2J0SUZoWkRWWVk0Y3c?oc=5",
    "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 2,
+   "score": 35,
+   "sourcesCount": 1,
    "sources": [
     {
-     "name": "The Hollywood Reporter",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-record-opening-spider-man-dune-1236780889/"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUFExWFVEZUJvS0VPbDU4MmVCSU9lYWlROXR3ZFI4UEs4WWNrZG9QcmRqQzVkeHhYdEliaU5nSWFxRkVyZTllV2RLWXJrMUNXRThUUTBwaG5mQ3hSLU5MNmVIanIxaGJJU29HTDRqa25KV3MwMjY4aWtZakF4aXF1TnJQZG1JRm1rNTRaS3VpTlNKVFZTZkpYUVl3cFFZNVJfaVJ4b2JMNDd2YUFoV1JDYTI2dWQ1N2FqVlY2NGdoMFI?oc=5"
+     "name": "Lo Spazio Bianco",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcmNjQmNMMFhYY1ZVaElubTJpYWhQcnV2SmFNY240ME5PeG5UNjE5MzBQZ0ZGVnQ3S0s0Q1UzOE91bUlwQWhZMzBfV0FhTjM3MUJjTTU0a0MySmFCOHVqalRZM0c4YnhJRV9icm84c2RIN0ZFQzlxUHE0TFQ2N2J0SUZoWkRWWVk0Y3c?oc=5"
     }
    ],
    "_k": [
-    "f5e5d4d1aa19",
-    "37c38e85dfe4"
+    "62f3b531dbce"
    ],
-   "_t": 80,
+   "_t": 50,
    "_f": {
     "confirm": false,
     "officialConfirm": false,
@@ -194,16 +278,10 @@
    "_i": null,
    "_s": [
     {
-     "name": "The Hollywood Reporter",
-     "domain": "hollywoodreporter.com",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-record-opening-spider-man-dune-1236780889/",
-     "tier": 80
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "domain": "hollywoodreporter.com",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUFExWFVEZUJvS0VPbDU4MmVCSU9lYWlROXR3ZFI4UEs4WWNrZG9QcmRqQzVkeHhYdEliaU5nSWFxRkVyZTllV2RLWXJrMUNXRThUUTBwaG5mQ3hSLU5MNmVIanIxaGJJU29HTDRqa25KV3MwMjY4aWtZakF4aXF1TnJQZG1JRm1rNTRaS3VpTlNKVFZTZkpYUVl3cFFZNVJfaVJ4b2JMNDd2YUFoV1JDYTI2dWQ1N2FqVlY2NGdoMFI?oc=5",
-     "tier": 80
+     "name": "Lo Spazio Bianco",
+     "domain": "lospaziobianco.it",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcmNjQmNMMFhYY1ZVaElubTJpYWhQcnV2SmFNY240ME5PeG5UNjE5MzBQZ0ZGVnQ3S0s0Q1UzOE91bUlwQWhZMzBfV0FhTjM3MUJjTTU0a0MySmFCOHVqalRZM0c4YnhJRV9icm84c2RIN0ZFQzlxUHE0TFQ2N2J0SUZoWkRWWVk0Y3c?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -1149,6 +1227,45 @@
    ]
   },
   {
+   "id": "8fd068f747a5",
+   "title": "Avengers: Doomsday con un debutto da 180 milioni è miglior incasso di sempre in USA nel day one",
+   "summary": "",
+   "published": "2026-12-20T14:33:47.000Z",
+   "updated": "2026-12-20T14:33:47.000Z",
+   "firstSeen": "2026-12-20T20:21:48.367Z",
+   "source": "MegaNerd",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxTGFHNWR4VHRDWFZoa1dPRnZvcXFVZmdKQ2UxdmpkS3llZGRza0hVbkJhS0pMeFZaZ1ZOVllrazJBaGtjZXNZWmN4UFVWQ05lYUpqcHFRS1FkS1phYzRsUmFOWms2NXdxNkkzQzlVRUpPLUNq?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "MegaNerd",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxTGFHNWR4VHRDWFZoa1dPRnZvcXFVZmdKQ2UxdmpkS3llZGRza0hVbkJhS0pMeFZaZ1ZOVllrazJBaGtjZXNZWmN4UFVWQ05lYUpqcHFRS1FkS1phYzRsUmFOWms2NXdxNkkzQzlVRUpPLUNq?oc=5"
+    }
+   ],
+   "_k": [
+    "8fd068f747a5"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "MegaNerd",
+     "domain": "meganerd.it",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxTGFHNWR4VHRDWFZoa1dPRnZvcXFVZmdKQ2UxdmpkS3llZGRza0hVbkJhS0pMeFZaZ1ZOVllrazJBaGtjZXNZWmN4UFVWQ05lYUpqcHFRS1FkS1phYzRsUmFOWms2NXdxNkkzQzlVRUpPLUNq?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "0864365f510a",
    "title": "Avengers: Doomsday, 5 riferimenti ai fumetti che forse non avete notato",
    "summary": "",
@@ -1184,6 +1301,45 @@
      "domain": "cinema.everyeye.it",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTkZTLTlQbXVwZXNmWC1wTzhOd0k1ajRabWdxc1RVUXVOLVNPMUN0ckNJUFpwWWVYaWI1UjBIRWQyZ2JBVEhRM29VMUhXb3RNUllwcElLNHRPRTZwODFFVVN0dzRIdXByZjNZdFVMcm45d0NPYVd1aGJsM0NQbjR2b21ScXkxWkdjQkprTlUzTnVtTzRPbnp4UmVwVDloUQ?oc=5",
      "tier": 55
+    }
+   ]
+  },
+  {
+   "id": "391be40f5011",
+   "title": "Avengers Doomsday, il finale spiegato: quali sono i piani di Doom e chi è il personaggio in QUELLA scena?",
+   "summary": "",
+   "published": "2026-12-20T14:25:24.000Z",
+   "updated": "2026-12-20T14:25:24.000Z",
+   "firstSeen": "2026-12-20T20:21:48.367Z",
+   "source": "Recenserie",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQanZadU9HMXVqUXN6amgwUno1ZEdMNUt2cHZWVFUtRWw0UW9jTVphY1BvMno5R2tGMThtT0p4ZWFrUVR4QUR6VFgtenRtbXZLWHctLVRrZ0R0X2psendMeDZEZ2VKOWdicUM5WDVyTG9xOEtVbVF6TlpZQlJ4ZW5wLWUtLVFfemwtYzlwMmVCMjVSM3ZmazFlbElOYmhMNGRheFdZeHIwZzZNeUJNY21ibVJlUm9mbktLZ0JsQmxaeHkybGN1ZjB1bU5R?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Recenserie",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQanZadU9HMXVqUXN6amgwUno1ZEdMNUt2cHZWVFUtRWw0UW9jTVphY1BvMno5R2tGMThtT0p4ZWFrUVR4QUR6VFgtenRtbXZLWHctLVRrZ0R0X2psendMeDZEZ2VKOWdicUM5WDVyTG9xOEtVbVF6TlpZQlJ4ZW5wLWUtLVFfemwtYzlwMmVCMjVSM3ZmazFlbElOYmhMNGRheFdZeHIwZzZNeUJNY21ibVJlUm9mbktLZ0JsQmxaeHkybGN1ZjB1bU5R?oc=5"
+    }
+   ],
+   "_k": [
+    "391be40f5011"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Recenserie",
+     "domain": "recenserie.com",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQanZadU9HMXVqUXN6amgwUno1ZEdMNUt2cHZWVFUtRWw0UW9jTVphY1BvMno5R2tGMThtT0p4ZWFrUVR4QUR6VFgtenRtbXZLWHctLVRrZ0R0X2psendMeDZEZ2VKOWdicUM5WDVyTG9xOEtVbVF6TlpZQlJ4ZW5wLWUtLVFfemwtYzlwMmVCMjVSM3ZmazFlbElOYmhMNGRheFdZeHIwZzZNeUJNY21ibVJlUm9mbktLZ0JsQmxaeHkybGN1ZjB1bU5R?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -5915,162 +6071,6 @@
      "tier": 60
     }
    ]
-  },
-  {
-   "id": "fd5a79613098",
-   "title": "Every MCU Hero Captured By Doctor Doom, Ranked By How Powerful They Are",
-   "summary": "Doctor Doom has taken several MCU heroes before Avengers: Doomsday, ranging from Scarlet Witch to Hulk, but their power levels are different.",
-   "published": "2026-12-18T20:30:20.000Z",
-   "updated": "2026-12-18T20:30:20.000Z",
-   "firstSeen": "2026-12-18T20:41:53.671Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/doctor-doom-mcu-heroes-taken-ranked-power-avengers-doomsday/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/doctor-doom-mcu-heroes-taken-ranked-power-avengers-doomsday/"
-    }
-   ],
-   "_k": [
-    "fd5a79613098"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/doctor-doom-mcu-heroes-taken-ranked-power-avengers-doomsday/",
-     "tier": 60
-    }
-   ]
-  },
-  {
-   "id": "ddd634abd345",
-   "title": "‘Spaceballs 2’ Mocks ‘Avengers: Doomsday’ for Infinity Vision Post-Credits Controversy",
-   "summary": "The sequel to Mel Brooks’ beloved 1987 ‘Star Wars’ parody got into the business of spoofing Marvel on Friday.",
-   "published": "2026-12-18T20:16:58.000Z",
-   "updated": "2026-12-18T20:16:58.000Z",
-   "firstSeen": "2026-12-18T20:41:53.671Z",
-   "source": "The Hollywood Reporter",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/spaceballs-2-avengers-doomsday-post-credits-controversy-1236780174/",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/spaceballs-2-avengers-doomsday-post-credits-controversy-1236780174/"
-    }
-   ],
-   "_k": [
-    "ddd634abd345"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "The Hollywood Reporter",
-     "domain": "hollywoodreporter.com",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/spaceballs-2-avengers-doomsday-post-credits-controversy-1236780174/",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "8361e83f0e73",
-   "title": "Avengers: Doomsday Is a Mess Because Its Production Was a Mess",
-   "summary": "",
-   "published": "2026-12-18T20:05:12.000Z",
-   "updated": "2026-12-18T20:05:12.000Z",
-   "firstSeen": "2026-12-19T12:15:41.854Z",
-   "source": "Vulture",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSU5kdHBhWGxmbnpsQ2dMWXhfM3d5R3AxLWU5dTAxS0JZYklrS3hXY2VuODhxTVhGRVpqdUw5VGd4SlpjaWxZampOM1pHNjRHdXFfdFFPYS1DTnFENlJJdWxTVFZIVHczOS1ES19KZG9LbndhQVdvN2RYT0lIaVNXcVIyMWJJREh0MEk0T2pxT1c1cG8ySWNHbjhtTWo?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Vulture",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSU5kdHBhWGxmbnpsQ2dMWXhfM3d5R3AxLWU5dTAxS0JZYklrS3hXY2VuODhxTVhGRVpqdUw5VGd4SlpjaWxZampOM1pHNjRHdXFfdFFPYS1DTnFENlJJdWxTVFZIVHczOS1ES19KZG9LbndhQVdvN2RYT0lIaVNXcVIyMWJJREh0MEk0T2pxT1c1cG8ySWNHbjhtTWo?oc=5"
-    }
-   ],
-   "_k": [
-    "8361e83f0e73"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Vulture",
-     "domain": "vulture.com",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSU5kdHBhWGxmbnpsQ2dMWXhfM3d5R3AxLWU5dTAxS0JZYklrS3hXY2VuODhxTVhGRVpqdUw5VGd4SlpjaWxZampOM1pHNjRHdXFfdFFPYS1DTnFENlJJdWxTVFZIVHczOS1ES19KZG9LbndhQVdvN2RYT0lIaVNXcVIyMWJJREh0MEk0T2pxT1c1cG8ySWNHbjhtTWo?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "cfa6fffb76e3",
-   "title": "10 titoli da recuperare su Disney+ prima di guardare Avengers Doomsday al cinema",
-   "summary": "",
-   "published": "2026-12-18T20:04:00.000Z",
-   "updated": "2026-12-18T20:04:00.000Z",
-   "firstSeen": "2026-12-19T21:55:36.826Z",
-   "source": "HDblog.it",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWmdDWjVpZWxYSlVqUlR1cXZDSzJsTXpaNVhNYlNfajAyZElpZzc1SUp0MFl0Q2pGYjFXV0NuRF9GT1RZbnNqWEcweS0xT1o5bVlWMkhoSVh0M2hNYlVvOWtnZzE2M05QdzlwbnBGX3NhOEFsdGpsUVdIZFZWV181eHNvSGxGX3d5WHJOeHVvVDdvaTdWM1pWM2NSSW5mcENxSFZWLXA5U3RxdDh2R2c3UTZQUjlRaGpXcWhXSlNYeU1EUkdBcklZNA?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "HDblog.it",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWmdDWjVpZWxYSlVqUlR1cXZDSzJsTXpaNVhNYlNfajAyZElpZzc1SUp0MFl0Q2pGYjFXV0NuRF9GT1RZbnNqWEcweS0xT1o5bVlWMkhoSVh0M2hNYlVvOWtnZzE2M05QdzlwbnBGX3NhOEFsdGpsUVdIZFZWV181eHNvSGxGX3d5WHJOeHVvVDdvaTdWM1pWM2NSSW5mcENxSFZWLXA5U3RxdDh2R2c3UTZQUjlRaGpXcWhXSlNYeU1EUkdBcklZNA?oc=5"
-    }
-   ],
-   "_k": [
-    "cfa6fffb76e3"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "HDblog.it",
-     "domain": "hdblog.it",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWmdDWjVpZWxYSlVqUlR1cXZDSzJsTXpaNVhNYlNfajAyZElpZzc1SUp0MFl0Q2pGYjFXV0NuRF9GT1RZbnNqWEcweS0xT1o5bVlWMkhoSVh0M2hNYlVvOWtnZzE2M05QdzlwbnBGX3NhOEFsdGpsUVdIZFZWV181eHNvSGxGX3d5WHJOeHVvVDdvaTdWM1pWM2NSSW5mcENxSFZWLXA5U3RxdDh2R2c3UTZQUjlRaGpXcWhXSlNYeU1EUkdBcklZNA?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6100,8 +6100,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 87,
-   "kept": 73
+   "read": 86,
+   "kept": 72
   },
   {
    "name": "Google News IT",
