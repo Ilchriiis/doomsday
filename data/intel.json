@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T02:43:45.507Z",
+ "generatedAt": "2026-12-20T03:22:09.129Z",
  "items": [
   {
    "id": "5ea1c4981841",
@@ -2936,7 +2936,7 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NS2Itd0VlakY2b0F5WFFIRUpseU9aTkpqS3ZtVVdSREhHcVpZa0lnRUYzbG8wMFJHSnYyN1hILTJOT0w2OENfb25XMWtnN1NsNW1VR2dORnlpbmM2U2liUVlzNVpxdzRf?oc=5",
    "label": "RUMOR",
    "score": 65,
-   "sourcesCount": 4,
+   "sourcesCount": 5,
    "sources": [
     {
      "name": "MYmovies",
@@ -2953,6 +2953,10 @@
     {
      "name": "The Film Verdict",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NS2Itd0VlakY2b0F5WFFIRUpseU9aTkpqS3ZtVVdSREhHcVpZa0lnRUYzbG8wMFJHSnYyN1hILTJOT0w2OENfb25XMWtnN1NsNW1VR2dORnlpbmM2U2liUVlzNVpxdzRf?oc=5"
+    },
+    {
+     "name": "Il Foglio",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYnJkWFdSUDN6Z0p5WF9MMHM0aGN4NmQzdVFZVU5rMW5LeFZaODJLZTBnOGJzc3lBd01tRW1TUlhPeG1IaUhDZkVxS1J1OHR4TTBKSzdNUHBYcEJMc05oam1MS29wRzRRbnlfMF9HRWNORlUtV2RfQXlsWjFYclZ1T2Y5UE9LbGdFaXM3VzFOX1BiVzcwd2lJQTdtMA?oc=5"
     }
    ],
    "_k": [
@@ -2990,6 +2994,12 @@
      "name": "The Film Verdict",
      "domain": "thefilmverdict.com",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NS2Itd0VlakY2b0F5WFFIRUpseU9aTkpqS3ZtVVdSREhHcVpZa0lnRUYzbG8wMFJHSnYyN1hILTJOT0w2OENfb25XMWtnN1NsNW1VR2dORnlpbmM2U2liUVlzNVpxdzRf?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Il Foglio",
+     "domain": "ilfoglio.it",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYnJkWFdSUDN6Z0p5WF9MMHM0aGN4NmQzdVFZVU5rMW5LeFZaODJLZTBnOGJzc3lBd01tRW1TUlhPeG1IaUhDZkVxS1J1OHR4TTBKSzdNUHBYcEJMc05oam1MS29wRzRRbnlfMF9HRWNORlUtV2RfQXlsWjFYclZ1T2Y5UE9LbGdFaXM3VzFOX1BiVzcwd2lJQTdtMA?oc=5",
      "tier": 50
     }
    ]
@@ -6100,8 +6110,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 90,
-   "kept": 73
+   "read": 88,
+   "kept": 72
   },
   {
    "name": "Google News IT",
