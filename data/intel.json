@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T07:26:29.497Z",
+ "generatedAt": "2026-12-20T09:03:24.320Z",
  "items": [
   {
    "id": "15ee52081e3c",
@@ -4013,6 +4013,45 @@
    ]
   },
   {
+   "id": "ad996fd795b7",
+   "title": "How Editor Jeffrey Ford Shaped ‘Avengers: Doomsday’",
+   "summary": "",
+   "published": "2026-12-18T22:54:10.000Z",
+   "updated": "2026-12-18T22:54:10.000Z",
+   "firstSeen": "2026-12-20T09:03:24.320Z",
+   "source": "Marvel.com",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdWNqV1pvaGJVdVZMTEJFNkxaMzZwdVhFQXF3V2hwWVVER0hyd3MwRWdkOFFCZnRhZFFkRVE0ZGR2QWJrS1EySjVXZ0VHMlNSUEhweVVjeTc4S2RJN255c0pKNU81U0IzbWhoVEotTXRwQ3BEOXhwRWhqVXJRYlFqSzlR?oc=5",
+   "label": "CONFERMATO",
+   "score": 90,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Marvel.com",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdWNqV1pvaGJVdVZMTEJFNkxaMzZwdVhFQXF3V2hwWVVER0hyd3MwRWdkOFFCZnRhZFFkRVE0ZGR2QWJrS1EySjVXZ0VHMlNSUEhweVVjeTc4S2RJN255c0pKNU81U0IzbWhoVEotTXRwQ3BEOXhwRWhqVXJRYlFqSzlR?oc=5"
+    }
+   ],
+   "_k": [
+    "ad996fd795b7"
+   ],
+   "_t": 95,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": true,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Marvel.com",
+     "domain": "marvel.com",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdWNqV1pvaGJVdVZMTEJFNkxaMzZwdVhFQXF3V2hwWVVER0hyd3MwRWdkOFFCZnRhZFFkRVE0ZGR2QWJrS1EySjVXZ0VHMlNSUEhweVVjeTc4S2RJN255c0pKNU81U0IzbWhoVEotTXRwQ3BEOXhwRWhqVXJRYlFqSzlR?oc=5",
+     "tier": 95
+    }
+   ]
+  },
+  {
    "id": "03a2531194f5",
    "title": "I didn’t hate Avengers: Doomsday. Though I understand why a lot of critics did.",
    "summary": "",
@@ -4321,6 +4360,45 @@
      "domain": "collider.com",
      "link": "https://collider.com/avengers-doomsday-marvel-zombies-disney-plus-masterclass-series-letterboxd/",
      "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "a9f9b1cb4161",
+   "title": "‘Avengers: Doomsday’ Has a Spotlight Problem That ‘Secret Wars’ Needs to Fix",
+   "summary": "",
+   "published": "2026-12-18T21:24:12.000Z",
+   "updated": "2026-12-18T21:24:12.000Z",
+   "firstSeen": "2026-12-20T09:03:24.320Z",
+   "source": "Black Girl Nerds",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM1NPbklCNGVMNl8yZFBzRTZpbDlnMkJiUFJOVHlKeHVrR0xnelNKY0lRMlY0ZS1taGxvZU94UjB4bUNXN056bXo4eUtXbWdEeDdMNXZlclEyRENQRW5FQ0RYVG9jWl8zR1pMaXE4aFhiT0NNLXRaNGo4S0ZHQW9UeVRTZjRiaU41MkRPS2ZNNDI3bEctTVYyaExIMWdiNXlh?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Black Girl Nerds",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM1NPbklCNGVMNl8yZFBzRTZpbDlnMkJiUFJOVHlKeHVrR0xnelNKY0lRMlY0ZS1taGxvZU94UjB4bUNXN056bXo4eUtXbWdEeDdMNXZlclEyRENQRW5FQ0RYVG9jWl8zR1pMaXE4aFhiT0NNLXRaNGo4S0ZHQW9UeVRTZjRiaU41MkRPS2ZNNDI3bEctTVYyaExIMWdiNXlh?oc=5"
+    }
+   ],
+   "_k": [
+    "a9f9b1cb4161"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Black Girl Nerds",
+     "domain": "blackgirlnerds.com",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM1NPbklCNGVMNl8yZFBzRTZpbDlnMkJiUFJOVHlKeHVrR0xnelNKY0lRMlY0ZS1taGxvZU94UjB4bUNXN056bXo4eUtXbWdEeDdMNXZlclEyRENQRW5FQ0RYVG9jWl8zR1pMaXE4aFhiT0NNLXRaNGo4S0ZHQW9UeVRTZjRiaU41MkRPS2ZNNDI3bEctTVYyaExIMWdiNXlh?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -6014,84 +6092,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "0e778569c04f",
-   "title": "Spaceballs 2 Officially Parodies Avengers: Doomsday With Key Crossover",
-   "summary": "Spaceballs 2 isn't holding back on satirizing pop culture, with a new preview calling out Avengers: Doomsday and setting up an unexpected crossover.",
-   "published": "2026-12-18T16:44:07.000Z",
-   "updated": "2026-12-18T16:44:07.000Z",
-   "firstSeen": "2026-12-18T17:03:24.405Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/spaceballs-2-movie-avengers-doomsday-parody-lewis-pullman-crossover/",
-   "label": "RUMOR",
-   "score": 52,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/spaceballs-2-movie-avengers-doomsday-parody-lewis-pullman-crossover/"
-    }
-   ],
-   "_k": [
-    "0e778569c04f"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": true,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/spaceballs-2-movie-avengers-doomsday-parody-lewis-pullman-crossover/",
-     "tier": 60
-    }
-   ]
-  },
-  {
-   "id": "944d52ae7911",
-   "title": "'Avengers: Doomsday' Earns Record-Breaking $75 Million in Previews",
-   "summary": "",
-   "published": "2026-12-18T16:39:27.000Z",
-   "updated": "2026-12-18T16:39:27.000Z",
-   "firstSeen": "2026-12-18T21:59:03.691Z",
-   "source": "IndieWire",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaGc4cTBDdmsyYzZmRGc4bWpOTFQxbFdHYTdfZlBBdXdBeXo0ZmJvbHFQQ0QwVWFwN09oZHktTTA0RWl5ZHMyeVJjVWprSlQxd3hCbmtWOWFnWmZUaEtFZWZDR0V3dVRvUEZoNDRhYUxOTzUxSmZYMV90N0cyaktfVlNzRmM4bGd6aUFrVmdxY1FsWlRGZnBzT2RvZUFaazdPTXZjZ2tDbU1CVFJRY0RaMDhCRFRmdFRuMWtfV1dvcmM3SzNBa3Zz?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "IndieWire",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaGc4cTBDdmsyYzZmRGc4bWpOTFQxbFdHYTdfZlBBdXdBeXo0ZmJvbHFQQ0QwVWFwN09oZHktTTA0RWl5ZHMyeVJjVWprSlQxd3hCbmtWOWFnWmZUaEtFZWZDR0V3dVRvUEZoNDRhYUxOTzUxSmZYMV90N0cyaktfVlNzRmM4bGd6aUFrVmdxY1FsWlRGZnBzT2RvZUFaazdPTXZjZ2tDbU1CVFJRY0RaMDhCRFRmdFRuMWtfV1dvcmM3SzNBa3Zz?oc=5"
-    }
-   ],
-   "_k": [
-    "944d52ae7911"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "IndieWire",
-     "domain": "indiewire.com",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaGc4cTBDdmsyYzZmRGc4bWpOTFQxbFdHYTdfZlBBdXdBeXo0ZmJvbHFQQ0QwVWFwN09oZHktTTA0RWl5ZHMyeVJjVWprSlQxd3hCbmtWOWFnWmZUaEtFZWZDR0V3dVRvUEZoNDRhYUxOTzUxSmZYMV90N0cyaktfVlNzRmM4bGd6aUFrVmdxY1FsWlRGZnBzT2RvZUFaazdPTXZjZ2tDbU1CVFJRY0RaMDhCRFRmdFRuMWtfV1dvcmM3SzNBa3Zz?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6133,18 +6133,18 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
