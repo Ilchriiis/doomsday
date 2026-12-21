@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-21T11:31:43.710Z",
+ "generatedAt": "2026-12-21T12:32:24.834Z",
  "items": [
+  {
+   "id": "168d4f9833b3",
+   "title": "The MCU Changes The Rules of Mjolnir’s Worthiness After 15 Years",
+   "summary": "Avengers: Doomsday completely rewrites the MCU, and sets up a new era, but it also fundamentally changes one of the oldest rules in the franchise.",
+   "published": "2026-12-21T12:01:26.000Z",
+   "updated": "2026-12-21T12:01:26.000Z",
+   "firstSeen": "2026-12-21T12:32:24.834Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-mjolnir-rules-change-steve-rogers-not-worthy/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-mjolnir-rules-change-steve-rogers-not-worthy/"
+    }
+   ],
+   "_k": [
+    "168d4f9833b3"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-mjolnir-rules-change-steve-rogers-not-worthy/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "0912a4f92359",
    "title": "'Avengers: Doomsday' Just Set Up 7 Unexpected 'Secret Wars' Mysteries",
@@ -6037,45 +6076,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "01967f99b0f5",
-   "title": "Numeri straordinari per Avengers - Doomsday: 1 milione di presenze in soli 3 giorni al cinema",
-   "summary": "",
-   "published": "2026-12-19T07:29:00.000Z",
-   "updated": "2026-12-19T07:29:00.000Z",
-   "firstSeen": "2026-12-19T10:56:55.611Z",
-   "source": "MYmovies",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53RGFMNnRyVG1vRl9HNjUyN0hsZHZzVGpTZHlrbDljUGp5SU9PWkF3eHRUVUtaUGxJa1ljc3VKZEZXdl94cmZTa1dHMWRQM1dQdmJXdzMzbmZYYWfSAWBBVV95cUxNMi1Wa0FkVzhfa1BtaTZDU1U0d2F2MUZSSktLRWdUSVRPajNDUzhIVEFHZ00tVnIybjlncU9IUVBzUWNyc0FydmFETU50bXRHWFYydHowbTdPR1VUNURVa04?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "MYmovies",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53RGFMNnRyVG1vRl9HNjUyN0hsZHZzVGpTZHlrbDljUGp5SU9PWkF3eHRUVUtaUGxJa1ljc3VKZEZXdl94cmZTa1dHMWRQM1dQdmJXdzMzbmZYYWfSAWBBVV95cUxNMi1Wa0FkVzhfa1BtaTZDU1U0d2F2MUZSSktLRWdUSVRPajNDUzhIVEFHZ00tVnIybjlncU9IUVBzUWNyc0FydmFETU50bXRHWFYydHowbTdPR1VUNURVa04?oc=5"
-    }
-   ],
-   "_k": [
-    "01967f99b0f5"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "MYmovies",
-     "domain": "mymovies.it",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53RGFMNnRyVG1vRl9HNjUyN0hsZHZzVGpTZHlrbDljUGp5SU9PWkF3eHRUVUtaUGxJa1ljc3VKZEZXdl94cmZTa1dHMWRQM1dQdmJXdzMzbmZYYWfSAWBBVV95cUxNMi1Wa0FkVzhfa1BtaTZDU1U0d2F2MUZSSktLRWdUSVRPajNDUzhIVEFHZ00tVnIybjlncU9IUVBzUWNyc0FydmFETU50bXRHWFYydHowbTdPR1VUNURVa04?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6094,41 +6094,38 @@
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Google News EN",
-   "ok": true,
-   "read": 100,
-   "kept": 99
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News EN leak",
-   "ok": true,
-   "read": 85,
-   "kept": 68
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News IT",
-   "ok": true,
-   "read": 100,
-   "kept": 96
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
