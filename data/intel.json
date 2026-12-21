@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-12-21T10:37:49.420Z",
+ "generatedAt": "2026-12-21T11:31:43.710Z",
  "items": [
+  {
+   "id": "0912a4f92359",
+   "title": "'Avengers: Doomsday' Just Set Up 7 Unexpected 'Secret Wars' Mysteries",
+   "summary": "Avengers: Doomsday is packed to the brim with many game-changing moments that set up plenty of mysteries for the upcoming Secret Wars movie.",
+   "published": "2026-12-21T11:11:12.000Z",
+   "updated": "2026-12-21T11:11:12.000Z",
+   "firstSeen": "2026-12-21T11:31:43.710Z",
+   "source": "Collider",
+   "link": "https://collider.com/avengers-doomsday-secret-wars-mysteries/",
+   "label": "RUMOR",
+   "score": 46,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/avengers-doomsday-secret-wars-mysteries/"
+    }
+   ],
+   "_k": [
+    "0912a4f92359"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/avengers-doomsday-secret-wars-mysteries/",
+     "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "036a4fc642fe",
+   "title": "Quanto ha incassato Avengers: Doomsday nel primo fine settimana",
+   "summary": "",
+   "published": "2026-12-21T10:46:04.000Z",
+   "updated": "2026-12-21T10:46:04.000Z",
+   "firstSeen": "2026-12-21T11:31:43.710Z",
+   "source": "Fumettologica",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PN3dKSllka2VqTzF2TTBfS0h3R3hGbE1GTjlhZlRqb084UVFwU2NobmEtSVM2X0h0YzFPbE1TTXlUbm5MOGU0dG5KemthTHQ0RXFJdzJ5TlVCWWVLRHA3STAyQ2dBWklZTlNkMlV2WDduT0d4YzNnRWx3bkhHQQ?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Fumettologica",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PN3dKSllka2VqTzF2TTBfS0h3R3hGbE1GTjlhZlRqb084UVFwU2NobmEtSVM2X0h0YzFPbE1TTXlUbm5MOGU0dG5KemthTHQ0RXFJdzJ5TlVCWWVLRHA3STAyQ2dBWklZTlNkMlV2WDduT0d4YzNnRWx3bkhHQQ?oc=5"
+    }
+   ],
+   "_k": [
+    "036a4fc642fe"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Fumettologica",
+     "domain": "fumettologica.it",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PN3dKSllka2VqTzF2TTBfS0h3R3hGbE1GTjlhZlRqb084UVFwU2NobmEtSVM2X0h0YzFPbE1TTXlUbm5MOGU0dG5KemthTHQ0RXFJdzJ5TlVCWWVLRHA3STAyQ2dBWklZTlNkMlV2WDduT0d4YzNnRWx3bkhHQQ?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "db46d82691cd",
    "title": "Quanto hanno incassato Avengers: Doomsday e Dune 3 nel loro primo weekend in sala",
@@ -154,6 +232,45 @@
      "domain": "variety.com",
      "link": "https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-75-percent-market-share-1236981164/",
      "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "8889b406da02",
+   "title": "Box office Italia, per Avengers: Doomsday un super debutto da quasi 16 milioni di euro",
+   "summary": "",
+   "published": "2026-12-21T08:19:08.000Z",
+   "updated": "2026-12-21T08:19:08.000Z",
+   "firstSeen": "2026-12-21T11:31:43.710Z",
+   "source": "https://boxofficebiz.it/",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdW91V1ZQNTNwc0ZDYW5uWHh1blRZazY5dURIVXN4aG9BN0EwVG0zN3dKSDZmMVdsRzVtMmU5VjBicks5MS1xaFNxSTN4Qy1pSUF4dVdJZGw5ampnUUlzQmNYdGx0LTlITlBzNlc3SDZCZmVJRkY0dzJaR3VoVG44SlpUeGxOTFp4aEdFaU5ORlpTWTd3b3JzTTNOaktrNzkxVHdMX1JyalFLdlhOc0NwcmppSjc?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "https://boxofficebiz.it/",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdW91V1ZQNTNwc0ZDYW5uWHh1blRZazY5dURIVXN4aG9BN0EwVG0zN3dKSDZmMVdsRzVtMmU5VjBicks5MS1xaFNxSTN4Qy1pSUF4dVdJZGw5ampnUUlzQmNYdGx0LTlITlBzNlc3SDZCZmVJRkY0dzJaR3VoVG44SlpUeGxOTFp4aEdFaU5ORlpTWTd3b3JzTTNOaktrNzkxVHdMX1JyalFLdlhOc0NwcmppSjc?oc=5"
+    }
+   ],
+   "_k": [
+    "8889b406da02"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "https://boxofficebiz.it/",
+     "domain": "boxofficebiz.it",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdW91V1ZQNTNwc0ZDYW5uWHh1blRZazY5dURIVXN4aG9BN0EwVG0zN3dKSDZmMVdsRzVtMmU5VjBicks5MS1xaFNxSTN4Qy1pSUF4dVdJZGw5ampnUUlzQmNYdGx0LTlITlBzNlc3SDZCZmVJRkY0dzJaR3VoVG44SlpUeGxOTFp4aEdFaU5ORlpTWTd3b3JzTTNOaktrNzkxVHdMX1JyalFLdlhOc0NwcmppSjc?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -5959,123 +6076,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "cb85be3a2689",
-   "title": "'Avengers: Doomsday' ending explained: Yes, the MCU really just did that",
-   "summary": "",
-   "published": "2026-12-19T06:13:52.000Z",
-   "updated": "2026-12-19T06:13:52.000Z",
-   "firstSeen": "2026-12-19T21:55:36.826Z",
-   "source": "Mashable",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1sbTV4ZGpZTWhaX0s1bDBJMDRPQ2J1WEppbmNaYl9VSDAxOVh2Wi15TWR1NUlOeFBOLVlDMEZ3N3dkNnpUNnpYNFM0SHhsZWdXX3ZLRWRTMFg1ZGdTUG9BX1VPalNCYzNseGQydWw4QTRkc2tEWmRiT1hMWTdUdFAzeG0tRTA?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Mashable",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1sbTV4ZGpZTWhaX0s1bDBJMDRPQ2J1WEppbmNaYl9VSDAxOVh2Wi15TWR1NUlOeFBOLVlDMEZ3N3dkNnpUNnpYNFM0SHhsZWdXX3ZLRWRTMFg1ZGdTUG9BX1VPalNCYzNseGQydWw4QTRkc2tEWmRiT1hMWTdUdFAzeG0tRTA?oc=5"
-    }
-   ],
-   "_k": [
-    "cb85be3a2689"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Mashable",
-     "domain": "mashable.com",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1sbTV4ZGpZTWhaX0s1bDBJMDRPQ2J1WEppbmNaYl9VSDAxOVh2Wi15TWR1NUlOeFBOLVlDMEZ3N3dkNnpUNnpYNFM0SHhsZWdXX3ZLRWRTMFg1ZGdTUG9BX1VPalNCYzNseGQydWw4QTRkc2tEWmRiT1hMWTdUdFAzeG0tRTA?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "ccf21f9237e2",
-   "title": "Avengers: Doomsday's CinemaScore Revealed — And It Could Spell Trouble For Latest MCU Movie",
-   "summary": "",
-   "published": "2026-12-19T05:08:00.000Z",
-   "updated": "2026-12-19T05:08:00.000Z",
-   "firstSeen": "2026-12-19T09:40:21.908Z",
-   "source": "ComicBookMovie.com",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYVRBekg4aGhyZm55bmVtNnV0Smtib2FWQzlxay1EbW92ZGFyNWZNMFlhY184T0NHem9iUG4xaG5QV2VjVWZ2cTlWTU5MRHdCdmIwaEplbGFNSmhlWEhIb1ltUVpCNVl2aTlWc29MbHpkSXN6c0JnTEVLSnlCd1ppNEtGaEIxVlc2T0lhYmlqYk9mdGRUb2E5eHY5ektoS2hCSDJJbkViemJFXzNtUzB1WDVOcDNwNDJFZEt0SWExemhEanlFRl9tZWxCXzhKS3J3RDh2ME5IYmJhS2owRmRTYlU0UQ?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ComicBookMovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYVRBekg4aGhyZm55bmVtNnV0Smtib2FWQzlxay1EbW92ZGFyNWZNMFlhY184T0NHem9iUG4xaG5QV2VjVWZ2cTlWTU5MRHdCdmIwaEplbGFNSmhlWEhIb1ltUVpCNVl2aTlWc29MbHpkSXN6c0JnTEVLSnlCd1ppNEtGaEIxVlc2T0lhYmlqYk9mdGRUb2E5eHY5ektoS2hCSDJJbkViemJFXzNtUzB1WDVOcDNwNDJFZEt0SWExemhEanlFRl9tZWxCXzhKS3J3RDh2ME5IYmJhS2owRmRTYlU0UQ?oc=5"
-    }
-   ],
-   "_k": [
-    "ccf21f9237e2"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ComicBookMovie.com",
-     "domain": "comicbookmovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYVRBekg4aGhyZm55bmVtNnV0Smtib2FWQzlxay1EbW92ZGFyNWZNMFlhY184T0NHem9iUG4xaG5QV2VjVWZ2cTlWTU5MRHdCdmIwaEplbGFNSmhlWEhIb1ltUVpCNVl2aTlWc29MbHpkSXN6c0JnTEVLSnlCd1ppNEtGaEIxVlc2T0lhYmlqYk9mdGRUb2E5eHY5ektoS2hCSDJJbkViemJFXzNtUzB1WDVOcDNwNDJFZEt0SWExemhEanlFRl9tZWxCXzhKS3J3RDh2ME5IYmJhS2owRmRTYlU0UQ?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "bdf05c28c240",
-   "title": "Avengers Doomsday: il ritorno del super team in calzamaglia è una super delusione anche se incasserà un botto",
-   "summary": "",
-   "published": "2026-12-19T05:05:32.000Z",
-   "updated": "2026-12-19T05:05:32.000Z",
-   "firstSeen": "2026-12-19T13:15:35.748Z",
-   "source": "Corriere Style",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOazhJbjREbV9VWDdVdHRKQXM4Vm5MS3FqU3BJaXFteWFXM1A5eGF1SWl4c0tZRTJCM1BuVENOeUZJMldLckVhcmoxMUUtQ01vUXk1aUwyWlYwenJUQ3hpRmQteThLbWRUaVV4Q3V5Y09tWkJnbXdlNkp5UVRaOWlzb2Z0bEpaWVNnSWdLNXBldGRnNkVfZHdVQTFKeUdWQldUZU9rNGg4YmZtNDdKVmVlcWg3Tzc3VFJ5bXdEQzhVWVYxdGdVSGkwcVMtRnk3d1U?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Corriere Style",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOazhJbjREbV9VWDdVdHRKQXM4Vm5MS3FqU3BJaXFteWFXM1A5eGF1SWl4c0tZRTJCM1BuVENOeUZJMldLckVhcmoxMUUtQ01vUXk1aUwyWlYwenJUQ3hpRmQteThLbWRUaVV4Q3V5Y09tWkJnbXdlNkp5UVRaOWlzb2Z0bEpaWVNnSWdLNXBldGRnNkVfZHdVQTFKeUdWQldUZU9rNGg4YmZtNDdKVmVlcWg3Tzc3VFJ5bXdEQzhVWVYxdGdVSGkwcVMtRnk3d1U?oc=5"
-    }
-   ],
-   "_k": [
-    "bdf05c28c240"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Corriere Style",
-     "domain": "style.corriere.it",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOazhJbjREbV9VWDdVdHRKQXM4Vm5MS3FqU3BJaXFteWFXM1A5eGF1SWl4c0tZRTJCM1BuVENOeUZJMldLckVhcmoxMUUtQ01vUXk1aUwyWlYwenJUQ3hpRmQteThLbWRUaVV4Q3V5Y09tWkJnbXdlNkp5UVRaOWlzb2Z0bEpaWVNnSWdLNXBldGRnNkVfZHdVQTFKeUdWQldUZU9rNGg4YmZtNDdKVmVlcWg3Tzc3VFJ5bXdEQzhVWVYxdGdVSGkwcVMtRnk3d1U?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6088,7 +6088,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Deadline",
@@ -6112,7 +6112,7 @@
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 94
+   "kept": 96
   },
   {
    "name": "r/marvelstudios",
