@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-12-21T14:35:44.358Z",
+ "generatedAt": "2026-12-21T15:30:38.585Z",
  "items": [
+  {
+   "id": "e18434ac68b9",
+   "title": "Avengers: Doomsday Ticket Refunds Demanded By “Upset” Marvel Fans",
+   "summary": "New reports reveal that moviegoers both in North America and overseas are requesting refunds for the new superhero movie Avengers: Doomsday.",
+   "published": "2026-12-21T15:02:05.000Z",
+   "updated": "2026-12-21T15:02:05.000Z",
+   "firstSeen": "2026-12-21T15:30:38.585Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-box-office-ticket-refunds-opening-weekend-report/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-box-office-ticket-refunds-opening-weekend-report/"
+    }
+   ],
+   "_k": [
+    "e18434ac68b9"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-box-office-ticket-refunds-opening-weekend-report/",
+     "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "5003a191c53b",
+   "title": "Avengers: Doomsday sfiora il miliardo di dollari, il box office italiano cresce del 41%",
+   "summary": "",
+   "published": "2026-12-21T14:33:47.000Z",
+   "updated": "2026-12-21T14:33:47.000Z",
+   "firstSeen": "2026-12-21T15:30:38.585Z",
+   "source": "Fortune Italia",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU1J3RVJCOWl5aVc2eGM0RVJoWGxSNVR4eG9vMHBwNFlkUGpxamJsT1FkZGJ6UllYbzlhaVVWbjlfVHc5ZkZaaDdwdEYzZTdRcmpQLTd5bU1UWGh3X3VZU2F6LVVZZGRlaGIwY2NQUTJIb2lFS1RjY0hiS2ZlT285bXNMc3loOXJrUEE?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Fortune Italia",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU1J3RVJCOWl5aVc2eGM0RVJoWGxSNVR4eG9vMHBwNFlkUGpxamJsT1FkZGJ6UllYbzlhaVVWbjlfVHc5ZkZaaDdwdEYzZTdRcmpQLTd5bU1UWGh3X3VZU2F6LVVZZGRlaGIwY2NQUTJIb2lFS1RjY0hiS2ZlT285bXNMc3loOXJrUEE?oc=5"
+    }
+   ],
+   "_k": [
+    "5003a191c53b"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Fortune Italia",
+     "domain": "fortuneita.com",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU1J3RVJCOWl5aVc2eGM0RVJoWGxSNVR4eG9vMHBwNFlkUGpxamJsT1FkZGJ6UllYbzlhaVVWbjlfVHc5ZkZaaDdwdEYzZTdRcmpQLTd5bU1UWGh3X3VZU2F6LVVZZGRlaGIwY2NQUTJIb2lFS1RjY0hiS2ZlT285bXNMc3loOXJrUEE?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "44a1ff86f6c9",
    "title": "Avengers: Doomsday’s Cut Character Boris Was Never Doctor Strange, but [Spoiler]",
@@ -339,6 +417,45 @@
      "name": "Fumettologica",
      "domain": "fumettologica.it",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PN3dKSllka2VqTzF2TTBfS0h3R3hGbE1GTjlhZlRqb084UVFwU2NobmEtSVM2X0h0YzFPbE1TTXlUbm5MOGU0dG5KemthTHQ0RXFJdzJ5TlVCWWVLRHA3STAyQ2dBWklZTlNkMlV2WDduT0d4YzNnRWx3bkhHQQ?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "0842e4a6ab8c",
+   "title": "Box office Cina, Avengers: Doomsday vola con 119,6 milioni di dollari",
+   "summary": "",
+   "published": "2026-12-21T09:45:22.000Z",
+   "updated": "2026-12-21T09:45:22.000Z",
+   "firstSeen": "2026-12-21T15:30:38.585Z",
+   "source": "https://boxofficebiz.it/",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZFRNLXNHZWVnYWNyaklobUJKa1FfeS12OFVmTmdRZEdxYWdNQUo3RHdjZlNuak9aa2F1bzl0UEwyUm02WVNBNmtoblZzSTQ3c3VLUUxVWUo3SjlSRlJlaUNJcG90T3Q0NFFWY3JoazBVYUt6WkRUSHNHakMzcXF1dS1GbXFZa2pBQUMxU0lvSUxlY2YyVTcxT1VCT08?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "https://boxofficebiz.it/",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZFRNLXNHZWVnYWNyaklobUJKa1FfeS12OFVmTmdRZEdxYWdNQUo3RHdjZlNuak9aa2F1bzl0UEwyUm02WVNBNmtoblZzSTQ3c3VLUUxVWUo3SjlSRlJlaUNJcG90T3Q0NFFWY3JoazBVYUt6WkRUSHNHakMzcXF1dS1GbXFZa2pBQUMxU0lvSUxlY2YyVTcxT1VCT08?oc=5"
+    }
+   ],
+   "_k": [
+    "0842e4a6ab8c"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "https://boxofficebiz.it/",
+     "domain": "boxofficebiz.it",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZFRNLXNHZWVnYWNyaklobUJKa1FfeS12OFVmTmdRZEdxYWdNQUo3RHdjZlNuak9aa2F1bzl0UEwyUm02WVNBNmtoblZzSTQ3c3VLUUxVWUo3SjlSRlJlaUNJcG90T3Q0NFFWY3JoazBVYUt6WkRUSHNHakMzcXF1dS1GbXFZa2pBQUMxU0lvSUxlY2YyVTcxT1VCT08?oc=5",
      "tier": 50
     }
    ]
@@ -6011,123 +6128,6 @@
      "tier": 55
     }
    ]
-  },
-  {
-   "id": "3d8e6892a3fc",
-   "title": "Perché la scena post credit di Avengers Doomsday è un insulto ai fan (senza spoiler)",
-   "summary": "",
-   "published": "2026-12-19T09:36:45.000Z",
-   "updated": "2026-12-19T09:36:45.000Z",
-   "firstSeen": "2026-12-19T18:42:43.212Z",
-   "source": "Recenserie",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNazFGNXpEQzlTYld3WVNDXzM2VHVxcTRIcmFkbUZ6anVhUE5DY0R2RVYtSnVZbkNRbnhVaE1IZHNEejB0WXNGbm5kVWpnUmJFM3VqaXFDdmV4SkstTFJ3dGpuNW82OXhFVDFYeUliS0lMZERseWN0VGYyc3VzMV9YT1pab0pXQlF5bVo5LVZhSF9qamlCcEtpbmFzUURwQlpzcXk2czB5UDFCVy1xZ0VR?oc=5",
-   "label": "LEAK",
-   "score": 31,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Recenserie",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNazFGNXpEQzlTYld3WVNDXzM2VHVxcTRIcmFkbUZ6anVhUE5DY0R2RVYtSnVZbkNRbnhVaE1IZHNEejB0WXNGbm5kVWpnUmJFM3VqaXFDdmV4SkstTFJ3dGpuNW82OXhFVDFYeUliS0lMZERseWN0VGYyc3VzMV9YT1pab0pXQlF5bVo5LVZhSF9qamlCcEtpbmFzUURwQlpzcXk2czB5UDFCVy1xZ0VR?oc=5"
-    }
-   ],
-   "_k": [
-    "3d8e6892a3fc"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Recenserie",
-     "domain": "recenserie.com",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNazFGNXpEQzlTYld3WVNDXzM2VHVxcTRIcmFkbUZ6anVhUE5DY0R2RVYtSnVZbkNRbnhVaE1IZHNEejB0WXNGbm5kVWpnUmJFM3VqaXFDdmV4SkstTFJ3dGpuNW82OXhFVDFYeUliS0lMZERseWN0VGYyc3VzMV9YT1pab0pXQlF5bVo5LVZhSF9qamlCcEtpbmFzUURwQlpzcXk2czB5UDFCVy1xZ0VR?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "25ffe56c5de7",
-   "title": "Avengers: Doomsday, ecco i personaggi tagliati! Un leak svela scene e immagini escluse dal film",
-   "summary": "",
-   "published": "2026-12-19T09:00:00.000Z",
-   "updated": "2026-12-19T09:00:00.000Z",
-   "firstSeen": "2026-12-19T10:56:55.611Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNGRMVmg0OFhjYkd5SFdzbk5MdlJwRkJtMzAtM1UzMGNua1hqcWRUQWE1ZlBndURqalc1SUV0SXRoUG1hWlY1Z1V4Si0wcE0yNnpiakQwU3NkRUVHOEFNU2lWLWg2am1obTMxUWgtYW9lZFpYQVNPQzl1T3hmdUw1aDZUSUlIdmw4LVRZbUV5VWhQa1dsOWhjR3FvY1NqWjZ1NG9LUGd5TUNBa0dTYXROaUhoX3NuN2dVeWNDTG0zQlA?oc=5",
-   "label": "LEAK",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNGRMVmg0OFhjYkd5SFdzbk5MdlJwRkJtMzAtM1UzMGNua1hqcWRUQWE1ZlBndURqalc1SUV0SXRoUG1hWlY1Z1V4Si0wcE0yNnpiakQwU3NkRUVHOEFNU2lWLWg2am1obTMxUWgtYW9lZFpYQVNPQzl1T3hmdUw1aDZUSUlIdmw4LVRZbUV5VWhQa1dsOWhjR3FvY1NqWjZ1NG9LUGd5TUNBa0dTYXROaUhoX3NuN2dVeWNDTG0zQlA?oc=5"
-    }
-   ],
-   "_k": [
-    "25ffe56c5de7"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNGRMVmg0OFhjYkd5SFdzbk5MdlJwRkJtMzAtM1UzMGNua1hqcWRUQWE1ZlBndURqalc1SUV0SXRoUG1hWlY1Z1V4Si0wcE0yNnpiakQwU3NkRUVHOEFNU2lWLWg2am1obTMxUWgtYW9lZFpYQVNPQzl1T3hmdUw1aDZUSUlIdmw4LVRZbUV5VWhQa1dsOWhjR3FvY1NqWjZ1NG9LUGd5TUNBa0dTYXROaUhoX3NuN2dVeWNDTG0zQlA?oc=5",
-     "tier": 55
-    }
-   ]
-  },
-  {
-   "id": "ddcc5beec1cd",
-   "title": "Blog | Avengers: Doomsday è il peggior film Marvel di sempre? - Info Data",
-   "summary": "",
-   "published": "2026-12-18T07:01:12.000Z",
-   "updated": "2026-12-19T08:54:39.000Z",
-   "firstSeen": "2026-12-18T09:29:03.120Z",
-   "source": "Il Sole 24 ORE",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX09hMGpORy1RS1dNU3h4SHpVSW9OX2FnUDJPVmEtaHE5cURhNTZMUzI5REJDdklaZG9CVGR2V21KU3VjU2NGTFMyVDROYzlZZkZRNjZsN2NiUWR3SWd1QUExNWNsMWplRmstRU1kdVRaOWZLOFFHY2hDVDRyZWRUOFZoemZHUnZsak9hR0RFSC1vN1NsLXRhclVpRDNrb256WHc?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Il Sole 24 ORE",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX09hMGpORy1RS1dNU3h4SHpVSW9OX2FnUDJPVmEtaHE5cURhNTZMUzI5REJDdklaZG9CVGR2V21KU3VjU2NGTFMyVDROYzlZZkZRNjZsN2NiUWR3SWd1QUExNWNsMWplRmstRU1kdVRaOWZLOFFHY2hDVDRyZWRUOFZoemZHUnZsak9hR0RFSC1vN1NsLXRhclVpRDNrb256WHc?oc=5"
-    }
-   ],
-   "_k": [
-    "ddcc5beec1cd"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Il Sole 24 ORE",
-     "domain": "infodata.ilsole24ore.com",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX09hMGpORy1RS1dNU3h4SHpVSW9OX2FnUDJPVmEtaHE5cURhNTZMUzI5REJDdklaZG9CVGR2V21KU3VjU2NGTFMyVDROYzlZZkZRNjZsN2NiUWR3SWd1QUExNWNsMWplRmstRU1kdVRaOWZLOFFHY2hDVDRyZWRUOFZoemZHUnZsak9hR0RFSC1vN1NsLXRhclVpRDNrb256WHc?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6152,7 +6152,7 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 98
+   "kept": 99
   },
   {
    "name": "Google News EN leak",
@@ -6169,24 +6169,24 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Variety",
