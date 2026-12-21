@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T02:03:30.838Z",
+ "generatedAt": "2026-12-21T03:57:08.389Z",
  "items": [
   {
    "id": "ff3f08fcfddd",
@@ -1222,6 +1222,45 @@
      "name": "Winter is Coming",
      "domain": "winteriscoming.net",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeFpBUERTOExoZXZHdm9vSWlRZ3hBQi1WQjJ6TEQxaUZxclJTaTB5Y1ROaTZFTC1MWWcyZ1dleW85TGYxZVdKaFI2dXNsOGJDUGNGQjNHX01wMENZUkJoOXRvS1dtSkdFQ0ItZjM0N0xmZjFqN2NwRkItcjI3aEJKcS1B?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "d503e368211c",
+   "title": "'Avengers: Doomsday': Every MCU hero we spotted in Doctor Doom's prison",
+   "summary": "",
+   "published": "2026-12-19T10:03:09.000Z",
+   "updated": "2026-12-20T17:56:55.000Z",
+   "firstSeen": "2026-12-19T10:56:55.611Z",
+   "source": "Mashable",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnJ2SDJQMy1vQXpuZFkxU21kMWNDamgxdk9ZZzJoOGVhREwxa3dkVWtpaWt4SGVjSXBySmVPb0cwUVVZdy1RS2RNdEt2azJ0aElZeEd1WnFOZDVudDBwTjhlRHp0NUp4Q1c2LTJEV3ZZWHY5R1ZFM2V4U0M4eEgzRkVDekp0MHlLZVpSQ2l2RHJkWmtmNXFlazkxaGxOYXJTRml6VVFiTnA?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Mashable",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnJ2SDJQMy1vQXpuZFkxU21kMWNDamgxdk9ZZzJoOGVhREwxa3dkVWtpaWt4SGVjSXBySmVPb0cwUVVZdy1RS2RNdEt2azJ0aElZeEd1WnFOZDVudDBwTjhlRHp0NUp4Q1c2LTJEV3ZZWHY5R1ZFM2V4U0M4eEgzRkVDekp0MHlLZVpSQ2l2RHJkWmtmNXFlazkxaGxOYXJTRml6VVFiTnA?oc=5"
+    }
+   ],
+   "_k": [
+    "d503e368211c"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Mashable",
+     "domain": "mashable.com",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnJ2SDJQMy1vQXpuZFkxU21kMWNDamgxdk9ZZzJoOGVhREwxa3dkVWtpaWt4SGVjSXBySmVPb0cwUVVZdy1RS2RNdEt2azJ0aElZeEd1WnFOZDVudDBwTjhlRHp0NUp4Q1c2LTJEV3ZZWHY5R1ZFM2V4U0M4eEgzRkVDekp0MHlLZVpSQ2l2RHJkWmtmNXFlazkxaGxOYXJTRml6VVFiTnA?oc=5",
      "tier": 50
     }
    ]
@@ -4975,45 +5014,6 @@
    ]
   },
   {
-   "id": "d503e368211c",
-   "title": "'Avengers: Doomsday': Every MCU hero we spotted in Doctor Doom's prison",
-   "summary": "",
-   "published": "2026-12-19T10:03:09.000Z",
-   "updated": "2026-12-19T10:04:24.000Z",
-   "firstSeen": "2026-12-19T10:56:55.611Z",
-   "source": "Mashable",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnJ2SDJQMy1vQXpuZFkxU21kMWNDamgxdk9ZZzJoOGVhREwxa3dkVWtpaWt4SGVjSXBySmVPb0cwUVVZdy1RS2RNdEt2azJ0aElZeEd1WnFOZDVudDBwTjhlRHp0NUp4Q1c2LTJEV3ZZWHY5R1ZFM2V4U0M4eEgzRkVDekp0MHlLZVpSQ2l2RHJkWmtmNXFlazkxaGxOYXJTRml6VVFiTnA?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Mashable",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnJ2SDJQMy1vQXpuZFkxU21kMWNDamgxdk9ZZzJoOGVhREwxa3dkVWtpaWt4SGVjSXBySmVPb0cwUVVZdy1RS2RNdEt2azJ0aElZeEd1WnFOZDVudDBwTjhlRHp0NUp4Q1c2LTJEV3ZZWHY5R1ZFM2V4U0M4eEgzRkVDekp0MHlLZVpSQ2l2RHJkWmtmNXFlazkxaGxOYXJTRml6VVFiTnA?oc=5"
-    }
-   ],
-   "_k": [
-    "d503e368211c"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Mashable",
-     "domain": "mashable.com",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnJ2SDJQMy1vQXpuZFkxU21kMWNDamgxdk9ZZzJoOGVhREwxa3dkVWtpaWt4SGVjSXBySmVPb0cwUVVZdy1RS2RNdEt2azJ0aElZeEd1WnFOZDVudDBwTjhlRHp0NUp4Q1c2LTJEV3ZZWHY5R1ZFM2V4U0M4eEgzRkVDekp0MHlLZVpSQ2l2RHJkWmtmNXFlazkxaGxOYXJTRml6VVFiTnA?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
    "id": "466ea0af368b",
    "title": "In che modo Avengers: Doomsday prepara il terreno ad Avengers: Secret Wars",
    "summary": "",
@@ -6134,8 +6134,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 80,
-   "kept": 66
+   "read": 78,
+   "kept": 64
   },
   {
    "name": "Google News IT",
@@ -6163,13 +6163,13 @@
    "name": "The Hollywood Reporter",
    "ok": true,
    "read": 10,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Variety",
    "ok": true,
    "read": 10,
-   "kept": 3
+   "kept": 2
   }
  ]
 }
