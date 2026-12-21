@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-21T06:00:13.175Z",
+ "generatedAt": "2026-12-21T07:24:56.977Z",
  "items": [
+  {
+   "id": "a10381b503cf",
+   "title": "Chiedere di Pugh, ovvero la rece incrociata di Avengers: Doomsday e Dune – Parte Tre",
+   "summary": "",
+   "published": "2026-12-21T07:02:54.000Z",
+   "updated": "2026-12-21T07:02:54.000Z",
+   "firstSeen": "2026-12-21T07:24:56.977Z",
+   "source": "i400Calci",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WTXlIVEJnNjFqVTVjSDJqRWw0Z2pleTJKOUhOaXhGTW44NVZQSVltZ3c1NkIxMGRLREZXMUhBdVl3SV94M2haRWFhZWZRd3JsVks3ZWpicnR2YUxLZkdCX1VRSV80ZjJrMVIxajFEUmpiSUZReWc?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "i400Calci",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WTXlIVEJnNjFqVTVjSDJqRWw0Z2pleTJKOUhOaXhGTW44NVZQSVltZ3c1NkIxMGRLREZXMUhBdVl3SV94M2haRWFhZWZRd3JsVks3ZWpicnR2YUxLZkdCX1VRSV80ZjJrMVIxajFEUmpiSUZReWc?oc=5"
+    }
+   ],
+   "_k": [
+    "a10381b503cf"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "i400Calci",
+     "domain": "i400calci.com",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WTXlIVEJnNjFqVTVjSDJqRWw0Z2pleTJKOUhOaXhGTW44NVZQSVltZ3c1NkIxMGRLREZXMUhBdVl3SV94M2haRWFhZWZRd3JsVks3ZWpicnR2YUxLZkdCX1VRSV80ZjJrMVIxajFEUmpiSUZReWc?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "8c36b9e4d435",
    "title": "This ‘Avengers: Doomsday' Star's 108-Minute Thriller Is a Masterclass",
@@ -6066,45 +6105,6 @@
      "tier": 65
     }
    ]
-  },
-  {
-   "id": "a474dac67fee",
-   "title": "Avengers: Doomsday’s Credits Reveal A Bigger Problem About Disney’s Deleted Fight Scenes",
-   "summary": "Avengers: Doomsday's credits reveals the true extent of how much of the highly anticipated superhero crossover film was actually cut.",
-   "published": "2026-12-19T02:29:53.000Z",
-   "updated": "2026-12-19T02:29:53.000Z",
-   "firstSeen": "2026-12-19T02:47:08.831Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-credits-disney-deleted-fight-scenes/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-credits-disney-deleted-fight-scenes/"
-    }
-   ],
-   "_k": [
-    "a474dac67fee"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-credits-disney-deleted-fight-scenes/",
-     "tier": 60
-    }
-   ]
   }
  ],
  "status": [
@@ -6129,29 +6129,29 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 98
+   "kept": 99
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 81,
+   "read": 82,
    "kept": 67
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 94
+   "kept": 93
   },
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
