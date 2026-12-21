@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-12-21T23:09:01.236Z",
+ "generatedAt": "2026-12-21T23:58:39.470Z",
  "items": [
+  {
+   "id": "2d1da97c7276",
+   "title": "26 Years Later, James Marsden Suits Up as Cyclops Again: See the 'Avengers: Doomsday' Set Photos (Spoilers)",
+   "summary": "",
+   "published": "2026-12-21T23:10:05.000Z",
+   "updated": "2026-12-21T23:10:05.000Z",
+   "firstSeen": "2026-12-21T23:58:39.470Z",
+   "source": "FanBolt",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSTY2ODBFbjBEbktCOUU2VXNTOUlVbjNMY0Z6ZTIyaG5FS2hvdlZudndCR2hKMUVqYXh3VFlHbHdfdEc5NUFaWFBEcjlUWW5wOGZwUG5PckR0dnlFYlpKYXNYeVY5NkVTUEtSSXF1M2pmVDg3cC1mS0JoYk9RcWpGVFhqUmpkWDg4WE5hUjhEaVQ2M0JrdlVfcEI1alZJQnlEd3ppcXVkUVNZekZ4eVpyRTBSYmVwRGQ0VTBjN2tUblBFbl9UZ0JBNEJoNkc?oc=5",
+   "label": "LEAK",
+   "score": 31,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "FanBolt",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSTY2ODBFbjBEbktCOUU2VXNTOUlVbjNMY0Z6ZTIyaG5FS2hvdlZudndCR2hKMUVqYXh3VFlHbHdfdEc5NUFaWFBEcjlUWW5wOGZwUG5PckR0dnlFYlpKYXNYeVY5NkVTUEtSSXF1M2pmVDg3cC1mS0JoYk9RcWpGVFhqUmpkWDg4WE5hUjhEaVQ2M0JrdlVfcEI1alZJQnlEd3ppcXVkUVNZekZ4eVpyRTBSYmVwRGQ0VTBjN2tUblBFbl9UZ0JBNEJoNkc?oc=5"
+    }
+   ],
+   "_k": [
+    "2d1da97c7276"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": true,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "FanBolt",
+     "domain": "fanbolt.com",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSTY2ODBFbjBEbktCOUU2VXNTOUlVbjNMY0Z6ZTIyaG5FS2hvdlZudndCR2hKMUVqYXh3VFlHbHdfdEc5NUFaWFBEcjlUWW5wOGZwUG5PckR0dnlFYlpKYXNYeVY5NkVTUEtSSXF1M2pmVDg3cC1mS0JoYk9RcWpGVFhqUmpkWDg4WE5hUjhEaVQ2M0JrdlVfcEI1alZJQnlEd3ppcXVkUVNZekZ4eVpyRTBSYmVwRGQ0VTBjN2tUblBFbl9UZ0JBNEJoNkc?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "238dc661b42d",
+   "title": "Marvel Reportedly Reverses Avengers: Doomsday Post-Credit Decision After Controversy",
+   "summary": "Following Marvel's controversial decision for the Avengers: Doomsday post-credits scene, the studio is reportedly rectifying it with a major change.",
+   "published": "2026-12-21T23:08:50.000Z",
+   "updated": "2026-12-21T23:08:50.000Z",
+   "firstSeen": "2026-12-21T23:58:39.470Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-post-credits-scene-non-infinity-vision-theaters-added/",
+   "label": "RUMOR",
+   "score": 34,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-post-credits-scene-non-infinity-vision-theaters-added/"
+    }
+   ],
+   "_k": [
+    "238dc661b42d"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": true,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-post-credits-scene-non-infinity-vision-theaters-added/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "c752ed09fef2",
    "title": "‘Doomsday’ Post Credits Scene Now Included On Standard Non-Infinity Vision Screens",
@@ -1303,6 +1381,45 @@
      "domain": "deadline.com",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB?oc=5",
      "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "1b876891ed24",
+   "title": "Marvel Needs to Release Doomsday’s Extended Cut Immediately & Not Wait For An Encore",
+   "summary": "",
+   "published": "2026-12-21T15:56:11.000Z",
+   "updated": "2026-12-21T15:56:11.000Z",
+   "firstSeen": "2026-12-21T23:58:39.470Z",
+   "source": "ComicBook.com",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdG8tVFNCc1VIOEluUzNNZHU3LWt0bzA1WjRJZDlhOE5EYUs0WHR2b3dBLUR1LTkzOXBObGhQRllHbmJRQlhQQ0VnMXhGQ1NOb0pyYml2N25VM3Nzc3ExU2cxMU1Wa2tLYk9MMldzYnhTUDl0OW9JeWExLWVnSzNLMEVZTkdJV2txTWNETkNOb0xlckc5U3pGbFYzVnVKZm1IbDYzdUJMbWt0Tkx0Q0RZbzlIODRaMU1LQlZR?oc=5",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ComicBook.com",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdG8tVFNCc1VIOEluUzNNZHU3LWt0bzA1WjRJZDlhOE5EYUs0WHR2b3dBLUR1LTkzOXBObGhQRllHbmJRQlhQQ0VnMXhGQ1NOb0pyYml2N25VM3Nzc3ExU2cxMU1Wa2tLYk9MMldzYnhTUDl0OW9JeWExLWVnSzNLMEVZTkdJV2txTWNETkNOb0xlckc5U3pGbFYzVnVKZm1IbDYzdUJMbWt0Tkx0Q0RZbzlIODRaMU1LQlZR?oc=5"
+    }
+   ],
+   "_k": [
+    "1b876891ed24"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ComicBook.com",
+     "domain": "comicbook.com",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdG8tVFNCc1VIOEluUzNNZHU3LWt0bzA1WjRJZDlhOE5EYUs0WHR2b3dBLUR1LTkzOXBObGhQRllHbmJRQlhQQ0VnMXhGQ1NOb0pyYml2N25VM3Nzc3ExU2cxMU1Wa2tLYk9MMldzYnhTUDl0OW9JeWExLWVnSzNLMEVZTkdJV2txTWNETkNOb0xlckc5U3pGbFYzVnVKZm1IbDYzdUJMbWt0Tkx0Q0RZbzlIODRaMU1LQlZR?oc=5",
+     "tier": 60
     }
    ]
   },
@@ -5961,123 +6078,6 @@
      "tier": 80
     }
    ]
-  },
-  {
-   "id": "c84de4d94fce",
-   "title": "Ci sarà una director’s cut di AVENGERS: DOOMSDAY? Tutti la chiedono!",
-   "summary": "",
-   "published": "2026-12-19T20:15:00.000Z",
-   "updated": "2026-12-19T20:15:00.000Z",
-   "firstSeen": "2026-12-20T02:43:45.507Z",
-   "source": "Sugarpulp",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wenMwWWdLMkp0TkMxbHRXWnJnQXFqeWVRUGNDMThKaWl2cm1aUGlsMGZhZGZ2eUJmNFMzTkpHUy0tY25NSGNBd01SaEpPeHk4VHFOY3dLRS1qQnR3SnZEQ2Fn?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Sugarpulp",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wenMwWWdLMkp0TkMxbHRXWnJnQXFqeWVRUGNDMThKaWl2cm1aUGlsMGZhZGZ2eUJmNFMzTkpHUy0tY25NSGNBd01SaEpPeHk4VHFOY3dLRS1qQnR3SnZEQ2Fn?oc=5"
-    }
-   ],
-   "_k": [
-    "c84de4d94fce"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Sugarpulp",
-     "domain": "sugarpulp.it",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wenMwWWdLMkp0TkMxbHRXWnJnQXFqeWVRUGNDMThKaWl2cm1aUGlsMGZhZGZ2eUJmNFMzTkpHUy0tY25NSGNBd01SaEpPeHk4VHFOY3dLRS1qQnR3SnZEQ2Fn?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "37559181ffdd",
-   "title": "Avengers: Doomsday: deaths, disappointments and doppelgangers – discuss with spoilers",
-   "summary": "",
-   "published": "2026-12-19T07:00:00.000Z",
-   "updated": "2026-12-19T19:57:00.000Z",
-   "firstSeen": "2026-12-19T07:22:46.054Z",
-   "source": "The Guardian",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHBucU1RbW0waGliazhGVzJvUlRjZjdoOHBVYWhqSHBTRERFNm90V183aVdMSjJWMXRCQndHVWJwRTExTTBWUGVzcEZ4R1pHSldhSjhBRV9NNHNBZGQtdldsa01xZHhrTE43bVlPQlZpY1JGZklpLVp6QkxKQkZOaWxSVGVCN1phaFY0Vw?oc=5",
-   "label": "LEAK",
-   "score": 31,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHBucU1RbW0waGliazhGVzJvUlRjZjdoOHBVYWhqSHBTRERFNm90V183aVdMSjJWMXRCQndHVWJwRTExTTBWUGVzcEZ4R1pHSldhSjhBRV9NNHNBZGQtdldsa01xZHhrTE43bVlPQlZpY1JGZklpLVp6QkxKQkZOaWxSVGVCN1phaFY0Vw?oc=5"
-    }
-   ],
-   "_k": [
-    "37559181ffdd"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "The Guardian",
-     "domain": "theguardian.com",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHBucU1RbW0waGliazhGVzJvUlRjZjdoOHBVYWhqSHBTRERFNm90V183aVdMSjJWMXRCQndHVWJwRTExTTBWUGVzcEZ4R1pHSldhSjhBRV9NNHNBZGQtdldsa01xZHhrTE43bVlPQlZpY1JGZklpLVp6QkxKQkZOaWxSVGVCN1phaFY0Vw?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "eb842532bbe9",
-   "title": "Marvel's Failed Disney+ Series Had a Better Setup for the Avengers Than 'Doomsday'",
-   "summary": "Secret Invasion reintroduced the Skrulls as a shapeshifting threat to Earth and could have been a better setup than Doctor Doom in Avengers: Doomsday.",
-   "published": "2026-12-19T19:38:12.000Z",
-   "updated": "2026-12-19T19:38:12.000Z",
-   "firstSeen": "2026-12-19T19:56:13.960Z",
-   "source": "Collider",
-   "link": "https://collider.com/disney-plus-marvel-secret-invasion-better-setup-avengers-doomsday/",
-   "label": "RUMOR",
-   "score": 46,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/disney-plus-marvel-secret-invasion-better-setup-avengers-doomsday/"
-    }
-   ],
-   "_k": [
-    "eb842532bbe9"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/disney-plus-marvel-secret-invasion-better-setup-avengers-doomsday/",
-     "tier": 65
-    }
-   ]
   }
  ],
  "status": [
@@ -6102,13 +6102,13 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 97
+   "kept": 98
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 84,
-   "kept": 69
+   "read": 85,
+   "kept": 70
   },
   {
    "name": "Google News IT",
@@ -6130,7 +6130,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "The Hollywood Reporter",
