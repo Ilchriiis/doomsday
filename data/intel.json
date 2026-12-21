@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-21T09:40:29.650Z",
+ "generatedAt": "2026-12-21T10:37:49.420Z",
  "items": [
+  {
+   "id": "db46d82691cd",
+   "title": "Quanto hanno incassato Avengers: Doomsday e Dune 3 nel loro primo weekend in sala",
+   "summary": "",
+   "published": "2026-12-21T09:40:55.000Z",
+   "updated": "2026-12-21T09:40:55.000Z",
+   "firstSeen": "2026-12-21T10:37:49.420Z",
+   "source": "Esquire",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTXZSejVoRHh6b1dWMER2QjdYRTM1Y1o4M1NGQjZCUm91Vkw4d1lQUS02VHhpak90cG1SNlhjOE40bGswYm12NnhQVUxOd2F6bWtaZE5MOWR2SW5SRjVIRFdzcHc5THlHSzJ5M0R1NkIwU0UyVEVNSlNzNUE3VXdfQmZuXzBWNXVPZHFRdHY4WGRTd2xWUkFRN2IxSVFUams?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Esquire",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTXZSejVoRHh6b1dWMER2QjdYRTM1Y1o4M1NGQjZCUm91Vkw4d1lQUS02VHhpak90cG1SNlhjOE40bGswYm12NnhQVUxOd2F6bWtaZE5MOWR2SW5SRjVIRFdzcHc5THlHSzJ5M0R1NkIwU0UyVEVNSlNzNUE3VXdfQmZuXzBWNXVPZHFRdHY4WGRTd2xWUkFRN2IxSVFUams?oc=5"
+    }
+   ],
+   "_k": [
+    "db46d82691cd"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Esquire",
+     "domain": "esquire.com",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTXZSejVoRHh6b1dWMER2QjdYRTM1Y1o4M1NGQjZCUm91Vkw4d1lQUS02VHhpak90cG1SNlhjOE40bGswYm12NnhQVUxOd2F6bWtaZE5MOWR2SW5SRjVIRFdzcHc5THlHSzJ5M0R1NkIwU0UyVEVNSlNzNUE3VXdfQmZuXzBWNXVPZHFRdHY4WGRTd2xWUkFRN2IxSVFUams?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "64918145206b",
    "title": "Avengers: Doomsday conquista il botteghino nel weekend 17-20 dicembre con quasi 16 milioni di euro",
@@ -201,7 +240,7 @@
    "title": "Chiedere di Pugh, ovvero la rece incrociata di Avengers: Doomsday e Dune – Parte Tre",
    "summary": "",
    "published": "2026-12-21T07:02:54.000Z",
-   "updated": "2026-12-21T07:02:54.000Z",
+   "updated": "2026-12-21T07:03:48.000Z",
    "firstSeen": "2026-12-21T07:24:56.977Z",
    "source": "i400Calci",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WTXlIVEJnNjFqVTVjSDJqRWw0Z2pleTJKOUhOaXhGTW44NVZQSVltZ3c1NkIxMGRLREZXMUhBdVl3SV94M2haRWFhZWZRd3JsVks3ZWpicnR2YUxLZkdCX1VRSV80ZjJrMVIxajFEUmpiSUZReWc?oc=5",
@@ -753,15 +792,20 @@
    "link": "https://screenrant.com/avengers-doomsday-marvel-comics-writers-review/",
    "label": "RUMOR",
    "score": 42,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "ScreenRant",
      "link": "https://screenrant.com/avengers-doomsday-marvel-comics-writers-review/"
+    },
+    {
+     "name": "ScreenRant",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qUGJqaWNNN2d4V1hHQ2pFdFhrUUt6cV90ZVNLZnhhQVZOYWoxUlBRX0wwSC1LTE9yMVN6MV9zUUFvaG1yOHI3TkFUcE1tRlk3dzRkblItbEM3ekk2MEhEZ200X3U2NmxiQVA1b3ZocWRNWE9sdHhlQjdn?oc=5"
     }
    ],
    "_k": [
-    "b0bf8165ad8f"
+    "b0bf8165ad8f",
+    "9d754dbeb4a1"
    ],
    "_t": 60,
    "_f": {
@@ -777,6 +821,12 @@
      "name": "ScreenRant",
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-doomsday-marvel-comics-writers-review/",
+     "tier": 60
+    },
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qUGJqaWNNN2d4V1hHQ2pFdFhrUUt6cV90ZVNLZnhhQVZOYWoxUlBRX0wwSC1LTE9yMVN6MV9zUUFvaG1yOHI3TkFUcE1tRlk3dzRkblItbEM3ekk2MEhEZ200X3U2NmxiQVA1b3ZocWRNWE9sdHhlQjdn?oc=5",
      "tier": 60
     }
    ]
@@ -2063,6 +2113,45 @@
      "domain": "variety.com",
      "link": "https://variety.com/2026/film/box-office/avengers-doomsday-dune-3-record-biggest-weekend-box-office-1236973849/",
      "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "6a3231582f40",
+   "title": "Il Doom di Avengers: Doomsday è fedele ai fumetti? Tutte le differenze più importanti",
+   "summary": "",
+   "published": "2026-12-20T17:00:00.000Z",
+   "updated": "2026-12-20T17:00:00.000Z",
+   "firstSeen": "2026-12-21T10:37:49.420Z",
+   "source": "Everyeye Cinema",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb2tsSHlrRl9SbWNVSW1GQ3oycDc2WFZ1WXV5ajlwVmtKRDhvTEV3Zi1qNTBVZDJPS0lJTktpYk5iVldsSGJlcWVqNkc2TW9fRTMzWGFXNUsxNGh6V1FBRkZSZ0FCYUV4c2QxOWs1ZTNidzh4dmpSR05WWGJaRTBheXFrZGM4R2lmYXJ2OWlZVzVyVk10S04zMmd3czlSTnBmQlJjLWZxVWt3dw?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Everyeye Cinema",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb2tsSHlrRl9SbWNVSW1GQ3oycDc2WFZ1WXV5ajlwVmtKRDhvTEV3Zi1qNTBVZDJPS0lJTktpYk5iVldsSGJlcWVqNkc2TW9fRTMzWGFXNUsxNGh6V1FBRkZSZ0FCYUV4c2QxOWs1ZTNidzh4dmpSR05WWGJaRTBheXFrZGM4R2lmYXJ2OWlZVzVyVk10S04zMmd3czlSTnBmQlJjLWZxVWt3dw?oc=5"
+    }
+   ],
+   "_k": [
+    "6a3231582f40"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Everyeye Cinema",
+     "domain": "cinema.everyeye.it",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb2tsSHlrRl9SbWNVSW1GQ3oycDc2WFZ1WXV5ajlwVmtKRDhvTEV3Zi1qNTBVZDJPS0lJTktpYk5iVldsSGJlcWVqNkc2TW9fRTMzWGFXNUsxNGh6V1FBRkZSZ0FCYUV4c2QxOWs1ZTNidzh4dmpSR05WWGJaRTBheXFrZGM4R2lmYXJ2OWlZVzVyVk10S04zMmd3czlSTnBmQlJjLWZxVWt3dw?oc=5",
+     "tier": 55
     }
    ]
   },
@@ -5987,124 +6076,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "a5295e03c415",
-   "title": "Avengers: Doomsday",
-   "summary": "",
-   "published": "2026-12-15T23:00:41.000Z",
-   "updated": "2026-12-19T05:00:00.000Z",
-   "firstSeen": "2026-12-19T05:41:18.885Z",
-   "source": "The Film Verdict",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NS2Itd0VlakY2b0F5WFFIRUpseU9aTkpqS3ZtVVdSREhHcVpZa0lnRUYzbG8wMFJHSnYyN1hILTJOT0w2OENfb25XMWtnN1NsNW1VR2dORnlpbmM2U2liUVlzNVpxdzRf?oc=5",
-   "label": "RUMOR",
-   "score": 65,
-   "sourcesCount": 5,
-   "sources": [
-    {
-     "name": "MYmovies",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sM010Z3h2YlhLNWUtQ1k3R1lqcnRWZFJsUS12YUt6dUp1aU5mMEh0UnhfQmlNLVh5Q3ZhQ2tCVWR3akR2VFBQN0hCLVRPVU14ekFfYTJCOVFpNmNlU1dpbEJR?oc=5"
-    },
-    {
-     "name": "Il Foglio",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBySWx0S1JZYVNIaUUtaXdoNjZyS0FrdXU4TDlUelgtaEkxYWdxTXdGZzBrV3pTNnBhSUNzc2M4bEJTTTF2TEVNQmNTTXVhVE1YcC1FTEhodExXNjR6eHZsb3dGQlR5ZDVMem1YTzNLRFdOcVpESU1BTEpEOXZzQQ?oc=5"
-    },
-    {
-     "name": "Plugged In",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wUFRjOFpkLUNBc3ktM3E5ckpHQzA0Yk14TXRXVGw5U1VoTGtxMFFVc2tKXzBMWHJVX2NvdG9fUmVBMHpoMHloNEI3OVlzaDZXUjdlTlQ4NnZraDhIVWctNmdvU3lTN2taUmNsY3kxUlM?oc=5"
-    },
-    {
-     "name": "The Film Verdict",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NS2Itd0VlakY2b0F5WFFIRUpseU9aTkpqS3ZtVVdSREhHcVpZa0lnRUYzbG8wMFJHSnYyN1hILTJOT0w2OENfb25XMWtnN1NsNW1VR2dORnlpbmM2U2liUVlzNVpxdzRf?oc=5"
-    },
-    {
-     "name": "Il Foglio",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYnJkWFdSUDN6Z0p5WF9MMHM0aGN4NmQzdVFZVU5rMW5LeFZaODJLZTBnOGJzc3lBd01tRW1TUlhPeG1IaUhDZkVxS1J1OHR4TTBKSzdNUHBYcEJMc05oam1MS29wRzRRbnlfMF9HRWNORlUtV2RfQXlsWjFYclZ1T2Y5UE9LbGdFaXM3VzFOX1BiVzcwd2lJQTdtMA?oc=5"
-    }
-   ],
-   "_k": [
-    "a5295e03c415"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "MYmovies",
-     "domain": "mymovies.it",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sM010Z3h2YlhLNWUtQ1k3R1lqcnRWZFJsUS12YUt6dUp1aU5mMEh0UnhfQmlNLVh5Q3ZhQ2tCVWR3akR2VFBQN0hCLVRPVU14ekFfYTJCOVFpNmNlU1dpbEJR?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Il Foglio",
-     "domain": "ilfoglio.it",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBySWx0S1JZYVNIaUUtaXdoNjZyS0FrdXU4TDlUelgtaEkxYWdxTXdGZzBrV3pTNnBhSUNzc2M4bEJTTTF2TEVNQmNTTXVhVE1YcC1FTEhodExXNjR6eHZsb3dGQlR5ZDVMem1YTzNLRFdOcVpESU1BTEpEOXZzQQ?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Plugged In",
-     "domain": "pluggedin.com",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wUFRjOFpkLUNBc3ktM3E5ckpHQzA0Yk14TXRXVGw5U1VoTGtxMFFVc2tKXzBMWHJVX2NvdG9fUmVBMHpoMHloNEI3OVlzaDZXUjdlTlQ4NnZraDhIVWctNmdvU3lTN2taUmNsY3kxUlM?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "The Film Verdict",
-     "domain": "thefilmverdict.com",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NS2Itd0VlakY2b0F5WFFIRUpseU9aTkpqS3ZtVVdSREhHcVpZa0lnRUYzbG8wMFJHSnYyN1hILTJOT0w2OENfb25XMWtnN1NsNW1VR2dORnlpbmM2U2liUVlzNVpxdzRf?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Il Foglio",
-     "domain": "ilfoglio.it",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYnJkWFdSUDN6Z0p5WF9MMHM0aGN4NmQzdVFZVU5rMW5LeFZaODJLZTBnOGJzc3lBd01tRW1TUlhPeG1IaUhDZkVxS1J1OHR4TTBKSzdNUHBYcEJMc05oam1MS29wRzRRbnlfMF9HRWNORlUtV2RfQXlsWjFYclZ1T2Y5UE9LbGdFaXM3VzFOX1BiVzcwd2lJQTdtMA?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "cc46c77e345d",
-   "title": "Who Played Avengers: Doomsday's 3 Latverian Witches Finally Revealed",
-   "summary": "After months of speculation, the identities of the three Latverian Witches have been revealed, now that Avengers: Doomsday is in theaters.",
-   "published": "2026-12-19T04:52:21.000Z",
-   "updated": "2026-12-19T04:52:21.000Z",
-   "firstSeen": "2026-12-19T05:03:36.325Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-three-latverian-witches-actors-confirmed/",
-   "label": "RUMOR",
-   "score": 34,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-three-latverian-witches-actors-confirmed/"
-    }
-   ],
-   "_k": [
-    "cc46c77e345d"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": true,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-three-latverian-witches-actors-confirmed/",
-     "tier": 60
-    }
-   ]
   }
  ],
  "status": [
@@ -6117,7 +6088,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Deadline",
@@ -6134,8 +6105,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 83,
-   "kept": 66
+   "read": 85,
+   "kept": 68
   },
   {
    "name": "Google News IT",
@@ -6146,12 +6117,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
