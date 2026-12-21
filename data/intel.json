@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-12-20T23:47:02.925Z",
+ "generatedAt": "2026-12-21T00:33:26.049Z",
  "items": [
+  {
+   "id": "ff3f08fcfddd",
+   "title": "‘Avengers: Doomsday’: Who Dies in the Marvel Blockbuster",
+   "summary": "But is anyone ever really dead in the MCU?",
+   "published": "2026-12-21T00:32:15.000Z",
+   "updated": "2026-12-21T00:32:15.000Z",
+   "firstSeen": "2026-12-21T00:33:26.049Z",
+   "source": "The Hollywood Reporter",
+   "link": "https://www.hollywoodreporter.com/lists/avengers-doomsday-character-deaths-who-died/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "link": "https://www.hollywoodreporter.com/lists/avengers-doomsday-character-deaths-who-died/"
+    }
+   ],
+   "_k": [
+    "ff3f08fcfddd"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "The Hollywood Reporter",
+     "domain": "hollywoodreporter.com",
+     "link": "https://www.hollywoodreporter.com/lists/avengers-doomsday-character-deaths-who-died/",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "911f9c01c244",
+   "title": "Marvel’s Biggest Release of 2026 Sparks a Surge in Ticket Refund Searches",
+   "summary": "Google searches for Avengers: Doomsday ticket refunds have increased by 790% following the release of some of the worst reviews in MCU history.",
+   "published": "2026-12-21T00:00:12.000Z",
+   "updated": "2026-12-21T00:00:12.000Z",
+   "firstSeen": "2026-12-21T00:33:26.049Z",
+   "source": "Collider",
+   "link": "https://collider.com/avengers-doomsday-ticket-refund-searches-negative-reviews-rotten-tomatoes/",
+   "label": "RUMOR",
+   "score": 46,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/avengers-doomsday-ticket-refund-searches-negative-reviews-rotten-tomatoes/"
+    }
+   ],
+   "_k": [
+    "911f9c01c244"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/avengers-doomsday-ticket-refund-searches-negative-reviews-rotten-tomatoes/",
+     "tier": 65
+    }
+   ]
+  },
   {
    "id": "305380d79721",
    "title": "Tom Cruise Supports ‘Dunesday’ With Cinema Double Feature: “I Am All In”",
@@ -821,6 +899,56 @@
      "name": "Maxblizz",
      "domain": "maxblizz.com",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aTlZWUWNKelJGZktmUVI2QlREc1Zab1BBSktha3lsSFZ5ekFnaGk4UV9XUEhRM2NUSm5Lb0REeGlrRE1qdWtYNFhlQ2RHaUtHNF8zT2dLSXowbGN2Rm4zMS1VN2tvVll5a3l3?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "62e48f55af64",
+   "title": "Avengers: Doomsday, la spiegazione del finale (e della scena post credit)",
+   "summary": "",
+   "published": "2026-12-18T18:29:09.000Z",
+   "updated": "2026-12-20T18:20:22.000Z",
+   "firstSeen": "2026-12-21T00:33:26.049Z",
+   "source": "Radio Deejay",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSU45X2l1RllNOUNSaDlqdFpBX2lCS05YM2dCYlZYVURxZEpHNlhPU2pDUzUySHdueXZaNThkUE5KQnVNVGw0cTFGZzdGenFINGdFNVQwUVJiQUl6WTFmbVVLc0w5dWRqVGZPSGxWZVRpdDlUTFRNV3c1RkNvOVFDSUIzTW5Wb2pLbGltR2lkb9IBlAFBVV95cUxNdGdUVHZMaDk4U21IQkNYZHNBRnYxTHhEVXJzang1RVltSGQ4RUROTmJfVHBqOVZZTVktVUlPcmItNjZGTVVtdldQQXVybUlyeFB6OS1jZWRpSWMxN3MzQVZYbk1nQUQ4LUdKcDRIOWFaYnVtaVZucUdFeHExc0JYYUVLRTBtUm93dmsxS2hrdnpZRXQ0?oc=5",
+   "label": "RUMOR",
+   "score": 45,
+   "sourcesCount": 2,
+   "sources": [
+    {
+     "name": "Radio Deejay",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSU45X2l1RllNOUNSaDlqdFpBX2lCS05YM2dCYlZYVURxZEpHNlhPU2pDUzUySHdueXZaNThkUE5KQnVNVGw0cTFGZzdGenFINGdFNVQwUVJiQUl6WTFmbVVLc0w5dWRqVGZPSGxWZVRpdDlUTFRNV3c1RkNvOVFDSUIzTW5Wb2pLbGltR2lkb9IBlAFBVV95cUxNdGdUVHZMaDk4U21IQkNYZHNBRnYxTHhEVXJzang1RVltSGQ4RUROTmJfVHBqOVZZTVktVUlPcmItNjZGTVVtdldQQXVybUlyeFB6OS1jZWRpSWMxN3MzQVZYbk1nQUQ4LUdKcDRIOWFaYnVtaVZucUdFeHExc0JYYUVLRTBtUm93dmsxS2hrdnpZRXQ0?oc=5"
+    },
+    {
+     "name": "HyNerd",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRX2pDckp0SEFaVXFfWTNvZV9fcnpRN2dXamg4dTVQTlJBLWkyYmxaOW5nei1fSTU1T2xjSnhtRDhKa3pNQThibTZjWld0V0dTRVNIX3h6Zkprb0VIejVnckRMOGthQjZBTFgxSG50WUpWUQ?oc=5"
+    }
+   ],
+   "_k": [
+    "62e48f55af64",
+    "77dcdf5e7d51"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Radio Deejay",
+     "domain": "deejay.it",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSU45X2l1RllNOUNSaDlqdFpBX2lCS05YM2dCYlZYVURxZEpHNlhPU2pDUzUySHdueXZaNThkUE5KQnVNVGw0cTFGZzdGenFINGdFNVQwUVJiQUl6WTFmbVVLc0w5dWRqVGZPSGxWZVRpdDlUTFRNV3c1RkNvOVFDSUIzTW5Wb2pLbGltR2lkb9IBlAFBVV95cUxNdGdUVHZMaDk4U21IQkNYZHNBRnYxTHhEVXJzang1RVltSGQ4RUROTmJfVHBqOVZZTVktVUlPcmItNjZGTVVtdldQQXVybUlyeFB6OS1jZWRpSWMxN3MzQVZYbk1nQUQ4LUdKcDRIOWFaYnVtaVZucUdFeHExc0JYYUVLRTBtUm93dmsxS2hrdnpZRXQ0?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "HyNerd",
+     "domain": "hynerd.it",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRX2pDckp0SEFaVXFfWTNvZV9fcnpRN2dXamg4dTVQTlJBLWkyYmxaOW5nei1fSTU1T2xjSnhtRDhKa3pNQThibTZjWld0V0dTRVNIX3h6Zkprb0VIejVnckRMOGthQjZBTFgxSG50WUpWUQ?oc=5",
      "tier": 50
     }
    ]
@@ -5977,134 +6105,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "591141401909",
-   "title": "‘Avengers: Doomsday’ Ending Explained – And What It Means for ‘Secret Wars’",
-   "summary": "",
-   "published": "2026-12-19T00:08:24.000Z",
-   "updated": "2026-12-19T00:08:24.000Z",
-   "firstSeen": "2026-12-19T19:56:13.960Z",
-   "source": "TheWrap",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd1l0RmxQek81dUVQLXQ1c3hSYUt3eXZvRm0wdUluOXhBU0NYWGFMQWh1bFByaW1XZV9wUWNPS2NSOG5QMXFLcjRyblR3Q3BseUcyNFpscHVfT2xHUlRtdTE0Y3J6UTRoNUdmVUZmRDNhQk1DMzREZ0w5Z245ZW4xSkFPdzJoWnRtajA0QmhfRXVkV2R0aDJrN0h4TQ?oc=5",
-   "label": "RUMOR",
-   "score": 63,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "TheWrap",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd1l0RmxQek81dUVQLXQ1c3hSYUt3eXZvRm0wdUluOXhBU0NYWGFMQWh1bFByaW1XZV9wUWNPS2NSOG5QMXFLcjRyblR3Q3BseUcyNFpscHVfT2xHUlRtdTE0Y3J6UTRoNUdmVUZmRDNhQk1DMzREZ0w5Z245ZW4xSkFPdzJoWnRtajA0QmhfRXVkV2R0aDJrN0h4TQ?oc=5"
-    },
-    {
-     "name": "Tom's Guide",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUU04R3pYckxHWWlEeVdwZ3pOS3lldDgzcndVZFlnZThTVkc1RURWNkJCeFhXeThqNEhlWV9fRGJwOFNQeW1aUVBqVUF0TjJzZGdpcE9pNFNoTnMxNTVKME5veFpJUjh4eHBvYkJlNmZyZXlDWTlFR0h0YlV0bVVfMHFHQ2lvRHNhYnhvS0hpbWduMmdlc1E3WDFROHhzcV9CSUlnSHBWOEk0QS1VS0lFZHBtU0VJZkpWRGo3WEhuUlpiMDZSLUlMLWJuekpkVzQ?oc=5"
-    }
-   ],
-   "_k": [
-    "591141401909",
-    "884fe9c5ec6c"
-   ],
-   "_t": 75,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "TheWrap",
-     "domain": "thewrap.com",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd1l0RmxQek81dUVQLXQ1c3hSYUt3eXZvRm0wdUluOXhBU0NYWGFMQWh1bFByaW1XZV9wUWNPS2NSOG5QMXFLcjRyblR3Q3BseUcyNFpscHVfT2xHUlRtdTE0Y3J6UTRoNUdmVUZmRDNhQk1DMzREZ0w5Z245ZW4xSkFPdzJoWnRtajA0QmhfRXVkV2R0aDJrN0h4TQ?oc=5",
-     "tier": 75
-    },
-    {
-     "name": "Tom's Guide",
-     "domain": "tomsguide.com",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUU04R3pYckxHWWlEeVdwZ3pOS3lldDgzcndVZFlnZThTVkc1RURWNkJCeFhXeThqNEhlWV9fRGJwOFNQeW1aUVBqVUF0TjJzZGdpcE9pNFNoTnMxNTVKME5veFpJUjh4eHBvYkJlNmZyZXlDWTlFR0h0YlV0bVVfMHFHQ2lvRHNhYnhvS0hpbWduMmdlc1E3WDFROHhzcV9CSUlnSHBWOEk0QS1VS0lFZHBtU0VJZkpWRGo3WEhuUlpiMDZSLUlMLWJuekpkVzQ?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "19d75134c4f5",
-   "title": "‘Avengers: Doomsday’ surprise superhero cameos: [SPOILER] as Spider-Man and more",
-   "summary": "",
-   "published": "2026-12-19T00:00:00.000Z",
-   "updated": "2026-12-19T00:00:00.000Z",
-   "firstSeen": "2026-12-19T04:11:05.236Z",
-   "source": "Entertainment Weekly",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10d0dveDl1SU1SVFdSWms4LWMwaW1KMVZyZy1sVWhDUTZNTk5vVnJTNnVVdE5ZcDdLS2JaRWJjem1sYzRhaGhjejVzTk5RMXY2NDFZeTVxODdkR2Z1a2VvVWlYc3lKdkFobjhLaGRjTm5fTUln?oc=5",
-   "label": "LEAK",
-   "score": 31,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Entertainment Weekly",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10d0dveDl1SU1SVFdSWms4LWMwaW1KMVZyZy1sVWhDUTZNTk5vVnJTNnVVdE5ZcDdLS2JaRWJjem1sYzRhaGhjejVzTk5RMXY2NDFZeTVxODdkR2Z1a2VvVWlYc3lKdkFobjhLaGRjTm5fTUln?oc=5"
-    }
-   ],
-   "_k": [
-    "19d75134c4f5"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Entertainment Weekly",
-     "domain": "ew.com",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10d0dveDl1SU1SVFdSWms4LWMwaW1KMVZyZy1sVWhDUTZNTk5vVnJTNnVVdE5ZcDdLS2JaRWJjem1sYzRhaGhjejVzTk5RMXY2NDFZeTVxODdkR2Z1a2VvVWlYc3lKdkFobjhLaGRjTm5fTUln?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "d1148cef44c0",
-   "title": "Meet the Cast of ‘Avengers: Doomsday,’ from Doctor Doom to the X-Men",
-   "summary": "",
-   "published": "2026-12-18T23:19:10.000Z",
-   "updated": "2026-12-18T23:19:10.000Z",
-   "firstSeen": "2026-12-19T01:56:02.831Z",
-   "source": "Marvel.com",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5SlFHdUF0Ynpsc0MxcVVqSnNKbDVRYjFpUjFUd3Z0clZEOThEd3RsNzMxeC0wd21QRm4weTg1czIxT2xYU1BxeHRZUk1zQmFvU080LUt2SzFrU2tLTV82bjgxejFJcmhSQ2NVbEFnWUp5Y1NIZktqNA?oc=5",
-   "label": "CONFERMATO",
-   "score": 90,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Marvel.com",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5SlFHdUF0Ynpsc0MxcVVqSnNKbDVRYjFpUjFUd3Z0clZEOThEd3RsNzMxeC0wd21QRm4weTg1czIxT2xYU1BxeHRZUk1zQmFvU080LUt2SzFrU2tLTV82bjgxejFJcmhSQ2NVbEFnWUp5Y1NIZktqNA?oc=5"
-    }
-   ],
-   "_k": [
-    "d1148cef44c0"
-   ],
-   "_t": 95,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": true,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Marvel.com",
-     "domain": "marvel.com",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5SlFHdUF0Ynpsc0MxcVVqSnNKbDVRYjFpUjFUd3Z0clZEOThEd3RsNzMxeC0wd21QRm4weTg1czIxT2xYU1BxeHRZUk1zQmFvU080LUt2SzFrU2tLTV82bjgxejFJcmhSQ2NVbEFnWUp5Y1NIZktqNA?oc=5",
-     "tier": 95
-    }
-   ]
   }
  ],
  "status": [
@@ -6117,7 +6117,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Deadline",
@@ -6129,41 +6129,41 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 99
+   "kept": 98
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 81,
-   "kept": 66
+   "read": 79,
+   "kept": 65
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 93
+   "kept": 94
   },
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Variety",
