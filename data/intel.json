@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-22T02:04:38.782Z",
+ "generatedAt": "2026-12-22T02:56:09.902Z",
  "items": [
+  {
+   "id": "30c713bfe0a9",
+   "title": "New York Theater Employee Reveals Himself as the Brainchild Behind Hilarious Re-Creation of ‘Avengers: Doomsday’ Post-Credits Scene",
+   "summary": "\"What began with a few pieces of paper has become a remarkable reminder that even the smallest theaters can make a meaningful impact,\" reads a press release distributed on behalf of Crown City Cinemas.",
+   "published": "2026-12-22T02:42:20.000Z",
+   "updated": "2026-12-22T02:42:20.000Z",
+   "firstSeen": "2026-12-22T02:56:09.902Z",
+   "source": "The Hollywood Reporter",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/creator-funny-avengers-doomsday-post-credits-scene-revealed-1236781870/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/creator-funny-avengers-doomsday-post-credits-scene-revealed-1236781870/"
+    }
+   ],
+   "_k": [
+    "30c713bfe0a9"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "The Hollywood Reporter",
+     "domain": "hollywoodreporter.com",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/creator-funny-avengers-doomsday-post-credits-scene-revealed-1236781870/",
+     "tier": 80
+    }
+   ]
+  },
   {
    "id": "7a9936cc928b",
    "title": "‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusively",
@@ -76,6 +115,45 @@
      "domain": "hollywoodreporter.com",
      "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-post-credits-scene-added-all-screens-plf-1236781767/",
      "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "cb85be3a2689",
+   "title": "'Avengers: Doomsday' ending explained: Yes, the MCU really just did that",
+   "summary": "",
+   "published": "2026-12-22T00:44:51.000Z",
+   "updated": "2026-12-22T00:44:51.000Z",
+   "firstSeen": "2026-12-22T02:56:09.902Z",
+   "source": "Mashable",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1sbTV4ZGpZTWhaX0s1bDBJMDRPQ2J1WEppbmNaYl9VSDAxOVh2Wi15TWR1NUlOeFBOLVlDMEZ3N3dkNnpUNnpYNFM0SHhsZWdXX3ZLRWRTMFg1ZGdTUG9BX1VPalNCYzNseGQydWw4QTRkc2tEWmRiT1hMWTdUdFAzeG0tRTA?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Mashable",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1sbTV4ZGpZTWhaX0s1bDBJMDRPQ2J1WEppbmNaYl9VSDAxOVh2Wi15TWR1NUlOeFBOLVlDMEZ3N3dkNnpUNnpYNFM0SHhsZWdXX3ZLRWRTMFg1ZGdTUG9BX1VPalNCYzNseGQydWw4QTRkc2tEWmRiT1hMWTdUdFAzeG0tRTA?oc=5"
+    }
+   ],
+   "_k": [
+    "cb85be3a2689"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Mashable",
+     "domain": "mashable.com",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1sbTV4ZGpZTWhaX0s1bDBJMDRPQ2J1WEppbmNaYl9VSDAxOVh2Wi15TWR1NUlOeFBOLVlDMEZ3N3dkNnpUNnpYNFM0SHhsZWdXX3ZLRWRTMFg1ZGdTUG9BX1VPalNCYzNseGQydWw4QTRkc2tEWmRiT1hMWTdUdFAzeG0tRTA?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -6010,84 +6088,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "ae6cee86358e",
-   "title": "10 Burning Questions We Have After Watching ‘Avengers: Doomsday’",
-   "summary": "Fans have many questions after Avengers: Doomsday, including the fate of certain characters and whether Secret Wars will actually come out in 2027.",
-   "published": "2026-12-19T22:30:12.000Z",
-   "updated": "2026-12-19T22:30:12.000Z",
-   "firstSeen": "2026-12-19T22:35:51.400Z",
-   "source": "Collider",
-   "link": "https://collider.com/avengers-doomsday-burning-questions/",
-   "label": "RUMOR",
-   "score": 46,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/avengers-doomsday-burning-questions/"
-    }
-   ],
-   "_k": [
-    "ae6cee86358e"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/avengers-doomsday-burning-questions/",
-     "tier": 65
-    }
-   ]
-  },
-  {
-   "id": "78dfe34c6fc1",
-   "title": "Marvel’s Best Series Officially Conquers the World Ahead of ‘Avengers: Doomsday’",
-   "summary": "As Avengers: Doomsday finally takes to the stage, Marvel's best series is a streaming hit once more. Read on for more details.",
-   "published": "2026-12-19T22:30:12.000Z",
-   "updated": "2026-12-19T22:30:12.000Z",
-   "firstSeen": "2026-12-19T22:35:51.400Z",
-   "source": "Collider",
-   "link": "https://collider.com/loki-streaming-hit-disney-plus-december-2026/",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/loki-streaming-hit-disney-plus-december-2026/"
-    }
-   ],
-   "_k": [
-    "78dfe34c6fc1"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": true,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/loki-streaming-hit-disney-plus-december-2026/",
-     "tier": 65
-    }
-   ]
   }
  ],
  "status": [
@@ -6112,13 +6112,13 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 98
+   "kept": 96
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 87,
-   "kept": 71
+   "read": 84,
+   "kept": 68
   },
   {
    "name": "Google News IT",
@@ -6146,7 +6146,7 @@
    "name": "The Hollywood Reporter",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Variety",
