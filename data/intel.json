@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-22T18:54:49.190Z",
+ "generatedAt": "2026-12-22T19:52:56.529Z",
  "items": [
+  {
+   "id": "b1e4783b8b3a",
+   "title": "‘Friday the 13th’ Finds Perfect Jason Replacement Thanks to ‘Avengers: Doomsday’",
+   "summary": "Avengers: Doomsday played a surprising role in casting Jason Voorhees in the upcoming Friday the 13th reboot. Read on for more.",
+   "published": "2026-12-22T19:43:12.000Z",
+   "updated": "2026-12-22T19:43:12.000Z",
+   "firstSeen": "2026-12-22T19:52:56.529Z",
+   "source": "Collider",
+   "link": "https://collider.com/friday-the-13th-reboot-jason-casting-avengers-doomsday/",
+   "label": "RUMOR",
+   "score": 46,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/friday-the-13th-reboot-jason-casting-avengers-doomsday/"
+    }
+   ],
+   "_k": [
+    "b1e4783b8b3a"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/friday-the-13th-reboot-jason-casting-avengers-doomsday/",
+     "tier": 65
+    }
+   ]
+  },
   {
    "id": "c929728bc2d0",
    "title": "Le (brutte) recensioni sono un problema per Avengers: Doomsday?",
@@ -232,6 +271,45 @@
      "domain": "screenrant.com",
      "link": "https://screenrant.com/video/russo-brothers-guiding-principle-avengers-movie-scores/",
      "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "747c845f44ee",
+   "title": "Avengers: Doomsday vola, un miliardo in soli sei giorni",
+   "summary": "",
+   "published": "2026-12-22T17:20:14.000Z",
+   "updated": "2026-12-22T17:20:14.000Z",
+   "firstSeen": "2026-12-22T19:52:56.529Z",
+   "source": "SpazioGames",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY2JMM05IeWw0RU0tTkdfNEx0bWdTbl9nT1RmczgtWW5tV3BGM2Y3VFdsQ0NXbDZhVDl0TlVtMjB5R0pfMnQ1MFFyM2tXYkUzTGNoWUt3TzFVWWk4V3l0WU1ad1JZLU5fZDBzNjNlVGMzRGwxZ2VtaGFxcUdkUFozNm9LRFlSUXJIYUdDWUdqTVczWVBGOTE3VGtKdjcxREVZdGRHZ3VXQ180QVZZ?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "SpazioGames",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY2JMM05IeWw0RU0tTkdfNEx0bWdTbl9nT1RmczgtWW5tV3BGM2Y3VFdsQ0NXbDZhVDl0TlVtMjB5R0pfMnQ1MFFyM2tXYkUzTGNoWUt3TzFVWWk4V3l0WU1ad1JZLU5fZDBzNjNlVGMzRGwxZ2VtaGFxcUdkUFozNm9LRFlSUXJIYUdDWUdqTVczWVBGOTE3VGtKdjcxREVZdGRHZ3VXQ180QVZZ?oc=5"
+    }
+   ],
+   "_k": [
+    "747c845f44ee"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "SpazioGames",
+     "domain": "spaziogames.it",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY2JMM05IeWw0RU0tTkdfNEx0bWdTbl9nT1RmczgtWW5tV3BGM2Y3VFdsQ0NXbDZhVDl0TlVtMjB5R0pfMnQ1MFFyM2tXYkUzTGNoWUt3TzFVWWk4V3l0WU1ad1JZLU5fZDBzNjNlVGMzRGwxZ2VtaGFxcUdkUFozNm9LRFlSUXJIYUdDWUdqTVczWVBGOTE3VGtKdjcxREVZdGRHZ3VXQ180QVZZ?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -936,6 +1014,45 @@
      "domain": "screenrant.com",
      "link": "https://screenrant.com/ant-man-cake-survive-quantum-realm-coded-message-avengers-doomsday-secret-wars/",
      "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "2828b7a56cab",
+   "title": "Is there an 'Avengers: Doomsday' director’s cut coming with more footage?",
+   "summary": "",
+   "published": "2026-12-22T13:06:34.000Z",
+   "updated": "2026-12-22T13:06:34.000Z",
+   "firstSeen": "2026-12-22T19:52:56.529Z",
+   "source": "AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc3VwRkM2V0thS0ZKd1B0TFRBT0NHSjl2bWJCc0RnWUg1T3BnSHFkbVg2ZnlQS0V1RU04YnFpTzN0NzZCU3pJYm1OY3YxdDh0SFhSQV9WbERWci1uNzB3cjlMNlB3Vmhrek16UHNVOWlBU25zVFVjYXdremRSc05wVXpJOWhFa20t?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "AOL.com",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc3VwRkM2V0thS0ZKd1B0TFRBT0NHSjl2bWJCc0RnWUg1T3BnSHFkbVg2ZnlQS0V1RU04YnFpTzN0NzZCU3pJYm1OY3YxdDh0SFhSQV9WbERWci1uNzB3cjlMNlB3Vmhrek16UHNVOWlBU25zVFVjYXdremRSc05wVXpJOWhFa20t?oc=5"
+    }
+   ],
+   "_k": [
+    "2828b7a56cab"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "AOL.com",
+     "domain": "aol.com",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc3VwRkM2V0thS0ZKd1B0TFRBT0NHSjl2bWJCc0RnWUg1T3BnSHFkbVg2ZnlQS0V1RU04YnFpTzN0NzZCU3pJYm1OY3YxdDh0SFhSQV9WbERWci1uNzB3cjlMNlB3Vmhrek16UHNVOWlBU25zVFVjYXdremRSc05wVXpJOWhFa20t?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -2200,6 +2317,45 @@
      "name": "Mashable",
      "domain": "mashable.com",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tRU9McHZ2RG1KNHdMV2NFVUlGR29zeUtxbHBGR3ljbk9yd3NBOTVsN0h3M1JwTjk4WTZOTXpOX0I4QnZhbEc3STZ0M1JBVTk2TG9ZYnE4NmVoWmhGcmltNnc4cVVCMkR2UlhSTEFPc19mdw?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "aad0447ed59e",
+   "title": "‘Avengers: Doomsday’ Is a Box Office Hit, But Critics Aren’t Impressed",
+   "summary": "",
+   "published": "2026-12-21T22:11:07.000Z",
+   "updated": "2026-12-21T22:11:07.000Z",
+   "firstSeen": "2026-12-22T19:52:56.529Z",
+   "source": "LAmag",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR3hveXhTQi1QSnRRbXRvdktPZDFfV0I1LUlRNklvOEFnNDhiMnM0TENZQTdyd2xrTWtaUHl5YmdyRzB6Q2p6Sm1MdGZYRm1ZQ0gzV3FkN0NkcFN4XzhMejFpVkczdUpHdUFhZlUtU09GOElIQ0NCTFJLeElUWGdXQ04wM0tCRFV5RDdtU3VIblVNUTQ?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "LAmag",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR3hveXhTQi1QSnRRbXRvdktPZDFfV0I1LUlRNklvOEFnNDhiMnM0TENZQTdyd2xrTWtaUHl5YmdyRzB6Q2p6Sm1MdGZYRm1ZQ0gzV3FkN0NkcFN4XzhMejFpVkczdUpHdUFhZlUtU09GOElIQ0NCTFJLeElUWGdXQ04wM0tCRFV5RDdtU3VIblVNUTQ?oc=5"
+    }
+   ],
+   "_k": [
+    "aad0447ed59e"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "LAmag",
+     "domain": "lamag.com",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR3hveXhTQi1QSnRRbXRvdktPZDFfV0I1LUlRNklvOEFnNDhiMnM0TENZQTdyd2xrTWtaUHl5YmdyRzB6Q2p6Sm1MdGZYRm1ZQ0gzV3FkN0NkcFN4XzhMejFpVkczdUpHdUFhZlUtU09GOElIQ0NCTFJLeElUWGdXQ04wM0tCRFV5RDdtU3VIblVNUTQ?oc=5",
      "tier": 50
     }
    ]
@@ -6000,184 +6156,6 @@
      "tier": 60
     }
    ]
-  },
-  {
-   "id": "e1bc21a090ac",
-   "title": "‘Avengers: Doomsday’ Box Office: All the Records Smashed in Opening Weekend",
-   "summary": "",
-   "published": "2026-12-20T20:22:00.000Z",
-   "updated": "2026-12-20T20:22:12.000Z",
-   "firstSeen": "2026-12-20T21:20:00.601Z",
-   "source": "Variety",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeDNrb2k4dVJLMDY2VnNxSTk4WDQ4b2t1akNyZEVNcVBJb0dsaXZBZFdjSEJYWXBfeU1nZmdfZ19Fdk9MRWFQVHJTSmhwSHQ1YVdyQzdqbHQycU1DcUFrOXZTaU1JNEpnT3drVXJ1TndYVnBxQnFRZGttNmMzbVpDNWxtdE9pZFB3cmZYbVRta0tjRmN1TkZudV9Dd3VLcEhXWTRRX0Y0c1Q?oc=5",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "Variety",
-     "link": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/"
-    },
-    {
-     "name": "Variety",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeDNrb2k4dVJLMDY2VnNxSTk4WDQ4b2t1akNyZEVNcVBJb0dsaXZBZFdjSEJYWXBfeU1nZmdfZ19Fdk9MRWFQVHJTSmhwSHQ1YVdyQzdqbHQycU1DcUFrOXZTaU1JNEpnT3drVXJ1TndYVnBxQnFRZGttNmMzbVpDNWxtdE9pZFB3cmZYbVRta0tjRmN1TkZudV9Dd3VLcEhXWTRRX0Y0c1Q?oc=5"
-    }
-   ],
-   "_k": [
-    "e1bc21a090ac",
-    "5e4e566bc66c"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/",
-     "tier": 80
-    },
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeDNrb2k4dVJLMDY2VnNxSTk4WDQ4b2t1akNyZEVNcVBJb0dsaXZBZFdjSEJYWXBfeU1nZmdfZ19Fdk9MRWFQVHJTSmhwSHQ1YVdyQzdqbHQycU1DcUFrOXZTaU1JNEpnT3drVXJ1TndYVnBxQnFRZGttNmMzbVpDNWxtdE9pZFB3cmZYbVRta0tjRmN1TkZudV9Dd3VLcEhXWTRRX0Y0c1Q?oc=5",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "8cef093b6181",
-   "title": "10 Characters in 'Avengers: Doomsday' Who Were Wasted",
-   "summary": "Plenty of characters in Avengers: Doomsday weren't given nearly enough time to shine, with Cyclops, Nightcrawler, and Sam Wilson all being wasted.",
-   "published": "2026-12-20T20:19:12.000Z",
-   "updated": "2026-12-20T20:19:12.000Z",
-   "firstSeen": "2026-12-20T20:21:48.367Z",
-   "source": "Collider",
-   "link": "https://collider.com/avengers-doomsday-wasted-characters/",
-   "label": "RUMOR",
-   "score": 46,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/avengers-doomsday-wasted-characters/"
-    },
-    {
-     "name": "Collider",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuemtPTUpPZUh5endGeEprSTRLMUNaZWRneHlXZEhZeFVRb0JqbXdNSGE4NkJXcHhSVEZONzloVExXbzYwcDNKdHBtQ0dYVnVPOFltNlVyZVh6dVU5LU5rR3JRLWhJWUEy?oc=5"
-    }
-   ],
-   "_k": [
-    "8cef093b6181",
-    "c58f142aa1ef"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/avengers-doomsday-wasted-characters/",
-     "tier": 65
-    },
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuemtPTUpPZUh5endGeEprSTRLMUNaZWRneHlXZEhZeFVRb0JqbXdNSGE4NkJXcHhSVEZONzloVExXbzYwcDNKdHBtQ0dYVnVPOFltNlVyZVh6dVU5LU5rR3JRLWhJWUEy?oc=5",
-     "tier": 65
-    }
-   ]
-  },
-  {
-   "id": "fd299dfaf830",
-   "title": "Avengers: Doomsday: High Quality Shots From The Movie's Final Scenes Have Leaked Online - Spoilers",
-   "summary": "",
-   "published": "2026-12-20T20:15:00.000Z",
-   "updated": "2026-12-20T20:15:00.000Z",
-   "firstSeen": "2026-12-21T02:03:30.838Z",
-   "source": "ComicBookMovie.com",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPR005cmt2V1JMWk9FTF9URTZSRFZkdnZNNHNkLWJpbm9udkdWWXhVOHNuTDhPV3Z6NUc3M2l2WkhBNWVVbExhREVlNGFSYjI5SU1EQ1VuTms1eEg4MGN1NGs4S051WkROdmVfdlA3VEVBXy1mQ3FHeWtNdUR2LXJKMVQ5Y2NPcGtjOGhWbmtYWFljT2VWYlF4b0UzV0pFVHRYQjFQbWJpY3FSeTctWGZFTnk1NTJvSjJFWEN0YXdScXNqTkVLUFU2RFZjcnVma1dNNjZDbTZ5SXRvYXBnVzY4M2YtTHdlUWFwbUJpajdR?oc=5",
-   "label": "LEAK",
-   "score": 31,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ComicBookMovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPR005cmt2V1JMWk9FTF9URTZSRFZkdnZNNHNkLWJpbm9udkdWWXhVOHNuTDhPV3Z6NUc3M2l2WkhBNWVVbExhREVlNGFSYjI5SU1EQ1VuTms1eEg4MGN1NGs4S051WkROdmVfdlA3VEVBXy1mQ3FHeWtNdUR2LXJKMVQ5Y2NPcGtjOGhWbmtYWFljT2VWYlF4b0UzV0pFVHRYQjFQbWJpY3FSeTctWGZFTnk1NTJvSjJFWEN0YXdScXNqTkVLUFU2RFZjcnVma1dNNjZDbTZ5SXRvYXBnVzY4M2YtTHdlUWFwbUJpajdR?oc=5"
-    }
-   ],
-   "_k": [
-    "fd299dfaf830"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ComicBookMovie.com",
-     "domain": "comicbookmovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPR005cmt2V1JMWk9FTF9URTZSRFZkdnZNNHNkLWJpbm9udkdWWXhVOHNuTDhPV3Z6NUc3M2l2WkhBNWVVbExhREVlNGFSYjI5SU1EQ1VuTms1eEg4MGN1NGs4S051WkROdmVfdlA3VEVBXy1mQ3FHeWtNdUR2LXJKMVQ5Y2NPcGtjOGhWbmtYWFljT2VWYlF4b0UzV0pFVHRYQjFQbWJpY3FSeTctWGZFTnk1NTJvSjJFWEN0YXdScXNqTkVLUFU2RFZjcnVma1dNNjZDbTZ5SXRvYXBnVzY4M2YtTHdlUWFwbUJpajdR?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "7cc6d3cf9f69",
-   "title": "Marvel Fans Push Back Against ‘Avengers: Doomsday’ Earning the MCU’s Lowest Rotten Tomatoes Score: ‘Don’t Believe These Critics’",
-   "summary": "Ask any Marvel fan going to see “Avengers: Doomsday” this weekend about their most exhilarating moviegoing experience, and you’ll find that the answer is almost a foregone conclusion. They’ll speak in the same cadence as one might describe a spiritual awakening when recounting th",
-   "published": "2026-12-20T19:23:22.000Z",
-   "updated": "2026-12-20T19:23:22.000Z",
-   "firstSeen": "2026-12-20T19:41:47.627Z",
-   "source": "Variety",
-   "link": "https://variety.com/2026/film/news/avengers-doomsday-marvel-fans-rotten-tomatoes-reactions-1236980603/",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Variety",
-     "link": "https://variety.com/2026/film/news/avengers-doomsday-marvel-fans-rotten-tomatoes-reactions-1236980603/"
-    }
-   ],
-   "_k": [
-    "7cc6d3cf9f69"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://variety.com/2026/film/news/avengers-doomsday-marvel-fans-rotten-tomatoes-reactions-1236980603/",
-     "tier": 80
-    }
-   ]
   }
  ],
  "status": [
@@ -6208,7 +6186,7 @@
    "name": "Google News EN leak",
    "ok": true,
    "read": 80,
-   "kept": 62
+   "kept": 63
   },
   {
    "name": "Google News IT",
@@ -6219,18 +6197,18 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
@@ -6242,7 +6220,7 @@
    "name": "Variety",
    "ok": true,
    "read": 10,
-   "kept": 3
+   "kept": 2
   }
  ]
 }
