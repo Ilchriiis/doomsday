@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-22T09:15:08.128Z",
+ "generatedAt": "2026-12-22T11:10:32.689Z",
  "items": [
+  {
+   "id": "f1b3e480b68e",
+   "title": "UK Cinema Chain Vue Mulls $2B Sale After 2026 Box Office Bounce",
+   "summary": "Vue, Europe’s biggest cinema operator, is currently courting sale interest after films like Avengers: Doomsday and The Odyssey buoyed box office takings. The UK-based company appointed bankers at Rothschild to explore a sale or floatation earlier this year, and it is understood t",
+   "published": "2026-12-22T10:35:46.000Z",
+   "updated": "2026-12-22T10:35:46.000Z",
+   "firstSeen": "2026-12-22T11:10:32.689Z",
+   "source": "Deadline",
+   "link": "https://deadline.com/2026/12/vue-cinema-mulls-sale-amid-box-office-bounce-1237256359/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Deadline",
+     "link": "https://deadline.com/2026/12/vue-cinema-mulls-sale-amid-box-office-bounce-1237256359/"
+    }
+   ],
+   "_k": [
+    "f1b3e480b68e"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://deadline.com/2026/12/vue-cinema-mulls-sale-amid-box-office-bounce-1237256359/",
+     "tier": 80
+    }
+   ]
+  },
   {
    "id": "459e8f6c88ec",
    "title": "Avengers: Doomsday, la scena post-credits arriva in tutti i cinema dopo le polemiche",
@@ -153,6 +192,45 @@
      "name": "Comic Basics",
      "domain": "comicbasics.com",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeEU4T1ZXbnJORUQ2dzJDZFVNYXBDa2RXVnRVbk5WS010UmVNN3NDS0JGZWpQcUNmY3lZT1FxeUdYMllkZVJUWnc2blRib1dfeW91RVlnSFJocEZ2NHN4RTV3dDlKRmMzZEpRendIblljUlFhMXVVVUkwX2FSXzBaTzBlcmdkc2c5dkFDZWpBQ3hXMFRrSXZRb0t6RUdwak5ycFE?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "e6f522438e97",
+   "title": "‘Avengers: Doomsday’ Swings Level With Spider-Man for a Monday Box Office Record",
+   "summary": "",
+   "published": "2026-12-22T07:58:42.000Z",
+   "updated": "2026-12-22T07:58:42.000Z",
+   "firstSeen": "2026-12-22T11:10:32.689Z",
+   "source": "Comic Basics",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObVhadWpTZl9vZS1aZFc3ZFgyWmFDN2k5ZjdrM2t2UFczNzRzZWpFWDFUSXJhVEZXellTVHo4ZWJYSjhxc0xwZWJtNVZhMlhfTnJ6QlVabE8xWWZIclFHSjNGZzcxYWRsNEZJd2kwWXBiZ0UyR3NQV3R2Z05VRW5TU21vTU5zU004c0Nscl83THBKTnIwUHJ3MGdhclU1aEZjeTN1VGlfX2lXQQ?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Comic Basics",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObVhadWpTZl9vZS1aZFc3ZFgyWmFDN2k5ZjdrM2t2UFczNzRzZWpFWDFUSXJhVEZXellTVHo4ZWJYSjhxc0xwZWJtNVZhMlhfTnJ6QlVabE8xWWZIclFHSjNGZzcxYWRsNEZJd2kwWXBiZ0UyR3NQV3R2Z05VRW5TU21vTU5zU004c0Nscl83THBKTnIwUHJ3MGdhclU1aEZjeTN1VGlfX2lXQQ?oc=5"
+    }
+   ],
+   "_k": [
+    "e6f522438e97"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Comic Basics",
+     "domain": "comicbasics.com",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObVhadWpTZl9vZS1aZFc3ZFgyWmFDN2k5ZjdrM2t2UFczNzRzZWpFWDFUSXJhVEZXellTVHo4ZWJYSjhxc0xwZWJtNVZhMlhfTnJ6QlVabE8xWWZIclFHSjNGZzcxYWRsNEZJd2kwWXBiZ0UyR3NQV3R2Z05VRW5TU21vTU5zU004c0Nscl83THBKTnIwUHJ3MGdhclU1aEZjeTN1VGlfX2lXQQ?oc=5",
      "tier": 50
     }
    ]
@@ -1701,6 +1779,45 @@
      "domain": "it.ign.com",
      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUEFNdkY4WTM5Sk1QOVo2TFg5NWFVMDh5S2JsNVQtZ3JJNE9xU2oxWk1YYU9kRkowTXB5Q2hzTkU0M1FkWFprUHE5QWQwMVhWSi1Hb243VnA1OFhHQXZOM1dGalJ1dVYtUkNvdWgzR2xlNnZRU3pWclpRV2ZJcE5PTC1jRXNOdDJNMmxIWV9XbUc2YUdsWDd5RGdfcFh6YjJpMUFwWXJVVzFubGRfSm5sNHA5N3haRENJZXlTeVVybXJwV2N5WE0xXzNtQXBzUHgxTTJUeg?oc=5",
      "tier": 70
+    }
+   ]
+  },
+  {
+   "id": "211234622640",
+   "title": "Avengers: Doomsday, spunta una teoria su Ant-Man che potrebbe cambiare tutto",
+   "summary": "",
+   "published": "2026-12-21T16:39:00.000Z",
+   "updated": "2026-12-21T16:39:00.000Z",
+   "firstSeen": "2026-12-22T11:10:32.689Z",
+   "source": "Everyeye Cinema",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX1JrTUlsWjZxRXhZNG9XbzVaNnhSRHZ4V1VpNXVNczFJZ3VoZi1vSVFpV3JneGE5MGw3Szk5Y1kyRkk0WVNQczllSnFsUHNJUkljUFd0QkFrYWd6dHZ5Ni1CV2tKaFROWTRoakdSY1RJdTJHQTdqV3U5MF9EZXJmZlFvQ3FhVUNiNG5qVm1tY3FGazlNWnV4RUNGaXVCVGxoeEFV?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Everyeye Cinema",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX1JrTUlsWjZxRXhZNG9XbzVaNnhSRHZ4V1VpNXVNczFJZ3VoZi1vSVFpV3JneGE5MGw3Szk5Y1kyRkk0WVNQczllSnFsUHNJUkljUFd0QkFrYWd6dHZ5Ni1CV2tKaFROWTRoakdSY1RJdTJHQTdqV3U5MF9EZXJmZlFvQ3FhVUNiNG5qVm1tY3FGazlNWnV4RUNGaXVCVGxoeEFV?oc=5"
+    }
+   ],
+   "_k": [
+    "211234622640"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Everyeye Cinema",
+     "domain": "cinema.everyeye.it",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX1JrTUlsWjZxRXhZNG9XbzVaNnhSRHZ4V1VpNXVNczFJZ3VoZi1vSVFpV3JneGE5MGw3Szk5Y1kyRkk0WVNQczllSnFsUHNJUkljUFd0QkFrYWd6dHZ5Ni1CV2tKaFROWTRoakdSY1RJdTJHQTdqV3U5MF9EZXJmZlFvQ3FhVUNiNG5qVm1tY3FGazlNWnV4RUNGaXVCVGxoeEFV?oc=5",
+     "tier": 55
     }
    ]
   },
@@ -6032,123 +6149,6 @@
      "tier": 60
     }
    ]
-  },
-  {
-   "id": "8fd068f747a5",
-   "title": "Avengers: Doomsday con un debutto da 180 milioni è miglior incasso di sempre in USA nel day one",
-   "summary": "",
-   "published": "2026-12-20T14:33:47.000Z",
-   "updated": "2026-12-20T14:33:47.000Z",
-   "firstSeen": "2026-12-20T20:21:48.367Z",
-   "source": "MegaNerd",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxTGFHNWR4VHRDWFZoa1dPRnZvcXFVZmdKQ2UxdmpkS3llZGRza0hVbkJhS0pMeFZaZ1ZOVllrazJBaGtjZXNZWmN4UFVWQ05lYUpqcHFRS1FkS1phYzRsUmFOWms2NXdxNkkzQzlVRUpPLUNq?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "MegaNerd",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxTGFHNWR4VHRDWFZoa1dPRnZvcXFVZmdKQ2UxdmpkS3llZGRza0hVbkJhS0pMeFZaZ1ZOVllrazJBaGtjZXNZWmN4UFVWQ05lYUpqcHFRS1FkS1phYzRsUmFOWms2NXdxNkkzQzlVRUpPLUNq?oc=5"
-    }
-   ],
-   "_k": [
-    "8fd068f747a5"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "MegaNerd",
-     "domain": "meganerd.it",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxTGFHNWR4VHRDWFZoa1dPRnZvcXFVZmdKQ2UxdmpkS3llZGRza0hVbkJhS0pMeFZaZ1ZOVllrazJBaGtjZXNZWmN4UFVWQ05lYUpqcHFRS1FkS1phYzRsUmFOWms2NXdxNkkzQzlVRUpPLUNq?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "0864365f510a",
-   "title": "Avengers: Doomsday, 5 riferimenti ai fumetti che forse non avete notato",
-   "summary": "",
-   "published": "2026-12-20T14:30:00.000Z",
-   "updated": "2026-12-20T14:30:00.000Z",
-   "firstSeen": "2026-12-20T18:49:17.558Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTkZTLTlQbXVwZXNmWC1wTzhOd0k1ajRabWdxc1RVUXVOLVNPMUN0ckNJUFpwWWVYaWI1UjBIRWQyZ2JBVEhRM29VMUhXb3RNUllwcElLNHRPRTZwODFFVVN0dzRIdXByZjNZdFVMcm45d0NPYVd1aGJsM0NQbjR2b21ScXkxWkdjQkprTlUzTnVtTzRPbnp4UmVwVDloUQ?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTkZTLTlQbXVwZXNmWC1wTzhOd0k1ajRabWdxc1RVUXVOLVNPMUN0ckNJUFpwWWVYaWI1UjBIRWQyZ2JBVEhRM29VMUhXb3RNUllwcElLNHRPRTZwODFFVVN0dzRIdXByZjNZdFVMcm45d0NPYVd1aGJsM0NQbjR2b21ScXkxWkdjQkprTlUzTnVtTzRPbnp4UmVwVDloUQ?oc=5"
-    }
-   ],
-   "_k": [
-    "0864365f510a"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTkZTLTlQbXVwZXNmWC1wTzhOd0k1ajRabWdxc1RVUXVOLVNPMUN0ckNJUFpwWWVYaWI1UjBIRWQyZ2JBVEhRM29VMUhXb3RNUllwcElLNHRPRTZwODFFVVN0dzRIdXByZjNZdFVMcm45d0NPYVd1aGJsM0NQbjR2b21ScXkxWkdjQkprTlUzTnVtTzRPbnp4UmVwVDloUQ?oc=5",
-     "tier": 55
-    }
-   ]
-  },
-  {
-   "id": "391be40f5011",
-   "title": "Avengers Doomsday, il finale spiegato: quali sono i piani di Doom e chi è il personaggio in QUELLA scena?",
-   "summary": "",
-   "published": "2026-12-20T14:25:24.000Z",
-   "updated": "2026-12-20T14:25:24.000Z",
-   "firstSeen": "2026-12-20T20:21:48.367Z",
-   "source": "Recenserie",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQanZadU9HMXVqUXN6amgwUno1ZEdMNUt2cHZWVFUtRWw0UW9jTVphY1BvMno5R2tGMThtT0p4ZWFrUVR4QUR6VFgtenRtbXZLWHctLVRrZ0R0X2psendMeDZEZ2VKOWdicUM5WDVyTG9xOEtVbVF6TlpZQlJ4ZW5wLWUtLVFfemwtYzlwMmVCMjVSM3ZmazFlbElOYmhMNGRheFdZeHIwZzZNeUJNY21ibVJlUm9mbktLZ0JsQmxaeHkybGN1ZjB1bU5R?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Recenserie",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQanZadU9HMXVqUXN6amgwUno1ZEdMNUt2cHZWVFUtRWw0UW9jTVphY1BvMno5R2tGMThtT0p4ZWFrUVR4QUR6VFgtenRtbXZLWHctLVRrZ0R0X2psendMeDZEZ2VKOWdicUM5WDVyTG9xOEtVbVF6TlpZQlJ4ZW5wLWUtLVFfemwtYzlwMmVCMjVSM3ZmazFlbElOYmhMNGRheFdZeHIwZzZNeUJNY21ibVJlUm9mbktLZ0JsQmxaeHkybGN1ZjB1bU5R?oc=5"
-    }
-   ],
-   "_k": [
-    "391be40f5011"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Recenserie",
-     "domain": "recenserie.com",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQanZadU9HMXVqUXN6amgwUno1ZEdMNUt2cHZWVFUtRWw0UW9jTVphY1BvMno5R2tGMThtT0p4ZWFrUVR4QUR6VFgtenRtbXZLWHctLVRrZ0R0X2psendMeDZEZ2VKOWdicUM5WDVyTG9xOEtVbVF6TlpZQlJ4ZW5wLWUtLVFfemwtYzlwMmVCMjVSM3ZmazFlbElOYmhMNGRheFdZeHIwZzZNeUJNY21ibVJlUm9mbktLZ0JsQmxaeHkybGN1ZjB1bU5R?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6167,7 +6167,7 @@
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Google News EN",
@@ -6178,14 +6178,14 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 93,
+   "read": 94,
    "kept": 76
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 95
+   "kept": 94
   },
   {
    "name": "r/marvelstudios",
