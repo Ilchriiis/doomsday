@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-12-22T04:54:34.404Z",
+ "generatedAt": "2026-12-22T05:53:00.090Z",
  "items": [
+  {
+   "id": "2d1da97c7276",
+   "title": "26 Years Later, James Marsden Suits Up as Cyclops Again: See the 'Avengers: Doomsday' Set Photos (Spoilers)",
+   "summary": "",
+   "published": "2026-12-21T23:10:05.000Z",
+   "updated": "2026-12-22T05:03:45.000Z",
+   "firstSeen": "2026-12-21T23:58:39.470Z",
+   "source": "FanBolt",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSTY2ODBFbjBEbktCOUU2VXNTOUlVbjNMY0Z6ZTIyaG5FS2hvdlZudndCR2hKMUVqYXh3VFlHbHdfdEc5NUFaWFBEcjlUWW5wOGZwUG5PckR0dnlFYlpKYXNYeVY5NkVTUEtSSXF1M2pmVDg3cC1mS0JoYk9RcWpGVFhqUmpkWDg4WE5hUjhEaVQ2M0JrdlVfcEI1alZJQnlEd3ppcXVkUVNZekZ4eVpyRTBSYmVwRGQ0VTBjN2tUblBFbl9UZ0JBNEJoNkc?oc=5",
+   "label": "LEAK",
+   "score": 31,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "FanBolt",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSTY2ODBFbjBEbktCOUU2VXNTOUlVbjNMY0Z6ZTIyaG5FS2hvdlZudndCR2hKMUVqYXh3VFlHbHdfdEc5NUFaWFBEcjlUWW5wOGZwUG5PckR0dnlFYlpKYXNYeVY5NkVTUEtSSXF1M2pmVDg3cC1mS0JoYk9RcWpGVFhqUmpkWDg4WE5hUjhEaVQ2M0JrdlVfcEI1alZJQnlEd3ppcXVkUVNZekZ4eVpyRTBSYmVwRGQ0VTBjN2tUblBFbl9UZ0JBNEJoNkc?oc=5"
+    }
+   ],
+   "_k": [
+    "2d1da97c7276"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": true,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "FanBolt",
+     "domain": "fanbolt.com",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSTY2ODBFbjBEbktCOUU2VXNTOUlVbjNMY0Z6ZTIyaG5FS2hvdlZudndCR2hKMUVqYXh3VFlHbHdfdEc5NUFaWFBEcjlUWW5wOGZwUG5PckR0dnlFYlpKYXNYeVY5NkVTUEtSSXF1M2pmVDg3cC1mS0JoYk9RcWpGVFhqUmpkWDg4WE5hUjhEaVQ2M0JrdlVfcEI1alZJQnlEd3ppcXVkUVNZekZ4eVpyRTBSYmVwRGQ0VTBjN2tUblBFbl9UZ0JBNEJoNkc?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "3b73adc5f5ae",
+   "title": "40 Biggest Marvel Heroes Missing From Avengers: Doomsday, Ranked By How Badly Secret Wars Needs Them",
+   "summary": "Although Avengers: Doomsday featured a truly impressive number of heroes, there were still some absences that may become crucial for Secret Wars.",
+   "published": "2026-12-22T04:55:52.000Z",
+   "updated": "2026-12-22T04:55:52.000Z",
+   "firstSeen": "2026-12-22T05:53:00.090Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-missing-mcu-characters-secret-wars/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-missing-mcu-characters-secret-wars/"
+    }
+   ],
+   "_k": [
+    "3b73adc5f5ae"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-missing-mcu-characters-secret-wars/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "db5ab42f3a52",
    "title": "James Marsden Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’ Movie",
@@ -361,45 +439,6 @@
      "name": "i400Calci",
      "domain": "i400calci.com",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WTXlIVEJnNjFqVTVjSDJqRWw0Z2pleTJKOUhOaXhGTW44NVZQSVltZ3c1NkIxMGRLREZXMUhBdVl3SV94M2haRWFhZWZRd3JsVks3ZWpicnR2YUxLZkdCX1VRSV80ZjJrMVIxajFEUmpiSUZReWc?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "2d1da97c7276",
-   "title": "26 Years Later, James Marsden Suits Up as Cyclops Again: See the 'Avengers: Doomsday' Set Photos (Spoilers)",
-   "summary": "",
-   "published": "2026-12-21T23:10:05.000Z",
-   "updated": "2026-12-21T23:10:05.000Z",
-   "firstSeen": "2026-12-21T23:58:39.470Z",
-   "source": "FanBolt",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSTY2ODBFbjBEbktCOUU2VXNTOUlVbjNMY0Z6ZTIyaG5FS2hvdlZudndCR2hKMUVqYXh3VFlHbHdfdEc5NUFaWFBEcjlUWW5wOGZwUG5PckR0dnlFYlpKYXNYeVY5NkVTUEtSSXF1M2pmVDg3cC1mS0JoYk9RcWpGVFhqUmpkWDg4WE5hUjhEaVQ2M0JrdlVfcEI1alZJQnlEd3ppcXVkUVNZekZ4eVpyRTBSYmVwRGQ0VTBjN2tUblBFbl9UZ0JBNEJoNkc?oc=5",
-   "label": "LEAK",
-   "score": 31,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "FanBolt",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSTY2ODBFbjBEbktCOUU2VXNTOUlVbjNMY0Z6ZTIyaG5FS2hvdlZudndCR2hKMUVqYXh3VFlHbHdfdEc5NUFaWFBEcjlUWW5wOGZwUG5PckR0dnlFYlpKYXNYeVY5NkVTUEtSSXF1M2pmVDg3cC1mS0JoYk9RcWpGVFhqUmpkWDg4WE5hUjhEaVQ2M0JrdlVfcEI1alZJQnlEd3ppcXVkUVNZekZ4eVpyRTBSYmVwRGQ0VTBjN2tUblBFbl9UZ0JBNEJoNkc?oc=5"
-    }
-   ],
-   "_k": [
-    "2d1da97c7276"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "FanBolt",
-     "domain": "fanbolt.com",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSTY2ODBFbjBEbktCOUU2VXNTOUlVbjNMY0Z6ZTIyaG5FS2hvdlZudndCR2hKMUVqYXh3VFlHbHdfdEc5NUFaWFBEcjlUWW5wOGZwUG5PckR0dnlFYlpKYXNYeVY5NkVTUEtSSXF1M2pmVDg3cC1mS0JoYk9RcWpGVFhqUmpkWDg4WE5hUjhEaVQ2M0JrdlVfcEI1alZJQnlEd3ppcXVkUVNZekZ4eVpyRTBSYmVwRGQ0VTBjN2tUblBFbl9UZ0JBNEJoNkc?oc=5",
      "tier": 50
     }
    ]
@@ -3106,6 +3145,45 @@
    ]
   },
   {
+   "id": "2af318f1d3fd",
+   "title": "Disney uses a legal loophole to avoid disclosing the cost of making 'Avengers: Doomsday'",
+   "summary": "",
+   "published": "2026-12-21T08:11:00.000Z",
+   "updated": "2026-12-21T08:11:00.000Z",
+   "firstSeen": "2026-12-22T05:53:00.090Z",
+   "source": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqNlhzTU9KN2hudzU0V2UwYWNydWhKZHBnc3huX0s0MjFERmtLcjh0bUIteXlIS1MwU2FaczYzejVPZUoxcno4YlZPUmNMY0o4V0tKdjZyYXFBVUFPcTJRRDhNLW5UakY3cl9YOExlWVVGbUJuRk1BLXM1WQ?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Fortune",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqNlhzTU9KN2hudzU0V2UwYWNydWhKZHBnc3huX0s0MjFERmtLcjh0bUIteXlIS1MwU2FaczYzejVPZUoxcno4YlZPUmNMY0o4V0tKdjZyYXFBVUFPcTJRRDhNLW5UakY3cl9YOExlWVVGbUJuRk1BLXM1WQ?oc=5"
+    }
+   ],
+   "_k": [
+    "2af318f1d3fd"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Fortune",
+     "domain": "fortune.com",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqNlhzTU9KN2hudzU0V2UwYWNydWhKZHBnc3huX0s0MjFERmtLcjh0bUIteXlIS1MwU2FaczYzejVPZUoxcno4YlZPUmNMY0o4V0tKdjZyYXFBVUFPcTJRRDhNLW5UakY3cl9YOExlWVVGbUJuRk1BLXM1WQ?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "bf20812ad396",
    "title": "We spoil 'Avengers: Doomsday’ : Pop Culture Happy Hour",
    "summary": "",
@@ -5244,6 +5322,45 @@
    ]
   },
   {
+   "id": "39db17aa30f2",
+   "title": "Avengers: Doomsday's Boris May Not Have Secretly Been [Spoiler] — Here's Who Was Really Under The Mask",
+   "summary": "",
+   "published": "2026-12-20T16:42:00.000Z",
+   "updated": "2026-12-20T16:42:00.000Z",
+   "firstSeen": "2026-12-22T05:53:00.090Z",
+   "source": "ComicBookMovie.com",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWFlrQXJsM1ZxM1N5MEl4MHltN3c2bGhmQU02TDUxZWVmTjZVWmZ4RzV5OHlqWnNJS0Q3MTVraHVPci1wcEp2S2NiQkdQYm9qUHRXck5mcTQtTGJMY3Y3THdWLXFRZDY3R3lob0RlM2pQNGxHTGZIN1lDNDdvQVRCSmtVZzhCTENYcHA1UE5pMzZGTFBfT3ZSWDZHTGEzdjRZR3ZJanBsTkM5X2dNR3otZ0VCOUlZclFMZ3kwaFNoUkV5dDV6MnNvR01QSFVLNk5KWFVkZzJuY0swUnlpd1k0bWRMWGhGOGZydldqckdn?oc=5",
+   "label": "LEAK",
+   "score": 31,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ComicBookMovie.com",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWFlrQXJsM1ZxM1N5MEl4MHltN3c2bGhmQU02TDUxZWVmTjZVWmZ4RzV5OHlqWnNJS0Q3MTVraHVPci1wcEp2S2NiQkdQYm9qUHRXck5mcTQtTGJMY3Y3THdWLXFRZDY3R3lob0RlM2pQNGxHTGZIN1lDNDdvQVRCSmtVZzhCTENYcHA1UE5pMzZGTFBfT3ZSWDZHTGEzdjRZR3ZJanBsTkM5X2dNR3otZ0VCOUlZclFMZ3kwaFNoUkV5dDV6MnNvR01QSFVLNk5KWFVkZzJuY0swUnlpd1k0bWRMWGhGOGZydldqckdn?oc=5"
+    }
+   ],
+   "_k": [
+    "39db17aa30f2"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": true,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ComicBookMovie.com",
+     "domain": "comicbookmovie.com",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWFlrQXJsM1ZxM1N5MEl4MHltN3c2bGhmQU02TDUxZWVmTjZVWmZ4RzV5OHlqWnNJS0Q3MTVraHVPci1wcEp2S2NiQkdQYm9qUHRXck5mcTQtTGJMY3Y3THdWLXFRZDY3R3lob0RlM2pQNGxHTGZIN1lDNDdvQVRCSmtVZzhCTENYcHA1UE5pMzZGTFBfT3ZSWDZHTGEzdjRZR3ZJanBsTkM5X2dNR3otZ0VCOUlZclFMZ3kwaFNoUkV5dDV6MnNvR01QSFVLNk5KWFVkZzJuY0swUnlpd1k0bWRMWGhGOGZydldqckdn?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "e3287418cc64",
    "title": "Box Office: ‘Avengers: Doomsday’ Shatters Opening Weekend Records With $365 Million, ‘Dune 3’ Launches to $78 Million",
    "summary": "The Avengers are rewriting box office record books… again. Over the weekend, Disney and Marvel’s “Avengers: Doomsday” delivered a staggering, unprecedented $365 million from 4,020 North American theaters. It’s the biggest debut in domestic box office history, beating the record s",
@@ -6033,123 +6150,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "30d5ae1d5dcd",
-   "title": "Sabato da 3,5 milioni di euro per Avengers: Doomsday",
-   "summary": "",
-   "published": "2026-12-20T05:56:00.000Z",
-   "updated": "2026-12-20T05:56:00.000Z",
-   "firstSeen": "2026-12-20T12:15:30.112Z",
-   "source": "MYmovies",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1bGMwZV9IT1ZBVWFGMlNlMENMVG1vZW9nWWFkQjBOU2RETi1sSnRJODFfQlNrdy1zS1FGMmc2WUpkMGdmUk5fSjQ5OWN4Mk9jbzh6TTBfSzd0eXfSAWBBVV95cUxPTV9BYzZ2cUtVMFRSOHBLcnZYNE1mMWdqME5BWmxnQW1ERzVOUUFHVlRIZE9CT21Bb1RrQ0p5bTZ2WHVUcUpiOUU0V0V1UmFhLVVFVkRTYWlnLXNvZU4xY1M?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "MYmovies",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1bGMwZV9IT1ZBVWFGMlNlMENMVG1vZW9nWWFkQjBOU2RETi1sSnRJODFfQlNrdy1zS1FGMmc2WUpkMGdmUk5fSjQ5OWN4Mk9jbzh6TTBfSzd0eXfSAWBBVV95cUxPTV9BYzZ2cUtVMFRSOHBLcnZYNE1mMWdqME5BWmxnQW1ERzVOUUFHVlRIZE9CT21Bb1RrQ0p5bTZ2WHVUcUpiOUU0V0V1UmFhLVVFVkRTYWlnLXNvZU4xY1M?oc=5"
-    }
-   ],
-   "_k": [
-    "30d5ae1d5dcd"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "MYmovies",
-     "domain": "mymovies.it",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1bGMwZV9IT1ZBVWFGMlNlMENMVG1vZW9nWWFkQjBOU2RETi1sSnRJODFfQlNrdy1zS1FGMmc2WUpkMGdmUk5fSjQ5OWN4Mk9jbzh6TTBfSzd0eXfSAWBBVV95cUxPTV9BYzZ2cUtVMFRSOHBLcnZYNE1mMWdqME5BWmxnQW1ERzVOUUFHVlRIZE9CT21Bb1RrQ0p5bTZ2WHVUcUpiOUU0V0V1UmFhLVVFVkRTYWlnLXNvZU4xY1M?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "15ee52081e3c",
-   "title": "\"Avengers: Doomsday\", uno sguardo imperfetto oltre il Multiverso",
-   "summary": "",
-   "published": "2026-12-20T05:13:00.000Z",
-   "updated": "2026-12-20T05:13:00.000Z",
-   "firstSeen": "2026-12-20T05:41:03.762Z",
-   "source": "BergamoNews",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMzNIdnFFa1J2UU5aVHpnem5EeVJQUllwN0J0UDJCWlA0eHNZbmR6WVBoRmZtTVpOWkItbmJYYVczQUJzZjFkLWZ1b2dJNmIzXzNyR3c1YlVVSUdDNnhGU3I3UUU5UnJfSkFFWVVmMzJ4MktVcHFsakxMbkRTblVncGFSYkVWTHNGV2hPT1p3TlZqdk5LRmhZSHhLbWZ1bzBkcWcyWGxZandwdw?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "BergamoNews",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMzNIdnFFa1J2UU5aVHpnem5EeVJQUllwN0J0UDJCWlA0eHNZbmR6WVBoRmZtTVpOWkItbmJYYVczQUJzZjFkLWZ1b2dJNmIzXzNyR3c1YlVVSUdDNnhGU3I3UUU5UnJfSkFFWVVmMzJ4MktVcHFsakxMbkRTblVncGFSYkVWTHNGV2hPT1p3TlZqdk5LRmhZSHhLbWZ1bzBkcWcyWGxZandwdw?oc=5"
-    }
-   ],
-   "_k": [
-    "15ee52081e3c"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "BergamoNews",
-     "domain": "bergamonews.it",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMzNIdnFFa1J2UU5aVHpnem5EeVJQUllwN0J0UDJCWlA0eHNZbmR6WVBoRmZtTVpOWkItbmJYYVczQUJzZjFkLWZ1b2dJNmIzXzNyR3c1YlVVSUdDNnhGU3I3UUU5UnJfSkFFWVVmMzJ4MktVcHFsakxMbkRTblVncGFSYkVWTHNGV2hPT1p3TlZqdk5LRmhZSHhLbWZ1bzBkcWcyWGxZandwdw?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "fd66cae7bade",
-   "title": "Avengers: Doomsday's Divided Reviews Worsen As IMDb Score Sets MCU Record",
-   "summary": "Avengers: Doomsday continues to polarize audiences, as the new Marvel movie has set an unexpected IMDb record for the MCU franchise.",
-   "published": "2026-12-20T04:56:58.000Z",
-   "updated": "2026-12-20T04:56:58.000Z",
-   "firstSeen": "2026-12-20T05:04:54.937Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-imdb-mcu-franchise-record/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-imdb-mcu-franchise-record/"
-    }
-   ],
-   "_k": [
-    "fd66cae7bade"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-imdb-mcu-franchise-record/",
-     "tier": 60
-    }
-   ]
   }
  ],
  "status": [
@@ -6179,8 +6179,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 88,
-   "kept": 70
+   "read": 90,
+   "kept": 72
   },
   {
    "name": "Google News IT",
@@ -6191,18 +6191,18 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "The Hollywood Reporter",
