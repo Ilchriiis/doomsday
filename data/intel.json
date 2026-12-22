@@ -1,6 +1,114 @@
 {
- "generatedAt": "2026-12-22T14:06:47.299Z",
+ "generatedAt": "2026-12-22T14:58:27.767Z",
  "items": [
+  {
+   "id": "a5295e03c415",
+   "title": "Avengers: Doomsday",
+   "summary": "",
+   "published": "2026-12-15T23:00:41.000Z",
+   "updated": "2026-12-22T14:52:57.000Z",
+   "firstSeen": "2026-12-22T14:58:27.767Z",
+   "source": "The Film Verdict",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NS2Itd0VlakY2b0F5WFFIRUpseU9aTkpqS3ZtVVdSREhHcVpZa0lnRUYzbG8wMFJHSnYyN1hILTJOT0w2OENfb25XMWtnN1NsNW1VR2dORnlpbmM2U2liUVlzNVpxdzRf?oc=5",
+   "label": "RUMOR",
+   "score": 65,
+   "sourcesCount": 4,
+   "sources": [
+    {
+     "name": "MYmovies",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sM010Z3h2YlhLNWUtQ1k3R1lqcnRWZFJsUS12YUt6dUp1aU5mMEh0UnhfQmlNLVh5Q3ZhQ2tCVWR3akR2VFBQN0hCLVRPVU14ekFfYTJCOVFpNmNlU1dpbEJR?oc=5"
+    },
+    {
+     "name": "Onda Cinema",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IN0tDSUtsN3ktMVVtbUpHRWV1NUY0enB0UlA0WWh4RmhScUxvWVd3VUlQYzQyWXd1ZmpsdjVuMkpYVzFPQ3hJY3VDaU1JbUV5UXRCTExYUWx3a2R0TGc?oc=5"
+    },
+    {
+     "name": "Plugged In",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wUFRjOFpkLUNBc3ktM3E5ckpHQzA0Yk14TXRXVGw5U1VoTGtxMFFVc2tKXzBMWHJVX2NvdG9fUmVBMHpoMHloNEI3OVlzaDZXUjdlTlQ4NnZraDhIVWctNmdvU3lTN2taUmNsY3kxUlM?oc=5"
+    },
+    {
+     "name": "The Film Verdict",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NS2Itd0VlakY2b0F5WFFIRUpseU9aTkpqS3ZtVVdSREhHcVpZa0lnRUYzbG8wMFJHSnYyN1hILTJOT0w2OENfb25XMWtnN1NsNW1VR2dORnlpbmM2U2liUVlzNVpxdzRf?oc=5"
+    }
+   ],
+   "_k": [
+    "a5295e03c415"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "MYmovies",
+     "domain": "mymovies.it",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sM010Z3h2YlhLNWUtQ1k3R1lqcnRWZFJsUS12YUt6dUp1aU5mMEh0UnhfQmlNLVh5Q3ZhQ2tCVWR3akR2VFBQN0hCLVRPVU14ekFfYTJCOVFpNmNlU1dpbEJR?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Onda Cinema",
+     "domain": "ondacinema.it",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IN0tDSUtsN3ktMVVtbUpHRWV1NUY0enB0UlA0WWh4RmhScUxvWVd3VUlQYzQyWXd1ZmpsdjVuMkpYVzFPQ3hJY3VDaU1JbUV5UXRCTExYUWx3a2R0TGc?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Plugged In",
+     "domain": "pluggedin.com",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wUFRjOFpkLUNBc3ktM3E5ckpHQzA0Yk14TXRXVGw5U1VoTGtxMFFVc2tKXzBMWHJVX2NvdG9fUmVBMHpoMHloNEI3OVlzaDZXUjdlTlQ4NnZraDhIVWctNmdvU3lTN2taUmNsY3kxUlM?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "The Film Verdict",
+     "domain": "thefilmverdict.com",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NS2Itd0VlakY2b0F5WFFIRUpseU9aTkpqS3ZtVVdSREhHcVpZa0lnRUYzbG8wMFJHSnYyN1hILTJOT0w2OENfb25XMWtnN1NsNW1VR2dORnlpbmM2U2liUVlzNVpxdzRf?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "cade2ba7cd63",
+   "title": "Avengers: Doomsday, Disney aggiunge la scena post-credit a tutte le proiezioni dopo le proteste",
+   "summary": "",
+   "published": "2026-12-22T14:07:58.000Z",
+   "updated": "2026-12-22T14:07:58.000Z",
+   "firstSeen": "2026-12-22T14:58:27.767Z",
+   "source": "Euronews.com",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMmhQRlhWbjVyN0Z4VnVGSTF2WW1yOFE2bk5GR0IweVRwYUJxb0drMVdTVUtlS1JXNktqQkhQeHFNN3ZiZENXR0pjZzVZeV9mTGl3WktVQ0ZqY3M5OGgzTjR4UnVyeHc5YnMxTXFIVjltM3NIdTFJbU5DOWNPbkVtOUJVQVRicEtvWnpwSy1ZWU5oZy1iUVp5elBqX053a0ZBUU45aTg4eVlKNWJsSjIzemNvT3hDU3A3ZlE5cFdVZUJxSVU?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Euronews.com",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMmhQRlhWbjVyN0Z4VnVGSTF2WW1yOFE2bk5GR0IweVRwYUJxb0drMVdTVUtlS1JXNktqQkhQeHFNN3ZiZENXR0pjZzVZeV9mTGl3WktVQ0ZqY3M5OGgzTjR4UnVyeHc5YnMxTXFIVjltM3NIdTFJbU5DOWNPbkVtOUJVQVRicEtvWnpwSy1ZWU5oZy1iUVp5elBqX053a0ZBUU45aTg4eVlKNWJsSjIzemNvT3hDU3A3ZlE5cFdVZUJxSVU?oc=5"
+    }
+   ],
+   "_k": [
+    "cade2ba7cd63"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Euronews.com",
+     "domain": "it.euronews.com",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMmhQRlhWbjVyN0Z4VnVGSTF2WW1yOFE2bk5GR0IweVRwYUJxb0drMVdTVUtlS1JXNktqQkhQeHFNN3ZiZENXR0pjZzVZeV9mTGl3WktVQ0ZqY3M5OGgzTjR4UnVyeHc5YnMxTXFIVjltM3NIdTFJbU5DOWNPbkVtOUJVQVRicEtvWnpwSy1ZWU5oZy1iUVp5elBqX053a0ZBUU45aTg4eVlKNWJsSjIzemNvT3hDU3A3ZlE5cFdVZUJxSVU?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "a1bd6bf1b83f",
    "title": "The Most Popular Avengers: Secret Wars Theory So Far Would Ruin Doomsday’s Best Scene",
@@ -1713,6 +1821,75 @@
    ]
   },
   {
+   "id": "ad8b22cc832d",
+   "title": "Avengers: Doomsday Rumor Reveals Over 10 Scenes That Were Cut From MCU Movie",
+   "summary": "",
+   "published": "2026-12-21T16:47:31.000Z",
+   "updated": "2026-12-21T17:26:38.000Z",
+   "firstSeen": "2026-12-21T18:08:37.558Z",
+   "source": "SuperHeroHype",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZDU5Mkt1RjBfMmYxZlBjV2FZX3FWcXVYblhWQmhrWU9xcm5CTnA1SnRjcENuam13NElTYUFMQ1d2VVloNWhUdGlIZ1kteUVfSjFPam8teE9KVnFCbkxBN0pZSzVPWVJJOFRkS2xDb0NIMXVnUHJkZWRqcWdJSjRoQjBRTTJGcUVoYmxjQ0FiONIBlAFBVV95cUxNXy03Z1pUbVN0ZzRhUTJhS2o5TXlEZkY4SEJRaWZVMER4aVA4MVQ1YzFMbnJkUU5kWDhkalM3Rjc5bXhOeGpreHBpc29teENzaU0xUHctYUZjUExKTEdESlNOM2FrTmFfX2dKZlNEOG1HQXEtaFhVQ2JUeldXYW5ZbTFieGs5Z3pkeU9QLTYwT01fSHpH?oc=5",
+   "label": "RUMOR",
+   "score": 57,
+   "sourcesCount": 4,
+   "sources": [
+    {
+     "name": "SuperHeroHype",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZDU5Mkt1RjBfMmYxZlBjV2FZX3FWcXVYblhWQmhrWU9xcm5CTnA1SnRjcENuam13NElTYUFMQ1d2VVloNWhUdGlIZ1kteUVfSjFPam8teE9KVnFCbkxBN0pZSzVPWVJJOFRkS2xDb0NIMXVnUHJkZWRqcWdJSjRoQjBRTTJGcUVoYmxjQ0FiONIBlAFBVV95cUxNXy03Z1pUbVN0ZzRhUTJhS2o5TXlEZkY4SEJRaWZVMER4aVA4MVQ1YzFMbnJkUU5kWDhkalM3Rjc5bXhOeGpreHBpc29teENzaU0xUHctYUZjUExKTEdESlNOM2FrTmFfX2dKZlNEOG1HQXEtaFhVQ2JUeldXYW5ZbTFieGs5Z3pkeU9QLTYwT01fSHpH?oc=5"
+    },
+    {
+     "name": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN0FvNGx5T3lDTzZJM3Z0V0hlcEt3Z0lvUmp4TnFYdDVVZkJrekJ6aHdSa2xES08xYzBCVHFibjRONnpGTWZJdDk0LVNpajVSbDI3OGJwRzE2X2hDZDI3Y2tjcmg2Q0tUZHBaSWl6djRwMzRIQ3ZCM3BKT2lYM05ZVmpodEU1MlN0NjVHUXVycmdCcFUtNWVOWTNMRWExaHVtN21vTHlB?oc=5"
+    },
+    {
+     "name": "Crave Online",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHdJUHZyS3VuaFJOMDJVSDlrS1h0MVlkVVhYS2dmS0t5Q3Yzel9jRTk3OThNSlcxY0lKd0gtalVFMDJ0QjdhLTh0V19qcmFzTGM5d1IwWkVaTkNIMklOdU1JTHFrVjdEVVV1TWJVYk5IUkU4cThpbVd1RmpOSGpreWhUM2xOeFU4bkdv?oc=5"
+    },
+    {
+     "name": "NewsBreak: Local News & Alerts",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaEFkQmdjem1iNlZsckVoRjlzWFNtbXZ5YW9sb01mZVdUTDVRVFVLNUd2ZWF2Nm4xT3RDeEtSdDFXb2Zqc0lWNVFGN3AyNlZwVmIyVVdYYXJDS2lndzVTRjFSaUdBcjZvUEt3czB5U2pibm96WkVSWGtNRXJuSFBXU1BNel91QUZ3LUNaWnVmQllGa01OMU1CNnBHOVZCY1p6RWVCWXRheTI0TXI5QlFrbXFhMGtsaVN2Q0tfbjUyUVpZU2xvWEp0RGIzeFpOZHYyc200?oc=5"
+    }
+   ],
+   "_k": [
+    "ad8b22cc832d"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": true,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "SuperHeroHype",
+     "domain": "superherohype.com",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZDU5Mkt1RjBfMmYxZlBjV2FZX3FWcXVYblhWQmhrWU9xcm5CTnA1SnRjcENuam13NElTYUFMQ1d2VVloNWhUdGlIZ1kteUVfSjFPam8teE9KVnFCbkxBN0pZSzVPWVJJOFRkS2xDb0NIMXVnUHJkZWRqcWdJSjRoQjBRTTJGcUVoYmxjQ0FiONIBlAFBVV95cUxNXy03Z1pUbVN0ZzRhUTJhS2o5TXlEZkY4SEJRaWZVMER4aVA4MVQ1YzFMbnJkUU5kWDhkalM3Rjc5bXhOeGpreHBpc29teENzaU0xUHctYUZjUExKTEdESlNOM2FrTmFfX2dKZlNEOG1HQXEtaFhVQ2JUeldXYW5ZbTFieGs5Z3pkeU9QLTYwT01fSHpH?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Yahoo",
+     "domain": "yahoo.com",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN0FvNGx5T3lDTzZJM3Z0V0hlcEt3Z0lvUmp4TnFYdDVVZkJrekJ6aHdSa2xES08xYzBCVHFibjRONnpGTWZJdDk0LVNpajVSbDI3OGJwRzE2X2hDZDI3Y2tjcmg2Q0tUZHBaSWl6djRwMzRIQ3ZCM3BKT2lYM05ZVmpodEU1MlN0NjVHUXVycmdCcFUtNWVOWTNMRWExaHVtN21vTHlB?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Crave Online",
+     "domain": "mandatory.com",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHdJUHZyS3VuaFJOMDJVSDlrS1h0MVlkVVhYS2dmS0t5Q3Yzel9jRTk3OThNSlcxY0lKd0gtalVFMDJ0QjdhLTh0V19qcmFzTGM5d1IwWkVaTkNIMklOdU1JTHFrVjdEVVV1TWJVYk5IUkU4cThpbVd1RmpOSGpreWhUM2xOeFU4bkdv?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "NewsBreak: Local News & Alerts",
+     "domain": "newsbreak.com",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaEFkQmdjem1iNlZsckVoRjlzWFNtbXZ5YW9sb01mZVdUTDVRVFVLNUd2ZWF2Nm4xT3RDeEtSdDFXb2Zqc0lWNVFGN3AyNlZwVmIyVVdYYXJDS2lndzVTRjFSaUdBcjZvUEt3czB5U2pibm96WkVSWGtNRXJuSFBXU1BNel91QUZ3LUNaWnVmQllGa01OMU1CNnBHOVZCY1p6RWVCWXRheTI0TXI5QlFrbXFhMGtsaVN2Q0tfbjUyUVpZU2xvWEp0RGIzeFpOZHYyc200?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "a191f342bbfb",
    "title": "Dunesday fa la storia: record per Avengers Doomsday e Dune",
    "summary": "",
@@ -1992,65 +2169,6 @@
      "name": "SpaceNerd.it",
      "domain": "spacenerd.it",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOODNNbTJRaFNMTEhmR01mcDF3TEFKMHc1dWwyR2ZrVTV3bmo1VmV4cWx0aHhRS1pDQV9kOUFYYVgwYW1PMnNUamx2VFZIZjlKQ1o3Ym5QQU1BLWRkcElVYWk3TzBpTXZ5UWh5ZnQtUWpzNThIV1otU3dHZVBVczc3Ng?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "ad8b22cc832d",
-   "title": "Avengers: Doomsday Rumor Reveals Over 10 Scenes That Were Cut From MCU Movie",
-   "summary": "",
-   "published": "2026-12-21T16:47:31.000Z",
-   "updated": "2026-12-21T16:48:33.000Z",
-   "firstSeen": "2026-12-21T18:08:37.558Z",
-   "source": "SuperHeroHype",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZDU5Mkt1RjBfMmYxZlBjV2FZX3FWcXVYblhWQmhrWU9xcm5CTnA1SnRjcENuam13NElTYUFMQ1d2VVloNWhUdGlIZ1kteUVfSjFPam8teE9KVnFCbkxBN0pZSzVPWVJJOFRkS2xDb0NIMXVnUHJkZWRqcWdJSjRoQjBRTTJGcUVoYmxjQ0FiONIBlAFBVV95cUxNXy03Z1pUbVN0ZzRhUTJhS2o5TXlEZkY4SEJRaWZVMER4aVA4MVQ1YzFMbnJkUU5kWDhkalM3Rjc5bXhOeGpreHBpc29teENzaU0xUHctYUZjUExKTEdESlNOM2FrTmFfX2dKZlNEOG1HQXEtaFhVQ2JUeldXYW5ZbTFieGs5Z3pkeU9QLTYwT01fSHpH?oc=5",
-   "label": "RUMOR",
-   "score": 47,
-   "sourcesCount": 3,
-   "sources": [
-    {
-     "name": "SuperHeroHype",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZDU5Mkt1RjBfMmYxZlBjV2FZX3FWcXVYblhWQmhrWU9xcm5CTnA1SnRjcENuam13NElTYUFMQ1d2VVloNWhUdGlIZ1kteUVfSjFPam8teE9KVnFCbkxBN0pZSzVPWVJJOFRkS2xDb0NIMXVnUHJkZWRqcWdJSjRoQjBRTTJGcUVoYmxjQ0FiONIBlAFBVV95cUxNXy03Z1pUbVN0ZzRhUTJhS2o5TXlEZkY4SEJRaWZVMER4aVA4MVQ1YzFMbnJkUU5kWDhkalM3Rjc5bXhOeGpreHBpc29teENzaU0xUHctYUZjUExKTEdESlNOM2FrTmFfX2dKZlNEOG1HQXEtaFhVQ2JUeldXYW5ZbTFieGs5Z3pkeU9QLTYwT01fSHpH?oc=5"
-    },
-    {
-     "name": "Yahoo",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN0FvNGx5T3lDTzZJM3Z0V0hlcEt3Z0lvUmp4TnFYdDVVZkJrekJ6aHdSa2xES08xYzBCVHFibjRONnpGTWZJdDk0LVNpajVSbDI3OGJwRzE2X2hDZDI3Y2tjcmg2Q0tUZHBaSWl6djRwMzRIQ3ZCM3BKT2lYM05ZVmpodEU1MlN0NjVHUXVycmdCcFUtNWVOWTNMRWExaHVtN21vTHlB?oc=5"
-    },
-    {
-     "name": "Crave Online",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHdJUHZyS3VuaFJOMDJVSDlrS1h0MVlkVVhYS2dmS0t5Q3Yzel9jRTk3OThNSlcxY0lKd0gtalVFMDJ0QjdhLTh0V19qcmFzTGM5d1IwWkVaTkNIMklOdU1JTHFrVjdEVVV1TWJVYk5IUkU4cThpbVd1RmpOSGpreWhUM2xOeFU4bkdv?oc=5"
-    }
-   ],
-   "_k": [
-    "ad8b22cc832d"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": true,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "SuperHeroHype",
-     "domain": "superherohype.com",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZDU5Mkt1RjBfMmYxZlBjV2FZX3FWcXVYblhWQmhrWU9xcm5CTnA1SnRjcENuam13NElTYUFMQ1d2VVloNWhUdGlIZ1kteUVfSjFPam8teE9KVnFCbkxBN0pZSzVPWVJJOFRkS2xDb0NIMXVnUHJkZWRqcWdJSjRoQjBRTTJGcUVoYmxjQ0FiONIBlAFBVV95cUxNXy03Z1pUbVN0ZzRhUTJhS2o5TXlEZkY4SEJRaWZVMER4aVA4MVQ1YzFMbnJkUU5kWDhkalM3Rjc5bXhOeGpreHBpc29teENzaU0xUHctYUZjUExKTEdESlNOM2FrTmFfX2dKZlNEOG1HQXEtaFhVQ2JUeldXYW5ZbTFieGs5Z3pkeU9QLTYwT01fSHpH?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Yahoo",
-     "domain": "yahoo.com",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN0FvNGx5T3lDTzZJM3Z0V0hlcEt3Z0lvUmp4TnFYdDVVZkJrekJ6aHdSa2xES08xYzBCVHFibjRONnpGTWZJdDk0LVNpajVSbDI3OGJwRzE2X2hDZDI3Y2tjcmg2Q0tUZHBaSWl6djRwMzRIQ3ZCM3BKT2lYM05ZVmpodEU1MlN0NjVHUXVycmdCcFUtNWVOWTNMRWExaHVtN21vTHlB?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Crave Online",
-     "domain": "mandatory.com",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHdJUHZyS3VuaFJOMDJVSDlrS1h0MVlkVVhYS2dmS0t5Q3Yzel9jRTk3OThNSlcxY0lKd0gtalVFMDJ0QjdhLTh0V19qcmFzTGM5d1IwWkVaTkNIMklOdU1JTHFrVjdEVVV1TWJVYk5IUkU4cThpbVd1RmpOSGpreWhUM2xOeFU4bkdv?oc=5",
      "tier": 50
     }
    ]
@@ -6071,84 +6189,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "e3287418cc64",
-   "title": "Box Office: ‘Avengers: Doomsday’ Shatters Opening Weekend Records With $365 Million, ‘Dune 3’ Launches to $78 Million",
-   "summary": "The Avengers are rewriting box office record books… again. Over the weekend, Disney and Marvel’s “Avengers: Doomsday” delivered a staggering, unprecedented $365 million from 4,020 North American theaters. It’s the biggest debut in domestic box office history, beating the record s",
-   "published": "2026-12-20T16:38:43.000Z",
-   "updated": "2026-12-20T16:38:43.000Z",
-   "firstSeen": "2026-12-20T16:58:43.147Z",
-   "source": "Variety",
-   "link": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Variety",
-     "link": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/"
-    }
-   ],
-   "_k": [
-    "e3287418cc64"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "87fc9253555b",
-   "title": "Avengers Doomsday Breaks Opening Weekend Record With $365 Million",
-   "summary": "",
-   "published": "2026-12-20T16:38:00.000Z",
-   "updated": "2026-12-20T16:38:00.000Z",
-   "firstSeen": "2026-12-20T17:53:07.605Z",
-   "source": "Variety",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3AyUUhHMFRhRVZNdHF5M0VsMzJidDZRQlFrTlNmaFBfYVhtN2NjQzVfVnZpRjZyR1NTRTY5M1hseVhSNEQ3aWN0RWtqdGxYekd2MEs3UlQ4NUZORmpld0QyRkREVG5MMDIwTlNFTUZTM0xYM0kyRHJkT0dESTZkSm90Z0k3a2wwaEpYV0RhTmN3VldLdHh6UVVKTHY1UzFmTDhCMmN3Z3VMM29DM2Nsd01JMFNJbnFf?oc=5",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Variety",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3AyUUhHMFRhRVZNdHF5M0VsMzJidDZRQlFrTlNmaFBfYVhtN2NjQzVfVnZpRjZyR1NTRTY5M1hseVhSNEQ3aWN0RWtqdGxYekd2MEs3UlQ4NUZORmpld0QyRkREVG5MMDIwTlNFTUZTM0xYM0kyRHJkT0dESTZkSm90Z0k3a2wwaEpYV0RhTmN3VldLdHh6UVVKTHY1UzFmTDhCMmN3Z3VMM29DM2Nsd01JMFNJbnFf?oc=5"
-    }
-   ],
-   "_k": [
-    "87fc9253555b"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3AyUUhHMFRhRVZNdHF5M0VsMzJidDZRQlFrTlNmaFBfYVhtN2NjQzVfVnZpRjZyR1NTRTY5M1hseVhSNEQ3aWN0RWtqdGxYekd2MEs3UlQ4NUZORmpld0QyRkREVG5MMDIwTlNFTUZTM0xYM0kyRHJkT0dESTZkSm90Z0k3a2wwaEpYV0RhTmN3VldLdHh6UVVKTHY1UzFmTDhCMmN3Z3VMM29DM2Nsd01JMFNJbnFf?oc=5",
-     "tier": 80
-    }
-   ]
   }
  ],
  "status": [
@@ -6179,7 +6219,7 @@
    "name": "Google News EN leak",
    "ok": true,
    "read": 87,
-   "kept": 70
+   "kept": 68
   },
   {
    "name": "Google News IT",
@@ -6190,18 +6230,18 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
