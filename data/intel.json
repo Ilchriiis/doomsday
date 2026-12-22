@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T05:53:00.090Z",
+ "generatedAt": "2026-12-22T07:04:54.608Z",
  "items": [
   {
    "id": "2d1da97c7276",
@@ -144,6 +144,45 @@
      "name": "www.wtyefm.com",
      "domain": "wtyefm.com",
      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNODZBODhKNDNhMEhrTEIyM2hDX1EyZEVmcXZJMDluY0RBUld4TU9GX3dBc0gtcTRWdWlGRFl3c21PNE1mdzdYdHNBMEFNdjhNTElQa3RJeGp2RTV1QjJkUXIzeUkyWmxsazZ0Y2l6TVplTEtNUlkzN3hxNXhEZGt4OEtSTEt1dXVfekpYQzllT2VuVWFBNlV3LS1kbEJqYmx4MU91SFZ0Tkx1OGF5dUwxSVVybzZZbDhUODIzRW15LWlyRmgyNUltUmhjaTVBd2VWd1VyVVhVSURZdC1BRHFTdXdhU09kekdNOUk4MGNn?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "cb85be3a2689",
+   "title": "'Avengers: Doomsday' ending explained: Yes, the MCU really just did that",
+   "summary": "",
+   "published": "2026-12-22T00:44:51.000Z",
+   "updated": "2026-12-22T03:45:20.000Z",
+   "firstSeen": "2026-12-22T02:56:09.902Z",
+   "source": "Mashable",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1sbTV4ZGpZTWhaX0s1bDBJMDRPQ2J1WEppbmNaYl9VSDAxOVh2Wi15TWR1NUlOeFBOLVlDMEZ3N3dkNnpUNnpYNFM0SHhsZWdXX3ZLRWRTMFg1ZGdTUG9BX1VPalNCYzNseGQydWw4QTRkc2tEWmRiT1hMWTdUdFAzeG0tRTA?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Mashable",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1sbTV4ZGpZTWhaX0s1bDBJMDRPQ2J1WEppbmNaYl9VSDAxOVh2Wi15TWR1NUlOeFBOLVlDMEZ3N3dkNnpUNnpYNFM0SHhsZWdXX3ZLRWRTMFg1ZGdTUG9BX1VPalNCYzNseGQydWw4QTRkc2tEWmRiT1hMWTdUdFAzeG0tRTA?oc=5"
+    }
+   ],
+   "_k": [
+    "cb85be3a2689"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Mashable",
+     "domain": "mashable.com",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1sbTV4ZGpZTWhaX0s1bDBJMDRPQ2J1WEppbmNaYl9VSDAxOVh2Wi15TWR1NUlOeFBOLVlDMEZ3N3dkNnpUNnpYNFM0SHhsZWdXX3ZLRWRTMFg1ZGdTUG9BX1VPalNCYzNseGQydWw4QTRkc2tEWmRiT1hMWTdUdFAzeG0tRTA?oc=5",
      "tier": 50
     }
    ]
@@ -362,45 +401,6 @@
      "domain": "variety.com",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMi00SW9rSTNoT09aQ0VDdzhSbkt3cVNuVXhnNDNOSnQwclJKYzJjZW9xQjdLNE53Tng3ZDh6Ui1QR2hVNXg3TDFkamJfVzRyNmZ1QmZLQ1FVdzM2TWV5dVlDcVZfblBvVnNHTno2YktjeGhvcWhETzVnWi1lNkowSGRJanZUQVVla01GR3A1ZjlZUE9OLVg4TU5qZXl4OVJ6N084?oc=5",
      "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "cb85be3a2689",
-   "title": "'Avengers: Doomsday' ending explained: Yes, the MCU really just did that",
-   "summary": "",
-   "published": "2026-12-22T00:44:51.000Z",
-   "updated": "2026-12-22T00:44:51.000Z",
-   "firstSeen": "2026-12-22T02:56:09.902Z",
-   "source": "Mashable",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1sbTV4ZGpZTWhaX0s1bDBJMDRPQ2J1WEppbmNaYl9VSDAxOVh2Wi15TWR1NUlOeFBOLVlDMEZ3N3dkNnpUNnpYNFM0SHhsZWdXX3ZLRWRTMFg1ZGdTUG9BX1VPalNCYzNseGQydWw4QTRkc2tEWmRiT1hMWTdUdFAzeG0tRTA?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Mashable",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1sbTV4ZGpZTWhaX0s1bDBJMDRPQ2J1WEppbmNaYl9VSDAxOVh2Wi15TWR1NUlOeFBOLVlDMEZ3N3dkNnpUNnpYNFM0SHhsZWdXX3ZLRWRTMFg1ZGdTUG9BX1VPalNCYzNseGQydWw4QTRkc2tEWmRiT1hMWTdUdFAzeG0tRTA?oc=5"
-    }
-   ],
-   "_k": [
-    "cb85be3a2689"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Mashable",
-     "domain": "mashable.com",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1sbTV4ZGpZTWhaX0s1bDBJMDRPQ2J1WEppbmNaYl9VSDAxOVh2Wi15TWR1NUlOeFBOLVlDMEZ3N3dkNnpUNnpYNFM0SHhsZWdXX3ZLRWRTMFg1ZGdTUG9BX1VPalNCYzNseGQydWw4QTRkc2tEWmRiT1hMWTdUdFAzeG0tRTA?oc=5",
-     "tier": 50
     }
    ]
   },
@@ -996,6 +996,45 @@
      "domain": "collider.com",
      "link": "https://collider.com/hunger-games-sunrise-on-the-reaping-box-office-300-million-removed-from-1200-theaters/",
      "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "a2885d215b04",
+   "title": "Avengers: Doomsday, torna la Marvel-mania?",
+   "summary": "",
+   "published": "2026-12-21T19:38:44.000Z",
+   "updated": "2026-12-21T19:38:44.000Z",
+   "firstSeen": "2026-12-22T07:04:54.608Z",
+   "source": "Segnali Sonori",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lNDhJS19ZV19FblhhbnduT1ZWUEtjUnNkWUVCQ3Q4UjdNaHBTeGc0SmxndnBiY0Rfa3RobDZpTFQ4WjhnT2xTcXg5SkxuMFJLWi01RU1Zd3MyWnNvTlBHVHdGcUtleDZsdDNLcC1kU0VQRkV0UGRvdg?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Segnali Sonori",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lNDhJS19ZV19FblhhbnduT1ZWUEtjUnNkWUVCQ3Q4UjdNaHBTeGc0SmxndnBiY0Rfa3RobDZpTFQ4WjhnT2xTcXg5SkxuMFJLWi01RU1Zd3MyWnNvTlBHVHdGcUtleDZsdDNLcC1kU0VQRkV0UGRvdg?oc=5"
+    }
+   ],
+   "_k": [
+    "a2885d215b04"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Segnali Sonori",
+     "domain": "segnalisonori.it",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lNDhJS19ZV19FblhhbnduT1ZWUEtjUnNkWUVCQ3Q4UjdNaHBTeGc0SmxndnBiY0Rfa3RobDZpTFQ4WjhnT2xTcXg5SkxuMFJLWi01RU1Zd3MyWnNvTlBHVHdGcUtleDZsdDNLcC1kU0VQRkV0UGRvdg?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -2013,7 +2052,7 @@
    "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOTGh0dWFRdU5XZjNYaC1TU3gtTXppQTRYVjZVYnVpM3Z0ZEdlSnpxYjdVdUl6RmhMcklYdmpnbThUUFRuY2VFSjY4XzhZXzNWaWlrMjBLZ1QtYVdXQ3pFNW9VLWpaS3puX2E4VGtJT19xdExLVl9YWlp6MGlKdGF5dlJiREtiTWxVWVZmcWpoclFXaGNHTUdGRWpSaHRlUVBOUzBSS2FXaVJPVXZnUjNfNWFja1ZjRGIxRXFyRjg2SDVXUUQxSkRtZFRXOWZBUVA5UXVreVpfMGhJeExEVmxuSDNnRDhFaTVkMkVnNjZOeGs4aHhQRWg0cm52ZklaX1hkMWFycjdyelBRNXVMMmpBZENDWG8yUTIzYkd3d2ZuUjhaM1JP?oc=5",
    "label": "RUMOR",
    "score": 35,
-   "sourcesCount": 2,
+   "sourcesCount": 3,
    "sources": [
     {
      "name": "Comune di Cassino",
@@ -2022,6 +2061,10 @@
     {
      "name": "Comune di Cassino",
      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQeFFQYkhidGxucFZ6UjRHaG1DZXJFTlZ3UXdJSmpzb3EzWUVJbkNTcUdiMlhnM0I3TTd6Yl9UTDRJb0ZJSkdxUnRZaFpRSUF3SEwtLTU2bngweVl0VEFmQUp0WlFVOFdQMVRuYVZSYnYxd2w4MTFYVFFodjdZYzdXVkd6RnVDaEN5VnQwZURzanZzbnVoNi1reVdXekZPZlpaMFdyMHVRajVRVWZxTXBWNEhtLWFTQl9Qcjk5TGdfUnUzZ1pvMnU2QktiLUxKNVJ4dW9LbWdjSHc5UnhGWW0xRTZkWE0yamZkempyMllfQU1QM0pUVE5RRlZqa1h4TldZVURYOVp3Sm16VzVydUdjbERRc2xDWjhOSEs0dE9LUFQwZzg3?oc=5"
+    },
+    {
+     "name": "Comune di Cassino",
+     "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxORk9ncEZjWWhRd2JwVUdsTENvTDlfYWxyN1FPNEtYb1oyUkRnMldCd01RZ25Cc2owOVZEME5LSlFYT2FJR0JfX1Bndm92cUp0UE10bUZBRjRyazQwR3AyOFFFcFpzRVZQMWJGOGhCMGd1WTYtbmhWRWFoNTNUQk12aUFJV0JsNVVkRGZ2VXg5MUVTdDVfMVFLN0dVcnN6dzRTMGNsVXBLU0ZWTnVjT0RILUJBSHdxeUxaaHV0VEZHcTA5aUhydW56cFlRamR0cU05NmlOWENqdUxnYTI5RkF5X05MLUk2T3Rmczh1UlBaUXBpRlN6MjdGTUJPNGFtbF9oQ2JOMWZKOUdaNmFZcGU1LV9MbWNmWEJVRmdFWFZxUHBoRUVF?oc=5"
     }
    ],
    "_k": [
@@ -2047,6 +2090,12 @@
      "name": "Comune di Cassino",
      "domain": "comune.cassino.fr.it",
      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQeFFQYkhidGxucFZ6UjRHaG1DZXJFTlZ3UXdJSmpzb3EzWUVJbkNTcUdiMlhnM0I3TTd6Yl9UTDRJb0ZJSkdxUnRZaFpRSUF3SEwtLTU2bngweVl0VEFmQUp0WlFVOFdQMVRuYVZSYnYxd2w4MTFYVFFodjdZYzdXVkd6RnVDaEN5VnQwZURzanZzbnVoNi1reVdXekZPZlpaMFdyMHVRajVRVWZxTXBWNEhtLWFTQl9Qcjk5TGdfUnUzZ1pvMnU2QktiLUxKNVJ4dW9LbWdjSHc5UnhGWW0xRTZkWE0yamZkempyMllfQU1QM0pUVE5RRlZqa1h4TldZVURYOVp3Sm16VzVydUdjbERRc2xDWjhOSEs0dE9LUFQwZzg3?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Comune di Cassino",
+     "domain": "comune.cassino.fr.it",
+     "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxORk9ncEZjWWhRd2JwVUdsTENvTDlfYWxyN1FPNEtYb1oyUkRnMldCd01RZ25Cc2owOVZEME5LSlFYT2FJR0JfX1Bndm92cUp0UE10bUZBRjRyazQwR3AyOFFFcFpzRVZQMWJGOGhCMGd1WTYtbmhWRWFoNTNUQk12aUFJV0JsNVVkRGZ2VXg5MUVTdDVfMVFLN0dVcnN6dzRTMGNsVXBLU0ZWTnVjT0RILUJBSHdxeUxaaHV0VEZHcTA5aUhydW56cFlRamR0cU05NmlOWENqdUxnYTI5RkF5X05MLUk2T3Rmczh1UlBaUXBpRlN6MjdGTUJPNGFtbF9oQ2JOMWZKOUdaNmFZcGU1LV9MbWNmWEJVRmdFWFZxUHBoRUVF?oc=5",
      "tier": 50
     }
    ]
@@ -6100,56 +6149,6 @@
      "tier": 55
     }
    ]
-  },
-  {
-   "id": "2917982edd76",
-   "title": "Avengers: Doomsday supera i 6,4 milioni - Il box office di giovedì 17 dicembre",
-   "summary": "",
-   "published": "2026-12-18T06:36:45.000Z",
-   "updated": "2026-12-20T06:25:12.000Z",
-   "firstSeen": "2026-12-20T22:09:18.460Z",
-   "source": "CineGuru",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXlRNE5Na0Z6VGY3clhpWHU2R0lZS1F4bGlVNzFZRWRRY1lvdGplOEs4bmhlcnVDOHR6c3BFWDRRRy1FdnNodUdjUVR2eDN1bmFkTWZkZGpCX2xEVjVJUEVONmF5bVJWaUtLQjlBTEg3MmVVeTVzZzQwY0x5d1oyb3lYTUgxdGU2V0pocE9jbDh6MVZHUTNITlVzLUZJZ0ty0gGmAUFVX3lxTE5tMnQwU0t0VWlxTGU1SkE1WDlkemp0NTFoMHpHUFIzSzc5bkJ5UFZ2NzZHdF9tbU1zSXRSeVRVWEJfaFdjdnU1a2hIdFJIaVgyUGprS3ZDY2FLd3pyS2llem5vdWpOdjRMUGlWOHRBWUFmeFItTGV4VlY4SkY4VTBnVEQtamw2cDc1a0VPUDlYYUlhMEhrNFFPNEZvWG96UDk2M1A5SFE?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "CineGuru",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXlRNE5Na0Z6VGY3clhpWHU2R0lZS1F4bGlVNzFZRWRRY1lvdGplOEs4bmhlcnVDOHR6c3BFWDRRRy1FdnNodUdjUVR2eDN1bmFkTWZkZGpCX2xEVjVJUEVONmF5bVJWaUtLQjlBTEg3MmVVeTVzZzQwY0x5d1oyb3lYTUgxdGU2V0pocE9jbDh6MVZHUTNITlVzLUZJZ0ty0gGmAUFVX3lxTE5tMnQwU0t0VWlxTGU1SkE1WDlkemp0NTFoMHpHUFIzSzc5bkJ5UFZ2NzZHdF9tbU1zSXRSeVRVWEJfaFdjdnU1a2hIdFJIaVgyUGprS3ZDY2FLd3pyS2llem5vdWpOdjRMUGlWOHRBWUFmeFItTGV4VlY4SkY4VTBnVEQtamw2cDc1a0VPUDlYYUlhMEhrNFFPNEZvWG96UDk2M1A5SFE?oc=5"
-    },
-    {
-     "name": "CineGuru",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM1JOaTZHVnZSMFJNYmdON01HSlpFVm5ITkVCeGEtRHU0ZGdJaXpJTm01MU5yczhodzlHRkxDaFhicTQzNGxXSlNjUENqRUZLU3k3akpjb2ZLOFk3Y2xjVkthY0RXY2RsLW5sNUpVNmRoRC1SalFfV0l5Uks1el8zVVFKYkVCNkdwUmJuSnJRdVhHSFdycUY2V1Qzd19QTVnSAaQBQVVfeXFMTmxpZVNNUnZKUDZET2Y2UElncDFVOTJoVjVFLXhRV3J2bElacUdjeWZNcWRnZ2liMUh2amRaRFIwTkNrdzRGZnZYbDBmeGpnRnJqM084Yk1OUVJuQ1B4OE9ITW5teXRZc3E3VC1HU3puTm51N1FlX0YwNW1naURUR1hpR3pYS2FLZ0h0YUtSTEY0X3ZPUy1zRm5rd18yUW5TSE92d3I?oc=5"
-    }
-   ],
-   "_k": [
-    "2917982edd76",
-    "5afd34785bdf"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "CineGuru",
-     "domain": "cineguru.it",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXlRNE5Na0Z6VGY3clhpWHU2R0lZS1F4bGlVNzFZRWRRY1lvdGplOEs4bmhlcnVDOHR6c3BFWDRRRy1FdnNodUdjUVR2eDN1bmFkTWZkZGpCX2xEVjVJUEVONmF5bVJWaUtLQjlBTEg3MmVVeTVzZzQwY0x5d1oyb3lYTUgxdGU2V0pocE9jbDh6MVZHUTNITlVzLUZJZ0ty0gGmAUFVX3lxTE5tMnQwU0t0VWlxTGU1SkE1WDlkemp0NTFoMHpHUFIzSzc5bkJ5UFZ2NzZHdF9tbU1zSXRSeVRVWEJfaFdjdnU1a2hIdFJIaVgyUGprS3ZDY2FLd3pyS2llem5vdWpOdjRMUGlWOHRBWUFmeFItTGV4VlY4SkY4VTBnVEQtamw2cDc1a0VPUDlYYUlhMEhrNFFPNEZvWG96UDk2M1A5SFE?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "CineGuru",
-     "domain": "cineguru.it",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM1JOaTZHVnZSMFJNYmdON01HSlpFVm5ITkVCeGEtRHU0ZGdJaXpJTm01MU5yczhodzlHRkxDaFhicTQzNGxXSlNjUENqRUZLU3k3akpjb2ZLOFk3Y2xjVkthY0RXY2RsLW5sNUpVNmRoRC1SalFfV0l5Uks1el8zVVFKYkVCNkdwUmJuSnJRdVhHSFdycUY2V1Qzd19QTVnSAaQBQVVfeXFMTmxpZVNNUnZKUDZET2Y2UElncDFVOTJoVjVFLXhRV3J2bElacUdjeWZNcWRnZ2liMUh2amRaRFIwTkNrdzRGZnZYbDBmeGpnRnJqM084Yk1OUVJuQ1B4OE9ITW5teXRZc3E3VC1HU3puTm51N1FlX0YwNW1naURUR1hpR3pYS2FLZ0h0YUtSTEY0X3ZPUy1zRm5rd18yUW5TSE92d3I?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6174,7 +6173,7 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 96
+   "kept": 97
   },
   {
    "name": "Google News EN leak",
@@ -6186,7 +6185,7 @@
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 95
+   "kept": 94
   },
   {
    "name": "r/marvelstudios",
@@ -6202,7 +6201,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
