@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-22T22:24:36.181Z",
+ "generatedAt": "2026-12-22T23:03:18.962Z",
  "items": [
+  {
+   "id": "966c3cad8056",
+   "title": "Avengers: Doomsday’s Original TVA Beginning Unveiled By Cut Star",
+   "summary": "Though the Time Variance Authority was present in Avengers: Doomsday, a cut actor has revealed how the agency was originally used at the beginning.",
+   "published": "2026-12-22T22:37:39.000Z",
+   "updated": "2026-12-22T22:37:39.000Z",
+   "firstSeen": "2026-12-22T23:03:18.962Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-tva-cut-opening-scene-explained-eugene-cordero/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-tva-cut-opening-scene-explained-eugene-cordero/"
+    }
+   ],
+   "_k": [
+    "966c3cad8056"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-tva-cut-opening-scene-explained-eugene-cordero/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "aae6f94849e2",
    "title": "Gli incassi di Avengers: Doomsday hanno già raggiunto un traguardo straordinario",
@@ -1127,6 +1166,45 @@
    ]
   },
   {
+   "id": "ceaff11eeee3",
+   "title": "I 5 buchi di trama più grossi di Avengers Doomsday",
+   "summary": "",
+   "published": "2026-12-22T15:00:00.000Z",
+   "updated": "2026-12-22T15:00:00.000Z",
+   "firstSeen": "2026-12-22T23:03:18.962Z",
+   "source": "Everyeye Cinema",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLVpxMGFrSWtDMXViNGw2emRRYjUtTEdlQjRIN1MzWXZ2OTMwUGg4bTc4c09hWmVLcFVTOXFLMmRDN0doSkdFSWpqU2xLM05aZUhNRnBsa2dkdnM5TkJFeG1RY000SkxBWVpDN2xiTkRudW5nMUNfbUh5SHVGV2xRTlExdEtpTHhRVmZwS1NR?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Everyeye Cinema",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLVpxMGFrSWtDMXViNGw2emRRYjUtTEdlQjRIN1MzWXZ2OTMwUGg4bTc4c09hWmVLcFVTOXFLMmRDN0doSkdFSWpqU2xLM05aZUhNRnBsa2dkdnM5TkJFeG1RY000SkxBWVpDN2xiTkRudW5nMUNfbUh5SHVGV2xRTlExdEtpTHhRVmZwS1NR?oc=5"
+    }
+   ],
+   "_k": [
+    "ceaff11eeee3"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Everyeye Cinema",
+     "domain": "cinema.everyeye.it",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLVpxMGFrSWtDMXViNGw2emRRYjUtTEdlQjRIN1MzWXZ2OTMwUGg4bTc4c09hWmVLcFVTOXFLMmRDN0doSkdFSWpqU2xLM05aZUhNRnBsa2dkdnM5TkJFeG1RY000SkxBWVpDN2xiTkRudW5nMUNfbUh5SHVGV2xRTlExdEtpTHhRVmZwS1NR?oc=5",
+     "tier": 55
+    }
+   ]
+  },
+  {
    "id": "a5295e03c415",
    "title": "Avengers: Doomsday",
    "summary": "",
@@ -1137,7 +1215,7 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NS2Itd0VlakY2b0F5WFFIRUpseU9aTkpqS3ZtVVdSREhHcVpZa0lnRUYzbG8wMFJHSnYyN1hILTJOT0w2OENfb25XMWtnN1NsNW1VR2dORnlpbmM2U2liUVlzNVpxdzRf?oc=5",
    "label": "RUMOR",
    "score": 65,
-   "sourcesCount": 4,
+   "sourcesCount": 5,
    "sources": [
     {
      "name": "MYmovies",
@@ -1154,6 +1232,10 @@
     {
      "name": "The Film Verdict",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NS2Itd0VlakY2b0F5WFFIRUpseU9aTkpqS3ZtVVdSREhHcVpZa0lnRUYzbG8wMFJHSnYyN1hILTJOT0w2OENfb25XMWtnN1NsNW1VR2dORnlpbmM2U2liUVlzNVpxdzRf?oc=5"
+    },
+    {
+     "name": "Under the Radar Magazine",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVMkNFcmdvbVJMc25heFNfRmgtYWZCaHpTRmFlRk8zNWQzQkdJZFpKSWhMVG1PMlhMekpMdXFDTVdxTXl2OThyZy1hMGdyeW9Qam40VkE0cG5GSU9nbkcwTTFWUnpjOHdRRml3?oc=5"
     }
    ],
    "_k": [
@@ -1191,6 +1273,12 @@
      "name": "The Film Verdict",
      "domain": "thefilmverdict.com",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NS2Itd0VlakY2b0F5WFFIRUpseU9aTkpqS3ZtVVdSREhHcVpZa0lnRUYzbG8wMFJHSnYyN1hILTJOT0w2OENfb25XMWtnN1NsNW1VR2dORnlpbmM2U2liUVlzNVpxdzRf?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Under the Radar Magazine",
+     "domain": "undertheradarmag.com",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVMkNFcmdvbVJMc25heFNfRmgtYWZCaHpTRmFlRk8zNWQzQkdJZFpKSWhMVG1PMlhMekpMdXFDTVdxTXl2OThyZy1hMGdyeW9Qam40VkE0cG5GSU9nbkcwTTFWUnpjOHdRRml3?oc=5",
      "tier": 50
     }
    ]
@@ -5328,24 +5416,29 @@
   },
   {
    "id": "548c26da64e9",
-   "title": "Box office USA, Avengers: Doomsday e Dune 3 firmano il miglior weekend di sempre",
+   "title": "Box Office USA, Avengers: Doomsday e Dune - Parte Tre firmano il weekend più ricco di sempre",
    "summary": "",
-   "published": "2026-12-21T08:54:05.000Z",
+   "published": "2026-12-20T22:00:56.000Z",
    "updated": "2026-12-21T08:54:05.000Z",
    "firstSeen": "2026-12-21T18:08:37.558Z",
-   "source": "https://boxofficebiz.it/",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUTN3SkpIQmhLbUl4RjhZSkhmcDVvN1ZrQ1RqX2VfMzNOQXMxQVk4UTBKMTVfQVhvSU9LWG1yR1lXOGt0dmF2SUdoTG5fejJzLXREYzJ1MGw3dzdnOWZ6WEY1OXNnY3E1SENVM05KSGMtREFXWlVmV2VfWnBiMnoxNjhjbm9wLWs3MV83dWdvbWNoVzk1bml3aHptRFItVExVZ2ZiZ1lrR1QyNzlq?oc=5",
+   "source": "CineGuru",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLTdwTGRrSmlzYlkzek5DbmhsQnNqbEg5LXJoQnpZUnQ1b0stUkJ5akNqSHpIWFhCWkdsLWRKY0Zmc3BVQmg1ZEgyUnc1a1kxeGwzcnFuUWRrTS1WZlNDWXFKUVMxckVkZ2tIQXVlOGlNUXVCZmIwal9jbUd6RGNTTXo2Q04zbFdsTjRqU0RRSGROX3VkbVg5UWQ3OEt5TlFmMzNIWEcyaFRyWHNqZEpPUjk2a9IBuAFBVV95cUxNWVZEcVVLT3hJUVFMOV9WMGVPZDdCak1SWHYzX1JTaHJZX2JWWVJSQjVmSmZRbU04Sk1wRGZxS240LThlT0t3d0dZZFdWR3E4aVNMRm5Gb19RWDJjTkpDWmh1QU50UHZiYlpQRHBkNjkzdVo5Y3FSSWZjVVV1anRaNW5DR1RYNGdVcTJvSVcxeFBia2FuTkZOTXFtaF8xckphOVVmd0xhMDVteUdQQ1lhMGxPaXZXR1k2?oc=5",
    "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
+   "score": 45,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "https://boxofficebiz.it/",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUTN3SkpIQmhLbUl4RjhZSkhmcDVvN1ZrQ1RqX2VfMzNOQXMxQVk4UTBKMTVfQVhvSU9LWG1yR1lXOGt0dmF2SUdoTG5fejJzLXREYzJ1MGw3dzdnOWZ6WEY1OXNnY3E1SENVM05KSGMtREFXWlVmV2VfWnBiMnoxNjhjbm9wLWs3MV83dWdvbWNoVzk1bml3aHptRFItVExVZ2ZiZ1lrR1QyNzlq?oc=5"
+    },
+    {
+     "name": "CineGuru",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLTdwTGRrSmlzYlkzek5DbmhsQnNqbEg5LXJoQnpZUnQ1b0stUkJ5akNqSHpIWFhCWkdsLWRKY0Zmc3BVQmg1ZEgyUnc1a1kxeGwzcnFuUWRrTS1WZlNDWXFKUVMxckVkZ2tIQXVlOGlNUXVCZmIwal9jbUd6RGNTTXo2Q04zbFdsTjRqU0RRSGROX3VkbVg5UWQ3OEt5TlFmMzNIWEcyaFRyWHNqZEpPUjk2a9IBuAFBVV95cUxNWVZEcVVLT3hJUVFMOV9WMGVPZDdCak1SWHYzX1JTaHJZX2JWWVJSQjVmSmZRbU04Sk1wRGZxS240LThlT0t3d0dZZFdWR3E4aVNMRm5Gb19RWDJjTkpDWmh1QU50UHZiYlpQRHBkNjkzdVo5Y3FSSWZjVVV1anRaNW5DR1RYNGdVcTJvSVcxeFBia2FuTkZOTXFtaF8xckphOVVmd0xhMDVteUdQQ1lhMGxPaXZXR1k2?oc=5"
     }
    ],
    "_k": [
-    "548c26da64e9"
+    "548c26da64e9",
+    "339d856150db"
    ],
    "_t": 50,
    "_f": {
@@ -5361,6 +5454,12 @@
      "name": "https://boxofficebiz.it/",
      "domain": "boxofficebiz.it",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUTN3SkpIQmhLbUl4RjhZSkhmcDVvN1ZrQ1RqX2VfMzNOQXMxQVk4UTBKMTVfQVhvSU9LWG1yR1lXOGt0dmF2SUdoTG5fejJzLXREYzJ1MGw3dzdnOWZ6WEY1OXNnY3E1SENVM05KSGMtREFXWlVmV2VfWnBiMnoxNjhjbm9wLWs3MV83dWdvbWNoVzk1bml3aHptRFItVExVZ2ZiZ1lrR1QyNzlq?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "CineGuru",
+     "domain": "cineguru.it",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLTdwTGRrSmlzYlkzek5DbmhsQnNqbEg5LXJoQnpZUnQ1b0stUkJ5akNqSHpIWFhCWkdsLWRKY0Zmc3BVQmg1ZEgyUnc1a1kxeGwzcnFuUWRrTS1WZlNDWXFKUVMxckVkZ2tIQXVlOGlNUXVCZmIwal9jbUd6RGNTTXo2Q04zbFdsTjRqU0RRSGROX3VkbVg5UWQ3OEt5TlFmMzNIWEcyaFRyWHNqZEpPUjk2a9IBuAFBVV95cUxNWVZEcVVLT3hJUVFMOV9WMGVPZDdCak1SWHYzX1JTaHJZX2JWWVJSQjVmSmZRbU04Sk1wRGZxS240LThlT0t3d0dZZFdWR3E4aVNMRm5Gb19RWDJjTkpDWmh1QU50UHZiYlpQRHBkNjkzdVo5Y3FSSWZjVVV1anRaNW5DR1RYNGdVcTJvSVcxeFBia2FuTkZOTXFtaF8xckphOVVmd0xhMDVteUdQQ1lhMGxPaXZXR1k2?oc=5",
      "tier": 50
     }
    ]
@@ -6088,84 +6187,6 @@
      "tier": 60
     }
    ]
-  },
-  {
-   "id": "dc49672c6f18",
-   "title": "People Say This All The Time, But 'Avengers: Doomsday' Truly Ruined My Childhood",
-   "summary": "",
-   "published": "2026-12-20T23:00:16.000Z",
-   "updated": "2026-12-20T23:00:16.000Z",
-   "firstSeen": "2026-12-21T02:03:30.838Z",
-   "source": "MovieWeb",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0ZktjRWhPc0N4TENlVkNvUEpjQ1g4Q0doYzNHWUpsYWc0RlJJRGJSUm56a00yYU8tRUFlQnhqSE5vWWpoN2VVa0tWbUt0V2hMTmRjX18tbU1feGpPNFhMLVRn?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "MovieWeb",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0ZktjRWhPc0N4TENlVkNvUEpjQ1g4Q0doYzNHWUpsYWc0RlJJRGJSUm56a00yYU8tRUFlQnhqSE5vWWpoN2VVa0tWbUt0V2hMTmRjX18tbU1feGpPNFhMLVRn?oc=5"
-    }
-   ],
-   "_k": [
-    "dc49672c6f18"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "MovieWeb",
-     "domain": "movieweb.com",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0ZktjRWhPc0N4TENlVkNvUEpjQ1g4Q0doYzNHWUpsYWc0RlJJRGJSUm56a00yYU8tRUFlQnhqSE5vWWpoN2VVa0tWbUt0V2hMTmRjX18tbU1feGpPNFhMLVRn?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "aab4d31e8514",
-   "title": "Why Avengers: Doomsday's Rotten Tomatoes Audience Score Is So Much Higher: 8 Things Fans Loved That Critics Didn't",
-   "summary": "Avengers: Doomsday's audience score on Rotten Tomatoes is much higher than critics', so here are the biggest reasons audiences clearly loved it more.",
-   "published": "2026-12-20T22:55:36.000Z",
-   "updated": "2026-12-20T22:55:36.000Z",
-   "firstSeen": "2026-12-20T23:07:08.702Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-rotten-tomatoes-audience-score-critics-divide-explained/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-rotten-tomatoes-audience-score-critics-divide-explained/"
-    }
-   ],
-   "_k": [
-    "aab4d31e8514"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-rotten-tomatoes-audience-score-critics-divide-explained/",
-     "tier": 60
-    }
-   ]
   }
  ],
  "status": [
@@ -6178,7 +6199,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Deadline",
@@ -6195,8 +6216,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 83,
-   "kept": 64
+   "read": 79,
+   "kept": 61
   },
   {
    "name": "Google News IT",
