@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-21T23:58:39.470Z",
+ "generatedAt": "2026-12-22T01:01:34.857Z",
  "items": [
+  {
+   "id": "71d99620618d",
+   "title": "‘Avengers: Doomsday’ Post-Credits Scene Added to All Showings After Fan Pushback",
+   "summary": "The record-breaking film's final moment was only included for Infinity Vision ticket buyers over the weekend, but Disney has changed its plan: \"We've heard the fans.\"",
+   "published": "2026-12-22T00:48:03.000Z",
+   "updated": "2026-12-22T00:48:03.000Z",
+   "firstSeen": "2026-12-22T01:01:34.857Z",
+   "source": "The Hollywood Reporter",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-post-credits-scene-added-all-screens-plf-1236781767/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-post-credits-scene-added-all-screens-plf-1236781767/"
+    }
+   ],
+   "_k": [
+    "71d99620618d"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "The Hollywood Reporter",
+     "domain": "hollywoodreporter.com",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-post-credits-scene-added-all-screens-plf-1236781767/",
+     "tier": 80
+    }
+   ]
+  },
   {
    "id": "2d1da97c7276",
    "title": "26 Years Later, James Marsden Suits Up as Cyclops Again: See the 'Avengers: Doomsday' Set Photos (Spoilers)",
@@ -232,6 +271,45 @@
      "domain": "screenrant.com",
      "link": "https://screenrant.com/mcu-avengers-movies-ranked/",
      "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "e1c9c7577d32",
+   "title": "What will the Marvel multiverse look like after 'Avengers: Doomsday?'",
+   "summary": "",
+   "published": "2026-12-21T22:11:53.000Z",
+   "updated": "2026-12-21T22:11:53.000Z",
+   "firstSeen": "2026-12-22T01:01:34.857Z",
+   "source": "Mashable",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tRU9McHZ2RG1KNHdMV2NFVUlGR29zeUtxbHBGR3ljbk9yd3NBOTVsN0h3M1JwTjk4WTZOTXpOX0I4QnZhbEc3STZ0M1JBVTk2TG9ZYnE4NmVoWmhGcmltNnc4cVVCMkR2UlhSTEFPc19mdw?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Mashable",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tRU9McHZ2RG1KNHdMV2NFVUlGR29zeUtxbHBGR3ljbk9yd3NBOTVsN0h3M1JwTjk4WTZOTXpOX0I4QnZhbEc3STZ0M1JBVTk2TG9ZYnE4NmVoWmhGcmltNnc4cVVCMkR2UlhSTEFPc19mdw?oc=5"
+    }
+   ],
+   "_k": [
+    "e1c9c7577d32"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Mashable",
+     "domain": "mashable.com",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tRU9McHZ2RG1KNHdMV2NFVUlGR29zeUtxbHBGR3ljbk9yd3NBOTVsN0h3M1JwTjk4WTZOTXpOX0I4QnZhbEc3STZ0M1JBVTk2TG9ZYnE4NmVoWmhGcmltNnc4cVVCMkR2UlhSTEFPc19mdw?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -6000,84 +6078,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "9b6fe5f683fe",
-   "title": "'Avengers: Doomsday's Most Shocking Deaths, Ranked",
-   "summary": "Marvel’s greatest heroes battled Doctor Doom in Avengers: Doomsday, and unfortunately, many beloved MCU characters didn’t survive the fight.",
-   "published": "2026-12-19T20:49:12.000Z",
-   "updated": "2026-12-19T20:49:12.000Z",
-   "firstSeen": "2026-12-19T21:13:41.866Z",
-   "source": "Collider",
-   "link": "https://collider.com/avengers-doomsday-deaths-ranked/",
-   "label": "RUMOR",
-   "score": 46,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/avengers-doomsday-deaths-ranked/"
-    }
-   ],
-   "_k": [
-    "9b6fe5f683fe"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/avengers-doomsday-deaths-ranked/",
-     "tier": 65
-    }
-   ]
-  },
-  {
-   "id": "0025af82d275",
-   "title": "‘Avengers Doomsday’ Boasts A Severe Body Count, With Some Fateful Cliffhangers",
-   "summary": "",
-   "published": "2026-12-19T20:15:00.000Z",
-   "updated": "2026-12-19T20:15:00.000Z",
-   "firstSeen": "2026-12-19T22:35:51.400Z",
-   "source": "Deadline",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTGs4ZEVONnZralhCZFJvVzU4TjFPbUQ0bjkxMXB0N0FxeXBPTUZMbjJFVUZ3cUIyUGF4SXdlajFRYW9tVTkwaVp4ZlVKZm9ld1hxRGRuNFk5ZjlSNTBmR3lNaGlsVVAyMlBfVTF6MTA1TFN3RndVdW5fclJ6ckhHeUtsVjg?oc=5",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Deadline",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTGs4ZEVONnZralhCZFJvVzU4TjFPbUQ0bjkxMXB0N0FxeXBPTUZMbjJFVUZ3cUIyUGF4SXdlajFRYW9tVTkwaVp4ZlVKZm9ld1hxRGRuNFk5ZjlSNTBmR3lNaGlsVVAyMlBfVTF6MTA1TFN3RndVdW5fclJ6ckhHeUtsVjg?oc=5"
-    }
-   ],
-   "_k": [
-    "0025af82d275"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTGs4ZEVONnZralhCZFJvVzU4TjFPbUQ0bjkxMXB0N0FxeXBPTUZMbjJFVUZ3cUIyUGF4SXdlajFRYW9tVTkwaVp4ZlVKZm9ld1hxRGRuNFk5ZjlSNTBmR3lNaGlsVVAyMlBfVTF6MTA1TFN3RndVdW5fclJ6ckhHeUtsVjg?oc=5",
-     "tier": 80
-    }
-   ]
   }
  ],
  "status": [
@@ -6106,37 +6106,35 @@
   },
   {
    "name": "Google News EN leak",
-   "ok": true,
-   "read": 85,
-   "kept": 70
-  },
-  {
-   "name": "Google News IT",
-   "ok": true,
-   "read": 100,
-   "kept": 95
-  },
-  {
-   "name": "r/marvelstudios",
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "name": "r/MarvelStudiosSpoilers",
+   "name": "Google News IT",
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "name": "r/marvelstudios",
    "ok": false,
    "error": "HTTP 404"
+  },
+  {
+   "name": "r/MarvelStudiosSpoilers",
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Variety",
