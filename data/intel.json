@@ -1,6 +1,123 @@
 {
- "generatedAt": "2026-12-22T17:47:29.253Z",
+ "generatedAt": "2026-12-22T18:54:49.190Z",
  "items": [
+  {
+   "id": "c929728bc2d0",
+   "title": "Le (brutte) recensioni sono un problema per Avengers: Doomsday?",
+   "summary": "",
+   "published": "2026-12-22T18:16:03.000Z",
+   "updated": "2026-12-22T18:16:03.000Z",
+   "firstSeen": "2026-12-22T18:54:49.190Z",
+   "source": "Esquire",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLS03QXFMMS1sMjRUUmM2N014M2x2WnFTTnFNOXFXcXRMMFY2OWlocjlKMHAwTm5EZFVpc2NQSDhwOGFXbFNISHVjeE1PaC1jYUNzREpGTHRLdDlBSVhlbDFKQl81c2VpWVNlT1FmcVQ0amhYQlBaZWV5X1pVZEttY3JMNlN1NEV5cFhrYUUwTkFHMzR1eUVIcXE2bw?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Esquire",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLS03QXFMMS1sMjRUUmM2N014M2x2WnFTTnFNOXFXcXRMMFY2OWlocjlKMHAwTm5EZFVpc2NQSDhwOGFXbFNISHVjeE1PaC1jYUNzREpGTHRLdDlBSVhlbDFKQl81c2VpWVNlT1FmcVQ0amhYQlBaZWV5X1pVZEttY3JMNlN1NEV5cFhrYUUwTkFHMzR1eUVIcXE2bw?oc=5"
+    }
+   ],
+   "_k": [
+    "c929728bc2d0"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Esquire",
+     "domain": "esquire.com",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLS03QXFMMS1sMjRUUmM2N014M2x2WnFTTnFNOXFXcXRMMFY2OWlocjlKMHAwTm5EZFVpc2NQSDhwOGFXbFNISHVjeE1PaC1jYUNzREpGTHRLdDlBSVhlbDFKQl81c2VpWVNlT1FmcVQ0amhYQlBaZWV5X1pVZEttY3JMNlN1NEV5cFhrYUUwTkFHMzR1eUVIcXE2bw?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "71b0cd754249",
+   "title": "Box Office: ‘Jumanji: Open World’ to Battle ‘Avengers: Doomsday’ and ‘Dune 3,’ Aims for $50 Million Christmas Debut",
+   "summary": "It’s about to be a very merry Christmas at the box office. After the one-two punch of “Avengers: Doomsday” and “Dune: Part Three,” a smattering of holiday releases — including Sony’s action-comedy “Jumanji: Open World” — look to keep multiplexes busy and cap off the best post-pan",
+   "published": "2026-12-22T18:06:34.000Z",
+   "updated": "2026-12-22T18:06:34.000Z",
+   "firstSeen": "2026-12-22T18:54:49.190Z",
+   "source": "Variety",
+   "link": "https://variety.com/2026/film/box-office/jumanji-open-world-box-office-avengers-doomsday-dune-3-1236981714/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Variety",
+     "link": "https://variety.com/2026/film/box-office/jumanji-open-world-box-office-avengers-doomsday-dune-3-1236981714/"
+    }
+   ],
+   "_k": [
+    "71b0cd754249"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Variety",
+     "domain": "variety.com",
+     "link": "https://variety.com/2026/film/box-office/jumanji-open-world-box-office-avengers-doomsday-dune-3-1236981714/",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "eaf3e0e1991a",
+   "title": "Marvel Confirms Yelena Belova’s Avengers: Doomsday Fate & It’s A Major Relief",
+   "summary": "A surprisingly quick Avengers: Doomsday update has revealed whether Yelena Belova actually died at the end, and fans are going to feel strongly.",
+   "published": "2026-12-22T18:01:20.000Z",
+   "updated": "2026-12-22T18:01:20.000Z",
+   "firstSeen": "2026-12-22T18:54:49.190Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/marvel-confirms-yelena-belovas-avengers-doomsday-fate-its-a-major-relief/",
+   "label": "RUMOR",
+   "score": 52,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/marvel-confirms-yelena-belovas-avengers-doomsday-fate-its-a-major-relief/"
+    }
+   ],
+   "_k": [
+    "eaf3e0e1991a"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": true,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/marvel-confirms-yelena-belovas-avengers-doomsday-fate-its-a-major-relief/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "946ade2cd7b5",
    "title": "Chris Hemsworth’s Next Movie After Avengers: Doomsday Is A New Submarine Thriller In First Look",
@@ -316,23 +433,28 @@
   {
    "id": "19ddccb0666f",
    "title": "‘Avengers: Doomsday’ Earns $1 Billion in Six Days, Tying ‘Spider-Man: Brand New Day’ as Second-Fastest Movie to Hit the Milestone",
-   "summary": "“Avengers: Doomsday” has surpassed $1 billion globally in six days, tying “Spider-Man: Brand New Day” as the second-fastest movie to reach the coveted box office benchmark. Only 2019’s Marvel epic “Avengers: Endgame,” which captured $1.2 billion in its opening weekend, was quicke",
-   "published": "2026-12-22T16:25:42.000Z",
+   "summary": "",
+   "published": "2026-12-22T16:25:00.000Z",
    "updated": "2026-12-22T16:25:42.000Z",
    "firstSeen": "2026-12-22T16:53:34.051Z",
    "source": "Variety",
-   "link": "https://variety.com/2026/film/box-office/avengers-doomsday-1-billion-six-days-tying-spider-man-brand-new-day-record-1236981384/",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMUpma216cHdaWU5PR0UtTTZycDNQeVYzazhxS3hUQk9OeFFEY0RUZFFwakdzeDFCbFI1MUNsSXdrSzMwN3ZkaXRxSzFUS3laaFc2SHVGUm1yQ0YtN3FwNzBoODlzeVF0OUtDT25WRnF5N3lrai1EQXp0dW1LaXduMVJCQU5Va2ZYNEhJWG92azhqaDhrWFhqU0IzLThPRkt1SzZKNlA0NlpxcU1aRHZUT05XOEpWMGl1SEFScE05YlFuVExZV3c?oc=5",
    "label": "RUMOR",
    "score": 56,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "Variety",
      "link": "https://variety.com/2026/film/box-office/avengers-doomsday-1-billion-six-days-tying-spider-man-brand-new-day-record-1236981384/"
+    },
+    {
+     "name": "Variety",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMUpma216cHdaWU5PR0UtTTZycDNQeVYzazhxS3hUQk9OeFFEY0RUZFFwakdzeDFCbFI1MUNsSXdrSzMwN3ZkaXRxSzFUS3laaFc2SHVGUm1yQ0YtN3FwNzBoODlzeVF0OUtDT25WRnF5N3lrai1EQXp0dW1LaXduMVJCQU5Va2ZYNEhJWG92azhqaDhrWFhqU0IzLThPRkt1SzZKNlA0NlpxcU1aRHZUT05XOEpWMGl1SEFScE05YlFuVExZV3c?oc=5"
     }
    ],
    "_k": [
-    "19ddccb0666f"
+    "19ddccb0666f",
+    "5829a3ba690c"
    ],
    "_t": 80,
    "_f": {
@@ -348,6 +470,12 @@
      "name": "Variety",
      "domain": "variety.com",
      "link": "https://variety.com/2026/film/box-office/avengers-doomsday-1-billion-six-days-tying-spider-man-brand-new-day-record-1236981384/",
+     "tier": 80
+    },
+    {
+     "name": "Variety",
+     "domain": "variety.com",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMUpma216cHdaWU5PR0UtTTZycDNQeVYzazhxS3hUQk9OeFFEY0RUZFFwakdzeDFCbFI1MUNsSXdrSzMwN3ZkaXRxSzFUS3laaFc2SHVGUm1yQ0YtN3FwNzBoODlzeVF0OUtDT25WRnF5N3lrai1EQXp0dW1LaXduMVJCQU5Va2ZYNEhJWG92azhqaDhrWFhqU0IzLThPRkt1SzZKNlA0NlpxcU1aRHZUT05XOEpWMGl1SEFScE05YlFuVExZV3c?oc=5",
      "tier": 80
     }
    ]
@@ -4065,6 +4193,45 @@
    ]
   },
   {
+   "id": "86f605f34c1d",
+   "title": "«Avengers: Doomsday»: miglior debutto di sempre al botteghino USA",
+   "summary": "",
+   "published": "2026-12-21T12:00:00.000Z",
+   "updated": "2026-12-21T12:00:00.000Z",
+   "firstSeen": "2026-12-22T18:54:49.190Z",
+   "source": "blue News",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMTZETUFBWk1GNm43UXBqdjVoT0hPMk5hM2ZyZE5WVjZHSjllbm9jVjVTc2h0dzNIZjh5ZTNTemNGWEt5Sy11R1E0bXVZY21wcHRhcDk2M0tQQ29uTzJ5NlZMMjB1UktXeUE0U0k1QnY3WUQ4MmVYWEhIbXhlNjdVcmhkRnJGajV0SVd5aUNXRnlKaXJaVnUyUVc4NUQ3TmlNOFJfQ0l4SWlveU82MHhheUxlQl9LbDhORy00ZTNIV01oaTEySmg1X2tHVEkybzllMnY0?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "blue News",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMTZETUFBWk1GNm43UXBqdjVoT0hPMk5hM2ZyZE5WVjZHSjllbm9jVjVTc2h0dzNIZjh5ZTNTemNGWEt5Sy11R1E0bXVZY21wcHRhcDk2M0tQQ29uTzJ5NlZMMjB1UktXeUE0U0k1QnY3WUQ4MmVYWEhIbXhlNjdVcmhkRnJGajV0SVd5aUNXRnlKaXJaVnUyUVc4NUQ3TmlNOFJfQ0l4SWlveU82MHhheUxlQl9LbDhORy00ZTNIV01oaTEySmg1X2tHVEkybzllMnY0?oc=5"
+    }
+   ],
+   "_k": [
+    "86f605f34c1d"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "blue News",
+     "domain": "bluewin.ch",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMTZETUFBWk1GNm43UXBqdjVoT0hPMk5hM2ZyZE5WVjZHSjllbm9jVjVTc2h0dzNIZjh5ZTNTemNGWEt5Sy11R1E0bXVZY21wcHRhcDk2M0tQQ29uTzJ5NlZMMjB1UktXeUE0U0k1QnY3WUQ4MmVYWEhIbXhlNjdVcmhkRnJGajV0SVd5aUNXRnlKaXJaVnUyUVc4NUQ3TmlNOFJfQ0l4SWlveU82MHhheUxlQl9LbDhORy00ZTNIV01oaTEySmg1X2tHVEkybzllMnY0?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "78701a19a52d",
    "title": "Avengers: Doomsday Leaked Footage Reveals Insane Audience Reaction To [Spoiler]'s Return",
    "summary": "",
@@ -6011,173 +6178,6 @@
      "tier": 80
     }
    ]
-  },
-  {
-   "id": "7a541aa7427d",
-   "title": "'Avengers: Doomsday' Fans React to MCU's Lowest Rotten Tomatoes Score",
-   "summary": "",
-   "published": "2026-12-20T19:23:00.000Z",
-   "updated": "2026-12-20T19:23:00.000Z",
-   "firstSeen": "2026-12-20T22:09:18.460Z",
-   "source": "Variety",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTUNIVXNYc3hfdTR1NFNYRjZRTjV3LUVLanFIbVVyR1RLYkRtNFhPVG9ISG9kc2E1eUN3ZllQOXBNRlczQXpMeGs4U0pxSW1ScUhpWjZTZHNqcjg1Sm1BVFFWZjFacVM0REt6aGcxZ3ZkYzVmcF9uWU02MXBOZTVCZFVuWHpEbmdLSnJ4MGZGZWxhc1YxZnB5cDlManY4SVc0TjNwWQ?oc=5",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Variety",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTUNIVXNYc3hfdTR1NFNYRjZRTjV3LUVLanFIbVVyR1RLYkRtNFhPVG9ISG9kc2E1eUN3ZllQOXBNRlczQXpMeGs4U0pxSW1ScUhpWjZTZHNqcjg1Sm1BVFFWZjFacVM0REt6aGcxZ3ZkYzVmcF9uWU02MXBOZTVCZFVuWHpEbmdLSnJ4MGZGZWxhc1YxZnB5cDlManY4SVc0TjNwWQ?oc=5"
-    }
-   ],
-   "_k": [
-    "7a541aa7427d"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTUNIVXNYc3hfdTR1NFNYRjZRTjV3LUVLanFIbVVyR1RLYkRtNFhPVG9ISG9kc2E1eUN3ZllQOXBNRlczQXpMeGs4U0pxSW1ScUhpWjZTZHNqcjg1Sm1BVFFWZjFacVM0REt6aGcxZ3ZkYzVmcF9uWU02MXBOZTVCZFVuWHpEbmdLSnJ4MGZGZWxhc1YxZnB5cDlManY4SVc0TjNwWQ?oc=5",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "f5e5d4d1aa19",
-   "title": "‘Avengers: Doomsday’ Scores Biggest Weekend Ever With $365M, Beating ‘Spider-Man: Brand New Day’",
-   "summary": "'Dune: Part Three' also drew audiences to the box office's record-setting Dunesday frame.",
-   "published": "2026-12-20T16:39:24.000Z",
-   "updated": "2026-12-20T19:13:12.000Z",
-   "firstSeen": "2026-12-20T16:58:43.147Z",
-   "source": "The Hollywood Reporter",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-record-opening-spider-man-dune-1236780889/",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-record-opening-spider-man-dune-1236780889/"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUFExWFVEZUJvS0VPbDU4MmVCSU9lYWlROXR3ZFI4UEs4WWNrZG9QcmRqQzVkeHhYdEliaU5nSWFxRkVyZTllV2RLWXJrMUNXRThUUTBwaG5mQ3hSLU5MNmVIanIxaGJJU29HTDRqa25KV3MwMjY4aWtZakF4aXF1TnJQZG1JRm1rNTRaS3VpTlNKVFZTZkpYUVl3cFFZNVJfaVJ4b2JMNDd2YUFoV1JDYTI2dWQ1N2FqVlY2NGdoMFI?oc=5"
-    }
-   ],
-   "_k": [
-    "f5e5d4d1aa19",
-    "37c38e85dfe4"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "The Hollywood Reporter",
-     "domain": "hollywoodreporter.com",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-record-opening-spider-man-dune-1236780889/",
-     "tier": 80
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "domain": "hollywoodreporter.com",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUFExWFVEZUJvS0VPbDU4MmVCSU9lYWlROXR3ZFI4UEs4WWNrZG9QcmRqQzVkeHhYdEliaU5nSWFxRkVyZTllV2RLWXJrMUNXRThUUTBwaG5mQ3hSLU5MNmVIanIxaGJJU29HTDRqa25KV3MwMjY4aWtZakF4aXF1TnJQZG1JRm1rNTRaS3VpTlNKVFZTZkpYUVl3cFFZNVJfaVJ4b2JMNDd2YUFoV1JDYTI2dWQ1N2FqVlY2NGdoMFI?oc=5",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "fd088853e497",
-   "title": "Box office USA: «Avengers: Doomsday» domina al botteghino – Notizie",
-   "summary": "",
-   "published": "2026-12-20T19:04:00.000Z",
-   "updated": "2026-12-20T19:04:00.000Z",
-   "firstSeen": "2026-12-22T17:47:29.253Z",
-   "source": "OutNow",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZjh5U1pmLTF6TWdtS0JUa0pTWjdCaG8yQjRVVWpDSHFFQjhac3phcGpidDZkZ3VnRUszaFMyeHBFSXBwOXhpVmVCZWtzbjhlYzVUUDlvcVduY1BrUDhtMUJuMVBlUzR1OXM2UEpWaGtEQk5PX0FFcVR4cE0xdGduNklQOWhpZ2tnc1VVaVJMcXBvT0l2X1JmZw?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "OutNow",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZjh5U1pmLTF6TWdtS0JUa0pTWjdCaG8yQjRVVWpDSHFFQjhac3phcGpidDZkZ3VnRUszaFMyeHBFSXBwOXhpVmVCZWtzbjhlYzVUUDlvcVduY1BrUDhtMUJuMVBlUzR1OXM2UEpWaGtEQk5PX0FFcVR4cE0xdGduNklQOWhpZ2tnc1VVaVJMcXBvT0l2X1JmZw?oc=5"
-    }
-   ],
-   "_k": [
-    "fd088853e497"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "OutNow",
-     "domain": "outnow.ch",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZjh5U1pmLTF6TWdtS0JUa0pTWjdCaG8yQjRVVWpDSHFFQjhac3phcGpidDZkZ3VnRUszaFMyeHBFSXBwOXhpVmVCZWtzbjhlYzVUUDlvcVduY1BrUDhtMUJuMVBlUzR1OXM2UEpWaGtEQk5PX0FFcVR4cE0xdGduNklQOWhpZ2tnc1VVaVJMcXBvT0l2X1JmZw?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "8cdfce646527",
-   "title": "Amazon lancia un'intera sezione dedicata ai gadget di Avengers Doomsday",
-   "summary": "",
-   "published": "2026-12-20T18:49:00.000Z",
-   "updated": "2026-12-20T18:49:00.000Z",
-   "firstSeen": "2026-12-20T19:41:47.627Z",
-   "source": "Everyeye.it",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWtvekd6enNqN19HZlJuZ3d1czg2dVpBazZZTXhhcHdmSHRIaEUxWHJGWFllM1RQdmhUd2ZkVGFiWHlHczRHazhZY2tzVG9hZE9rZkdBSTlHMkUyQzhWTVd3TjVxN0NlTTRKLTcyNjZDVGp1bm00NFB5cW9FTnFuX1BwMGp6M3AyanhlQlMtMkl5SjFLSEdyTjVMVDhWS3NoMWl0Y2NDcHFOdw?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWtvekd6enNqN19HZlJuZ3d1czg2dVpBazZZTXhhcHdmSHRIaEUxWHJGWFllM1RQdmhUd2ZkVGFiWHlHczRHazhZY2tzVG9hZE9rZkdBSTlHMkUyQzhWTVd3TjVxN0NlTTRKLTcyNjZDVGp1bm00NFB5cW9FTnFuX1BwMGp6M3AyanhlQlMtMkl5SjFLSEdyTjVMVDhWS3NoMWl0Y2NDcHFOdw?oc=5"
-    }
-   ],
-   "_k": [
-    "8cdfce646527"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye.it",
-     "domain": "everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWtvekd6enNqN19HZlJuZ3d1czg2dVpBazZZTXhhcHdmSHRIaEUxWHJGWFllM1RQdmhUd2ZkVGFiWHlHczRHazhZY2tzVG9hZE9rZkdBSTlHMkUyQzhWTVd3TjVxN0NlTTRKLTcyNjZDVGp1bm00NFB5cW9FTnFuX1BwMGp6M3AyanhlQlMtMkl5SjFLSEdyTjVMVDhWS3NoMWl0Y2NDcHFOdw?oc=5",
-     "tier": 55
-    }
-   ]
   }
  ],
  "status": [
@@ -6202,13 +6202,13 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 96
+   "kept": 97
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 79,
-   "kept": 61
+   "read": 80,
+   "kept": 62
   },
   {
    "name": "Google News IT",
@@ -6230,7 +6230,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
@@ -6242,7 +6242,7 @@
    "name": "Variety",
    "ok": true,
    "read": 10,
-   "kept": 4
+   "kept": 3
   }
  ]
 }
