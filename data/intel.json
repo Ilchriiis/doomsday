@@ -1,6 +1,75 @@
 {
- "generatedAt": "2026-12-22T03:53:11.336Z",
+ "generatedAt": "2026-12-22T04:54:34.404Z",
  "items": [
+  {
+   "id": "db5ab42f3a52",
+   "title": "James Marsden Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’ Movie",
+   "summary": "",
+   "published": "2026-12-18T17:12:30.000Z",
+   "updated": "2026-12-22T03:56:50.000Z",
+   "firstSeen": "2026-12-22T04:54:34.404Z",
+   "source": "IMDb",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYRkp5OVh6Q2diUVphRndRU2lsTlQzQzhDMDhNNTBtY2p3NzJtUWo2TXVjMmYwUHdqMWkzTEg2d2RhZkROb2ZjSlQ1UGpMQ0xIQlBkbTVDTV9PLXEyc09xYlN3MXNUU0U?oc=5",
+   "label": "LEAK",
+   "score": 41,
+   "sourcesCount": 4,
+   "sources": [
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XTjNHVnl0cHdpdFJaQWNwYXhnOFVzSHJiTU1fcjh4anJnN1dZRDFHRXNXdmVyZUxDUS10WmxXLWYwNXBQWUc1WUkybVVJUk1USGo3TmVSdlVxUm1oblYwUWRn?oc=5"
+    },
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYRkp5OVh6Q2diUVphRndRU2lsTlQzQzhDMDhNNTBtY2p3NzJtUWo2TXVjMmYwUHdqMWkzTEg2d2RhZkROb2ZjSlQ1UGpMQ0xIQlBkbTVDTV9PLXEyc09xYlN3MXNUU0U?oc=5"
+    },
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvbzJzV0JqNXdPZnZYdm9VeGlWQnhNTUh0RWtGZEZsNkdLSzhjUjVUYjllUDVfZ3NhZ1VKY01SOE5CQ0g1R0xVbWU5bTNJLUQxd1drWW55bUg0QVRidzVuWDAzeWhxc0lfSGc?oc=5"
+    },
+    {
+     "name": "www.wtyefm.com",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNODZBODhKNDNhMEhrTEIyM2hDX1EyZEVmcXZJMDluY0RBUld4TU9GX3dBc0gtcTRWdWlGRFl3c21PNE1mdzdYdHNBMEFNdjhNTElQa3RJeGp2RTV1QjJkUXIzeUkyWmxsazZ0Y2l6TVplTEtNUlkzN3hxNXhEZGt4OEtSTEt1dXVfekpYQzllT2VuVWFBNlV3LS1kbEJqYmx4MU91SFZ0Tkx1OGF5dUwxSVVybzZZbDhUODIzRW15LWlyRmgyNUltUmhjaTVBd2VWd1VyVVhVSURZdC1BRHFTdXdhU09kekdNOUk4MGNn?oc=5"
+    }
+   ],
+   "_k": [
+    "db5ab42f3a52"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": true,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XTjNHVnl0cHdpdFJaQWNwYXhnOFVzSHJiTU1fcjh4anJnN1dZRDFHRXNXdmVyZUxDUS10WmxXLWYwNXBQWUc1WUkybVVJUk1USGo3TmVSdlVxUm1oblYwUWRn?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYRkp5OVh6Q2diUVphRndRU2lsTlQzQzhDMDhNNTBtY2p3NzJtUWo2TXVjMmYwUHdqMWkzTEg2d2RhZkROb2ZjSlQ1UGpMQ0xIQlBkbTVDTV9PLXEyc09xYlN3MXNUU0U?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvbzJzV0JqNXdPZnZYdm9VeGlWQnhNTUh0RWtGZEZsNkdLSzhjUjVUYjllUDVfZ3NhZ1VKY01SOE5CQ0g1R0xVbWU5bTNJLUQxd1drWW55bUg0QVRidzVuWDAzeWhxc0lfSGc?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "www.wtyefm.com",
+     "domain": "wtyefm.com",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNODZBODhKNDNhMEhrTEIyM2hDX1EyZEVmcXZJMDluY0RBUld4TU9GX3dBc0gtcTRWdWlGRFl3c21PNE1mdzdYdHNBMEFNdjhNTElQa3RJeGp2RTV1QjJkUXIzeUkyWmxsazZ0Y2l6TVplTEtNUlkzN3hxNXhEZGt4OEtSTEt1dXVfekpYQzllT2VuVWFBNlV3LS1kbEJqYmx4MU91SFZ0Tkx1OGF5dUwxSVVybzZZbDhUODIzRW15LWlyRmgyNUltUmhjaTVBd2VWd1VyVVhVSURZdC1BRHFTdXdhU09kekdNOUk4MGNn?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "ae507255a00a",
    "title": "12 Best Avengers: Doomsday Moments That Prove It's Better Than Its 39% Rotten Tomatoes Score, Ranked",
@@ -6081,45 +6150,6 @@
      "tier": 60
     }
    ]
-  },
-  {
-   "id": "5ea1c4981841",
-   "title": "‘Avengers: Doomsday’ Review: Marvel’s Multiverse Pageant",
-   "summary": "",
-   "published": "2026-12-15T23:00:00.000Z",
-   "updated": "2026-12-20T00:59:53.000Z",
-   "firstSeen": "2026-12-20T02:43:45.507Z",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUldkUW01bjRfeWptR1IzcHZXNXBDbmVsTldfeTB1Z2FIVG5Qc1BVRC1iS0d2QTNWOG95RFV5T2w1aFNoVm5rSEhHeWNvUTVOUTRfVktOeTZHUERXMVMyZld1dmZkZDdNUERXQ1dFS1VPRVFCV1pRbEE4cmM4UFdhQTg4bGpoV09GVVdmS3NtLVR0ZnBFa3ljMzJVTlhBZEU?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "WSJ",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUldkUW01bjRfeWptR1IzcHZXNXBDbmVsTldfeTB1Z2FIVG5Qc1BVRC1iS0d2QTNWOG95RFV5T2w1aFNoVm5rSEhHeWNvUTVOUTRfVktOeTZHUERXMVMyZld1dmZkZDdNUERXQ1dFS1VPRVFCV1pRbEE4cmM4UFdhQTg4bGpoV09GVVdmS3NtLVR0ZnBFa3ljMzJVTlhBZEU?oc=5"
-    }
-   ],
-   "_k": [
-    "5ea1c4981841"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "WSJ",
-     "domain": "wsj.com",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUldkUW01bjRfeWptR1IzcHZXNXBDbmVsTldfeTB1Z2FIVG5Qc1BVRC1iS0d2QTNWOG95RFV5T2w1aFNoVm5rSEhHeWNvUTVOUTRfVktOeTZHUERXMVMyZld1dmZkZDdNUERXQ1dFS1VPRVFCV1pRbEE4cmM4UFdhQTg4bGpoV09GVVdmS3NtLVR0ZnBFa3ljMzJVTlhBZEU?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6138,19 +6168,19 @@
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 97
+   "kept": 96
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 85,
-   "kept": 69
+   "read": 88,
+   "kept": 70
   },
   {
    "name": "Google News IT",
@@ -6161,12 +6191,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
