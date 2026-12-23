@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-23T18:27:13.067Z",
+ "generatedAt": "2026-12-23T19:26:50.067Z",
  "items": [
   {
    "id": "1a6b36fc16e0",
    "title": "Russo Brothers Officially Address a Possible Avengers: Doomsday Director’s Cut",
    "summary": "",
    "published": "2026-12-23T14:11:23.000Z",
-   "updated": "2026-12-23T18:26:17.000Z",
+   "updated": "2026-12-23T19:00:12.000Z",
    "firstSeen": "2026-12-23T15:30:57.168Z",
    "source": "Comic Book Resources",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd0ZLR3cxTzBPcHBqMkQzTDZVREE3UGRST3JZTmV4YTVhaWFPeFVVaGFOcHN0MHdOdU5DXzU4ZFExTmZTSm5PclRSeXBzOVJHQXdKR3JmZnF3TEFaUk44VjlnV09KaGpuMG05aUEzN0UxWnM4OTRvSjhIeWFwSFZFTXZIX0RqTk9UOTMwOFZpWEs0V2hlTW16V0Judw?oc=5",
@@ -37,6 +37,45 @@
      "domain": "cbr.com",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd0ZLR3cxTzBPcHBqMkQzTDZVREE3UGRST3JZTmV4YTVhaWFPeFVVaGFOcHN0MHdOdU5DXzU4ZFExTmZTSm5PclRSeXBzOVJHQXdKR3JmZnF3TEFaUk44VjlnV09KaGpuMG05aUEzN0UxWnM4OTRvSjhIeWFwSFZFTXZIX0RqTk9UOTMwOFZpWEs0V2hlTW16V0Judw?oc=5",
      "tier": 55
+    }
+   ]
+  },
+  {
+   "id": "858a707e3daa",
+   "title": "‘Avengers: Doomsday’ and ‘Dune: Part 3’ Officially Break a 100-Year-Old Cinema Record",
+   "summary": "The arrivals of Marvel's Avengers: Doomsday and Denis Villeneuve's Dune: Part Three have given AMC Theatres the biggest weekend in its 106-year life.",
+   "published": "2026-12-23T18:30:12.000Z",
+   "updated": "2026-12-23T18:30:12.000Z",
+   "firstSeen": "2026-12-23T19:26:50.067Z",
+   "source": "Collider",
+   "link": "https://collider.com/avengers-doomsday-dune-part-three-amc-theatres-record/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/avengers-doomsday-dune-part-three-amc-theatres-record/"
+    }
+   ],
+   "_k": [
+    "858a707e3daa"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": true,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/avengers-doomsday-dune-part-three-amc-theatres-record/",
+     "tier": 65
     }
    ]
   },
@@ -765,6 +804,45 @@
    ]
   },
   {
+   "id": "24ca02cfc863",
+   "title": "Chris Hemsworth, il successo di Avengers: Doomsday e il legame con Thor",
+   "summary": "",
+   "published": "2026-12-23T14:52:08.000Z",
+   "updated": "2026-12-23T14:52:08.000Z",
+   "firstSeen": "2026-12-23T19:26:50.067Z",
+   "source": "MegaNerd",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00TGJyWnowcjlOMlpiYV9jMVJ4bnE0VEI5TDBfbGpRa1RlNkNjRUdySURpZmp2SFZMcHZWUGIzOGh1T0FyWnN2d21jVUxuMlBUSVZEZnBjVUhaN0Qxa21YV2s2ekZzbjJSZ002OEpCZ19mYTUwNi1iU2dBMEQ?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "MegaNerd",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00TGJyWnowcjlOMlpiYV9jMVJ4bnE0VEI5TDBfbGpRa1RlNkNjRUdySURpZmp2SFZMcHZWUGIzOGh1T0FyWnN2d21jVUxuMlBUSVZEZnBjVUhaN0Qxa21YV2s2ekZzbjJSZ002OEpCZ19mYTUwNi1iU2dBMEQ?oc=5"
+    }
+   ],
+   "_k": [
+    "24ca02cfc863"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "MegaNerd",
+     "domain": "meganerd.it",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00TGJyWnowcjlOMlpiYV9jMVJ4bnE0VEI5TDBfbGpRa1RlNkNjRUdySURpZmp2SFZMcHZWUGIzOGh1T0FyWnN2d21jVUxuMlBUSVZEZnBjVUhaN0Qxa21YV2s2ekZzbjJSZ002OEpCZ19mYTUwNi1iU2dBMEQ?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "5ea1c4981841",
    "title": "‘Avengers: Doomsday’ Review: Marvel’s Multiverse Pageant",
    "summary": "",
@@ -839,6 +917,45 @@
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-doomsday-extended-cut-plans-joe-russo-response/",
      "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "f9e8c2aa4688",
+   "title": "'Avengers: Doomsday' is here: Everything to know about the film - ABC News",
+   "summary": "",
+   "published": "2026-12-23T14:01:02.000Z",
+   "updated": "2026-12-23T14:01:02.000Z",
+   "firstSeen": "2026-12-23T19:26:50.067Z",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT0JuWWI0VDBvTkhNSzJaUlh3aXNvZWlFTmRzTVlhVVlscEtPRkotYWhvMHM1REJpNmM2LUpJZWxVSk1wZV94ZE1GYWQtSnlacjdRMTUtaTljWTJ4ZktQVnpPSHJ5dTVyQ2xyOTFfOEEtQllSTzI0U1F3QUxuNnNDVTJFTEFNd2hxTWwwalJad9IBlAFBVV95cUxNWGZodTk3ODBoMlNLTjd3X3lVNmNySWU2X2h6U2N5UUY2WElNdVFldlFUU0htSlFRdE0yYjRRLWd5QXJoUlRwZkhISkl2NlFFT3FoX0tWcW1XZjV2WlNwdHR4eWJYMW1DWXMtVXktTHlBcTRaaW1ScHZWRXVmSUFacnV2SUlDMGRnVEtIamhHZjRRVl9I?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ABC News - Breaking News, Latest News and Videos",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT0JuWWI0VDBvTkhNSzJaUlh3aXNvZWlFTmRzTVlhVVlscEtPRkotYWhvMHM1REJpNmM2LUpJZWxVSk1wZV94ZE1GYWQtSnlacjdRMTUtaTljWTJ4ZktQVnpPSHJ5dTVyQ2xyOTFfOEEtQllSTzI0U1F3QUxuNnNDVTJFTEFNd2hxTWwwalJad9IBlAFBVV95cUxNWGZodTk3ODBoMlNLTjd3X3lVNmNySWU2X2h6U2N5UUY2WElNdVFldlFUU0htSlFRdE0yYjRRLWd5QXJoUlRwZkhISkl2NlFFT3FoX0tWcW1XZjV2WlNwdHR4eWJYMW1DWXMtVXktTHlBcTRaaW1ScHZWRXVmSUFacnV2SUlDMGRnVEtIamhHZjRRVl9I?oc=5"
+    }
+   ],
+   "_k": [
+    "f9e8c2aa4688"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ABC News - Breaking News, Latest News and Videos",
+     "domain": "abcnews.com",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT0JuWWI0VDBvTkhNSzJaUlh3aXNvZWlFTmRzTVlhVVlscEtPRkotYWhvMHM1REJpNmM2LUpJZWxVSk1wZV94ZE1GYWQtSnlacjdRMTUtaTljWTJ4ZktQVnpPSHJ5dTVyQ2xyOTFfOEEtQllSTzI0U1F3QUxuNnNDVTJFTEFNd2hxTWwwalJad9IBlAFBVV95cUxNWGZodTk3ODBoMlNLTjd3X3lVNmNySWU2X2h6U2N5UUY2WElNdVFldlFUU0htSlFRdE0yYjRRLWd5QXJoUlRwZkhISkl2NlFFT3FoX0tWcW1XZjV2WlNwdHR4eWJYMW1DWXMtVXktTHlBcTRaaW1ScHZWRXVmSUFacnV2SUlDMGRnVEtIamhHZjRRVl9I?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -6120,123 +6237,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "b06d879a5424",
-   "title": "Avengers: Doomsday - La croce e la delizia della serialità :-)",
-   "summary": "",
-   "published": "2026-12-21T17:05:26.000Z",
-   "updated": "2026-12-21T17:05:26.000Z",
-   "firstSeen": "2026-12-21T18:08:37.558Z",
-   "source": "Serial Minds",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUkN0bkM3UWhoMGZuN3hsOFJRUEdvU0M2cS1jQ1Z5ZjI4UVpJRTRZRlZnOHQ4ZklkVzZKaGwyS05jSVp4TXBPQ0VYb3ZTMHlBVHh4WFcwZjBKRzdkMDZCT3NWY0k0UnJIZ05FZzZDdGxiMjBsU190U0VuTE9BRTNUd2NiUXI0MURJLVhSX19TS2tYZw?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Serial Minds",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUkN0bkM3UWhoMGZuN3hsOFJRUEdvU0M2cS1jQ1Z5ZjI4UVpJRTRZRlZnOHQ4ZklkVzZKaGwyS05jSVp4TXBPQ0VYb3ZTMHlBVHh4WFcwZjBKRzdkMDZCT3NWY0k0UnJIZ05FZzZDdGxiMjBsU190U0VuTE9BRTNUd2NiUXI0MURJLVhSX19TS2tYZw?oc=5"
-    }
-   ],
-   "_k": [
-    "b06d879a5424"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Serial Minds",
-     "domain": "serialminds.com",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUkN0bkM3UWhoMGZuN3hsOFJRUEdvU0M2cS1jQ1Z5ZjI4UVpJRTRZRlZnOHQ4ZklkVzZKaGwyS05jSVp4TXBPQ0VYb3ZTMHlBVHh4WFcwZjBKRzdkMDZCT3NWY0k0UnJIZ05FZzZDdGxiMjBsU190U0VuTE9BRTNUd2NiUXI0MURJLVhSX19TS2tYZw?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "b64e727ee716",
-   "title": "Avengers Doomsday – Recensione di una delusione",
-   "summary": "",
-   "published": "2026-12-21T17:00:00.000Z",
-   "updated": "2026-12-21T17:00:00.000Z",
-   "firstSeen": "2026-12-21T19:20:14.656Z",
-   "source": "SpaceNerd.it",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOODNNbTJRaFNMTEhmR01mcDF3TEFKMHc1dWwyR2ZrVTV3bmo1VmV4cWx0aHhRS1pDQV9kOUFYYVgwYW1PMnNUamx2VFZIZjlKQ1o3Ym5QQU1BLWRkcElVYWk3TzBpTXZ5UWh5ZnQtUWpzNThIV1otU3dHZVBVczc3Ng?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "SpaceNerd.it",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOODNNbTJRaFNMTEhmR01mcDF3TEFKMHc1dWwyR2ZrVTV3bmo1VmV4cWx0aHhRS1pDQV9kOUFYYVgwYW1PMnNUamx2VFZIZjlKQ1o3Ym5QQU1BLWRkcElVYWk3TzBpTXZ5UWh5ZnQtUWpzNThIV1otU3dHZVBVczc3Ng?oc=5"
-    }
-   ],
-   "_k": [
-    "b64e727ee716"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "SpaceNerd.it",
-     "domain": "spacenerd.it",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOODNNbTJRaFNMTEhmR01mcDF3TEFKMHc1dWwyR2ZrVTV3bmo1VmV4cWx0aHhRS1pDQV9kOUFYYVgwYW1PMnNUamx2VFZIZjlKQ1o3Ym5QQU1BLWRkcElVYWk3TzBpTXZ5UWh5ZnQtUWpzNThIV1otU3dHZVBVczc3Ng?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "211234622640",
-   "title": "Avengers: Doomsday, spunta una teoria su Ant-Man che potrebbe cambiare tutto",
-   "summary": "",
-   "published": "2026-12-21T16:39:00.000Z",
-   "updated": "2026-12-21T16:39:00.000Z",
-   "firstSeen": "2026-12-22T11:10:32.689Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX1JrTUlsWjZxRXhZNG9XbzVaNnhSRHZ4V1VpNXVNczFJZ3VoZi1vSVFpV3JneGE5MGw3Szk5Y1kyRkk0WVNQczllSnFsUHNJUkljUFd0QkFrYWd6dHZ5Ni1CV2tKaFROWTRoakdSY1RJdTJHQTdqV3U5MF9EZXJmZlFvQ3FhVUNiNG5qVm1tY3FGazlNWnV4RUNGaXVCVGxoeEFV?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX1JrTUlsWjZxRXhZNG9XbzVaNnhSRHZ4V1VpNXVNczFJZ3VoZi1vSVFpV3JneGE5MGw3Szk5Y1kyRkk0WVNQczllSnFsUHNJUkljUFd0QkFrYWd6dHZ5Ni1CV2tKaFROWTRoakdSY1RJdTJHQTdqV3U5MF9EZXJmZlFvQ3FhVUNiNG5qVm1tY3FGazlNWnV4RUNGaXVCVGxoeEFV?oc=5"
-    }
-   ],
-   "_k": [
-    "211234622640"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX1JrTUlsWjZxRXhZNG9XbzVaNnhSRHZ4V1VpNXVNczFJZ3VoZi1vSVFpV3JneGE5MGw3Szk5Y1kyRkk0WVNQczllSnFsUHNJUkljUFd0QkFrYWd6dHZ5Ni1CV2tKaFROWTRoakdSY1RJdTJHQTdqV3U5MF9EZXJmZlFvQ3FhVUNiNG5qVm1tY3FGazlNWnV4RUNGaXVCVGxoeEFV?oc=5",
-     "tier": 55
-    }
-   ]
   }
  ],
  "status": [
@@ -6249,7 +6249,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Deadline",
@@ -6266,8 +6266,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 67,
-   "kept": 47
+   "read": 66,
+   "kept": 46
   },
   {
    "name": "Google News IT",
@@ -6301,7 +6301,7 @@
    "name": "Variety",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   }
  ]
 }
