@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-23T10:51:11.765Z",
+ "generatedAt": "2026-12-23T11:46:25.065Z",
  "items": [
+  {
+   "id": "8e05fab628dc",
+   "title": "Disney+ Officially Launches Must-Watch Marvel Miniseries Following ‘Avengers: Doomsday’",
+   "summary": "There is a lot of information about Marvel's biggest characters, and a new series called Marvel Recap explores their comic histories.",
+   "published": "2026-12-23T11:30:12.000Z",
+   "updated": "2026-12-23T11:30:12.000Z",
+   "firstSeen": "2026-12-23T11:46:25.065Z",
+   "source": "Collider",
+   "link": "https://collider.com/avengers-doomsday-marvel-recap-series-disney-plus/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/avengers-doomsday-marvel-recap-series-disney-plus/"
+    }
+   ],
+   "_k": [
+    "8e05fab628dc"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": true,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/avengers-doomsday-marvel-recap-series-disney-plus/",
+     "tier": 65
+    }
+   ]
+  },
   {
    "id": "04559499e1ff",
    "title": "Con Avengers: Doomsday torna in scena lo spettatore-performer",
@@ -257,11 +296,15 @@
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVXhRVWswUUhCSU8yZGNwclMtWG1hdWtFV3QtX1lPUmRWVGhTQXl0YVdEYlFsY1ZoVE5DazV3c2w5d0hpYlVtY2RSaE1jSmQ1RjdJSElXdXVvNG90bWNkTTBCSWhiX21ZN1EtZHJtZ3R6MmYyRDlsUUtsVUZHLW9hMFRTUlVpTDRfSkltM2N5OW1feDF5SWtuWmw3ZWhUa2NkZW9ZX1FVLTVrUS1zZEFQZ1RuVVVwWklrTDQzMDBqblY?oc=5",
    "label": "RUMOR",
    "score": 35,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "Comune di Venezia.",
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVXhRVWswUUhCSU8yZGNwclMtWG1hdWtFV3QtX1lPUmRWVGhTQXl0YVdEYlFsY1ZoVE5DazV3c2w5d0hpYlVtY2RSaE1jSmQ1RjdJSElXdXVvNG90bWNkTTBCSWhiX21ZN1EtZHJtZ3R6MmYyRDlsUUtsVUZHLW9hMFRTUlVpTDRfSkltM2N5OW1feDF5SWtuWmw3ZWhUa2NkZW9ZX1FVLTVrUS1zZEFQZ1RuVVVwWklrTDQzMDBqblY?oc=5"
+    },
+    {
+     "name": "Comune di Venezia.",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSHdlOUJ5NGMwUV80VDh0MFRCUGJ4ZWRILXNjWk1iSFRLaEdYOTVtVGVKNVlVOFlMYkZxRzNDd0wxUFlmWVRXM2EtSjBsZVg2UWZESk9RMzY2X1ByT0o4UEhndkh3TlJvUHN2bXk0SUFMM2FmMkpsQTBlMWNKbC0wWEZoQkFNVFFwX0xNbjBEdVhfblVhcHdSWW5iQW8tRDU3Rk5uR3kzVlJjeWFPdGRvQm1HeW1sNHlTWmFfTkY2akloR0Z5X0pTTjZUNHdWQQ?oc=5"
     }
    ],
    "_k": [
@@ -281,6 +324,51 @@
      "name": "Comune di Venezia.",
      "domain": "live.comune.venezia.it",
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVXhRVWswUUhCSU8yZGNwclMtWG1hdWtFV3QtX1lPUmRWVGhTQXl0YVdEYlFsY1ZoVE5DazV3c2w5d0hpYlVtY2RSaE1jSmQ1RjdJSElXdXVvNG90bWNkTTBCSWhiX21ZN1EtZHJtZ3R6MmYyRDlsUUtsVUZHLW9hMFRTUlVpTDRfSkltM2N5OW1feDF5SWtuWmw3ZWhUa2NkZW9ZX1FVLTVrUS1zZEFQZ1RuVVVwWklrTDQzMDBqblY?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Comune di Venezia.",
+     "domain": "live.comune.venezia.it",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSHdlOUJ5NGMwUV80VDh0MFRCUGJ4ZWRILXNjWk1iSFRLaEdYOTVtVGVKNVlVOFlMYkZxRzNDd0wxUFlmWVRXM2EtSjBsZVg2UWZESk9RMzY2X1ByT0o4UEhndkh3TlJvUHN2bXk0SUFMM2FmMkpsQTBlMWNKbC0wWEZoQkFNVFFwX0xNbjBEdVhfblVhcHdSWW5iQW8tRDU3Rk5uR3kzVlJjeWFPdGRvQm1HeW1sNHlTWmFfTkY2akloR0Z5X0pTTjZUNHdWQQ?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "4c298b3c0d4e",
+   "title": "Avengers: Doomsday ha staccato 2 milioni di biglietti in 7 giorni - Il box office di martedì 22 dicembre",
+   "summary": "",
+   "published": "2026-12-23T07:25:54.000Z",
+   "updated": "2026-12-23T07:25:54.000Z",
+   "firstSeen": "2026-12-23T11:46:25.065Z",
+   "source": "CineGuru",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTk9za2V1TGdSb1A5bFRPT3QtczlmT1RtNEtGMVo2eS1aN1htU3BLdVdhYVducXpReFA1VWI0c2lCdWphM05paWpUSG90SlBHQTBWWGdrcVl0SXBvOHFfaGEtWmFoU3NpMHJvQnR0Z29OOWwwYTZacEJmU3YzV1k1cC1vZ2tVY1FIYnpEMnllRTNYaFJ2cmp2TjNUQVZmNjNKZ2JNVWZhR0dxSTBMcF9yYTl0bG1wVHZybWJUQ1hwSzU2Ry1x0gHKAUFVX3lxTE0zTndTNjZTMGw1Q2RMdVMtYzVrem9rc1d0XzZyaHgxbnpCaGlVdm5KRmZYeDMxeXlZRDlMdi02aVllMmluLVVTTkNkREZoX1dwNHZtVnNaWHV5Nno0WGVLd3ctYVNUckRpVzFacEFZb29Cb21XWjktRGhudF8tUDU1VFpIZjNBUkZUMHpXMjRWUEFCeV8yeHA2azJLcVVVd3BYOWRrNnBmd2stUEJKRUZhOFBVNW9xYTZXcE1hM1NseEl2dTdEMHZVeVE?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "CineGuru",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTk9za2V1TGdSb1A5bFRPT3QtczlmT1RtNEtGMVo2eS1aN1htU3BLdVdhYVducXpReFA1VWI0c2lCdWphM05paWpUSG90SlBHQTBWWGdrcVl0SXBvOHFfaGEtWmFoU3NpMHJvQnR0Z29OOWwwYTZacEJmU3YzV1k1cC1vZ2tVY1FIYnpEMnllRTNYaFJ2cmp2TjNUQVZmNjNKZ2JNVWZhR0dxSTBMcF9yYTl0bG1wVHZybWJUQ1hwSzU2Ry1x0gHKAUFVX3lxTE0zTndTNjZTMGw1Q2RMdVMtYzVrem9rc1d0XzZyaHgxbnpCaGlVdm5KRmZYeDMxeXlZRDlMdi02aVllMmluLVVTTkNkREZoX1dwNHZtVnNaWHV5Nno0WGVLd3ctYVNUckRpVzFacEFZb29Cb21XWjktRGhudF8tUDU1VFpIZjNBUkZUMHpXMjRWUEFCeV8yeHA2azJLcVVVd3BYOWRrNnBmd2stUEJKRUZhOFBVNW9xYTZXcE1hM1NseEl2dTdEMHZVeVE?oc=5"
+    }
+   ],
+   "_k": [
+    "4c298b3c0d4e"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "CineGuru",
+     "domain": "cineguru.it",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTk9za2V1TGdSb1A5bFRPT3QtczlmT1RtNEtGMVo2eS1aN1htU3BLdVdhYVducXpReFA1VWI0c2lCdWphM05paWpUSG90SlBHQTBWWGdrcVl0SXBvOHFfaGEtWmFoU3NpMHJvQnR0Z29OOWwwYTZacEJmU3YzV1k1cC1vZ2tVY1FIYnpEMnllRTNYaFJ2cmp2TjNUQVZmNjNKZ2JNVWZhR0dxSTBMcF9yYTl0bG1wVHZybWJUQ1hwSzU2Ry1x0gHKAUFVX3lxTE0zTndTNjZTMGw1Q2RMdVMtYzVrem9rc1d0XzZyaHgxbnpCaGlVdm5KRmZYeDMxeXlZRDlMdi02aVllMmluLVVTTkNkREZoX1dwNHZtVnNaWHV5Nno0WGVLd3ctYVNUckRpVzFacEFZb29Cb21XWjktRGhudF8tUDU1VFpIZjNBUkZUMHpXMjRWUEFCeV8yeHA2azJLcVVVd3BYOWRrNnBmd2stUEJKRUZhOFBVNW9xYTZXcE1hM1NseEl2dTdEMHZVeVE?oc=5",
      "tier": 50
     }
    ]
@@ -6191,84 +6279,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "063e99365f73",
-   "title": "Avengers: Doomsday, una versione estesa al cinema? - F1-News.eu",
-   "summary": "",
-   "published": "2026-12-21T11:15:31.000Z",
-   "updated": "2026-12-21T11:15:31.000Z",
-   "firstSeen": "2026-12-21T21:44:26.203Z",
-   "source": "F1-News.eu",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOODFqM1ZxOWJraEFfbjV0dVhHbk0yZDlXVTQyQUxuUUVZQnVfWTRod3h0d1YzZFI0QnVrLTFUU0FfYUhaSFNZaTRRclJWWlYwcnQ0bi1kd2tNS0IzVjNmXzhfQ01NZ280T1FaWDBvVzNmTDluZkVmazdtVlBfX3VtM1VabFRmQlkyMm1FT3dQNmM5Zw?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "F1-News.eu",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOODFqM1ZxOWJraEFfbjV0dVhHbk0yZDlXVTQyQUxuUUVZQnVfWTRod3h0d1YzZFI0QnVrLTFUU0FfYUhaSFNZaTRRclJWWlYwcnQ0bi1kd2tNS0IzVjNmXzhfQ01NZ280T1FaWDBvVzNmTDluZkVmazdtVlBfX3VtM1VabFRmQlkyMm1FT3dQNmM5Zw?oc=5"
-    }
-   ],
-   "_k": [
-    "063e99365f73"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "F1-News.eu",
-     "domain": "f1-news.eu",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOODFqM1ZxOWJraEFfbjV0dVhHbk0yZDlXVTQyQUxuUUVZQnVfWTRod3h0d1YzZFI0QnVrLTFUU0FfYUhaSFNZaTRRclJWWlYwcnQ0bi1kd2tNS0IzVjNmXzhfQ01NZ280T1FaWDBvVzNmTDluZkVmazdtVlBfX3VtM1VabFRmQlkyMm1FT3dQNmM5Zw?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "0912a4f92359",
-   "title": "'Avengers: Doomsday' Just Set Up 7 Unexpected 'Secret Wars' Mysteries",
-   "summary": "Avengers: Doomsday is packed to the brim with many game-changing moments that set up plenty of mysteries for the upcoming Secret Wars movie.",
-   "published": "2026-12-21T11:11:12.000Z",
-   "updated": "2026-12-21T11:11:12.000Z",
-   "firstSeen": "2026-12-21T11:31:43.710Z",
-   "source": "Collider",
-   "link": "https://collider.com/avengers-doomsday-secret-wars-mysteries/",
-   "label": "RUMOR",
-   "score": 46,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/avengers-doomsday-secret-wars-mysteries/"
-    }
-   ],
-   "_k": [
-    "0912a4f92359"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/avengers-doomsday-secret-wars-mysteries/",
-     "tier": 65
-    }
-   ]
   }
  ],
  "status": [
@@ -6281,7 +6291,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Deadline",
@@ -6298,8 +6308,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 78,
-   "kept": 58
+   "read": 76,
+   "kept": 56
   },
   {
    "name": "Google News IT",
