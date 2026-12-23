@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T03:32:36.279Z",
+ "generatedAt": "2026-12-23T04:35:57.849Z",
  "items": [
   {
    "id": "796b66787e1a",
@@ -321,6 +321,45 @@
      "name": "Forbes",
      "domain": "forbes.com",
      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXJlaHczX2pjLXRVRG5GdW5mQlJuWllnMENHVjJGTDdxdjJzUnU0OVRoNXpBa1JSd2lGcGpxbG5kcUhGM1JBWExDbldCM3NONFI3QkFuQVk3bXhGNHJQTVNQcjVfekNmVmlUdjZ0ajRCVy1sZXByUjJqbnZzLW5VSnczVUZuVDc2V0kyejZjS0ZOckJYZFVRYTBCZV96cDZwTEpncm5BelNjUzZ3MC14TWhQQUh5LXlhZUF6OG0zYWNDX0Q1d0s4Q19yQUI?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "cb85be3a2689",
+   "title": "'Avengers: Doomsday' ending explained: Yes, the MCU really just did that",
+   "summary": "",
+   "published": "2026-12-22T00:44:51.000Z",
+   "updated": "2026-12-23T00:51:01.000Z",
+   "firstSeen": "2026-12-22T02:56:09.902Z",
+   "source": "Mashable",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1sbTV4ZGpZTWhaX0s1bDBJMDRPQ2J1WEppbmNaYl9VSDAxOVh2Wi15TWR1NUlOeFBOLVlDMEZ3N3dkNnpUNnpYNFM0SHhsZWdXX3ZLRWRTMFg1ZGdTUG9BX1VPalNCYzNseGQydWw4QTRkc2tEWmRiT1hMWTdUdFAzeG0tRTA?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Mashable",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1sbTV4ZGpZTWhaX0s1bDBJMDRPQ2J1WEppbmNaYl9VSDAxOVh2Wi15TWR1NUlOeFBOLVlDMEZ3N3dkNnpUNnpYNFM0SHhsZWdXX3ZLRWRTMFg1ZGdTUG9BX1VPalNCYzNseGQydWw4QTRkc2tEWmRiT1hMWTdUdFAzeG0tRTA?oc=5"
+    }
+   ],
+   "_k": [
+    "cb85be3a2689"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Mashable",
+     "domain": "mashable.com",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1sbTV4ZGpZTWhaX0s1bDBJMDRPQ2J1WEppbmNaYl9VSDAxOVh2Wi15TWR1NUlOeFBOLVlDMEZ3N3dkNnpUNnpYNFM0SHhsZWdXX3ZLRWRTMFg1ZGdTUG9BX1VPalNCYzNseGQydWw4QTRkc2tEWmRiT1hMWTdUdFAzeG0tRTA?oc=5",
      "tier": 50
     }
    ]
@@ -816,6 +855,45 @@
    ]
   },
   {
+   "id": "e6c87a731427",
+   "title": "Avengers: Doomsday was a mess, but what was its biggest wasted opportunity?",
+   "summary": "",
+   "published": "2026-12-22T20:06:02.000Z",
+   "updated": "2026-12-22T20:06:02.000Z",
+   "firstSeen": "2026-12-23T04:35:57.849Z",
+   "source": "A.V. Club",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVG9jR2RTMmZaaS1fcEl6YmljdEhIQ0xfNnB6OFlhdFB1SWZmMFN6dHBSZnB5clFZTTBtcHNQTGxtU25POTREaFNWQUJ2SVpORzJDZElsZzlyQmJvSDYySF9xY0xralNycGVLd3VUVVlGNUdfbnFmRGtGUWpxLW9TSmJR?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "A.V. Club",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVG9jR2RTMmZaaS1fcEl6YmljdEhIQ0xfNnB6OFlhdFB1SWZmMFN6dHBSZnB5clFZTTBtcHNQTGxtU25POTREaFNWQUJ2SVpORzJDZElsZzlyQmJvSDYySF9xY0xralNycGVLd3VUVVlGNUdfbnFmRGtGUWpxLW9TSmJR?oc=5"
+    }
+   ],
+   "_k": [
+    "e6c87a731427"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "A.V. Club",
+     "domain": "avclub.com",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVG9jR2RTMmZaaS1fcEl6YmljdEhIQ0xfNnB6OFlhdFB1SWZmMFN6dHBSZnB5clFZTTBtcHNQTGxtU25POTREaFNWQUJ2SVpORzJDZElsZzlyQmJvSDYySF9xY0xralNycGVLd3VUVVlGNUdfbnFmRGtGUWpxLW9TSmJR?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "8012379b4f57",
    "title": "I’d Never Seen an ‘Avengers’ Movie. So I Started With ‘Doomsday’",
    "summary": "SPOILER ALERT: This story contains spoilers for “Avengers: Doomsday,” now playing in theaters. There are 38 movies, plus a dozen or so TV shows, that lead up to “Avengers: Doomsday.” But what if you ignored all that and went in (relatively) blind? Could you still enjoy it? The Ru",
@@ -901,6 +979,45 @@
      "domain": "collider.com",
      "link": "https://collider.com/friday-the-13th-reboot-jason-casting-avengers-doomsday/",
      "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "6f343b5baaab",
+   "title": "All the Money in the Multiverse Can’t Fix the VFX in ‘Avengers: Doomsday’",
+   "summary": "",
+   "published": "2026-12-22T18:23:23.000Z",
+   "updated": "2026-12-22T18:23:23.000Z",
+   "firstSeen": "2026-12-23T04:35:57.849Z",
+   "source": "IndieWire",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV0Vmd3ptYUFSZ1dFRmpJd2I5d3hTVFpyOVVOOUk2cW9FU21xT1hsUnJqeE1vVEdSbF9oN29qTmhkYkxrb2R5WWhFRUJHZnM0WWZkRmtVYUFxMmluYVNMSHVPMWNaS2JkZlphRThMSlNPQ0hDV1BDLWRmMVh5RnU5ZGg5dXpHR2YxN1YyWC0yNi02bENMUGc?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "IndieWire",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV0Vmd3ptYUFSZ1dFRmpJd2I5d3hTVFpyOVVOOUk2cW9FU21xT1hsUnJqeE1vVEdSbF9oN29qTmhkYkxrb2R5WWhFRUJHZnM0WWZkRmtVYUFxMmluYVNMSHVPMWNaS2JkZlphRThMSlNPQ0hDV1BDLWRmMVh5RnU5ZGg5dXpHR2YxN1YyWC0yNi02bENMUGc?oc=5"
+    }
+   ],
+   "_k": [
+    "6f343b5baaab"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "IndieWire",
+     "domain": "indiewire.com",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV0Vmd3ptYUFSZ1dFRmpJd2I5d3hTVFpyOVVOOUk2cW9FU21xT1hsUnJqeE1vVEdSbF9oN29qTmhkYkxrb2R5WWhFRUJHZnM0WWZkRmtVYUFxMmluYVNMSHVPMWNaS2JkZlphRThMSlNPQ0hDV1BDLWRmMVh5RnU5ZGg5dXpHR2YxN1YyWC0yNi02bENMUGc?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -2715,45 +2832,6 @@
    ]
   },
   {
-   "id": "cb85be3a2689",
-   "title": "'Avengers: Doomsday' ending explained: Yes, the MCU really just did that",
-   "summary": "",
-   "published": "2026-12-22T00:44:51.000Z",
-   "updated": "2026-12-22T03:45:20.000Z",
-   "firstSeen": "2026-12-22T02:56:09.902Z",
-   "source": "Mashable",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1sbTV4ZGpZTWhaX0s1bDBJMDRPQ2J1WEppbmNaYl9VSDAxOVh2Wi15TWR1NUlOeFBOLVlDMEZ3N3dkNnpUNnpYNFM0SHhsZWdXX3ZLRWRTMFg1ZGdTUG9BX1VPalNCYzNseGQydWw4QTRkc2tEWmRiT1hMWTdUdFAzeG0tRTA?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Mashable",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1sbTV4ZGpZTWhaX0s1bDBJMDRPQ2J1WEppbmNaYl9VSDAxOVh2Wi15TWR1NUlOeFBOLVlDMEZ3N3dkNnpUNnpYNFM0SHhsZWdXX3ZLRWRTMFg1ZGdTUG9BX1VPalNCYzNseGQydWw4QTRkc2tEWmRiT1hMWTdUdFAzeG0tRTA?oc=5"
-    }
-   ],
-   "_k": [
-    "cb85be3a2689"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Mashable",
-     "domain": "mashable.com",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMC1sbTV4ZGpZTWhaX0s1bDBJMDRPQ2J1WEppbmNaYl9VSDAxOVh2Wi15TWR1NUlOeFBOLVlDMEZ3N3dkNnpUNnpYNFM0SHhsZWdXX3ZLRWRTMFg1ZGdTUG9BX1VPalNCYzNseGQydWw4QTRkc2tEWmRiT1hMWTdUdFAzeG0tRTA?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
    "id": "ae507255a00a",
    "title": "12 Best Avengers: Doomsday Moments That Prove It's Better Than Its 39% Rotten Tomatoes Score, Ranked",
    "summary": "Avengers: Doomsday has several great moments audiences absolutely loved (regardless of what the critics' score might be on Rotten Tomatoes).",
@@ -3055,6 +3133,56 @@
      "domain": "i400calci.com",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WTXlIVEJnNjFqVTVjSDJqRWw0Z2pleTJKOUhOaXhGTW44NVZQSVltZ3c1NkIxMGRLREZXMUhBdVl3SV94M2haRWFhZWZRd3JsVks3ZWpicnR2YUxLZkdCX1VRSV80ZjJrMVIxajFEUmpiSUZReWc?oc=5",
      "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "2af318f1d3fd",
+   "title": "Disney Used Legal Loophole to Avoid Disclosing ‘Avengers: Doomsday’ Cost",
+   "summary": "",
+   "published": "2026-12-21T23:43:26.000Z",
+   "updated": "2026-12-21T23:43:26.000Z",
+   "firstSeen": "2026-12-22T05:53:00.090Z",
+   "source": "TheWrap",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSHJxellFZVVYV3VZTVRZQnNsMWlCYnRFVXZsSEctRl9Icm1Hb2VVWV9FTk1NWU1tT1dzcGpIMjJmUWZ2NVhtMkt4dUdSQzV2RFNUTzhlYWlLTEpVTFptWElUYUd1ZVJ0anFfQmNGNUZEb29CTWRqb3FGSWwwYjRlYmVTYW43TzR3ZFNNZ2VSbWdOUQ?oc=5",
+   "label": "RUMOR",
+   "score": 63,
+   "sourcesCount": 2,
+   "sources": [
+    {
+     "name": "Fortune",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqNlhzTU9KN2hudzU0V2UwYWNydWhKZHBnc3huX0s0MjFERmtLcjh0bUIteXlIS1MwU2FaczYzejVPZUoxcno4YlZPUmNMY0o4V0tKdjZyYXFBVUFPcTJRRDhNLW5UakY3cl9YOExlWVVGbUJuRk1BLXM1WQ?oc=5"
+    },
+    {
+     "name": "TheWrap",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSHJxellFZVVYV3VZTVRZQnNsMWlCYnRFVXZsSEctRl9Icm1Hb2VVWV9FTk1NWU1tT1dzcGpIMjJmUWZ2NVhtMkt4dUdSQzV2RFNUTzhlYWlLTEpVTFptWElUYUd1ZVJ0anFfQmNGNUZEb29CTWRqb3FGSWwwYjRlYmVTYW43TzR3ZFNNZ2VSbWdOUQ?oc=5"
+    }
+   ],
+   "_k": [
+    "2af318f1d3fd",
+    "04d71804dbdc"
+   ],
+   "_t": 75,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Fortune",
+     "domain": "fortune.com",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqNlhzTU9KN2hudzU0V2UwYWNydWhKZHBnc3huX0s0MjFERmtLcjh0bUIteXlIS1MwU2FaczYzejVPZUoxcno4YlZPUmNMY0o4V0tKdjZyYXFBVUFPcTJRRDhNLW5UakY3cl9YOExlWVVGbUJuRk1BLXM1WQ?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "TheWrap",
+     "domain": "thewrap.com",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSHJxellFZVVYV3VZTVRZQnNsMWlCYnRFVXZsSEctRl9Icm1Hb2VVWV9FTk1NWU1tT1dzcGpIMjJmUWZ2NVhtMkt4dUdSQzV2RFNUTzhlYWlLTEpVTFptWElUYUd1ZVJ0anFfQmNGNUZEb29CTWRqb3FGSWwwYjRlYmVTYW43TzR3ZFNNZ2VSbWdOUQ?oc=5",
+     "tier": 75
     }
    ]
   },
@@ -6063,45 +6191,6 @@
    ]
   },
   {
-   "id": "2af318f1d3fd",
-   "title": "Disney uses a legal loophole to avoid disclosing the cost of making 'Avengers: Doomsday'",
-   "summary": "",
-   "published": "2026-12-21T08:11:00.000Z",
-   "updated": "2026-12-21T08:11:00.000Z",
-   "firstSeen": "2026-12-22T05:53:00.090Z",
-   "source": "Fortune",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqNlhzTU9KN2hudzU0V2UwYWNydWhKZHBnc3huX0s0MjFERmtLcjh0bUIteXlIS1MwU2FaczYzejVPZUoxcno4YlZPUmNMY0o4V0tKdjZyYXFBVUFPcTJRRDhNLW5UakY3cl9YOExlWVVGbUJuRk1BLXM1WQ?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Fortune",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqNlhzTU9KN2hudzU0V2UwYWNydWhKZHBnc3huX0s0MjFERmtLcjh0bUIteXlIS1MwU2FaczYzejVPZUoxcno4YlZPUmNMY0o4V0tKdjZyYXFBVUFPcTJRRDhNLW5UakY3cl9YOExlWVVGbUJuRk1BLXM1WQ?oc=5"
-    }
-   ],
-   "_k": [
-    "2af318f1d3fd"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Fortune",
-     "domain": "fortune.com",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqNlhzTU9KN2hudzU0V2UwYWNydWhKZHBnc3huX0s0MjFERmtLcjh0bUIteXlIS1MwU2FaczYzejVPZUoxcno4YlZPUmNMY0o4V0tKdjZyYXFBVUFPcTJRRDhNLW5UakY3cl9YOExlWVVGbUJuRk1BLXM1WQ?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
    "id": "bf20812ad396",
    "title": "We spoil 'Avengers: Doomsday’ : Pop Culture Happy Hour",
    "summary": "",
@@ -6139,95 +6228,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "6bb278bc4c1d",
-   "title": "Avengers: Doomsday. Il buio oltre la maschera",
-   "summary": "",
-   "published": "2026-12-21T07:54:51.000Z",
-   "updated": "2026-12-21T07:54:51.000Z",
-   "firstSeen": "2026-12-21T13:46:08.986Z",
-   "source": "sentireascoltare",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYklUVEJjZDJXbHBoTGZLeDVwNXV0UVIwTEc3bS1DRUlvMmRhdld2WTJUTTc5SDc4VlQ0bzFPS2NfcG8wOWxyeGxDSlEzM0NUMlh4WjJUZnhDS1RCY3FEMWRJVnQyWlpERHUzQTIyS1B4NkxfNk8xWVFXNVMtb2xDZThMRnZzaTJIU2c?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "sentireascoltare",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYklUVEJjZDJXbHBoTGZLeDVwNXV0UVIwTEc3bS1DRUlvMmRhdld2WTJUTTc5SDc4VlQ0bzFPS2NfcG8wOWxyeGxDSlEzM0NUMlh4WjJUZnhDS1RCY3FEMWRJVnQyWlpERHUzQTIyS1B4NkxfNk8xWVFXNVMtb2xDZThMRnZzaTJIU2c?oc=5"
-    }
-   ],
-   "_k": [
-    "6bb278bc4c1d"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "sentireascoltare",
-     "domain": "sentireascoltare.com",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYklUVEJjZDJXbHBoTGZLeDVwNXV0UVIwTEc3bS1DRUlvMmRhdld2WTJUTTc5SDc4VlQ0bzFPS2NfcG8wOWxyeGxDSlEzM0NUMlh4WjJUZnhDS1RCY3FEMWRJVnQyWlpERHUzQTIyS1B4NkxfNk8xWVFXNVMtb2xDZThMRnZzaTJIU2c?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "c7737bc02511",
-   "title": "China Box Office: ‘Avengers: Doomsday’ Storms to $119 Million Debut as ‘Dune: Part Three’ Faces Release Uncertainty",
-   "summary": "",
-   "published": "2026-12-21T07:52:00.000Z",
-   "updated": "2026-12-21T07:52:53.000Z",
-   "firstSeen": "2026-12-21T08:38:02.368Z",
-   "source": "Variety",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSklOVnBHNFdCV3UzTGl3OU5LZ200SlFlNXpEWDJrMjlZZkFuVDN6VHRBaV9YU1lqdjBtYkJCZzFraF9KR0FwbDFrX2lxV3A3TTJiU3JzTHU5V1UtdU96RVFJOEljRGZIVER2eWVodVMxZl9rVlJnM0VYbjZTeVZOQ3FnclBmYUtFaVk5RndQakQ?oc=5",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "Variety",
-     "link": "https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-1236981162/"
-    },
-    {
-     "name": "Variety",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSklOVnBHNFdCV3UzTGl3OU5LZ200SlFlNXpEWDJrMjlZZkFuVDN6VHRBaV9YU1lqdjBtYkJCZzFraF9KR0FwbDFrX2lxV3A3TTJiU3JzTHU5V1UtdU96RVFJOEljRGZIVER2eWVodVMxZl9rVlJnM0VYbjZTeVZOQ3FnclBmYUtFaVk5RndQakQ?oc=5"
-    }
-   ],
-   "_k": [
-    "c7737bc02511",
-    "d14390db9685"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-1236981162/",
-     "tier": 80
-    },
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSklOVnBHNFdCV3UzTGl3OU5LZ200SlFlNXpEWDJrMjlZZkFuVDN6VHRBaV9YU1lqdjBtYkJCZzFraF9KR0FwbDFrX2lxV3A3TTJiU3JzTHU5V1UtdU96RVFJOEljRGZIVER2eWVodVMxZl9rVlJnM0VYbjZTeVZOQ3FnclBmYUtFaVk5RndQakQ?oc=5",
-     "tier": 80
-    }
-   ]
   }
  ],
  "status": [
@@ -6240,7 +6240,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Deadline",
@@ -6252,29 +6252,29 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 95
+   "kept": 96
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 79,
+   "read": 80,
    "kept": 62
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 96
+   "kept": 95
   },
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
@@ -6292,7 +6292,7 @@
    "name": "Variety",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 1
   }
  ]
 }
