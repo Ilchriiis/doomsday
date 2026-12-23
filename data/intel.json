@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-23T17:29:44.511Z",
+ "generatedAt": "2026-12-23T18:27:13.067Z",
  "items": [
   {
    "id": "1a6b36fc16e0",
    "title": "Russo Brothers Officially Address a Possible Avengers: Doomsday Director’s Cut",
    "summary": "",
    "published": "2026-12-23T14:11:23.000Z",
-   "updated": "2026-12-23T17:28:07.000Z",
+   "updated": "2026-12-23T18:26:17.000Z",
    "firstSeen": "2026-12-23T15:30:57.168Z",
    "source": "Comic Book Resources",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd0ZLR3cxTzBPcHBqMkQzTDZVREE3UGRST3JZTmV4YTVhaWFPeFVVaGFOcHN0MHdOdU5DXzU4ZFExTmZTSm5PclRSeXBzOVJHQXdKR3JmZnF3TEFaUk44VjlnV09KaGpuMG05aUEzN0UxWnM4OTRvSjhIeWFwSFZFTXZIX0RqTk9UOTMwOFZpWEs0V2hlTW16V0Judw?oc=5",
@@ -41,25 +41,147 @@
    ]
   },
   {
+   "id": "ff5c514e8b53",
+   "title": "Florence Pugh Officially Beats Her Own Box Office Record Thanks to ‘Avengers: Doomsday’",
+   "summary": "Marvel's Avengers: Doomsday has already surpassed the entire worldwide box office haul of Denis Villeneuve's Dune: Part Two after just one weekend.",
+   "published": "2026-12-23T18:00:12.000Z",
+   "updated": "2026-12-23T18:00:12.000Z",
+   "firstSeen": "2026-12-23T18:27:13.067Z",
+   "source": "Collider",
+   "link": "https://collider.com/avengers-doomsday-box-office-overtakes-dune-part-two/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/avengers-doomsday-box-office-overtakes-dune-part-two/"
+    }
+   ],
+   "_k": [
+    "ff5c514e8b53"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": true,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/avengers-doomsday-box-office-overtakes-dune-part-two/",
+     "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "943322bc5961",
+   "title": "The 10 Most Over-the-Top Red Carpets of 2026",
+   "summary": "A look back on the wildest premieres of the year, including events for 'Toy Story 5,' 'Dune: Part Three, 'Avengers: Doomsday' and 'Ali G: Who Iz I?'",
+   "published": "2026-12-23T18:00:00.000Z",
+   "updated": "2026-12-23T18:00:00.000Z",
+   "firstSeen": "2026-12-23T18:27:13.067Z",
+   "source": "The Hollywood Reporter",
+   "link": "https://www.hollywoodreporter.com/lists/10-most-over-the-top-red-carpets-of-2026/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "link": "https://www.hollywoodreporter.com/lists/10-most-over-the-top-red-carpets-of-2026/"
+    }
+   ],
+   "_k": [
+    "943322bc5961"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "The Hollywood Reporter",
+     "domain": "hollywoodreporter.com",
+     "link": "https://www.hollywoodreporter.com/lists/10-most-over-the-top-red-carpets-of-2026/",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "19856dc45327",
+   "title": "‘Avengers: Doomsday’ ending surprise was partly Robert Downey Jr.’s idea",
+   "summary": "",
+   "published": "2026-12-23T17:30:00.000Z",
+   "updated": "2026-12-23T17:30:00.000Z",
+   "firstSeen": "2026-12-23T18:27:13.067Z",
+   "source": "Entertainment Weekly",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY1B1WGZIWFpRLUwxeUo3ZWNCSG1FNDUyU2FoSVplWUJGZnU2VEpyS1VKMlFiMURPWkRCSjBOZHBfX3ZjdnpKUGhvUTczdGVyaHhqRTZUdTAyLWc4SjhVTnUyQzlBUEJuSlVLbEx0X0YxLTVRVEVJa3Y4TURwRmxHRWtiRWZ3OFhmMXdlTG9hXzlXY216dXdzTFBxNXU?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Entertainment Weekly",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY1B1WGZIWFpRLUwxeUo3ZWNCSG1FNDUyU2FoSVplWUJGZnU2VEpyS1VKMlFiMURPWkRCSjBOZHBfX3ZjdnpKUGhvUTczdGVyaHhqRTZUdTAyLWc4SjhVTnUyQzlBUEJuSlVLbEx0X0YxLTVRVEVJa3Y4TURwRmxHRWtiRWZ3OFhmMXdlTG9hXzlXY216dXdzTFBxNXU?oc=5"
+    }
+   ],
+   "_k": [
+    "19856dc45327"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Entertainment Weekly",
+     "domain": "ew.com",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY1B1WGZIWFpRLUwxeUo3ZWNCSG1FNDUyU2FoSVplWUJGZnU2VEpyS1VKMlFiMURPWkRCSjBOZHBfX3ZjdnpKUGhvUTczdGVyaHhqRTZUdTAyLWc4SjhVTnUyQzlBUEJuSlVLbEx0X0YxLTVRVEVJa3Y4TURwRmxHRWtiRWZ3OFhmMXdlTG9hXzlXY216dXdzTFBxNXU?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "735a69c5e6b3",
    "title": "Russo Brothers Say ‘Avengers: Doomsday’ Director’s Cut Doesn’t Exist, Explain Tony Stark Variant and Tease Tom Holland in ‘Secret Wars’: ‘It Looks Like His Suit’",
-   "summary": "SPOILER ALERT: This article contains major spoilers for “Avengers: Doomsday,” now playing in theaters. Joe and Anthony Russo are officially lifting the lid on “Avengers: Doomsday” spoilers and answering some burning questions after the release of their latest record-breaking MCU ",
-   "published": "2026-12-23T16:29:55.000Z",
+   "summary": "",
+   "published": "2026-12-23T16:29:00.000Z",
    "updated": "2026-12-23T16:29:55.000Z",
    "firstSeen": "2026-12-23T16:30:41.485Z",
    "source": "Variety",
-   "link": "https://variety.com/2026/film/news/avengers-doomsday-tony-stark-tom-holland-explained-russo-bros-1236983754/",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ2FRMjRjcUd4NWcxNHZlVVVSdzROTVp5aWNTZWVlTHJRUktfTkVtdDQwa1M2VzRFazRKNDVKSGRaQkctWDNocUpqNkI4NFB3aFRKbmZ3OE9EengyMmwxNTJLRnVhNnE4NHJWLTA4OVNPd3BxbzdRSy1zRlhHak9LN05Zd0ZnMS1QZWNQbXpUNUVKYW1UaGpqMTdMWkxOaGJLbFpyajdCWVIwRnNw?oc=5",
    "label": "LEAK",
    "score": 62,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "Variety",
      "link": "https://variety.com/2026/film/news/avengers-doomsday-tony-stark-tom-holland-explained-russo-bros-1236983754/"
+    },
+    {
+     "name": "Variety",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ2FRMjRjcUd4NWcxNHZlVVVSdzROTVp5aWNTZWVlTHJRUktfTkVtdDQwa1M2VzRFazRKNDVKSGRaQkctWDNocUpqNkI4NFB3aFRKbmZ3OE9EengyMmwxNTJLRnVhNnE4NHJWLTA4OVNPd3BxbzdRSy1zRlhHak9LN05Zd0ZnMS1QZWNQbXpUNUVKYW1UaGpqMTdMWkxOaGJLbFpyajdCWVIwRnNw?oc=5"
     }
    ],
    "_k": [
-    "735a69c5e6b3"
+    "735a69c5e6b3",
+    "dc8e89bd5b02"
    ],
    "_t": 80,
    "_f": {
@@ -75,6 +197,12 @@
      "name": "Variety",
      "domain": "variety.com",
      "link": "https://variety.com/2026/film/news/avengers-doomsday-tony-stark-tom-holland-explained-russo-bros-1236983754/",
+     "tier": 80
+    },
+    {
+     "name": "Variety",
+     "domain": "variety.com",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ2FRMjRjcUd4NWcxNHZlVVVSdzROTVp5aWNTZWVlTHJRUktfTkVtdDQwa1M2VzRFazRKNDVKSGRaQkctWDNocUpqNkI4NFB3aFRKbmZ3OE9EengyMmwxNTJLRnVhNnE4NHJWLTA4OVNPd3BxbzdRSy1zRlhHak9LN05Zd0ZnMS1QZWNQbXpUNUVKYW1UaGpqMTdMWkxOaGJLbFpyajdCWVIwRnNw?oc=5",
      "tier": 80
     }
    ]
@@ -168,15 +296,20 @@
    "link": "https://collider.com/avengers-doomsday-extended-cut-runtime-russo-brothers/",
    "label": "RUMOR",
    "score": 38,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "Collider",
      "link": "https://collider.com/avengers-doomsday-extended-cut-runtime-russo-brothers/"
+    },
+    {
+     "name": "Collider",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeEJSSFV6N3pudTZZdF9kOXA5Y0xlWFZoS0RhUWhYUWdjdkI5dGRCclZQejBLdGZGRDBaRjBtT04wTzJsTFBhVWM3VlZ5cFFScWZwbV9DbHZRS2xEZ0FYSEpvbDlZRl81WDlXa3otZTFjdWRuM1VkdVJOTzU4b0ExYw?oc=5"
     }
    ],
    "_k": [
-    "d9ce2ec97785"
+    "d9ce2ec97785",
+    "5078c7e4a0ca"
    ],
    "_t": 65,
    "_f": {
@@ -192,6 +325,12 @@
      "name": "Collider",
      "domain": "collider.com",
      "link": "https://collider.com/avengers-doomsday-extended-cut-runtime-russo-brothers/",
+     "tier": 65
+    },
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeEJSSFV6N3pudTZZdF9kOXA5Y0xlWFZoS0RhUWhYUWdjdkI5dGRCclZQejBLdGZGRDBaRjBtT04wTzJsTFBhVWM3VlZ5cFFScWZwbV9DbHZRS2xEZ0FYSEpvbDlZRl81WDlXa3otZTFjdWRuM1VkdVJOTzU4b0ExYw?oc=5",
      "tier": 65
     }
    ]
@@ -1469,7 +1608,7 @@
    "id": "cb85be3a2689",
    "title": "'Avengers: Doomsday' ending explained: Yes, the MCU really just did that",
    "summary": "",
-   "published": "2026-12-22T00:44:51.000Z",
+   "published": "2026-12-18T03:04:07.000Z",
    "updated": "2026-12-23T03:52:20.000Z",
    "firstSeen": "2026-12-22T02:56:09.902Z",
    "source": "Mashable",
@@ -6098,136 +6237,6 @@
      "tier": 55
     }
    ]
-  },
-  {
-   "id": "3160bad93cc4",
-   "title": "Avengers: Doomsday, tagliate scene d'azione: i fan chiedono la versione estesa",
-   "summary": "",
-   "published": "2026-12-21T16:34:43.000Z",
-   "updated": "2026-12-21T16:34:43.000Z",
-   "firstSeen": "2026-12-23T16:30:41.485Z",
-   "source": "SpazioGames",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQzJjNjlNZGVYVlNTbDB5WVpvckRCcE82SkpycDR2NEJQaVlOZS1WeXVrVWQwVzJPQUhQNm5JYk1RNWNoQnlSN2c0eGhQRGdSZnM2N21vMjJ4UWlDOGpsWlJXV2hzbjExaWJVbDFjUE5CNXczMm5Nd1dWc0JfUkNvZVFvODBXR3lwbUs4NWhjSGpwTEs4d1BBd2JrdXJiZkZqYXoyQkNxc1o0cDd6QmtKZQ?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "SpazioGames",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQzJjNjlNZGVYVlNTbDB5WVpvckRCcE82SkpycDR2NEJQaVlOZS1WeXVrVWQwVzJPQUhQNm5JYk1RNWNoQnlSN2c0eGhQRGdSZnM2N21vMjJ4UWlDOGpsWlJXV2hzbjExaWJVbDFjUE5CNXczMm5Nd1dWc0JfUkNvZVFvODBXR3lwbUs4NWhjSGpwTEs4d1BBd2JrdXJiZkZqYXoyQkNxc1o0cDd6QmtKZQ?oc=5"
-    }
-   ],
-   "_k": [
-    "3160bad93cc4"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "SpazioGames",
-     "domain": "spaziogames.it",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQzJjNjlNZGVYVlNTbDB5WVpvckRCcE82SkpycDR2NEJQaVlOZS1WeXVrVWQwVzJPQUhQNm5JYk1RNWNoQnlSN2c0eGhQRGdSZnM2N21vMjJ4UWlDOGpsWlJXV2hzbjExaWJVbDFjUE5CNXczMm5Nd1dWc0JfUkNvZVFvODBXR3lwbUs4NWhjSGpwTEs4d1BBd2JrdXJiZkZqYXoyQkNxc1o0cDd6QmtKZQ?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "85a61a57c040",
-   "title": "‘Avengers: Doomsday’ Has Already Crossed $101M At Overseas Box Office",
-   "summary": "",
-   "published": "2026-12-17T17:46:00.000Z",
-   "updated": "2026-12-21T16:33:00.000Z",
-   "firstSeen": "2026-12-17T17:59:21.812Z",
-   "source": "Deadline",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "Deadline",
-     "link": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/"
-    },
-    {
-     "name": "Deadline",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5"
-    }
-   ],
-   "_k": [
-    "85a61a57c040",
-    "7aaa17e9130f"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
-     "tier": 80
-    },
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "65706a7562f0",
-   "title": "Box Office Global: 'Avengers: Doomsday' $975M Is 2nd Highest Opening All-Time",
-   "summary": "",
-   "published": "2026-12-20T16:30:00.000Z",
-   "updated": "2026-12-21T16:33:00.000Z",
-   "firstSeen": "2026-12-20T18:49:17.558Z",
-   "source": "Deadline",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Deadline",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5"
-    }
-   ],
-   "_k": [
-    "65706a7562f0",
-    "3f02a1c4017f",
-    "7dfe5dd19d20"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5",
-     "tier": 80
-    }
-   ]
   }
  ],
  "status": [
@@ -6240,13 +6249,13 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Google News EN",
@@ -6257,8 +6266,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 68,
-   "kept": 48
+   "read": 67,
+   "kept": 47
   },
   {
    "name": "Google News IT",
@@ -6286,7 +6295,7 @@
    "name": "The Hollywood Reporter",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Variety",
