@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T06:33:58.564Z",
+ "generatedAt": "2026-12-23T07:51:54.441Z",
  "items": [
   {
    "id": "6635f965711e",
@@ -1057,6 +1057,45 @@
      "domain": "collider.com",
      "link": "https://collider.com/friday-the-13th-reboot-jason-casting-avengers-doomsday/",
      "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "fba48a6685f6",
+   "title": "Box Office: ‘Avengers: Doomsday’ Ties ‘Spider-Man: Brand New Day’ as Second-Fastest Film to Cross $1 Billion",
+   "summary": "",
+   "published": "2026-12-22T18:32:23.000Z",
+   "updated": "2026-12-22T18:32:23.000Z",
+   "firstSeen": "2026-12-23T07:51:54.441Z",
+   "source": "IndieWire",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMG50WWRqNDFYZTBFN0stWWpjMW12U09TYkVXblhqNXNyenF2TzR1QmxQOVBuRFV6dnpLcnc1X0EyeGp0NHh0aHppNm10Y01rZjNTdWtXeDRKN0NUWlRlTU1tZWJIQmYtdVB3UVhWbzloOEkwbDhLOHh2OHh5MVVCNmRFOExnZko1OEtfUm50YUJoZG40YWlXX25vM3U1dTFTNDZJOHFTeUIyb3haQmUxZW0yNFdibGw5WjBpYmtn?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "IndieWire",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMG50WWRqNDFYZTBFN0stWWpjMW12U09TYkVXblhqNXNyenF2TzR1QmxQOVBuRFV6dnpLcnc1X0EyeGp0NHh0aHppNm10Y01rZjNTdWtXeDRKN0NUWlRlTU1tZWJIQmYtdVB3UVhWbzloOEkwbDhLOHh2OHh5MVVCNmRFOExnZko1OEtfUm50YUJoZG40YWlXX25vM3U1dTFTNDZJOHFTeUIyb3haQmUxZW0yNFdibGw5WjBpYmtn?oc=5"
+    }
+   ],
+   "_k": [
+    "fba48a6685f6"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "IndieWire",
+     "domain": "indiewire.com",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMG50WWRqNDFYZTBFN0stWWpjMW12U09TYkVXblhqNXNyenF2TzR1QmxQOVBuRFV6dnpLcnc1X0EyeGp0NHh0aHppNm10Y01rZjNTdWtXeDRKN0NUWlRlTU1tZWJIQmYtdVB3UVhWbzloOEkwbDhLOHh2OHh5MVVCNmRFOExnZko1OEtfUm50YUJoZG40YWlXX25vM3U1dTFTNDZJOHFTeUIyb3haQmUxZW0yNFdibGw5WjBpYmtn?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -3968,6 +4007,56 @@
    ]
   },
   {
+   "id": "59a831b02b0a",
+   "title": "\"Avengers: Doomsday\" e \"Dune: parte tre\". La sfida al box office ha un vincitore assoluto",
+   "summary": "",
+   "published": "2026-12-21T15:23:18.000Z",
+   "updated": "2026-12-21T19:10:22.000Z",
+   "firstSeen": "2026-12-21T16:29:03.522Z",
+   "source": "LaPresse",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRkFxZEotNWJqUE5FM0RmaUMwa2p5bTVsdVJFUS1LYlR3NV9OeUZVZ3UtSzN2bUs2aUJFZGJ0SHpHTkoyVkJLRC02YnBUaGkybHNKQVl4Vm14TGdlcUpTRzFuWDZTZDVDWHpDQzFxbXVzTmtkbVQtOUtQUVBCc3ZkRHFlUGxjUjgwS010TGNORnZ4RzdoWVZTQXM4UHM5QnVncGVudUNLYmMzSmNmRHNkMXd0bnBCVXp0WUZOOEc2MGdVTkkzLWFYcDE4cnlNVkw2U1E?oc=5",
+   "label": "RUMOR",
+   "score": 45,
+   "sourcesCount": 2,
+   "sources": [
+    {
+     "name": "LaPresse",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRkFxZEotNWJqUE5FM0RmaUMwa2p5bTVsdVJFUS1LYlR3NV9OeUZVZ3UtSzN2bUs2aUJFZGJ0SHpHTkoyVkJLRC02YnBUaGkybHNKQVl4Vm14TGdlcUpTRzFuWDZTZDVDWHpDQzFxbXVzTmtkbVQtOUtQUVBCc3ZkRHFlUGxjUjgwS010TGNORnZ4RzdoWVZTQXM4UHM5QnVncGVudUNLYmMzSmNmRHNkMXd0bnBCVXp0WUZOOEc2MGdVTkkzLWFYcDE4cnlNVkw2U1E?oc=5"
+    },
+    {
+     "name": "L'Opinione delle Libertà",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQckpTZDR4QkwxNEZndDdCcG1nZ0F1ZXA5cnZjT1NFSzduXzJNZFREbEdIYUpjSkpkZFAtdEJYOVZkM2lhcy1DR2kzeGZrRGc2bzIxUmJwR0lRc3IwUTdPYXd0S2JfNVlqMV9XbDJ6dVZ3WVRKYlFOMk5FRHlObldzbjNMUm5PZG9yWW9meGFKdmE0SGFON1hKOHctVHh0Q2dtUzhtRG1URUJtckFCOEZ3?oc=5"
+    }
+   ],
+   "_k": [
+    "59a831b02b0a",
+    "09585f74f2bd"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "LaPresse",
+     "domain": "lapresse.it",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRkFxZEotNWJqUE5FM0RmaUMwa2p5bTVsdVJFUS1LYlR3NV9OeUZVZ3UtSzN2bUs2aUJFZGJ0SHpHTkoyVkJLRC02YnBUaGkybHNKQVl4Vm14TGdlcUpTRzFuWDZTZDVDWHpDQzFxbXVzTmtkbVQtOUtQUVBCc3ZkRHFlUGxjUjgwS010TGNORnZ4RzdoWVZTQXM4UHM5QnVncGVudUNLYmMzSmNmRHNkMXd0bnBCVXp0WUZOOEc2MGdVTkkzLWFYcDE4cnlNVkw2U1E?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "L'Opinione delle Libertà",
+     "domain": "opinione.it",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQckpTZDR4QkwxNEZndDdCcG1nZ0F1ZXA5cnZjT1NFSzduXzJNZFREbEdIYUpjSkpkZFAtdEJYOVZkM2lhcy1DR2kzeGZrRGc2bzIxUmJwR0lRc3IwUTdPYXd0S2JfNVlqMV9XbDJ6dVZ3WVRKYlFOMk5FRHlObldzbjNMUm5PZG9yWW9meGFKdmE0SGFON1hKOHctVHh0Q2dtUzhtRG1URUJtckFCOEZ3?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "56f7f53cc1f8",
    "title": "Avengers: Doomsday’s Alan Cumming Shares BTS Look at Nightcrawler’s Costume & More",
    "summary": "",
@@ -4888,45 +4977,6 @@
      "domain": "comicbook.com",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdG8tVFNCc1VIOEluUzNNZHU3LWt0bzA1WjRJZDlhOE5EYUs0WHR2b3dBLUR1LTkzOXBObGhQRllHbmJRQlhQQ0VnMXhGQ1NOb0pyYml2N25VM3Nzc3ExU2cxMU1Wa2tLYk9MMldzYnhTUDl0OW9JeWExLWVnSzNLMEVZTkdJV2txTWNETkNOb0xlckc5U3pGbFYzVnVKZm1IbDYzdUJMbWt0Tkx0Q0RZbzlIODRaMU1LQlZR?oc=5",
      "tier": 60
-    }
-   ]
-  },
-  {
-   "id": "59a831b02b0a",
-   "title": "\"Avengers: Doomsday\" e \"Dune: parte tre\". La sfida al box office ha un vincitore assoluto",
-   "summary": "",
-   "published": "2026-12-21T15:23:18.000Z",
-   "updated": "2026-12-21T15:23:18.000Z",
-   "firstSeen": "2026-12-21T16:29:03.522Z",
-   "source": "LaPresse",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRkFxZEotNWJqUE5FM0RmaUMwa2p5bTVsdVJFUS1LYlR3NV9OeUZVZ3UtSzN2bUs2aUJFZGJ0SHpHTkoyVkJLRC02YnBUaGkybHNKQVl4Vm14TGdlcUpTRzFuWDZTZDVDWHpDQzFxbXVzTmtkbVQtOUtQUVBCc3ZkRHFlUGxjUjgwS010TGNORnZ4RzdoWVZTQXM4UHM5QnVncGVudUNLYmMzSmNmRHNkMXd0bnBCVXp0WUZOOEc2MGdVTkkzLWFYcDE4cnlNVkw2U1E?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "LaPresse",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRkFxZEotNWJqUE5FM0RmaUMwa2p5bTVsdVJFUS1LYlR3NV9OeUZVZ3UtSzN2bUs2aUJFZGJ0SHpHTkoyVkJLRC02YnBUaGkybHNKQVl4Vm14TGdlcUpTRzFuWDZTZDVDWHpDQzFxbXVzTmtkbVQtOUtQUVBCc3ZkRHFlUGxjUjgwS010TGNORnZ4RzdoWVZTQXM4UHM5QnVncGVudUNLYmMzSmNmRHNkMXd0bnBCVXp0WUZOOEc2MGdVTkkzLWFYcDE4cnlNVkw2U1E?oc=5"
-    }
-   ],
-   "_k": [
-    "59a831b02b0a"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "LaPresse",
-     "domain": "lapresse.it",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRkFxZEotNWJqUE5FM0RmaUMwa2p5bTVsdVJFUS1LYlR3NV9OeUZVZ3UtSzN2bUs2aUJFZGJ0SHpHTkoyVkJLRC02YnBUaGkybHNKQVl4Vm14TGdlcUpTRzFuWDZTZDVDWHpDQzFxbXVzTmtkbVQtOUtQUVBCc3ZkRHFlUGxjUjgwS010TGNORnZ4RzdoWVZTQXM4UHM5QnVncGVudUNLYmMzSmNmRHNkMXd0bnBCVXp0WUZOOEc2MGdVTkkzLWFYcDE4cnlNVkw2U1E?oc=5",
-     "tier": 50
     }
    ]
   },
@@ -6199,45 +6249,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "4557a7ec0111",
-   "title": "Korea Box Office: ‘Avengers: Doomsday’ Captures 75% Market Share Ahead of ‘Dune: Part Three’",
-   "summary": "Marvel Studios’ tentpole “Avengers: Doomsday” stormed into South Korean cinemas over the weekend of Dec. 18–20, claiming a massive 75.52% share of theatrical receipts in a blockbuster pre-Christmas showdown with “Dune: Part Three.” According to data from KOBIS, the tracking servi",
-   "published": "2026-12-21T08:19:53.000Z",
-   "updated": "2026-12-21T08:19:53.000Z",
-   "firstSeen": "2026-12-21T08:38:02.368Z",
-   "source": "Variety",
-   "link": "https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-75-percent-market-share-1236981164/",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Variety",
-     "link": "https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-75-percent-market-share-1236981164/"
-    }
-   ],
-   "_k": [
-    "4557a7ec0111"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-75-percent-market-share-1236981164/",
-     "tier": 80
-    }
-   ]
   }
  ],
  "status": [
@@ -6266,25 +6277,24 @@
   },
   {
    "name": "Google News EN leak",
-   "ok": true,
-   "read": 79,
-   "kept": 61
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 95
+   "kept": 96
   },
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
