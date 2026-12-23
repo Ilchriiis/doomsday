@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-23T12:29:25.783Z",
+ "generatedAt": "2026-12-23T13:44:46.106Z",
  "items": [
+  {
+   "id": "bc85893ba657",
+   "title": "9 Avengers: Doomsday Characters Who Are Totally Useless",
+   "summary": "Avengers: Doomsday has a massive ensemble that it can't handle, leaving these characters with nothing to do as the multiverse collapses.",
+   "published": "2026-12-23T13:30:20.000Z",
+   "updated": "2026-12-23T13:30:20.000Z",
+   "firstSeen": "2026-12-23T13:44:46.106Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-most-useless-wasted-characters/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-most-useless-wasted-characters/"
+    }
+   ],
+   "_k": [
+    "bc85893ba657"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-most-useless-wasted-characters/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "8e05fab628dc",
    "title": "Disney+ Officially Launches Must-Watch Marvel Miniseries Following ‘Avengers: Doomsday’",
@@ -204,6 +243,45 @@
      "domain": "nerdevil.it",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3YnhoVlVjWlZockxSZ1pRQlZnV1ljRmVHcFJ2eEhxMmNqQTI0eXBLdHhLSjJjYW1vSEdwWjNEcGhvcDROb0FFQzhCbFZzLWVVXzNPelRiaGVETTdMVGN3Y0h1bnNPZ2sxenViY0xaLXNJZw?oc=5",
      "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "1b3c4553eb47",
+   "title": "Avengers Doomsday supera il miliardo in appena 6 giorni! Solo un film ha fatto meglio",
+   "summary": "",
+   "published": "2026-12-23T08:45:00.000Z",
+   "updated": "2026-12-23T08:45:00.000Z",
+   "firstSeen": "2026-12-23T13:44:46.106Z",
+   "source": "Everyeye Cinema",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOV9jdmM2MmtFM0UtRWtGY0F2QVQ2Wjk3TmZXQnFaZzdkQmxkejV3SEJ2ZTFVeXRkdXk1SkhneUtLVWM3VE83OEh3bzhzU1E0LTM2dWdpWTdGR29CQ183SmRReHFsRUVjYms2dm5EcW9fSk9pVHBHeFkzMDF5N2JRQUVYcVdLc0dxNnZZT1NCaTE1al85cUtjemJBTk5WMlJTV3h6MW5yXzBuZzhv?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Everyeye Cinema",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOV9jdmM2MmtFM0UtRWtGY0F2QVQ2Wjk3TmZXQnFaZzdkQmxkejV3SEJ2ZTFVeXRkdXk1SkhneUtLVWM3VE83OEh3bzhzU1E0LTM2dWdpWTdGR29CQ183SmRReHFsRUVjYms2dm5EcW9fSk9pVHBHeFkzMDF5N2JRQUVYcVdLc0dxNnZZT1NCaTE1al85cUtjemJBTk5WMlJTV3h6MW5yXzBuZzhv?oc=5"
+    }
+   ],
+   "_k": [
+    "1b3c4553eb47"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Everyeye Cinema",
+     "domain": "cinema.everyeye.it",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOV9jdmM2MmtFM0UtRWtGY0F2QVQ2Wjk3TmZXQnFaZzdkQmxkejV3SEJ2ZTFVeXRkdXk1SkhneUtLVWM3VE83OEh3bzhzU1E0LTM2dWdpWTdGR29CQ183SmRReHFsRUVjYms2dm5EcW9fSk9pVHBHeFkzMDF5N2JRQUVYcVdLc0dxNnZZT1NCaTE1al85cUtjemJBTk5WMlJTV3h6MW5yXzBuZzhv?oc=5",
+     "tier": 55
     }
    ]
   },
@@ -3481,21 +3559,26 @@
    "title": "New York Theater Employee Reveals Himself as the Brainchild Behind Hilarious Re-Creation of ‘Avengers: Doomsday’ Post-Credits Scene",
    "summary": "\"What began with a few pieces of paper has become a remarkable reminder that even the smallest theaters can make a meaningful impact,\" reads a press release distributed on behalf of Crown City Cinemas.",
    "published": "2026-12-22T02:42:20.000Z",
-   "updated": "2026-12-22T02:42:20.000Z",
+   "updated": "2026-12-22T02:42:54.000Z",
    "firstSeen": "2026-12-22T02:56:09.902Z",
    "source": "The Hollywood Reporter",
    "link": "https://www.hollywoodreporter.com/movies/movie-news/creator-funny-avengers-doomsday-post-credits-scene-revealed-1236781870/",
    "label": "RUMOR",
    "score": 56,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "The Hollywood Reporter",
      "link": "https://www.hollywoodreporter.com/movies/movie-news/creator-funny-avengers-doomsday-post-credits-scene-revealed-1236781870/"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZDU2UjQ4UmZXSUZ3YV9MZDBGaUs5TmJjaU4xdWRvTVZkUV8yOW5TRUdwbTNTQU9IeEZhMS1TTmNxeGtMYVI2aFdORFIwWjZiUkw3d1Flek9JZU1mUzFLN0FxRUtveHQyWEdyVjRxeEJweUEwOXcxQmFlcVpPVDJyTnYzT1pIb2tSb09hV3ZVcUNjcXZvdHV6Z2NoTU53bG1HeVBZNV9HYjJGdjdKWGlmQmJyMURiNUttZ3kzNnMwU0U?oc=5"
     }
    ],
    "_k": [
-    "30c713bfe0a9"
+    "30c713bfe0a9",
+    "44a540b60a61"
    ],
    "_t": 80,
    "_f": {
@@ -3511,6 +3594,12 @@
      "name": "The Hollywood Reporter",
      "domain": "hollywoodreporter.com",
      "link": "https://www.hollywoodreporter.com/movies/movie-news/creator-funny-avengers-doomsday-post-credits-scene-revealed-1236781870/",
+     "tier": 80
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "domain": "hollywoodreporter.com",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZDU2UjQ4UmZXSUZ3YV9MZDBGaUs5TmJjaU4xdWRvTVZkUV8yOW5TRUdwbTNTQU9IeEZhMS1TTmNxeGtMYVI2aFdORFIwWjZiUkw3d1Flek9JZU1mUzFLN0FxRUtveHQyWEdyVjRxeEJweUEwOXcxQmFlcVpPVDJyTnYzT1pIb2tSb09hV3ZVcUNjcXZvdHV6Z2NoTU53bG1HeVBZNV9HYjJGdjdKWGlmQmJyMURiNUttZ3kzNnMwU0U?oc=5",
      "tier": 80
     }
    ]
@@ -6191,84 +6280,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "a444490f8fad",
-   "title": "Il cast di Avengers: Doomsday si cala nella parte anche attraverso gli orologi",
-   "summary": "",
-   "published": "2026-12-21T12:00:00.000Z",
-   "updated": "2026-12-21T12:00:00.000Z",
-   "firstSeen": "2026-12-22T22:24:36.181Z",
-   "source": "GQ Italia",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nUm1Bc2c1ZUVnTFp1UUpuaTFQRVg2dWU5bkhDM05wQ3ZTb19MeUlkN0NVazJLNk1zN0h5eHZiX0dDUURrZ2liU0hJOWpQZEY4akpWWVZqWllSWm9IQWVjSVlVenM0bDh2MV9oR1lCdw?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "GQ Italia",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nUm1Bc2c1ZUVnTFp1UUpuaTFQRVg2dWU5bkhDM05wQ3ZTb19MeUlkN0NVazJLNk1zN0h5eHZiX0dDUURrZ2liU0hJOWpQZEY4akpWWVZqWllSWm9IQWVjSVlVenM0bDh2MV9oR1lCdw?oc=5"
-    }
-   ],
-   "_k": [
-    "a444490f8fad"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "GQ Italia",
-     "domain": "gqitalia.it",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nUm1Bc2c1ZUVnTFp1UUpuaTFQRVg2dWU5bkhDM05wQ3ZTb19MeUlkN0NVazJLNk1zN0h5eHZiX0dDUURrZ2liU0hJOWpQZEY4akpWWVZqWllSWm9IQWVjSVlVenM0bDh2MV9oR1lCdw?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "78701a19a52d",
-   "title": "Avengers: Doomsday Leaked Footage Reveals Insane Audience Reaction To [Spoiler]'s Return",
-   "summary": "",
-   "published": "2026-12-21T11:38:00.000Z",
-   "updated": "2026-12-21T11:38:00.000Z",
-   "firstSeen": "2026-12-21T19:20:14.656Z",
-   "source": "ComicBookMovie.com",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRUxqT1dnMFN4SGVHV2hZeG1seFZMS3BZUllhVHBoQURLX0Q5WVVldEdFMWd3Y3oyOEdnRnd4ZmdBdmhmNFM3X2k4V3FDZkJIWFVOZ1dReTFwd19TRm5VdnVUX0ZXQVRDV3JYWHE3UkplR3QzOVJzRU5tLUs3RERyM0hvLWJpVi0tclRrRC12Und3V3ZyRWpPNTlLakFTT1p1VVZkN0J0c1lpcG9NVTZSMWlPMkI0NzFxV1JWR0lYNmV4ZG9ZRzhwVXRSQkFGQWtEcS13X3VTX0JKaVpEdENR?oc=5",
-   "label": "LEAK",
-   "score": 31,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ComicBookMovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRUxqT1dnMFN4SGVHV2hZeG1seFZMS3BZUllhVHBoQURLX0Q5WVVldEdFMWd3Y3oyOEdnRnd4ZmdBdmhmNFM3X2k4V3FDZkJIWFVOZ1dReTFwd19TRm5VdnVUX0ZXQVRDV3JYWHE3UkplR3QzOVJzRU5tLUs3RERyM0hvLWJpVi0tclRrRC12Und3V3ZyRWpPNTlLakFTT1p1VVZkN0J0c1lpcG9NVTZSMWlPMkI0NzFxV1JWR0lYNmV4ZG9ZRzhwVXRSQkFGQWtEcS13X3VTX0JKaVpEdENR?oc=5"
-    }
-   ],
-   "_k": [
-    "78701a19a52d"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ComicBookMovie.com",
-     "domain": "comicbookmovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRUxqT1dnMFN4SGVHV2hZeG1seFZMS3BZUllhVHBoQURLX0Q5WVVldEdFMWd3Y3oyOEdnRnd4ZmdBdmhmNFM3X2k4V3FDZkJIWFVOZ1dReTFwd19TRm5VdnVUX0ZXQVRDV3JYWHE3UkplR3QzOVJzRU5tLUs3RERyM0hvLWJpVi0tclRrRC12Und3V3ZyRWpPNTlLakFTT1p1VVZkN0J0c1lpcG9NVTZSMWlPMkI0NzFxV1JWR0lYNmV4ZG9ZRzhwVXRSQkFGQWtEcS13X3VTX0JKaVpEdENR?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6281,7 +6292,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Deadline",
@@ -6298,8 +6309,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 73,
-   "kept": 53
+   "read": 70,
+   "kept": 50
   },
   {
    "name": "Google News IT",
@@ -6310,24 +6321,24 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Variety",
