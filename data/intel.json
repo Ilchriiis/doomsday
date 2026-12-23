@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T22:46:18.894Z",
+ "generatedAt": "2026-12-23T23:23:50.087Z",
  "items": [
   {
    "id": "cc879bf04eaf",
@@ -193,6 +193,45 @@
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-doomsday-thor-ant-man-death-russo-brothers-explained/",
      "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "0feb7ac6df84",
+   "title": "‘Avengers: Doomsday’ director pushes back on bad reviews: ‘People forget that these are kids’ movies’",
+   "summary": "",
+   "published": "2026-12-23T21:18:58.000Z",
+   "updated": "2026-12-23T21:18:58.000Z",
+   "firstSeen": "2026-12-23T23:23:50.087Z",
+   "source": "Entertainment Weekly",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNVF6T1IzZm16S2NhUmdNRzBsSHBoNWQ0VTlUdWFDTktjc1RGc19EOUc3bTNrRTNORTlmNzRCRTJzNHhoQzBFbGlrQnZPS21vMm5UWlFETktEdlFWMUNvWFlHQ2JfR3RUTHozcjhLc1d6YldEZHBBalFlWnVVcm9fMDJyYmhzUERhNzdTVEJkUEhZWjdBR2Jr?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Entertainment Weekly",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNVF6T1IzZm16S2NhUmdNRzBsSHBoNWQ0VTlUdWFDTktjc1RGc19EOUc3bTNrRTNORTlmNzRCRTJzNHhoQzBFbGlrQnZPS21vMm5UWlFETktEdlFWMUNvWFlHQ2JfR3RUTHozcjhLc1d6YldEZHBBalFlWnVVcm9fMDJyYmhzUERhNzdTVEJkUEhZWjdBR2Jr?oc=5"
+    }
+   ],
+   "_k": [
+    "0feb7ac6df84"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Entertainment Weekly",
+     "domain": "ew.com",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNVF6T1IzZm16S2NhUmdNRzBsSHBoNWQ0VTlUdWFDTktjc1RGc19EOUc3bTNrRTNORTlmNzRCRTJzNHhoQzBFbGlrQnZPS21vMm5UWlFETktEdlFWMUNvWFlHQ2JfR3RUTHozcjhLc1d6YldEZHBBalFlWnVVcm9fMDJyYmhzUERhNzdTVEJkUEhZWjdBR2Jr?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -2028,7 +2067,7 @@
    "title": "The Russo Brothers Talk ‘Avengers: Doomsday’ and the Return of Robert Downey Jr.",
    "summary": "",
    "published": "2026-12-23T10:01:05.000Z",
-   "updated": "2026-12-23T10:01:05.000Z",
+   "updated": "2026-12-23T10:01:06.000Z",
    "firstSeen": "2026-12-23T17:29:44.511Z",
    "source": "The New York Times",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeWx5Y1RJRDh0SWwwbGZTaHBTVU5JcWZJTGl4ZFVGQzFDclZiVTV1c0NrZ1ViRkJ6YWdLek1DNTM5b0hzY3ByRmJGSWZwWlcxckVkN0hkRWdfZ2ROT3g5NC1zb292amZTV21OSkNUUFc0REQ2R2VwOW1TaVBGM1ZSSEZURVh4V3BPNWY2Szk3X2NieVFyVUtnc1VMT0E?oc=5",
@@ -6128,45 +6167,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "0506d2e0a7fb",
-   "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
-   "summary": "",
-   "published": "2026-12-21T21:31:05.000Z",
-   "updated": "2026-12-21T21:31:05.000Z",
-   "firstSeen": "2026-12-21T22:25:17.885Z",
-   "source": "Ars Technica",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS2xac25iZDJNbjRfRVVxeFJTbmg1M2VzMFRqcmlyT1ExZVNmM3RQRk5OaUJPSEtqUkRIOUYxeUNZZ2NQRnRSaXpDZnBJNEhsTlV4ZkpQYml4T2pOVUlaN19faDBMbV9Cbk9LU0Izb2NUTFJRYWMtTXhOQ29ybEdMZWxQd29sTldFdUd0a093V1M5QmtlTVJRVktlamxqcVNBdFd3aXNzSXYtQllWY3B2SUlBdF9GWFU?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Ars Technica",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS2xac25iZDJNbjRfRVVxeFJTbmg1M2VzMFRqcmlyT1ExZVNmM3RQRk5OaUJPSEtqUkRIOUYxeUNZZ2NQRnRSaXpDZnBJNEhsTlV4ZkpQYml4T2pOVUlaN19faDBMbV9Cbk9LU0Izb2NUTFJRYWMtTXhOQ29ybEdMZWxQd29sTldFdUd0a093V1M5QmtlTVJRVktlamxqcVNBdFd3aXNzSXYtQllWY3B2SUlBdF9GWFU?oc=5"
-    }
-   ],
-   "_k": [
-    "0506d2e0a7fb"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Ars Technica",
-     "domain": "arstechnica.com",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS2xac25iZDJNbjRfRVVxeFJTbmg1M2VzMFRqcmlyT1ExZVNmM3RQRk5OaUJPSEtqUkRIOUYxeUNZZ2NQRnRSaXpDZnBJNEhsTlV4ZkpQYml4T2pOVUlaN19faDBMbV9Cbk9LU0Izb2NUTFJRYWMtTXhOQ29ybEdMZWxQd29sTldFdUd0a093V1M5QmtlTVJRVktlamxqcVNBdFd3aXNzSXYtQllWY3B2SUlBdF9GWFU?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6196,8 +6196,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 62,
-   "kept": 43
+   "read": 63,
+   "kept": 44
   },
   {
    "name": "Google News IT",
@@ -6219,7 +6219,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
