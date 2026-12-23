@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-23T07:51:54.441Z",
+ "generatedAt": "2026-12-23T08:55:56.891Z",
  "items": [
+  {
+   "id": "b24fe00172e2",
+   "title": "Reports of ‘Avengers: Doomsday’ Needing $2.5 Billion to Break Even Get Dismissed",
+   "summary": "",
+   "published": "2026-12-23T08:32:00.000Z",
+   "updated": "2026-12-23T08:32:00.000Z",
+   "firstSeen": "2026-12-23T08:55:56.891Z",
+   "source": "Netflix Junkie",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN3dMNm1kb2lUb1BrdXBLSEhERnFsLV9QVnVwS1VqVjdGejhjTnBpWmRFcVJCMVVyLXdPTjNXQklkcWl0c0VpUVh4RGV5SVBYSi04MUhkMEd3YUpfQkE4dXFWaWxuT3p5NjRtNUs0eTdQRWJqZ3Y3ZURwREd6NnZtbWc4VzFxZHhxdDdoYkc0S2ttcXhmaGhMYzVmRHc4SDRla3VoU3RnbnI1d1BIRHc5X3dOVEhsRy05WTZheTdYckFIMDlPdVE?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Netflix Junkie",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN3dMNm1kb2lUb1BrdXBLSEhERnFsLV9QVnVwS1VqVjdGejhjTnBpWmRFcVJCMVVyLXdPTjNXQklkcWl0c0VpUVh4RGV5SVBYSi04MUhkMEd3YUpfQkE4dXFWaWxuT3p5NjRtNUs0eTdQRWJqZ3Y3ZURwREd6NnZtbWc4VzFxZHhxdDdoYkc0S2ttcXhmaGhMYzVmRHc4SDRla3VoU3RnbnI1d1BIRHc5X3dOVEhsRy05WTZheTdYckFIMDlPdVE?oc=5"
+    }
+   ],
+   "_k": [
+    "b24fe00172e2"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Netflix Junkie",
+     "domain": "netflixjunkie.com",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN3dMNm1kb2lUb1BrdXBLSEhERnFsLV9QVnVwS1VqVjdGejhjTnBpWmRFcVJCMVVyLXdPTjNXQklkcWl0c0VpUVh4RGV5SVBYSi04MUhkMEd3YUpfQkE4dXFWaWxuT3p5NjRtNUs0eTdQRWJqZ3Y3ZURwREd6NnZtbWc4VzFxZHhxdDdoYkc0S2ttcXhmaGhMYzVmRHc4SDRla3VoU3RnbnI1d1BIRHc5X3dOVEhsRy05WTZheTdYckFIMDlPdVE?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "6635f965711e",
    "title": "‘Avengers: Doomsday’ $355M+ Promo Campaign Sets Record, Surpassing ‘Spider-Man: Brand New Day’",
@@ -4145,7 +4184,7 @@
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZDU5Mkt1RjBfMmYxZlBjV2FZX3FWcXVYblhWQmhrWU9xcm5CTnA1SnRjcENuam13NElTYUFMQ1d2VVloNWhUdGlIZ1kteUVfSjFPam8teE9KVnFCbkxBN0pZSzVPWVJJOFRkS2xDb0NIMXVnUHJkZWRqcWdJSjRoQjBRTTJGcUVoYmxjQ0FiONIBlAFBVV95cUxNXy03Z1pUbVN0ZzRhUTJhS2o5TXlEZkY4SEJRaWZVMER4aVA4MVQ1YzFMbnJkUU5kWDhkalM3Rjc5bXhOeGpreHBpc29teENzaU0xUHctYUZjUExKTEdESlNOM2FrTmFfX2dKZlNEOG1HQXEtaFhVQ2JUeldXYW5ZbTFieGs5Z3pkeU9QLTYwT01fSHpH?oc=5",
    "label": "RUMOR",
    "score": 57,
-   "sourcesCount": 4,
+   "sourcesCount": 5,
    "sources": [
     {
      "name": "SuperHeroHype",
@@ -4162,6 +4201,10 @@
     {
      "name": "NewsBreak: Local News & Alerts",
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaEFkQmdjem1iNlZsckVoRjlzWFNtbXZ5YW9sb01mZVdUTDVRVFVLNUd2ZWF2Nm4xT3RDeEtSdDFXb2Zqc0lWNVFGN3AyNlZwVmIyVVdYYXJDS2lndzVTRjFSaUdBcjZvUEt3czB5U2pibm96WkVSWGtNRXJuSFBXU1BNel91QUZ3LUNaWnVmQllGa01OMU1CNnBHOVZCY1p6RWVCWXRheTI0TXI5QlFrbXFhMGtsaVN2Q0tfbjUyUVpZU2xvWEp0RGIzeFpOZHYyc200?oc=5"
+    },
+    {
+     "name": "AOL.com",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaFl1YWlaeE1SOUVPanlGVUhKSGs2dmI3WEo1aVc1ZWV2OVJXdlJnNkhad2hQTW5hWWtzUDZfNWxXR0NYV3p5Z2NxcThHRzBNMFVyWllEMk1HM3dETWZYTFAyVHhQOXRLSGhGRHl6SElScGlTaTlVRDdxcUIzQnpURk1sTEdLdjQ?oc=5"
     }
    ],
    "_k": [
@@ -4199,6 +4242,12 @@
      "name": "NewsBreak: Local News & Alerts",
      "domain": "newsbreak.com",
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaEFkQmdjem1iNlZsckVoRjlzWFNtbXZ5YW9sb01mZVdUTDVRVFVLNUd2ZWF2Nm4xT3RDeEtSdDFXb2Zqc0lWNVFGN3AyNlZwVmIyVVdYYXJDS2lndzVTRjFSaUdBcjZvUEt3czB5U2pibm96WkVSWGtNRXJuSFBXU1BNel91QUZ3LUNaWnVmQllGa01OMU1CNnBHOVZCY1p6RWVCWXRheTI0TXI5QlFrbXFhMGtsaVN2Q0tfbjUyUVpZU2xvWEp0RGIzeFpOZHYyc200?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "AOL.com",
+     "domain": "aol.com",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaFl1YWlaeE1SOUVPanlGVUhKSGs2dmI3WEo1aVc1ZWV2OVJXdlJnNkhad2hQTW5hWWtzUDZfNWxXR0NYV3p5Z2NxcThHRzBNMFVyWllEMk1HM3dETWZYTFAyVHhQOXRLSGhGRHl6SElScGlTaTlVRDdxcUIzQnpURk1sTEdLdjQ?oc=5",
      "tier": 50
     }
    ]
@@ -5235,6 +5284,45 @@
    ]
   },
   {
+   "id": "5696814adefc",
+   "title": "Avengers: Doomsday: quasi 16 milioni in Italia davanti a Dune - Parte Tre",
+   "summary": "",
+   "published": "2026-12-21T14:15:41.000Z",
+   "updated": "2026-12-21T14:15:41.000Z",
+   "firstSeen": "2026-12-23T08:55:56.891Z",
+   "source": "CronacaPop",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYU9nQ3lQUC16eXlhNWlCZXJyVjhBamZBYVFVMkRlN2xtdVUzWjhSWW5DVTR5UGRyMnBGR1VBbEFVblhOZDRweUZxeUFzNkFUdXNXdmlUaVN5VXY3VVRJdXRqenByWEdXcWk5UVNQN09FeU90cHlZazBXaHE4RFVxQUdvT0cwWjFSVVRwcmRqbzhWRVBIY3FHNw?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "CronacaPop",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYU9nQ3lQUC16eXlhNWlCZXJyVjhBamZBYVFVMkRlN2xtdVUzWjhSWW5DVTR5UGRyMnBGR1VBbEFVblhOZDRweUZxeUFzNkFUdXNXdmlUaVN5VXY3VVRJdXRqenByWEdXcWk5UVNQN09FeU90cHlZazBXaHE4RFVxQUdvT0cwWjFSVVRwcmRqbzhWRVBIY3FHNw?oc=5"
+    }
+   ],
+   "_k": [
+    "5696814adefc"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "CronacaPop",
+     "domain": "cpop.it",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYU9nQ3lQUC16eXlhNWlCZXJyVjhBamZBYVFVMkRlN2xtdVUzWjhSWW5DVTR5UGRyMnBGR1VBbEFVblhOZDRweUZxeUFzNkFUdXNXdmlUaVN5VXY3VVRJdXRqenByWEdXcWk5UVNQN09FeU90cHlZazBXaHE4RFVxQUdvT0cwWjFSVVRwcmRqbzhWRVBIY3FHNw?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "5a82d7607b92",
    "title": "Avengers: Doomsday: Marvel Studios Makes Big Post-Credits Scene Change Following Infinity Vision Backlash",
    "summary": "",
@@ -6160,95 +6248,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "548c26da64e9",
-   "title": "Box Office USA, Avengers: Doomsday e Dune - Parte Tre firmano il weekend più ricco di sempre",
-   "summary": "",
-   "published": "2026-12-20T22:00:56.000Z",
-   "updated": "2026-12-21T08:54:05.000Z",
-   "firstSeen": "2026-12-21T18:08:37.558Z",
-   "source": "CineGuru",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLTdwTGRrSmlzYlkzek5DbmhsQnNqbEg5LXJoQnpZUnQ1b0stUkJ5akNqSHpIWFhCWkdsLWRKY0Zmc3BVQmg1ZEgyUnc1a1kxeGwzcnFuUWRrTS1WZlNDWXFKUVMxckVkZ2tIQXVlOGlNUXVCZmIwal9jbUd6RGNTTXo2Q04zbFdsTjRqU0RRSGROX3VkbVg5UWQ3OEt5TlFmMzNIWEcyaFRyWHNqZEpPUjk2a9IBuAFBVV95cUxNWVZEcVVLT3hJUVFMOV9WMGVPZDdCak1SWHYzX1JTaHJZX2JWWVJSQjVmSmZRbU04Sk1wRGZxS240LThlT0t3d0dZZFdWR3E4aVNMRm5Gb19RWDJjTkpDWmh1QU50UHZiYlpQRHBkNjkzdVo5Y3FSSWZjVVV1anRaNW5DR1RYNGdVcTJvSVcxeFBia2FuTkZOTXFtaF8xckphOVVmd0xhMDVteUdQQ1lhMGxPaXZXR1k2?oc=5",
-   "label": "RUMOR",
-   "score": 45,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "https://boxofficebiz.it/",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUTN3SkpIQmhLbUl4RjhZSkhmcDVvN1ZrQ1RqX2VfMzNOQXMxQVk4UTBKMTVfQVhvSU9LWG1yR1lXOGt0dmF2SUdoTG5fejJzLXREYzJ1MGw3dzdnOWZ6WEY1OXNnY3E1SENVM05KSGMtREFXWlVmV2VfWnBiMnoxNjhjbm9wLWs3MV83dWdvbWNoVzk1bml3aHptRFItVExVZ2ZiZ1lrR1QyNzlq?oc=5"
-    },
-    {
-     "name": "CineGuru",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLTdwTGRrSmlzYlkzek5DbmhsQnNqbEg5LXJoQnpZUnQ1b0stUkJ5akNqSHpIWFhCWkdsLWRKY0Zmc3BVQmg1ZEgyUnc1a1kxeGwzcnFuUWRrTS1WZlNDWXFKUVMxckVkZ2tIQXVlOGlNUXVCZmIwal9jbUd6RGNTTXo2Q04zbFdsTjRqU0RRSGROX3VkbVg5UWQ3OEt5TlFmMzNIWEcyaFRyWHNqZEpPUjk2a9IBuAFBVV95cUxNWVZEcVVLT3hJUVFMOV9WMGVPZDdCak1SWHYzX1JTaHJZX2JWWVJSQjVmSmZRbU04Sk1wRGZxS240LThlT0t3d0dZZFdWR3E4aVNMRm5Gb19RWDJjTkpDWmh1QU50UHZiYlpQRHBkNjkzdVo5Y3FSSWZjVVV1anRaNW5DR1RYNGdVcTJvSVcxeFBia2FuTkZOTXFtaF8xckphOVVmd0xhMDVteUdQQ1lhMGxPaXZXR1k2?oc=5"
-    }
-   ],
-   "_k": [
-    "548c26da64e9",
-    "339d856150db"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "https://boxofficebiz.it/",
-     "domain": "boxofficebiz.it",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUTN3SkpIQmhLbUl4RjhZSkhmcDVvN1ZrQ1RqX2VfMzNOQXMxQVk4UTBKMTVfQVhvSU9LWG1yR1lXOGt0dmF2SUdoTG5fejJzLXREYzJ1MGw3dzdnOWZ6WEY1OXNnY3E1SENVM05KSGMtREFXWlVmV2VfWnBiMnoxNjhjbm9wLWs3MV83dWdvbWNoVzk1bml3aHptRFItVExVZ2ZiZ1lrR1QyNzlq?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "CineGuru",
-     "domain": "cineguru.it",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLTdwTGRrSmlzYlkzek5DbmhsQnNqbEg5LXJoQnpZUnQ1b0stUkJ5akNqSHpIWFhCWkdsLWRKY0Zmc3BVQmg1ZEgyUnc1a1kxeGwzcnFuUWRrTS1WZlNDWXFKUVMxckVkZ2tIQXVlOGlNUXVCZmIwal9jbUd6RGNTTXo2Q04zbFdsTjRqU0RRSGROX3VkbVg5UWQ3OEt5TlFmMzNIWEcyaFRyWHNqZEpPUjk2a9IBuAFBVV95cUxNWVZEcVVLT3hJUVFMOV9WMGVPZDdCak1SWHYzX1JTaHJZX2JWWVJSQjVmSmZRbU04Sk1wRGZxS240LThlT0t3d0dZZFdWR3E4aVNMRm5Gb19RWDJjTkpDWmh1QU50UHZiYlpQRHBkNjkzdVo5Y3FSSWZjVVV1anRaNW5DR1RYNGdVcTJvSVcxeFBia2FuTkZOTXFtaF8xckphOVVmd0xhMDVteUdQQ1lhMGxPaXZXR1k2?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "457b77d733c0",
-   "title": "Avengers: Doomsday infrange i record al botteghino nonostante le pessime recensioni",
-   "summary": "",
-   "published": "2026-12-21T08:25:30.000Z",
-   "updated": "2026-12-21T08:25:30.000Z",
-   "firstSeen": "2026-12-21T08:38:02.368Z",
-   "source": "Euronews.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd3RpRnN6OEw0TkdwRHNQTjNOcjdWbUpyQ3BiRVFCMDZFWWhjc0NwaEZ1Z3JUX3p1LTQ5cGd2amFSRXdqODlxWjFjbmtmTk9UdVUyZGlRczdPUFMta0lBSkh0SElEVUlKd0FFeGdfLVJJcmFxdkx6Q09kTzYtSDYzQ29BZTZkaXRhTGNBQWMyeFlzVUJKYjJSQWlHVVg4NlBobTd4M2R4aDdSbWhTVXljdXRZRjZPODMw?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Euronews.com",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd3RpRnN6OEw0TkdwRHNQTjNOcjdWbUpyQ3BiRVFCMDZFWWhjc0NwaEZ1Z3JUX3p1LTQ5cGd2amFSRXdqODlxWjFjbmtmTk9UdVUyZGlRczdPUFMta0lBSkh0SElEVUlKd0FFeGdfLVJJcmFxdkx6Q09kTzYtSDYzQ29BZTZkaXRhTGNBQWMyeFlzVUJKYjJSQWlHVVg4NlBobTd4M2R4aDdSbWhTVXljdXRZRjZPODMw?oc=5"
-    }
-   ],
-   "_k": [
-    "457b77d733c0"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Euronews.com",
-     "domain": "it.euronews.com",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd3RpRnN6OEw0TkdwRHNQTjNOcjdWbUpyQ3BiRVFCMDZFWWhjc0NwaEZ1Z3JUX3p1LTQ5cGd2amFSRXdqODlxWjFjbmtmTk9UdVUyZGlRczdPUFMta0lBSkh0SElEVUlKd0FFeGdfLVJJcmFxdkx6Q09kTzYtSDYzQ29BZTZkaXRhTGNBQWMyeFlzVUJKYjJSQWlHVVg4NlBobTd4M2R4aDdSbWhTVXljdXRZRjZPODMw?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6277,24 +6276,25 @@
   },
   {
    "name": "Google News EN leak",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "read": 82,
+   "kept": 61
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 96
+   "kept": 97
   },
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
