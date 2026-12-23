@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T05:34:03.871Z",
+ "generatedAt": "2026-12-23T06:33:58.564Z",
  "items": [
   {
    "id": "6635f965711e",
@@ -762,6 +762,45 @@
      "domain": "boardroom.tv",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80SFlfbGRBcjdNSGl6V3ZHLTJmSHNMeEppSnNOQzZNQ1h2VFhDbnJRdm43UEJMd3hXSmRLN1dqM3FvSmdTdDB1cG5POHdRc0M0dGszQlg4eEx0aVNIUEN2YkZkbE5CSVJHRzhLcUx5N3Q2a1U2WGIzMUl2MUU?oc=5",
      "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "6685dd34e5d9",
+   "title": "‘Avengers: Doomsday’ Surpasses $1 Billion at the Global Box Office in Just Six Days",
+   "summary": "",
+   "published": "2026-12-22T21:04:47.000Z",
+   "updated": "2026-12-22T21:04:47.000Z",
+   "firstSeen": "2026-12-23T06:33:58.564Z",
+   "source": "The Walt Disney Company",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdDZGQnJjRGdfTWhqWkpucExGcURlVWh3QlpYTG5jTjRXVWFNbmduZ195SDVpR3VmQWk2TFRuRW4tZC05QjkzX0FlNEF5WnplZ194bVYwNjJwYmRkRDl4SEQ3aDFCNFVrSTFfRFpoY2dEcWYyVVhGQUtIc0NmYmRuNUNqdFM3YkdmWkJ6VjRiQQ?oc=5",
+   "label": "CONFERMATO",
+   "score": 90,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "The Walt Disney Company",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdDZGQnJjRGdfTWhqWkpucExGcURlVWh3QlpYTG5jTjRXVWFNbmduZ195SDVpR3VmQWk2TFRuRW4tZC05QjkzX0FlNEF5WnplZ194bVYwNjJwYmRkRDl4SEQ3aDFCNFVrSTFfRFpoY2dEcWYyVVhGQUtIc0NmYmRuNUNqdFM3YkdmWkJ6VjRiQQ?oc=5"
+    }
+   ],
+   "_k": [
+    "6685dd34e5d9"
+   ],
+   "_t": 95,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": true,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "The Walt Disney Company",
+     "domain": "thewaltdisneycompany.com",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdDZGQnJjRGdfTWhqWkpucExGcURlVWh3QlpYTG5jTjRXVWFNbmduZ195SDVpR3VmQWk2TFRuRW4tZC05QjkzX0FlNEF5WnplZ194bVYwNjJwYmRkRDl4SEQ3aDFCNFVrSTFfRFpoY2dEcWYyVVhGQUtIc0NmYmRuNUNqdFM3YkdmWkJ6VjRiQQ?oc=5",
+     "tier": 95
     }
    ]
   },
@@ -6199,45 +6238,6 @@
      "tier": 80
     }
    ]
-  },
-  {
-   "id": "8889b406da02",
-   "title": "Box office Italia, per Avengers: Doomsday un super debutto da quasi 16 milioni di euro",
-   "summary": "",
-   "published": "2026-12-21T08:19:08.000Z",
-   "updated": "2026-12-21T08:19:08.000Z",
-   "firstSeen": "2026-12-21T11:31:43.710Z",
-   "source": "https://boxofficebiz.it/",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdW91V1ZQNTNwc0ZDYW5uWHh1blRZazY5dURIVXN4aG9BN0EwVG0zN3dKSDZmMVdsRzVtMmU5VjBicks5MS1xaFNxSTN4Qy1pSUF4dVdJZGw5ampnUUlzQmNYdGx0LTlITlBzNlc3SDZCZmVJRkY0dzJaR3VoVG44SlpUeGxOTFp4aEdFaU5ORlpTWTd3b3JzTTNOaktrNzkxVHdMX1JyalFLdlhOc0NwcmppSjc?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "https://boxofficebiz.it/",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdW91V1ZQNTNwc0ZDYW5uWHh1blRZazY5dURIVXN4aG9BN0EwVG0zN3dKSDZmMVdsRzVtMmU5VjBicks5MS1xaFNxSTN4Qy1pSUF4dVdJZGw5ampnUUlzQmNYdGx0LTlITlBzNlc3SDZCZmVJRkY0dzJaR3VoVG44SlpUeGxOTFp4aEdFaU5ORlpTWTd3b3JzTTNOaktrNzkxVHdMX1JyalFLdlhOc0NwcmppSjc?oc=5"
-    }
-   ],
-   "_k": [
-    "8889b406da02"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "https://boxofficebiz.it/",
-     "domain": "boxofficebiz.it",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdW91V1ZQNTNwc0ZDYW5uWHh1blRZazY5dURIVXN4aG9BN0EwVG0zN3dKSDZmMVdsRzVtMmU5VjBicks5MS1xaFNxSTN4Qy1pSUF4dVdJZGw5ampnUUlzQmNYdGx0LTlITlBzNlc3SDZCZmVJRkY0dzJaR3VoVG44SlpUeGxOTFp4aEdFaU5ORlpTWTd3b3JzTTNOaktrNzkxVHdMX1JyalFLdlhOc0NwcmppSjc?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6268,7 +6268,7 @@
    "name": "Google News EN leak",
    "ok": true,
    "read": 79,
-   "kept": 62
+   "kept": 61
   },
   {
    "name": "Google News IT",
@@ -6279,18 +6279,18 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
@@ -6302,7 +6302,7 @@
    "name": "Variety",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   }
  ]
 }
