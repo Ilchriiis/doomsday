@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T11:46:25.065Z",
+ "generatedAt": "2026-12-23T12:29:25.783Z",
  "items": [
   {
    "id": "8e05fab628dc",
@@ -227,6 +227,45 @@
    ],
    "_k": [
     "940dde2c97d7"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Hypebeast",
+     "domain": "hypebeast.com",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUTlpX2p1RHMzc0pDN1BLSjJLeXBLUjBFNjZSSTl6clg3Z1BBUno5RktCb0xBb08wMzY1SUJITGkxei1TTndwNmNGUThKNUFqTjF3TFVFVkFuWTdldDhzZV82bDdlWlZxaEtxZWZLTXIwdi1RSHd1YUlEQXhmOHotd1FKUTJSa1hDS2dkUE9rUXJiQ0JQaUYwZUpRR0NNRFRSVFpRUmhmUFcxR0oxM1Vkc1doWVRiLVhaVjFZRDN0WnZQdw?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "7a67ca5935aa",
+   "title": "A 'Avengers: Doomsday' sono bastati solo sei giorni per superare il miliardo di dollari",
+   "summary": "",
+   "published": "2026-12-23T08:43:15.000Z",
+   "updated": "2026-12-23T08:43:15.000Z",
+   "firstSeen": "2026-12-23T12:29:25.783Z",
+   "source": "Hypebeast",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUTlpX2p1RHMzc0pDN1BLSjJLeXBLUjBFNjZSSTl6clg3Z1BBUno5RktCb0xBb08wMzY1SUJITGkxei1TTndwNmNGUThKNUFqTjF3TFVFVkFuWTdldDhzZV82bDdlWlZxaEtxZWZLTXIwdi1RSHd1YUlEQXhmOHotd1FKUTJSa1hDS2dkUE9rUXJiQ0JQaUYwZUpRR0NNRFRSVFpRUmhmUFcxR0oxM1Vkc1doWVRiLVhaVjFZRDN0WnZQdw?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Hypebeast",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUTlpX2p1RHMzc0pDN1BLSjJLeXBLUjBFNjZSSTl6clg3Z1BBUno5RktCb0xBb08wMzY1SUJITGkxei1TTndwNmNGUThKNUFqTjF3TFVFVkFuWTdldDhzZV82bDdlWlZxaEtxZWZLTXIwdi1RSHd1YUlEQXhmOHotd1FKUTJSa1hDS2dkUE9rUXJiQ0JQaUYwZUpRR0NNRFRSVFpRUmhmUFcxR0oxM1Vkc1doWVRiLVhaVjFZRDN0WnZQdw?oc=5"
+    }
+   ],
+   "_k": [
+    "7a67ca5935aa"
    ],
    "_t": 50,
    "_f": {
@@ -1857,6 +1896,45 @@
      "name": "Variety",
      "domain": "variety.com",
      "link": "https://variety.com/2026/film/news/thor-death-chris-hemsworth-avengers-doomsday-1236982834/",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "6603b3b58b83",
+   "title": "Chris Hemsworth Speaks Out After Thor's Death in Avengers: Doomsday",
+   "summary": "",
+   "published": "2026-12-22T17:12:00.000Z",
+   "updated": "2026-12-22T17:12:00.000Z",
+   "firstSeen": "2026-12-23T12:29:25.783Z",
+   "source": "Variety",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZjF2QjQ3RDlnTDRwNDVIc2pIcjVCT3ZmTkZhZjZQM2h5RmtkZzlDR0xvNk9FSy1yR0tHN2ZIZ1E2TWdPTlNHVXRTaE92cjZFVlpwNk5zNXp1SXpiYkpsN2VhWTFoSURyTFB6d3JRNHVUcnlIQUFHdUZtcFVvRUI2TVRYVU9CemFOUGZOaGo0eWw4T0Y4cXc?oc=5",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Variety",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZjF2QjQ3RDlnTDRwNDVIc2pIcjVCT3ZmTkZhZjZQM2h5RmtkZzlDR0xvNk9FSy1yR0tHN2ZIZ1E2TWdPTlNHVXRTaE92cjZFVlpwNk5zNXp1SXpiYkpsN2VhWTFoSURyTFB6d3JRNHVUcnlIQUFHdUZtcFVvRUI2TVRYVU9CemFOUGZOaGo0eWw4T0Y4cXc?oc=5"
+    }
+   ],
+   "_k": [
+    "6603b3b58b83"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Variety",
+     "domain": "variety.com",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZjF2QjQ3RDlnTDRwNDVIc2pIcjVCT3ZmTkZhZjZQM2h5RmtkZzlDR0xvNk9FSy1yR0tHN2ZIZ1E2TWdPTlNHVXRTaE92cjZFVlpwNk5zNXp1SXpiYkpsN2VhWTFoSURyTFB6d3JRNHVUcnlIQUFHdUZtcFVvRUI2TVRYVU9CemFOUGZOaGo0eWw4T0Y4cXc?oc=5",
      "tier": 80
     }
    ]
@@ -6191,94 +6269,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "36e3c5fc5f70",
-   "title": "Avengers Doomsday: perché Doom ha il volto di Robert Downey Jr? Il legame con Tony Stark",
-   "summary": "",
-   "published": "2026-12-21T11:30:48.000Z",
-   "updated": "2026-12-21T11:30:48.000Z",
-   "firstSeen": "2026-12-22T14:06:47.299Z",
-   "source": "BadTaste",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ3hxc3JDMVpUc1luTHlLVm5Vb0lxOWdRU1BzTnR5R09IRUNKTXdoQml4ckFzeVJZUnFHS0FPaGJBM3NSOGw3Q0JWdXkzTEt1cmUwWHBlQVVQQm1GNDVvcFM0Ni1wMXZOcTlDanlQa0c1bm5MSzdwU1Nwbi1DM1hNSEpqQ1RZQkRsT0hMT2RmOEpxazFtSVo3VV83ZHZYRUNBQTZ6UVAxc2VnYktJMzVxUENKQWJTUmJqYTNj?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "BadTaste",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ3hxc3JDMVpUc1luTHlLVm5Vb0lxOWdRU1BzTnR5R09IRUNKTXdoQml4ckFzeVJZUnFHS0FPaGJBM3NSOGw3Q0JWdXkzTEt1cmUwWHBlQVVQQm1GNDVvcFM0Ni1wMXZOcTlDanlQa0c1bm5MSzdwU1Nwbi1DM1hNSEpqQ1RZQkRsT0hMT2RmOEpxazFtSVo3VV83ZHZYRUNBQTZ6UVAxc2VnYktJMzVxUENKQWJTUmJqYTNj?oc=5"
-    }
-   ],
-   "_k": [
-    "36e3c5fc5f70"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "BadTaste",
-     "domain": "badtaste.it",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ3hxc3JDMVpUc1luTHlLVm5Vb0lxOWdRU1BzTnR5R09IRUNKTXdoQml4ckFzeVJZUnFHS0FPaGJBM3NSOGw3Q0JWdXkzTEt1cmUwWHBlQVVQQm1GNDVvcFM0Ni1wMXZOcTlDanlQa0c1bm5MSzdwU1Nwbi1DM1hNSEpqQ1RZQkRsT0hMT2RmOEpxazFtSVo3VV83ZHZYRUNBQTZ6UVAxc2VnYktJMzVxUENKQWJTUmJqYTNj?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "161fc56fb4d9",
-   "title": "Avengers: Doomsday Spoiler Review – Let’s Talk About Those Massive Surprises",
-   "summary": "",
-   "published": "2026-12-19T13:59:20.000Z",
-   "updated": "2026-12-21T11:20:03.000Z",
-   "firstSeen": "2026-12-19T17:53:15.609Z",
-   "source": "JoBlo",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1pjdXJ1Vi1zMFZXbk9ySUdBTl96dWFSN2thYUF3d1BxMUZtUlVYZEQ3OUlvV3dIa1MxcXI3MjE5aWJ2TDZWVFNTdWdsRlEwLXg5V0h4dHo2bWdyTjlpWUlpd0RSQ3ZuU3lnT0VLa3VUZUZySmQ4UFpuVWUzV1NXX1VUWG44QUpNYktrRmdfZmlHbnpsUF9GSWF3a9IBoAFBVV95cUxPb1ZxQjVWOXVYejVTM3ZoWDhaUFBNcEVYNThsN3BnMWR4V3cxZVN3YXNST0ZpazQ5OUM1NWlhMHVSS09YMTQxRndsY3V0MlQxNDZ6Q3g1OEphWjhUaVJWV2l3VUp4TmlkUW5hZG5qbnV3TWpyRjM2aVRTR1kwSEIzMm1rRVRsQjIxN3poN2lOcWFPWmpOcVkzRnMtcWNsTmkw?oc=5",
-   "label": "LEAK",
-   "score": 31,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "JoBlo",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1pjdXJ1Vi1zMFZXbk9ySUdBTl96dWFSN2thYUF3d1BxMUZtUlVYZEQ3OUlvV3dIa1MxcXI3MjE5aWJ2TDZWVFNTdWdsRlEwLXg5V0h4dHo2bWdyTjlpWUlpd0RSQ3ZuU3lnT0VLa3VUZUZySmQ4UFpuVWUzV1NXX1VUWG44QUpNYktrRmdfZmlHbnpsUF9GSWF3a9IBoAFBVV95cUxPb1ZxQjVWOXVYejVTM3ZoWDhaUFBNcEVYNThsN3BnMWR4V3cxZVN3YXNST0ZpazQ5OUM1NWlhMHVSS09YMTQxRndsY3V0MlQxNDZ6Q3g1OEphWjhUaVJWV2l3VUp4TmlkUW5hZG5qbnV3TWpyRjM2aVRTR1kwSEIzMm1rRVRsQjIxN3poN2lOcWFPWmpOcVkzRnMtcWNsTmkw?oc=5"
-    },
-    {
-     "name": "JoBlo",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIWmhPUHpjUTJNTG1yTGZCUlFzQjZ6WUlDd0RzQWVZSG1EM1ZURS1QeWJhOV8yYUNDNndMOEpfUC1HcHNwVnliaTR3cUpLbERBaWltdTBxN2h4ZU1SWVlQWVE1VHF2d9IBa0FVX3lxTE9SS1pRMUdyTmJfNVZYekc0LTl4SnpaX3JyenNPOUNWYnlGWE0tenllRXZYVWY1NDN0NGc2cy03MWRIRlR5X0prT190OHVucUFpZzEtLUtQV0ZCSEVKSVJIVm44ZEh2V2ZmQzlJ?oc=5"
-    }
-   ],
-   "_k": [
-    "161fc56fb4d9"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "JoBlo",
-     "domain": "joblo.com",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1pjdXJ1Vi1zMFZXbk9ySUdBTl96dWFSN2thYUF3d1BxMUZtUlVYZEQ3OUlvV3dIa1MxcXI3MjE5aWJ2TDZWVFNTdWdsRlEwLXg5V0h4dHo2bWdyTjlpWUlpd0RSQ3ZuU3lnT0VLa3VUZUZySmQ4UFpuVWUzV1NXX1VUWG44QUpNYktrRmdfZmlHbnpsUF9GSWF3a9IBoAFBVV95cUxPb1ZxQjVWOXVYejVTM3ZoWDhaUFBNcEVYNThsN3BnMWR4V3cxZVN3YXNST0ZpazQ5OUM1NWlhMHVSS09YMTQxRndsY3V0MlQxNDZ6Q3g1OEphWjhUaVJWV2l3VUp4TmlkUW5hZG5qbnV3TWpyRjM2aVRTR1kwSEIzMm1rRVRsQjIxN3poN2lOcWFPWmpOcVkzRnMtcWNsTmkw?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "JoBlo",
-     "domain": "joblo.com",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIWmhPUHpjUTJNTG1yTGZCUlFzQjZ6WUlDd0RzQWVZSG1EM1ZURS1QeWJhOV8yYUNDNndMOEpfUC1HcHNwVnliaTR3cUpLbERBaWltdTBxN2h4ZU1SWVlQWVE1VHF2d9IBa0FVX3lxTE9SS1pRMUdyTmJfNVZYekc0LTl4SnpaX3JyenNPOUNWYnlGWE0tenllRXZYVWY1NDN0NGc2cy03MWRIRlR5X0prT190OHVucUFpZzEtLUtQV0ZCSEVKSVJIVm44ZEh2V2ZmQzlJ?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6308,8 +6298,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 76,
-   "kept": 56
+   "read": 73,
+   "kept": 53
   },
   {
    "name": "Google News IT",
@@ -6320,12 +6310,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
