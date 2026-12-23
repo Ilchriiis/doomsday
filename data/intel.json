@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-12-23T02:31:57.952Z",
+ "generatedAt": "2026-12-23T03:32:36.279Z",
  "items": [
+  {
+   "id": "796b66787e1a",
+   "title": "Chris Hemsworth Reflects On Playing Thor Amid ‘Avengers: Doomsday’s Box Office Success: “It Has Been An Absolute Honor And A Privilege”",
+   "summary": "Chris Hemsworth is expressing his gratitude after Avengers: Doomsday‘s box-office success. The actor reprised his role of Thor and reflected on playing the superhero across the Marvel Cinematic Universe over the years. “Just wanted to say a massive thank you from the bottom of my",
+   "published": "2026-12-23T03:21:27.000Z",
+   "updated": "2026-12-23T03:21:27.000Z",
+   "firstSeen": "2026-12-23T03:32:36.279Z",
+   "source": "Deadline",
+   "link": "https://deadline.com/2026/12/chris-hemsworth-thor-avengers-doomsdays-box-office-success-1237257060/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Deadline",
+     "link": "https://deadline.com/2026/12/chris-hemsworth-thor-avengers-doomsdays-box-office-success-1237257060/"
+    }
+   ],
+   "_k": [
+    "796b66787e1a"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://deadline.com/2026/12/chris-hemsworth-thor-avengers-doomsdays-box-office-success-1237257060/",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "3d5e9cd384f8",
+   "title": "‘Avengers: Doomsday’ Star’s Sci-Fi Masterpiece Finds New Life 4 Years After Cancellation",
+   "summary": "HBO’s Westworld remains a sci-fi classic, returning to Apple TV's Top 10 charts years after its HBO cancellation.",
+   "published": "2026-12-23T02:45:12.000Z",
+   "updated": "2026-12-23T02:45:12.000Z",
+   "firstSeen": "2026-12-23T03:32:36.279Z",
+   "source": "Collider",
+   "link": "https://collider.com/hbo-james-marsden-westworld-streaming-success-apple-tv-december-2026/",
+   "label": "RUMOR",
+   "score": 46,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/hbo-james-marsden-westworld-streaming-success-apple-tv-december-2026/"
+    }
+   ],
+   "_k": [
+    "3d5e9cd384f8"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/hbo-james-marsden-westworld-streaming-success-apple-tv-december-2026/",
+     "tier": 65
+    }
+   ]
+  },
   {
    "id": "246bc31857f6",
    "title": "Avengers: Doomsday Ruins The MCU’s Best Redemption Arc After 13 Years",
@@ -133,11 +211,11 @@
    "id": "db5ab42f3a52",
    "title": "James Marsden Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’ Movie",
    "summary": "",
-   "published": "2026-12-18T17:12:30.000Z",
+   "published": "2026-12-18T17:11:47.000Z",
    "updated": "2026-12-23T01:07:02.000Z",
    "firstSeen": "2026-12-22T04:54:34.404Z",
    "source": "IMDb",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYRkp5OVh6Q2diUVphRndRU2lsTlQzQzhDMDhNNTBtY2p3NzJtUWo2TXVjMmYwUHdqMWkzTEg2d2RhZkROb2ZjSlQ1UGpMQ0xIQlBkbTVDTV9PLXEyc09xYlN3MXNUU0U?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUOEtMbmNObVlpTXpKQWwyRUJqcXQxa1E3WkxPV3FFN09DSWdNU1V6elJCRmtVakp6WDUyVFl1U0k0RUtvS3U2NndyNEIyU3dRa1VjQkNGdURuTDQ3d2JqSGdzYUZJdw?oc=5",
    "label": "LEAK",
    "score": 41,
    "sourcesCount": 5,
@@ -294,6 +372,45 @@
      "domain": "deadline.com",
      "link": "https://deadline.com/2026/12/box-office-2026-10-billion-doomsday-dune-3-1237255321/",
      "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "9ae8afb0fc91",
+   "title": "Avengers: Doomsday Fandom",
+   "summary": "",
+   "published": "2026-12-23T00:11:10.000Z",
+   "updated": "2026-12-23T00:11:10.000Z",
+   "firstSeen": "2026-12-23T03:32:36.279Z",
+   "source": "FanBolt",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZaW10V3JGT3p1UTRfdll3QVVSYkVjaXFLYS1UWTNiRldjQ0luQ25QM19ITjFSdWZVbnVrVVROblh6T2E4Z0RYUlY5YnBNRTZSYURHbWtnZmhETFlac2Jr?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "FanBolt",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZaW10V3JGT3p1UTRfdll3QVVSYkVjaXFLYS1UWTNiRldjQ0luQ25QM19ITjFSdWZVbnVrVVROblh6T2E4Z0RYUlY5YnBNRTZSYURHbWtnZmhETFlac2Jr?oc=5"
+    }
+   ],
+   "_k": [
+    "9ae8afb0fc91"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "FanBolt",
+     "domain": "fanbolt.com",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZaW10V3JGT3p1UTRfdll3QVVSYkVjaXFLYS1UWTNiRldjQ0luQ25QM19ITjFSdWZVbnVrVVROblh6T2E4Z0RYUlY5YnBNRTZSYURHbWtnZmhETFlac2Jr?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -6111,123 +6228,6 @@
      "tier": 80
     }
    ]
-  },
-  {
-   "id": "8cae39c0a2ee",
-   "title": "Avengers: Doomsday, la scena post-credit segreta svelata: ecco il suo significato!",
-   "summary": "",
-   "published": "2026-12-21T04:52:00.000Z",
-   "updated": "2026-12-21T04:52:00.000Z",
-   "firstSeen": "2026-12-21T13:46:08.986Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX0tPb3VpRWl5SU1VczJTVlBDWlZmajlWTk9KT2l4Nmlud1dqNmZOS3ZPc3dxUTlqWGwtcDBISlFjUkoySWhvb0xxOWZYVTNBd0VXMGNhSFJzRHdwWnV6dmhIQUZmNlp5Z0RWdGJfOXpUcHJ2U25VeWx6ZlF1TzdKdDZmdktPQ2M1UmhMTng4Y2pmZTZUbU1HZ2JfZE5YbkRpWUpDUUZvZXczcVhHdzlN?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX0tPb3VpRWl5SU1VczJTVlBDWlZmajlWTk9KT2l4Nmlud1dqNmZOS3ZPc3dxUTlqWGwtcDBISlFjUkoySWhvb0xxOWZYVTNBd0VXMGNhSFJzRHdwWnV6dmhIQUZmNlp5Z0RWdGJfOXpUcHJ2U25VeWx6ZlF1TzdKdDZmdktPQ2M1UmhMTng4Y2pmZTZUbU1HZ2JfZE5YbkRpWUpDUUZvZXczcVhHdzlN?oc=5"
-    }
-   ],
-   "_k": [
-    "8cae39c0a2ee"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX0tPb3VpRWl5SU1VczJTVlBDWlZmajlWTk9KT2l4Nmlud1dqNmZOS3ZPc3dxUTlqWGwtcDBISlFjUkoySWhvb0xxOWZYVTNBd0VXMGNhSFJzRHdwWnV6dmhIQUZmNlp5Z0RWdGJfOXpUcHJ2U25VeWx6ZlF1TzdKdDZmdktPQ2M1UmhMTng4Y2pmZTZUbU1HZ2JfZE5YbkRpWUpDUUZvZXczcVhHdzlN?oc=5",
-     "tier": 55
-    }
-   ]
-  },
-  {
-   "id": "8c36b9e4d435",
-   "title": "This ‘Avengers: Doomsday' Star's 108-Minute Thriller Is a Masterclass",
-   "summary": "Though she's the MCU's Cassie Lang, Kathryn Newton is one of our era's great scream queens, with 2026's Ready or Not 2 an example of her stellar work.",
-   "published": "2026-12-21T04:17:26.000Z",
-   "updated": "2026-12-21T04:17:26.000Z",
-   "firstSeen": "2026-12-21T05:00:38.179Z",
-   "source": "Collider",
-   "link": "https://collider.com/kathryn-newton-ready-or-not-2-avengers-doomsday-hulu-streaming-december-20206/",
-   "label": "RUMOR",
-   "score": 46,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/kathryn-newton-ready-or-not-2-avengers-doomsday-hulu-streaming-december-20206/"
-    }
-   ],
-   "_k": [
-    "8c36b9e4d435"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/kathryn-newton-ready-or-not-2-avengers-doomsday-hulu-streaming-december-20206/",
-     "tier": 65
-    }
-   ]
-  },
-  {
-   "id": "cb302b2f3b15",
-   "title": "'Avengers: Doomsday' polverizza il record del weekend di debutto in Nord America con 365 milioni di dollari",
-   "summary": "",
-   "published": "2026-12-21T04:00:42.000Z",
-   "updated": "2026-12-21T04:00:42.000Z",
-   "firstSeen": "2026-12-21T05:00:38.179Z",
-   "source": "Hypebeast",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTUplUGpmazdzak41a2xNdW05VEpPUS1uTG9keGlLb0hzbWZrNzQxc3V4UEhwMWRtb2xnVTBxbmRjN3I2aFlqTmhvQkVWSFNZU3c1bFd0TGJJdDVZQk1YZGNvQ0ZHT0JBcVVyYll2MUZIQ3BSRFpyOU5oRXQ3T0s2eXlWQkRBdmpxOVRYRGszNnVvODRfVUU1S1R2NXlHYm9VTUpELXd3dHZsa1RFbURJblZ3T0FYWUJDbmRmV2FsLW0wcTdpejY4VEFfN2FGWXB2eXlzejBxNUtWaHJDcFJoNDA0UnRGbTFhY3c?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Hypebeast",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTUplUGpmazdzak41a2xNdW05VEpPUS1uTG9keGlLb0hzbWZrNzQxc3V4UEhwMWRtb2xnVTBxbmRjN3I2aFlqTmhvQkVWSFNZU3c1bFd0TGJJdDVZQk1YZGNvQ0ZHT0JBcVVyYll2MUZIQ3BSRFpyOU5oRXQ3T0s2eXlWQkRBdmpxOVRYRGszNnVvODRfVUU1S1R2NXlHYm9VTUpELXd3dHZsa1RFbURJblZ3T0FYWUJDbmRmV2FsLW0wcTdpejY4VEFfN2FGWXB2eXlzejBxNUtWaHJDcFJoNDA0UnRGbTFhY3c?oc=5"
-    }
-   ],
-   "_k": [
-    "cb302b2f3b15"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Hypebeast",
-     "domain": "hypebeast.com",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTUplUGpmazdzak41a2xNdW05VEpPUS1uTG9keGlLb0hzbWZrNzQxc3V4UEhwMWRtb2xnVTBxbmRjN3I2aFlqTmhvQkVWSFNZU3c1bFd0TGJJdDVZQk1YZGNvQ0ZHT0JBcVVyYll2MUZIQ3BSRFpyOU5oRXQ3T0s2eXlWQkRBdmpxOVRYRGszNnVvODRfVUU1S1R2NXlHYm9VTUpELXd3dHZsa1RFbURJblZ3T0FYWUJDbmRmV2FsLW0wcTdpejY4VEFfN2FGWXB2eXlzejBxNUtWaHJDcFJoNDA0UnRGbTFhY3c?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6246,7 +6246,7 @@
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Google News EN",
@@ -6257,8 +6257,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 80,
-   "kept": 61
+   "read": 79,
+   "kept": 62
   },
   {
    "name": "Google News IT",
@@ -6269,12 +6269,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
@@ -6286,7 +6286,7 @@
    "name": "The Hollywood Reporter",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Variety",
