@@ -1,30 +1,203 @@
 {
- "generatedAt": "2026-12-23T00:18:41.362Z",
+ "generatedAt": "2026-12-23T01:38:41.002Z",
  "items": [
+  {
+   "id": "82c1f09c2bb3",
+   "title": "All 5 Avengers Movies, Ranked",
+   "summary": "From 2012's The Avengers to the recent Avengers: Doomsday, we rank every MCU movie starring Earth's Mightiest Heroes from worst to best.",
+   "published": "2026-12-23T01:32:12.000Z",
+   "updated": "2026-12-23T01:32:12.000Z",
+   "firstSeen": "2026-12-21T22:25:17.885Z",
+   "source": "Collider",
+   "link": "https://collider.com/avengers-movies-mcu-ranked/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 2,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/mcu-avengers-movies-ranked/"
+    },
+    {
+     "name": "Collider",
+     "link": "https://collider.com/avengers-movies-mcu-ranked/"
+    }
+   ],
+   "_k": [
+    "82c1f09c2bb3",
+    "4b61e8c5da29"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/mcu-avengers-movies-ranked/",
+     "tier": 60
+    },
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/avengers-movies-mcu-ranked/",
+     "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "db5ab42f3a52",
+   "title": "James Marsden Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’ Movie",
+   "summary": "",
+   "published": "2026-12-18T17:12:30.000Z",
+   "updated": "2026-12-23T01:07:02.000Z",
+   "firstSeen": "2026-12-22T04:54:34.404Z",
+   "source": "IMDb",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYRkp5OVh6Q2diUVphRndRU2lsTlQzQzhDMDhNNTBtY2p3NzJtUWo2TXVjMmYwUHdqMWkzTEg2d2RhZkROb2ZjSlQ1UGpMQ0xIQlBkbTVDTV9PLXEyc09xYlN3MXNUU0U?oc=5",
+   "label": "LEAK",
+   "score": 41,
+   "sourcesCount": 5,
+   "sources": [
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XTjNHVnl0cHdpdFJaQWNwYXhnOFVzSHJiTU1fcjh4anJnN1dZRDFHRXNXdmVyZUxDUS10WmxXLWYwNXBQWUc1WUkybVVJUk1USGo3TmVSdlVxUm1oblYwUWRn?oc=5"
+    },
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYRkp5OVh6Q2diUVphRndRU2lsTlQzQzhDMDhNNTBtY2p3NzJtUWo2TXVjMmYwUHdqMWkzTEg2d2RhZkROb2ZjSlQ1UGpMQ0xIQlBkbTVDTV9PLXEyc09xYlN3MXNUU0U?oc=5"
+    },
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvbzJzV0JqNXdPZnZYdm9VeGlWQnhNTUh0RWtGZEZsNkdLSzhjUjVUYjllUDVfZ3NhZ1VKY01SOE5CQ0g1R0xVbWU5bTNJLUQxd1drWW55bUg0QVRidzVuWDAzeWhxc0lfSGc?oc=5"
+    },
+    {
+     "name": "www.wtyefm.com",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNODZBODhKNDNhMEhrTEIyM2hDX1EyZEVmcXZJMDluY0RBUld4TU9GX3dBc0gtcTRWdWlGRFl3c21PNE1mdzdYdHNBMEFNdjhNTElQa3RJeGp2RTV1QjJkUXIzeUkyWmxsazZ0Y2l6TVplTEtNUlkzN3hxNXhEZGt4OEtSTEt1dXVfekpYQzllT2VuVWFBNlV3LS1kbEJqYmx4MU91SFZ0Tkx1OGF5dUwxSVVybzZZbDhUODIzRW15LWlyRmgyNUltUmhjaTVBd2VWd1VyVVhVSURZdC1BRHFTdXdhU09kekdNOUk4MGNn?oc=5"
+    },
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUOEtMbmNObVlpTXpKQWwyRUJqcXQxa1E3WkxPV3FFN09DSWdNU1V6elJCRmtVakp6WDUyVFl1U0k0RUtvS3U2NndyNEIyU3dRa1VjQkNGdURuTDQ3d2JqSGdzYUZJdw?oc=5"
+    }
+   ],
+   "_k": [
+    "db5ab42f3a52"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": true,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XTjNHVnl0cHdpdFJaQWNwYXhnOFVzSHJiTU1fcjh4anJnN1dZRDFHRXNXdmVyZUxDUS10WmxXLWYwNXBQWUc1WUkybVVJUk1USGo3TmVSdlVxUm1oblYwUWRn?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYRkp5OVh6Q2diUVphRndRU2lsTlQzQzhDMDhNNTBtY2p3NzJtUWo2TXVjMmYwUHdqMWkzTEg2d2RhZkROb2ZjSlQ1UGpMQ0xIQlBkbTVDTV9PLXEyc09xYlN3MXNUU0U?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvbzJzV0JqNXdPZnZYdm9VeGlWQnhNTUh0RWtGZEZsNkdLSzhjUjVUYjllUDVfZ3NhZ1VKY01SOE5CQ0g1R0xVbWU5bTNJLUQxd1drWW55bUg0QVRidzVuWDAzeWhxc0lfSGc?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "www.wtyefm.com",
+     "domain": "wtyefm.com",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNODZBODhKNDNhMEhrTEIyM2hDX1EyZEVmcXZJMDluY0RBUld4TU9GX3dBc0gtcTRWdWlGRFl3c21PNE1mdzdYdHNBMEFNdjhNTElQa3RJeGp2RTV1QjJkUXIzeUkyWmxsazZ0Y2l6TVplTEtNUlkzN3hxNXhEZGt4OEtSTEt1dXVfekpYQzllT2VuVWFBNlV3LS1kbEJqYmx4MU91SFZ0Tkx1OGF5dUwxSVVybzZZbDhUODIzRW15LWlyRmgyNUltUmhjaTVBd2VWd1VyVVhVSURZdC1BRHFTdXdhU09kekdNOUk4MGNn?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUOEtMbmNObVlpTXpKQWwyRUJqcXQxa1E3WkxPV3FFN09DSWdNU1V6elJCRmtVakp6WDUyVFl1U0k0RUtvS3U2NndyNEIyU3dRa1VjQkNGdURuTDQ3d2JqSGdzYUZJdw?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "aa5108a6951c",
+   "title": "Why ‘Avengers: Doomsday’ May Need To Gross At Least $2.5 Billion Just To Break Even",
+   "summary": "",
+   "published": "2026-12-23T00:57:51.000Z",
+   "updated": "2026-12-23T00:57:51.000Z",
+   "firstSeen": "2026-12-23T01:38:41.002Z",
+   "source": "Forbes",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXJlaHczX2pjLXRVRG5GdW5mQlJuWllnMENHVjJGTDdxdjJzUnU0OVRoNXpBa1JSd2lGcGpxbG5kcUhGM1JBWExDbldCM3NONFI3QkFuQVk3bXhGNHJQTVNQcjVfekNmVmlUdjZ0ajRCVy1sZXByUjJqbnZzLW5VSnczVUZuVDc2V0kyejZjS0ZOckJYZFVRYTBCZV96cDZwTEpncm5BelNjUzZ3MC14TWhQQUh5LXlhZUF6OG0zYWNDX0Q1d0s4Q19yQUI?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Forbes",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXJlaHczX2pjLXRVRG5GdW5mQlJuWllnMENHVjJGTDdxdjJzUnU0OVRoNXpBa1JSd2lGcGpxbG5kcUhGM1JBWExDbldCM3NONFI3QkFuQVk3bXhGNHJQTVNQcjVfekNmVmlUdjZ0ajRCVy1sZXByUjJqbnZzLW5VSnczVUZuVDc2V0kyejZjS0ZOckJYZFVRYTBCZV96cDZwTEpncm5BelNjUzZ3MC14TWhQQUh5LXlhZUF6OG0zYWNDX0Q1d0s4Q19yQUI?oc=5"
+    }
+   ],
+   "_k": [
+    "aa5108a6951c"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Forbes",
+     "domain": "forbes.com",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXJlaHczX2pjLXRVRG5GdW5mQlJuWllnMENHVjJGTDdxdjJzUnU0OVRoNXpBa1JSd2lGcGpxbG5kcUhGM1JBWExDbldCM3NONFI3QkFuQVk3bXhGNHJQTVNQcjVfekNmVmlUdjZ0ajRCVy1sZXByUjJqbnZzLW5VSnczVUZuVDc2V0kyejZjS0ZOckJYZFVRYTBCZV96cDZwTEpncm5BelNjUzZ3MC14TWhQQUh5LXlhZUF6OG0zYWNDX0Q1d0s4Q19yQUI?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "2027de8662a6",
    "title": "Domestic Box Office Crosses $10B in First Since 2019",
    "summary": "'Spider-Man: Brand New Day,' 'The Odyssey' and 'Avengers: Doomsday' were among the year's top performers.",
    "published": "2026-12-23T00:16:57.000Z",
-   "updated": "2026-12-23T00:16:57.000Z",
+   "updated": "2026-12-23T00:20:00.000Z",
    "firstSeen": "2026-12-23T00:18:41.362Z",
    "source": "The Hollywood Reporter",
    "link": "https://www.hollywoodreporter.com/movies/movie-news/domestic-2026-box-office-10-billion-spider-man-doomsday-1236782584/",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
+   "label": "CONFERMATO",
+   "score": 76,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "The Hollywood Reporter",
      "link": "https://www.hollywoodreporter.com/movies/movie-news/domestic-2026-box-office-10-billion-spider-man-doomsday-1236782584/"
+    },
+    {
+     "name": "Deadline",
+     "link": "https://deadline.com/2026/12/box-office-2026-10-billion-doomsday-dune-3-1237255321/"
     }
    ],
    "_k": [
-    "2027de8662a6"
+    "2027de8662a6",
+    "a410f4514666"
    ],
    "_t": 80,
    "_f": {
-    "confirm": false,
+    "confirm": true,
     "officialConfirm": false,
     "leak": false,
     "rumor": false,
@@ -36,6 +209,12 @@
      "name": "The Hollywood Reporter",
      "domain": "hollywoodreporter.com",
      "link": "https://www.hollywoodreporter.com/movies/movie-news/domestic-2026-box-office-10-billion-spider-man-doomsday-1236782584/",
+     "tier": 80
+    },
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://deadline.com/2026/12/box-office-2026-10-billion-doomsday-dune-3-1237255321/",
      "tier": 80
     }
    ]
@@ -2302,75 +2481,6 @@
    ]
   },
   {
-   "id": "db5ab42f3a52",
-   "title": "James Marsden Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’ Movie",
-   "summary": "",
-   "published": "2026-12-18T17:12:30.000Z",
-   "updated": "2026-12-22T03:56:50.000Z",
-   "firstSeen": "2026-12-22T04:54:34.404Z",
-   "source": "IMDb",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYRkp5OVh6Q2diUVphRndRU2lsTlQzQzhDMDhNNTBtY2p3NzJtUWo2TXVjMmYwUHdqMWkzTEg2d2RhZkROb2ZjSlQ1UGpMQ0xIQlBkbTVDTV9PLXEyc09xYlN3MXNUU0U?oc=5",
-   "label": "LEAK",
-   "score": 41,
-   "sourcesCount": 4,
-   "sources": [
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XTjNHVnl0cHdpdFJaQWNwYXhnOFVzSHJiTU1fcjh4anJnN1dZRDFHRXNXdmVyZUxDUS10WmxXLWYwNXBQWUc1WUkybVVJUk1USGo3TmVSdlVxUm1oblYwUWRn?oc=5"
-    },
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYRkp5OVh6Q2diUVphRndRU2lsTlQzQzhDMDhNNTBtY2p3NzJtUWo2TXVjMmYwUHdqMWkzTEg2d2RhZkROb2ZjSlQ1UGpMQ0xIQlBkbTVDTV9PLXEyc09xYlN3MXNUU0U?oc=5"
-    },
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvbzJzV0JqNXdPZnZYdm9VeGlWQnhNTUh0RWtGZEZsNkdLSzhjUjVUYjllUDVfZ3NhZ1VKY01SOE5CQ0g1R0xVbWU5bTNJLUQxd1drWW55bUg0QVRidzVuWDAzeWhxc0lfSGc?oc=5"
-    },
-    {
-     "name": "www.wtyefm.com",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNODZBODhKNDNhMEhrTEIyM2hDX1EyZEVmcXZJMDluY0RBUld4TU9GX3dBc0gtcTRWdWlGRFl3c21PNE1mdzdYdHNBMEFNdjhNTElQa3RJeGp2RTV1QjJkUXIzeUkyWmxsazZ0Y2l6TVplTEtNUlkzN3hxNXhEZGt4OEtSTEt1dXVfekpYQzllT2VuVWFBNlV3LS1kbEJqYmx4MU91SFZ0Tkx1OGF5dUwxSVVybzZZbDhUODIzRW15LWlyRmgyNUltUmhjaTVBd2VWd1VyVVhVSURZdC1BRHFTdXdhU09kekdNOUk4MGNn?oc=5"
-    }
-   ],
-   "_k": [
-    "db5ab42f3a52"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XTjNHVnl0cHdpdFJaQWNwYXhnOFVzSHJiTU1fcjh4anJnN1dZRDFHRXNXdmVyZUxDUS10WmxXLWYwNXBQWUc1WUkybVVJUk1USGo3TmVSdlVxUm1oblYwUWRn?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYRkp5OVh6Q2diUVphRndRU2lsTlQzQzhDMDhNNTBtY2p3NzJtUWo2TXVjMmYwUHdqMWkzTEg2d2RhZkROb2ZjSlQ1UGpMQ0xIQlBkbTVDTV9PLXEyc09xYlN3MXNUU0U?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvbzJzV0JqNXdPZnZYdm9VeGlWQnhNTUh0RWtGZEZsNkdLSzhjUjVUYjllUDVfZ3NhZ1VKY01SOE5CQ0g1R0xVbWU5bTNJLUQxd1drWW55bUg0QVRidzVuWDAzeWhxc0lfSGc?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "www.wtyefm.com",
-     "domain": "wtyefm.com",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNODZBODhKNDNhMEhrTEIyM2hDX1EyZEVmcXZJMDluY0RBUld4TU9GX3dBc0gtcTRWdWlGRFl3c21PNE1mdzdYdHNBMEFNdjhNTElQa3RJeGp2RTV1QjJkUXIzeUkyWmxsazZ0Y2l6TVplTEtNUlkzN3hxNXhEZGt4OEtSTEt1dXVfekpYQzllT2VuVWFBNlV3LS1kbEJqYmx4MU91SFZ0Tkx1OGF5dUwxSVVybzZZbDhUODIzRW15LWlyRmgyNUltUmhjaTVBd2VWd1VyVVhVSURZdC1BRHFTdXdhU09kekdNOUk4MGNn?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
    "id": "cb85be3a2689",
    "title": "'Avengers: Doomsday' ending explained: Yes, the MCU really just did that",
    "summary": "",
@@ -2867,45 +2977,6 @@
      "domain": "superherohype.com",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmcxM19VR3otbE1LV2Q2cWZtUnctMzh1YWlHQTlvNjdoZDM2aTB2SFhqd1EwZTVkODg5U1RtT1h6YUc1SnNrbl9Qc296NmtwNno2Q1liNnFrc3NsX2VSZk5QTTN4Ynl6eEFaZXFwSlFwRlFNSW10a1BITTRsM3V5OHVSV2oxajZ3MFZyTNIBkgFBVV95cUxQcFNTN1dsMVpfbFpaOGtBYWtZVTAtWnp3NGMtUFNXcVNaYktKN2tuREdiNVg0OEsxU3dxVjNpampLcldPQUVUb05qR2ZTZzlGbXhEWGoyNWtFb2M0TEx0R04wNkgtZzdtLWdlTXZRRkExRHBKRnItWDM5RmpWbi1TRHhOS1dqRGh2di1wQlBSQ3VqUQ?oc=5",
      "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "82c1f09c2bb3",
-   "title": "All 5 Avengers Movies Ranked Worst to Best",
-   "summary": "For the past fourteen years, The Avengers has been the pinnacle of superhero blockbusters, but how does Doomsday rank against the other four epics?",
-   "published": "2026-12-21T22:20:20.000Z",
-   "updated": "2026-12-21T22:20:20.000Z",
-   "firstSeen": "2026-12-21T22:25:17.885Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/mcu-avengers-movies-ranked/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/mcu-avengers-movies-ranked/"
-    }
-   ],
-   "_k": [
-    "82c1f09c2bb3"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/mcu-avengers-movies-ranked/",
-     "tier": 60
     }
    ]
   },
@@ -6158,45 +6229,6 @@
      "tier": 80
     }
    ]
-  },
-  {
-   "id": "911f9c01c244",
-   "title": "Marvel’s Biggest Release of 2026 Sparks a Surge in Ticket Refund Searches",
-   "summary": "Google searches for Avengers: Doomsday ticket refunds have increased by 790% following the release of some of the worst reviews in MCU history.",
-   "published": "2026-12-21T00:00:12.000Z",
-   "updated": "2026-12-21T00:00:12.000Z",
-   "firstSeen": "2026-12-21T00:33:26.049Z",
-   "source": "Collider",
-   "link": "https://collider.com/avengers-doomsday-ticket-refund-searches-negative-reviews-rotten-tomatoes/",
-   "label": "RUMOR",
-   "score": 46,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/avengers-doomsday-ticket-refund-searches-negative-reviews-rotten-tomatoes/"
-    }
-   ],
-   "_k": [
-    "911f9c01c244"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/avengers-doomsday-ticket-refund-searches-negative-reviews-rotten-tomatoes/",
-     "tier": 65
-    }
-   ]
   }
  ],
  "status": [
@@ -6209,13 +6241,13 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Google News EN",
@@ -6227,7 +6259,7 @@
    "name": "Google News EN leak",
    "ok": true,
    "read": 79,
-   "kept": 62
+   "kept": 61
   },
   {
    "name": "Google News IT",
@@ -6238,12 +6270,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
