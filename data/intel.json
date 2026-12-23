@@ -1,6 +1,123 @@
 {
- "generatedAt": "2026-12-22T23:41:05.614Z",
+ "generatedAt": "2026-12-23T00:18:41.362Z",
  "items": [
+  {
+   "id": "2027de8662a6",
+   "title": "Domestic Box Office Crosses $10B in First Since 2019",
+   "summary": "'Spider-Man: Brand New Day,' 'The Odyssey' and 'Avengers: Doomsday' were among the year's top performers.",
+   "published": "2026-12-23T00:16:57.000Z",
+   "updated": "2026-12-23T00:16:57.000Z",
+   "firstSeen": "2026-12-23T00:18:41.362Z",
+   "source": "The Hollywood Reporter",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/domestic-2026-box-office-10-billion-spider-man-doomsday-1236782584/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/domestic-2026-box-office-10-billion-spider-man-doomsday-1236782584/"
+    }
+   ],
+   "_k": [
+    "2027de8662a6"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "The Hollywood Reporter",
+     "domain": "hollywoodreporter.com",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/domestic-2026-box-office-10-billion-spider-man-doomsday-1236782584/",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "af53c50002bc",
+   "title": "Domestic Box Office Hits $10 Billion for First Time Since COVID",
+   "summary": "Moviegoing is officially back, baby! The domestic box office eclipsed $10 billion on Dec. 22, hitting the benchmark for the first time in the post-pandemic era. The milestone comes on the heels of “Avengers: Doomsday” and “Dune: Part Three” delivering the largest collective weeke",
+   "published": "2026-12-23T00:05:25.000Z",
+   "updated": "2026-12-23T00:05:25.000Z",
+   "firstSeen": "2026-12-23T00:18:41.362Z",
+   "source": "Variety",
+   "link": "https://variety.com/2026/film/box-office/domestic-box-office-10-billion-dollars-avengers-doomsday-spiderman-1236975816/",
+   "label": "CONFERMATO",
+   "score": 75,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Variety",
+     "link": "https://variety.com/2026/film/box-office/domestic-box-office-10-billion-dollars-avengers-doomsday-spiderman-1236975816/"
+    }
+   ],
+   "_k": [
+    "af53c50002bc"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": true,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Variety",
+     "domain": "variety.com",
+     "link": "https://variety.com/2026/film/box-office/domestic-box-office-10-billion-dollars-avengers-doomsday-spiderman-1236975816/",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "a129dff470fb",
+   "title": "Marvel Storylines That ‘Avengers: Doomsday’ Ignored",
+   "summary": "",
+   "published": "2026-12-22T23:05:50.000Z",
+   "updated": "2026-12-22T23:05:50.000Z",
+   "firstSeen": "2026-12-23T00:18:41.362Z",
+   "source": "ScreenCrush",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91S3VzcGNKaXB2R2h4Y1dESko2NUpKRDJBc1ZMZ0txTm1uc1RFSUJRaWQxdlpnSVVxV1RBekxuNlE2TENLU1UzakJlVWZwN2ZJemRIVzZvZjBQNXEtTEhCTndxaUdPQjdyY0NiTVdoNUg?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenCrush",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91S3VzcGNKaXB2R2h4Y1dESko2NUpKRDJBc1ZMZ0txTm1uc1RFSUJRaWQxdlpnSVVxV1RBekxuNlE2TENLU1UzakJlVWZwN2ZJemRIVzZvZjBQNXEtTEhCTndxaUdPQjdyY0NiTVdoNUg?oc=5"
+    }
+   ],
+   "_k": [
+    "a129dff470fb"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenCrush",
+     "domain": "screencrush.com",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91S3VzcGNKaXB2R2h4Y1dESko2NUpKRDJBc1ZMZ0txTm1uc1RFSUJRaWQxdlpnSVVxV1RBekxuNlE2TENLU1UzakJlVWZwN2ZJemRIVzZvZjBQNXEtTEhCTndxaUdPQjdyY0NiTVdoNUg?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "966c3cad8056",
    "title": "Avengers: Doomsday’s Original TVA Beginning Unveiled By Cut Star",
@@ -204,6 +321,45 @@
      "domain": "hollywoodreporter.com",
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOME5XcFIxV1JCRXFmUDFyVTB1bC1Qcy1Kc2lmYUg5RlM0ZnJ6U2h3MjlFc1pKQ3B2VnVCQ1FOcGo0cGYzSkstMUttdlhmVU02cmx4dUl2WEgzTVRpUHVqMFQyanNUXzVDMGNnQ01nXzloclBOV1l5cTMzNUdleWVYRG9LVFZmR25Xd1B3TXNOU0xTWGlETVNJcUlua241Ykc3TDBCa05qYi1OSzk1dXl2YmpkQTlBRU5sX0g5UFhR?oc=5",
      "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "1e2e2abde1f8",
+   "title": "Avengers Doomsday: Chris Hemsworth dice addio a Thor? Il video commuove i fan",
+   "summary": "",
+   "published": "2026-12-22T20:51:00.000Z",
+   "updated": "2026-12-22T20:51:00.000Z",
+   "firstSeen": "2026-12-23T00:18:41.362Z",
+   "source": "Everyeye Cinema",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVHFSVFRua1QyUjk2STk0dEh3RTBsV3FKUDNtV0E4YkxvTjhnLVpsSThZOXkwc1lvazVhMkFzbnJ0dnFwSUxBc0FyQ0gzRDlwSG8wOVRYdXU2VXdQOUxtRXJnSTMyblNsb01CTnZQaVF1OTJaWlp2Vk9ieFlsY2hsRlFhUllxd1RBbmhUZnZLN3YtR2RjVmlpWkJ4Nnd1Q05Uc0pjODJnaUZjcXJCSmlv?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Everyeye Cinema",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVHFSVFRua1QyUjk2STk0dEh3RTBsV3FKUDNtV0E4YkxvTjhnLVpsSThZOXkwc1lvazVhMkFzbnJ0dnFwSUxBc0FyQ0gzRDlwSG8wOVRYdXU2VXdQOUxtRXJnSTMyblNsb01CTnZQaVF1OTJaWlp2Vk9ieFlsY2hsRlFhUllxd1RBbmhUZnZLN3YtR2RjVmlpWkJ4Nnd1Q05Uc0pjODJnaUZjcXJCSmlv?oc=5"
+    }
+   ],
+   "_k": [
+    "1e2e2abde1f8"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Everyeye Cinema",
+     "domain": "cinema.everyeye.it",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVHFSVFRua1QyUjk2STk0dEh3RTBsV3FKUDNtV0E4YkxvTjhnLVpsSThZOXkwc1lvazVhMkFzbnJ0dnFwSUxBc0FyQ0gzRDlwSG8wOVRYdXU2VXdQOUxtRXJnSTMyblNsb01CTnZQaVF1OTJaWlp2Vk9ieFlsY2hsRlFhUllxd1RBbmhUZnZLN3YtR2RjVmlpWkJ4Nnd1Q05Uc0pjODJnaUZjcXJCSmlv?oc=5",
+     "tier": 55
     }
    ]
   },
@@ -6041,162 +6197,6 @@
      "tier": 65
     }
    ]
-  },
-  {
-   "id": "391b046f3d46",
-   "title": "‘Avengers: Doomsday’ shatters all-time opening weekend record in the U.S. with $365 million jubilee",
-   "summary": "",
-   "published": "2026-12-20T23:51:03.000Z",
-   "updated": "2026-12-20T23:51:03.000Z",
-   "firstSeen": "2026-12-21T02:03:30.838Z",
-   "source": "Entertainment Weekly",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWHBGU3JoRTZ2SjMwUDZ4ZmNNWWl2OWpPaEllaUMyLVhZeUFaU0JnaFBTb3RHdkpSTUFEZThDR1dkWm9oR1BqRkM1LW1BZTBKbmY4dktsSkd0d21KRGQzc01TVGxHLU9fczN3cUJpOWUtOThHR1JLdW1ITzJ0WHFiT3psODJGQmdCVnVEeg?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Entertainment Weekly",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWHBGU3JoRTZ2SjMwUDZ4ZmNNWWl2OWpPaEllaUMyLVhZeUFaU0JnaFBTb3RHdkpSTUFEZThDR1dkWm9oR1BqRkM1LW1BZTBKbmY4dktsSkd0d21KRGQzc01TVGxHLU9fczN3cUJpOWUtOThHR1JLdW1ITzJ0WHFiT3psODJGQmdCVnVEeg?oc=5"
-    }
-   ],
-   "_k": [
-    "391b046f3d46"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Entertainment Weekly",
-     "domain": "ew.com",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWHBGU3JoRTZ2SjMwUDZ4ZmNNWWl2OWpPaEllaUMyLVhZeUFaU0JnaFBTb3RHdkpSTUFEZThDR1dkWm9oR1BqRkM1LW1BZTBKbmY4dktsSkd0d21KRGQzc01TVGxHLU9fczN3cUJpOWUtOThHR1JLdW1ITzJ0WHFiT3psODJGQmdCVnVEeg?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "305380d79721",
-   "title": "Tom Cruise Supports ‘Dunesday’ With Cinema Double Feature: “I Am All In”",
-   "summary": "As the cinematic event of the year hits the theaters, the box office king Tom Cruise is showing his support. The 3x Golden Globe winner participated in the Dunesday opening weekend madness, posing at the entrances of Dune: Part Three and Avengers: Doomsday with his tickets in han",
-   "published": "2026-12-20T23:42:14.000Z",
-   "updated": "2026-12-20T23:42:14.000Z",
-   "firstSeen": "2026-12-20T23:47:02.925Z",
-   "source": "Deadline",
-   "link": "https://deadline.com/2026/12/tom-cruise-supports-dunesday-cinema-double-feature-1237255364/",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Deadline",
-     "link": "https://deadline.com/2026/12/tom-cruise-supports-dunesday-cinema-double-feature-1237255364/"
-    }
-   ],
-   "_k": [
-    "305380d79721"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://deadline.com/2026/12/tom-cruise-supports-dunesday-cinema-double-feature-1237255364/",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "445e797cd70d",
-   "title": "New York Cinema Hilariously Re-Creates ‘Avengers: Doomsday’ Post-Credits Scene After Disney Draws Backlash From Moviegoers",
-   "summary": "Fans were upset at the revelation that the official post-credits scene would be shown only at Infinity Vision screenings, so one theater came up with an alternative.",
-   "published": "2026-12-20T23:26:47.000Z",
-   "updated": "2026-12-20T23:26:47.000Z",
-   "firstSeen": "2026-12-20T23:47:02.925Z",
-   "source": "The Hollywood Reporter",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/fake-avengers-doomsday-post-credits-scene-disney-backlash-1236781028/",
-   "label": "CONFERMATO",
-   "score": 75,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/fake-avengers-doomsday-post-credits-scene-disney-backlash-1236781028/"
-    }
-   ],
-   "_k": [
-    "445e797cd70d"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": true,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "The Hollywood Reporter",
-     "domain": "hollywoodreporter.com",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/fake-avengers-doomsday-post-credits-scene-disney-backlash-1236781028/",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "e276845eba1e",
-   "title": "Kevin Feige & Russo Brothers React To Avengers: Doomsday’s Record-Breaking Box Office",
-   "summary": "Kevin Feige and the Russo brothers have officially responded to Avengers: Doomsday's record-breaking opening weekend, celebrating the success.",
-   "published": "2026-12-20T23:17:12.000Z",
-   "updated": "2026-12-20T23:17:12.000Z",
-   "firstSeen": "2026-12-20T23:47:02.925Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-box-office-record-kevin-feige-russo-brothers-response/",
-   "label": "RUMOR",
-   "score": 52,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-box-office-record-kevin-feige-russo-brothers-response/"
-    }
-   ],
-   "_k": [
-    "e276845eba1e"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": true,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-box-office-record-kevin-feige-russo-brothers-response/",
-     "tier": 60
-    }
-   ]
   }
  ],
  "status": [
@@ -6226,7 +6226,7 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 80,
+   "read": 79,
    "kept": 62
   },
   {
@@ -6238,24 +6238,24 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Variety",
