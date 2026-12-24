@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-24T14:54:59.790Z",
+ "generatedAt": "2026-12-24T15:51:54.960Z",
  "items": [
+  {
+   "id": "b56a06032595",
+   "title": "Kang’s Avengers: Doomsday Fate Addressed By Former MCU Star",
+   "summary": "A former MCU star addressed Kang's Avengers: Doomsday fate, offering insight into the Marvel villain's fate in the latest Avengers film.",
+   "published": "2026-12-24T15:14:10.000Z",
+   "updated": "2026-12-24T15:14:10.000Z",
+   "firstSeen": "2026-12-24T15:51:54.960Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-mcu-kang-fate-jonathan-majors-response/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-mcu-kang-fate-jonathan-majors-response/"
+    }
+   ],
+   "_k": [
+    "b56a06032595"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-mcu-kang-fate-jonathan-majors-response/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "b8231c51e498",
    "title": "The BBC's 135-Minute Time Travel Masterpiece Is Avengers: Doomsday But Better",
@@ -5211,23 +5250,28 @@
   {
    "id": "664fbc6e1fd6",
    "title": "With ‘Avengers: Doomsday,’ Disney Launches Tie-Ins Across 10 Video Games — the ‘Largest Theatrical Gaming Initiative’ in Marvel History",
-   "summary": "It’s no secret that Disney made one of its biggest marketing pushes of all time for the release of “Avengers: Doomsday” last week. But one division that got some extra special attention as part of the campaign was Marvel Games, which had its “largest theatrical gaming initiative”",
-   "published": "2026-12-22T16:06:21.000Z",
+   "summary": "",
+   "published": "2026-12-22T16:06:00.000Z",
    "updated": "2026-12-22T16:06:21.000Z",
    "firstSeen": "2026-12-22T16:53:34.051Z",
    "source": "Variety",
-   "link": "https://variety.com/2026/gaming/news/avengers-doomsday-game-tie-ins-fortnite-marvel-rivals-1236981866/",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMVkxU00yZkRvM05LbFk2aUpTbE9EZGZhMEsyZ0FxQ1NQQnZ3Ynp4OHJyblZQWVRWa1FZa0c1U3FBQTcycG1mUXE3V29GN2xPS0J1MGVJY3IzV1I4NUE0MHNkb3FROUdDdmtJLW10TFZFdkIxaDIybmFJRW1YY1NGcU9VQVFkUTM2YjkxLXpWeTlEaVlTcW42Ny1zNV95SEQ3TFBZMg?oc=5",
    "label": "RUMOR",
    "score": 56,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "Variety",
      "link": "https://variety.com/2026/gaming/news/avengers-doomsday-game-tie-ins-fortnite-marvel-rivals-1236981866/"
+    },
+    {
+     "name": "Variety",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMVkxU00yZkRvM05LbFk2aUpTbE9EZGZhMEsyZ0FxQ1NQQnZ3Ynp4OHJyblZQWVRWa1FZa0c1U3FBQTcycG1mUXE3V29GN2xPS0J1MGVJY3IzV1I4NUE0MHNkb3FROUdDdmtJLW10TFZFdkIxaDIybmFJRW1YY1NGcU9VQVFkUTM2YjkxLXpWeTlEaVlTcW42Ny1zNV95SEQ3TFBZMg?oc=5"
     }
    ],
    "_k": [
-    "664fbc6e1fd6"
+    "664fbc6e1fd6",
+    "e910853e0d5b"
    ],
    "_t": 80,
    "_f": {
@@ -5243,6 +5287,12 @@
      "name": "Variety",
      "domain": "variety.com",
      "link": "https://variety.com/2026/gaming/news/avengers-doomsday-game-tie-ins-fortnite-marvel-rivals-1236981866/",
+     "tier": 80
+    },
+    {
+     "name": "Variety",
+     "domain": "variety.com",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMVkxU00yZkRvM05LbFk2aUpTbE9EZGZhMEsyZ0FxQ1NQQnZ3Ynp4OHJyblZQWVRWa1FZa0c1U3FBQTcycG1mUXE3V29GN2xPS0J1MGVJY3IzV1I4NUE0MHNkb3FROUdDdmtJLW10TFZFdkIxaDIybmFJRW1YY1NGcU9VQVFkUTM2YjkxLXpWeTlEaVlTcW42Ny1zNV95SEQ3TFBZMg?oc=5",
      "tier": 80
     }
    ]
@@ -6109,45 +6159,6 @@
      "tier": 80
     }
    ]
-  },
-  {
-   "id": "954b6017ee75",
-   "title": "Finalmente potrete vedere la scena post-credit di 'Avengers: Doomsday' in qualsiasi cinema",
-   "summary": "",
-   "published": "2026-12-22T09:32:10.000Z",
-   "updated": "2026-12-22T10:31:05.000Z",
-   "firstSeen": "2026-12-22T14:06:47.299Z",
-   "source": "Hypebeast",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbHhiLU5KWnlSaWxQOXdnSDVZSEJxLUliTGF6WFNsTTU3R3RqNk5OVzFRN1VyU09HbGtYZUJWbGxNR1kxVW9QdHJlMm1nTlo3MkQwSHEwWjFKS3FSbFB0aWEzWjB2anhZVWNoU1hyLVlrWVBuNHRuSHd3UG9qSFVVVE1IXzFOWEZFNVg1ck05cGZlTzRGTGFhSHRBdTc0ajNFeGRLeXo4MEs5Zw?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Hypebeast",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbHhiLU5KWnlSaWxQOXdnSDVZSEJxLUliTGF6WFNsTTU3R3RqNk5OVzFRN1VyU09HbGtYZUJWbGxNR1kxVW9QdHJlMm1nTlo3MkQwSHEwWjFKS3FSbFB0aWEzWjB2anhZVWNoU1hyLVlrWVBuNHRuSHd3UG9qSFVVVE1IXzFOWEZFNVg1ck05cGZlTzRGTGFhSHRBdTc0ajNFeGRLeXo4MEs5Zw?oc=5"
-    }
-   ],
-   "_k": [
-    "954b6017ee75"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Hypebeast",
-     "domain": "hypebeast.com",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbHhiLU5KWnlSaWxQOXdnSDVZSEJxLUliTGF6WFNsTTU3R3RqNk5OVzFRN1VyU09HbGtYZUJWbGxNR1kxVW9QdHJlMm1nTlo3MkQwSHEwWjFKS3FSbFB0aWEzWjB2anhZVWNoU1hyLVlrWVBuNHRuSHd3UG9qSFVVVE1IXzFOWEZFNVg1ck05cGZlTzRGTGFhSHRBdTc0ajNFeGRLeXo4MEs5Zw?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6170,14 +6181,14 @@
   },
   {
    "name": "Google News EN",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "read": 100,
+   "kept": 95
   },
   {
    "name": "Google News EN leak",
-   "ok": true,
-   "read": 66,
-   "kept": 45
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "name": "Google News IT",
@@ -6199,7 +6210,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
