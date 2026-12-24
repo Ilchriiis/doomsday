@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T12:06:55.874Z",
+ "generatedAt": "2026-12-24T13:05:14.222Z",
  "items": [
   {
    "id": "b8231c51e498",
@@ -76,6 +76,45 @@
      "domain": "variety.com",
      "link": "https://variety.com/2026/film/box-office/avengers-doomsday-india-record-box-office-year-higher-1236984187/",
      "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "cab26e2a7374",
+   "title": "Avengers Doomsday, il regista risponde alle critiche: 'Vi dimenticate che sono film per bambini'",
+   "summary": "",
+   "published": "2026-12-24T09:15:00.000Z",
+   "updated": "2026-12-24T09:15:00.000Z",
+   "firstSeen": "2026-12-24T13:05:14.222Z",
+   "source": "Everyeye Cinema",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY1U3eENWc2lDSUtTdFA1OWJFU1ZZTm5oeXc3U1BOMWxKRHpQQlZmZ19fQzNkdjVBRWJFWGFNbWZIWGlkS240dEJWVHdDS0VkQzhZaUtjUjNrWGVjeUVkVlFRSmt3Ql9CTmw0SG81NGlhOTNMZFRRbFJ2RHJRbWhlTlJfcE9xNnRaOFBDNTZXUW9ONjZWaXRHNVFrY1M1NF9YemhmYm13YWk5Y1Q5eWJQWkgyRS1nbENNUXc?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Everyeye Cinema",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY1U3eENWc2lDSUtTdFA1OWJFU1ZZTm5oeXc3U1BOMWxKRHpQQlZmZ19fQzNkdjVBRWJFWGFNbWZIWGlkS240dEJWVHdDS0VkQzhZaUtjUjNrWGVjeUVkVlFRSmt3Ql9CTmw0SG81NGlhOTNMZFRRbFJ2RHJRbWhlTlJfcE9xNnRaOFBDNTZXUW9ONjZWaXRHNVFrY1M1NF9YemhmYm13YWk5Y1Q5eWJQWkgyRS1nbENNUXc?oc=5"
+    }
+   ],
+   "_k": [
+    "cab26e2a7374"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Everyeye Cinema",
+     "domain": "cinema.everyeye.it",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY1U3eENWc2lDSUtTdFA1OWJFU1ZZTm5oeXc3U1BOMWxKRHpQQlZmZ19fQzNkdjVBRWJFWGFNbWZIWGlkS240dEJWVHdDS0VkQzhZaUtjUjNrWGVjeUVkVlFRSmt3Ql9CTmw0SG81NGlhOTNMZFRRbFJ2RHJRbWhlTlJfcE9xNnRaOFBDNTZXUW9ONjZWaXRHNVFrY1M1NF9YemhmYm13YWk5Y1Q5eWJQWkgyRS1nbENNUXc?oc=5",
+     "tier": 55
     }
    ]
   },
@@ -1446,6 +1485,45 @@
      "domain": "collider.com",
      "link": "https://collider.com/avengers-doomsday-dune-part-three-amc-theatres-record/",
      "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "5eea77fc57fe",
+   "title": "No, ‘Avengers: Doomsday’ Didn’t Cut Any Crucial Scenes",
+   "summary": "",
+   "published": "2026-12-23T18:00:22.000Z",
+   "updated": "2026-12-23T18:00:22.000Z",
+   "firstSeen": "2026-12-24T13:05:14.222Z",
+   "source": "Gizmodo",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQem9jdGZrV0hBLW1VbFV4V3hjQ3RkSnVmOEZjcXBha29meWZDcGxJU0JzY25oMnF3RU9zSWwwdzJDZUVadkJTR2MwcUg5WVA1RFNpSV8tZV9mZFVMb05vX0tNTmkzUG5CTGZLM2E2TWc1dWFLRVBCTXQ5ZE54eWE0Um9kNDJyXzA?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Gizmodo",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQem9jdGZrV0hBLW1VbFV4V3hjQ3RkSnVmOEZjcXBha29meWZDcGxJU0JzY25oMnF3RU9zSWwwdzJDZUVadkJTR2MwcUg5WVA1RFNpSV8tZV9mZFVMb05vX0tNTmkzUG5CTGZLM2E2TWc1dWFLRVBCTXQ5ZE54eWE0Um9kNDJyXzA?oc=5"
+    }
+   ],
+   "_k": [
+    "5eea77fc57fe"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Gizmodo",
+     "domain": "gizmodo.com",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQem9jdGZrV0hBLW1VbFV4V3hjQ3RkSnVmOEZjcXBha29meWZDcGxJU0JzY25oMnF3RU9zSWwwdzJDZUVadkJTR2MwcUg5WVA1RFNpSV8tZV9mZFVMb05vX0tNTmkzUG5CTGZLM2E2TWc1dWFLRVBCTXQ5ZE54eWE0Um9kNDJyXzA?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -6059,84 +6137,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "a6f09b4bfccd",
-   "title": "Rebecca Romijn's 'Avengers: Doomsday' Set Photos Capture a Touching Patrick Stewart Moment",
-   "summary": "",
-   "published": "2026-12-22T08:05:49.000Z",
-   "updated": "2026-12-22T08:05:49.000Z",
-   "firstSeen": "2026-12-22T08:14:40.701Z",
-   "source": "Comic Basics",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSllLc3daM3VCVHdKZWs0UTFuTFByZ08zaXhCYjR2a2ExQ3NmaGpwc21iUU0zT0RoUUZNZVdnY29yVWNmY2lCMDJibW9lLWc1Q3B5NEZXamJHZVlaZEsxMW5kYTZoNkZSSVdwbzNqdU1hR0paWElVTDFBczQ4RW0xSWZLUThDOXEtY2o1YTFrRFl5NFRNTkNCLWNvRjBYQ1Q3bG9ySzNhX2F4MEhxcUVnUndjSFJsUQ?oc=5",
-   "label": "LEAK",
-   "score": 31,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Comic Basics",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSllLc3daM3VCVHdKZWs0UTFuTFByZ08zaXhCYjR2a2ExQ3NmaGpwc21iUU0zT0RoUUZNZVdnY29yVWNmY2lCMDJibW9lLWc1Q3B5NEZXamJHZVlaZEsxMW5kYTZoNkZSSVdwbzNqdU1hR0paWElVTDFBczQ4RW0xSWZLUThDOXEtY2o1YTFrRFl5NFRNTkNCLWNvRjBYQ1Q3bG9ySzNhX2F4MEhxcUVnUndjSFJsUQ?oc=5"
-    }
-   ],
-   "_k": [
-    "a6f09b4bfccd"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Comic Basics",
-     "domain": "comicbasics.com",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSllLc3daM3VCVHdKZWs0UTFuTFByZ08zaXhCYjR2a2ExQ3NmaGpwc21iUU0zT0RoUUZNZVdnY29yVWNmY2lCMDJibW9lLWc1Q3B5NEZXamJHZVlaZEsxMW5kYTZoNkZSSVdwbzNqdU1hR0paWElVTDFBczQ4RW0xSWZLUThDOXEtY2o1YTFrRFl5NFRNTkNCLWNvRjBYQ1Q3bG9ySzNhX2F4MEhxcUVnUndjSFJsUQ?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "78346f3771be",
-   "title": "‘Avengers: Doomsday’ Is Racing Spider-Man for the Monday Record, and It’s a Photo Finish",
-   "summary": "",
-   "published": "2026-12-22T08:03:38.000Z",
-   "updated": "2026-12-22T08:03:38.000Z",
-   "firstSeen": "2026-12-22T08:14:40.701Z",
-   "source": "Comic Basics",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUy0xMnV4Y0FPRGdDWXBuOTYtRnJnSEJVdGFuSmhNc0hxT3F2eTFLbFozdFJ0WUxaV01IbDIwbmlNT0FZb3dTQzEtVE00TlREX1hDZDRvYi1KWHpsOUxhNjB5Ym5Cc205VW9DR3B2c3ZGUnBSS3RkckdtTW5lZGZWRVJKZUFVckJadW1fX2xuZElVSU8tXzVSSkdQOFZEM1A5SDNnaVVHV3BZRkFObjVBcHVR?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Comic Basics",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUy0xMnV4Y0FPRGdDWXBuOTYtRnJnSEJVdGFuSmhNc0hxT3F2eTFLbFozdFJ0WUxaV01IbDIwbmlNT0FZb3dTQzEtVE00TlREX1hDZDRvYi1KWHpsOUxhNjB5Ym5Cc205VW9DR3B2c3ZGUnBSS3RkckdtTW5lZGZWRVJKZUFVckJadW1fX2xuZElVSU8tXzVSSkdQOFZEM1A5SDNnaVVHV3BZRkFObjVBcHVR?oc=5"
-    }
-   ],
-   "_k": [
-    "78346f3771be"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Comic Basics",
-     "domain": "comicbasics.com",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUy0xMnV4Y0FPRGdDWXBuOTYtRnJnSEJVdGFuSmhNc0hxT3F2eTFLbFozdFJ0WUxaV01IbDIwbmlNT0FZb3dTQzEtVE00TlREX1hDZDRvYi1KWHpsOUxhNjB5Ym5Cc205VW9DR3B2c3ZGUnBSS3RkckdtTW5lZGZWRVJKZUFVckJadW1fX2xuZElVSU8tXzVSSkdQOFZEM1A5SDNnaVVHV3BZRkFObjVBcHVR?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6167,28 +6167,29 @@
    "name": "Google News EN leak",
    "ok": true,
    "read": 67,
-   "kept": 47
+   "kept": 46
   },
   {
    "name": "Google News IT",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "read": 100,
+   "kept": 98
   },
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
