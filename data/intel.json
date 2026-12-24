@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-12-24T16:51:51.692Z",
+ "generatedAt": "2026-12-24T17:44:56.736Z",
  "items": [
+  {
+   "id": "031489081610",
+   "title": "‘Doomsday’ Tying With ‘Brand New Day’ As Fastest To Half Billion At Domestic Box Office",
+   "summary": "Typically Christmas Eve is one of the sluggish days at the box office, but when there’s a monster on the marquee, it’s a ho-ho-ho lotta business. Today, within clear sight, Disney/Marvel Studio’s will see Avengers: Doomsday cross $500 million at the domestic box office in its 7th",
+   "published": "2026-12-24T17:19:21.000Z",
+   "updated": "2026-12-24T17:19:21.000Z",
+   "firstSeen": "2026-12-24T17:44:56.736Z",
+   "source": "Deadline",
+   "link": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Deadline",
+     "link": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/"
+    }
+   ],
+   "_k": [
+    "031489081610"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "f7a3c591cd74",
+   "title": "How Avengers: Doomsday Easily And Unnecessarily Unraveled Years Of Work",
+   "summary": "",
+   "published": "2026-12-24T16:57:36.000Z",
+   "updated": "2026-12-24T16:57:36.000Z",
+   "firstSeen": "2026-12-24T17:44:56.736Z",
+   "source": "Forbes",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMmM2bXZfZlV3MWd6b2pSVC11YTZreHJqZHpGVjhnYklOYVd1dDdscjJIb3paaEp6T0R6am9LUlFkcGhlWlBYZ1Y0LTB3bklHU1ZTVldubXRHRGFUZkFKaHZleEJXODNwM2FaQW9xU2NyY0JzTzltQlNuTUpuYUlyOXhSbm1TSENfZTRsb1ROTTBHUC16V1BsM2hSS3h1cFdwYmhIUExpREhSSW5sakdjbWl6RF9mbTBJM3BFWC15MVhDNzQ?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Forbes",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMmM2bXZfZlV3MWd6b2pSVC11YTZreHJqZHpGVjhnYklOYVd1dDdscjJIb3paaEp6T0R6am9LUlFkcGhlWlBYZ1Y0LTB3bklHU1ZTVldubXRHRGFUZkFKaHZleEJXODNwM2FaQW9xU2NyY0JzTzltQlNuTUpuYUlyOXhSbm1TSENfZTRsb1ROTTBHUC16V1BsM2hSS3h1cFdwYmhIUExpREhSSW5sakdjbWl6RF9mbTBJM3BFWC15MVhDNzQ?oc=5"
+    }
+   ],
+   "_k": [
+    "f7a3c591cd74"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Forbes",
+     "domain": "forbes.com",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMmM2bXZfZlV3MWd6b2pSVC11YTZreHJqZHpGVjhnYklOYVd1dDdscjJIb3paaEp6T0R6am9LUlFkcGhlWlBYZ1Y0LTB3bklHU1ZTVldubXRHRGFUZkFKaHZleEJXODNwM2FaQW9xU2NyY0JzTzltQlNuTUpuYUlyOXhSbm1TSENfZTRsb1ROTTBHUC16V1BsM2hSS3h1cFdwYmhIUExpREhSSW5sakdjbWl6RF9mbTBJM3BFWC15MVhDNzQ?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "e95ea2cc5072",
    "title": "Russo Brothers Explain ‘Avengers: Doomsday’ and Officially Reveal What’s Next for ‘Secret Wars’",
@@ -6048,84 +6126,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "49141202c15e",
-   "title": "Avengers: Doomsday’s True Budget Reportedly Concealed Due To Legal Loophole",
-   "summary": "A new report has emerged about why Avengers: Doomsday's true budget hasn't been revealed, with Disney concealing it thanks to a legal loophole.",
-   "published": "2026-12-22T12:00:18.000Z",
-   "updated": "2026-12-22T12:00:18.000Z",
-   "firstSeen": "2026-12-22T12:06:56.913Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-budget-disney-conceal-report/",
-   "label": "RUMOR",
-   "score": 34,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-budget-disney-conceal-report/"
-    }
-   ],
-   "_k": [
-    "49141202c15e"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": true,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-budget-disney-conceal-report/",
-     "tier": 60
-    }
-   ]
-  },
-  {
-   "id": "007a04a4059e",
-   "title": "Avengers: Doomsday, chi tornerà nel prossimo film? Lo svelano gli account social degli eroi Marvel",
-   "summary": "",
-   "published": "2026-12-22T12:00:00.000Z",
-   "updated": "2026-12-22T12:00:00.000Z",
-   "firstSeen": "2026-12-24T05:53:53.422Z",
-   "source": "ComingSoon.it",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGJlWi11NVIyWUY0LV9rQ0ZmVnhLUDBUbVFhN3BQeUZMSWJaRVo0SUwwMy1qT0ozSlc2eWptbkpNdW96WGVScjE4TEc1MjQ4N0VaNnBYNF8tWHotVFVjYmdpOU5SNEo1b3VvckhPd2lLT2MzV0hDLUpRZERvTzVtX3V0SUg4N3ZEZnExTU52V01Db1YxRXBYME95WTBTZFNLUHlVaGFoWkRuLUtZZzRWNkxQRGRCTWow?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ComingSoon.it",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGJlWi11NVIyWUY0LV9rQ0ZmVnhLUDBUbVFhN3BQeUZMSWJaRVo0SUwwMy1qT0ozSlc2eWptbkpNdW96WGVScjE4TEc1MjQ4N0VaNnBYNF8tWHotVFVjYmdpOU5SNEo1b3VvckhPd2lLT2MzV0hDLUpRZERvTzVtX3V0SUg4N3ZEZnExTU52V01Db1YxRXBYME95WTBTZFNLUHlVaGFoWkRuLUtZZzRWNkxQRGRCTWow?oc=5"
-    }
-   ],
-   "_k": [
-    "007a04a4059e"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ComingSoon.it",
-     "domain": "comingsoon.it",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGJlWi11NVIyWUY0LV9rQ0ZmVnhLUDBUbVFhN3BQeUZMSWJaRVo0SUwwMy1qT0ozSlc2eWptbkpNdW96WGVScjE4TEc1MjQ4N0VaNnBYNF8tWHotVFVjYmdpOU5SNEo1b3VvckhPd2lLT2MzV0hDLUpRZERvTzVtX3V0SUg4N3ZEZnExTU52V01Db1YxRXBYME95WTBTZFNLUHlVaGFoWkRuLUtZZzRWNkxQRGRCTWow?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6144,7 +6144,7 @@
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Google News EN",
