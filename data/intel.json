@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-24T19:18:25.330Z",
+ "generatedAt": "2026-12-24T20:05:19.513Z",
  "items": [
+  {
+   "id": "7d3e863e3927",
+   "title": "Steve Rogers' Mjölnir Worthiness In Avengers: Doomsday Ending Clarified By Joe Russo",
+   "summary": "One of the biggest questions after Avengers: Doomsday revolves around Steve Rogers' worthiness, and the director has finally addressed it.",
+   "published": "2026-12-24T19:58:49.000Z",
+   "updated": "2026-12-24T19:58:49.000Z",
+   "firstSeen": "2026-12-24T20:05:19.513Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-ending-steve-rogers-worthy-mjolnir-russo-brothers/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-ending-steve-rogers-worthy-mjolnir-russo-brothers/"
+    }
+   ],
+   "_k": [
+    "7d3e863e3927"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-ending-steve-rogers-worthy-mjolnir-russo-brothers/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "9226eaba61a6",
    "title": "Avengers: Secret Wars Director Clarifies How Doomsday's Post-Credits Scene Sets Up Battleworld",
@@ -6077,45 +6116,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "cade2ba7cd63",
-   "title": "Avengers: Doomsday, Disney aggiunge la scena post-credit a tutte le proiezioni dopo le proteste",
-   "summary": "",
-   "published": "2026-12-22T14:07:58.000Z",
-   "updated": "2026-12-22T14:07:58.000Z",
-   "firstSeen": "2026-12-22T14:58:27.767Z",
-   "source": "Euronews.com",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMmhQRlhWbjVyN0Z4VnVGSTF2WW1yOFE2bk5GR0IweVRwYUJxb0drMVdTVUtlS1JXNktqQkhQeHFNN3ZiZENXR0pjZzVZeV9mTGl3WktVQ0ZqY3M5OGgzTjR4UnVyeHc5YnMxTXFIVjltM3NIdTFJbU5DOWNPbkVtOUJVQVRicEtvWnpwSy1ZWU5oZy1iUVp5elBqX053a0ZBUU45aTg4eVlKNWJsSjIzemNvT3hDU3A3ZlE5cFdVZUJxSVU?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Euronews.com",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMmhQRlhWbjVyN0Z4VnVGSTF2WW1yOFE2bk5GR0IweVRwYUJxb0drMVdTVUtlS1JXNktqQkhQeHFNN3ZiZENXR0pjZzVZeV9mTGl3WktVQ0ZqY3M5OGgzTjR4UnVyeHc5YnMxTXFIVjltM3NIdTFJbU5DOWNPbkVtOUJVQVRicEtvWnpwSy1ZWU5oZy1iUVp5elBqX053a0ZBUU45aTg4eVlKNWJsSjIzemNvT3hDU3A3ZlE5cFdVZUJxSVU?oc=5"
-    }
-   ],
-   "_k": [
-    "cade2ba7cd63"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Euronews.com",
-     "domain": "it.euronews.com",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMmhQRlhWbjVyN0Z4VnVGSTF2WW1yOFE2bk5GR0IweVRwYUJxb0drMVdTVUtlS1JXNktqQkhQeHFNN3ZiZENXR0pjZzVZeV9mTGl3WktVQ0ZqY3M5OGgzTjR4UnVyeHc5YnMxTXFIVjltM3NIdTFJbU5DOWNPbkVtOUJVQVRicEtvWnpwSy1ZWU5oZy1iUVp5elBqX053a0ZBUU45aTg4eVlKNWJsSjIzemNvT3hDU3A3ZlE5cFdVZUJxSVU?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6128,7 +6128,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Deadline",
@@ -6145,30 +6145,30 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 65,
-   "kept": 43
+   "read": 66,
+   "kept": 44
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 98
+   "kept": 99
   },
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "The Hollywood Reporter",
