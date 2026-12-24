@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-24T22:03:19.490Z",
+ "generatedAt": "2026-12-24T23:41:29.406Z",
  "items": [
+  {
+   "id": "5e65845c5122",
+   "title": "The Russo Brothers’ Prime Video Spy Thriller Franchise Is Officially Doomed",
+   "summary": "Not even the success of Avengers: Doomsday can save the Russo Brothers’ spy series Citadel, which has now been cancelled by Prime Video.",
+   "published": "2026-12-24T23:13:11.000Z",
+   "updated": "2026-12-24T23:13:11.000Z",
+   "firstSeen": "2026-12-24T23:41:29.406Z",
+   "source": "Collider",
+   "link": "https://collider.com/russo-brothers-citadel-season-3-cancelled-prime-video/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/russo-brothers-citadel-season-3-cancelled-prime-video/"
+    }
+   ],
+   "_k": [
+    "5e65845c5122"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": true,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/russo-brothers-citadel-season-3-cancelled-prime-video/",
+     "tier": 65
+    }
+   ]
+  },
   {
    "id": "7d3e863e3927",
    "title": "Steve Rogers' Mjölnir Worthiness In Avengers: Doomsday Ending Clarified By Joe Russo",
@@ -1229,6 +1268,45 @@
      "domain": "collider.com",
      "link": "https://collider.com/avengers-doomsday-global-box-office-dune-part-1-2-combined/",
      "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "ac7022686d84",
+   "title": "Russo Brothers Share Every Detail About Spider-Man’s Surprise Appearance in Avengers: Doomsday",
+   "summary": "",
+   "published": "2026-12-23T21:51:01.000Z",
+   "updated": "2026-12-23T21:51:01.000Z",
+   "firstSeen": "2026-12-24T23:41:29.406Z",
+   "source": "Comic Book Resources",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdzBtUWFMNWpSMHdqcmRkTlozS2hVYmhmVnJnQ1drYWVLZjFUc1M2RUlzaXNKWDJvT0N5X2NfazNfZm10M1ZkNldZcDlMMjVhSnhMcWRqNXRSSTZwdzNFZWNnY00yY3Q5ZzRJZXdOLUdCREdvQjBsT2RRQjViV2ZYM1dCSlQ2bTBWbXQ0?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Comic Book Resources",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdzBtUWFMNWpSMHdqcmRkTlozS2hVYmhmVnJnQ1drYWVLZjFUc1M2RUlzaXNKWDJvT0N5X2NfazNfZm10M1ZkNldZcDlMMjVhSnhMcWRqNXRSSTZwdzNFZWNnY00yY3Q5ZzRJZXdOLUdCREdvQjBsT2RRQjViV2ZYM1dCSlQ2bTBWbXQ0?oc=5"
+    }
+   ],
+   "_k": [
+    "ac7022686d84"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Comic Book Resources",
+     "domain": "cbr.com",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdzBtUWFMNWpSMHdqcmRkTlozS2hVYmhmVnJnQ1drYWVLZjFUc1M2RUlzaXNKWDJvT0N5X2NfazNfZm10M1ZkNldZcDlMMjVhSnhMcWRqNXRSSTZwdzNFZWNnY00yY3Q5ZzRJZXdOLUdCREdvQjBsT2RRQjViV2ZYM1dCSlQ2bTBWbXQ0?oc=5",
+     "tier": 55
     }
    ]
   },
@@ -6009,84 +6087,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "14b61e40cfde",
-   "title": "6 Massive Marvel Comic Events Better Than Avengers: Doomsday",
-   "summary": "Marvel crossovers superior to Doomsday.",
-   "published": "2026-12-22T15:17:16.000Z",
-   "updated": "2026-12-22T15:17:16.000Z",
-   "firstSeen": "2026-12-22T15:52:03.939Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/marvel-comics-crossover-events-better-than-doomsday/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/marvel-comics-crossover-events-better-than-doomsday/"
-    }
-   ],
-   "_k": [
-    "14b61e40cfde"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/marvel-comics-crossover-events-better-than-doomsday/",
-     "tier": 60
-    }
-   ]
-  },
-  {
-   "id": "ceaff11eeee3",
-   "title": "I 5 buchi di trama più grossi di Avengers Doomsday",
-   "summary": "",
-   "published": "2026-12-22T15:00:00.000Z",
-   "updated": "2026-12-22T15:00:00.000Z",
-   "firstSeen": "2026-12-22T23:03:18.962Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLVpxMGFrSWtDMXViNGw2emRRYjUtTEdlQjRIN1MzWXZ2OTMwUGg4bTc4c09hWmVLcFVTOXFLMmRDN0doSkdFSWpqU2xLM05aZUhNRnBsa2dkdnM5TkJFeG1RY000SkxBWVpDN2xiTkRudW5nMUNfbUh5SHVGV2xRTlExdEtpTHhRVmZwS1NR?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLVpxMGFrSWtDMXViNGw2emRRYjUtTEdlQjRIN1MzWXZ2OTMwUGg4bTc4c09hWmVLcFVTOXFLMmRDN0doSkdFSWpqU2xLM05aZUhNRnBsa2dkdnM5TkJFeG1RY000SkxBWVpDN2xiTkRudW5nMUNfbUh5SHVGV2xRTlExdEtpTHhRVmZwS1NR?oc=5"
-    }
-   ],
-   "_k": [
-    "ceaff11eeee3"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLVpxMGFrSWtDMXViNGw2emRRYjUtTEdlQjRIN1MzWXZ2OTMwUGg4bTc4c09hWmVLcFVTOXFLMmRDN0doSkdFSWpqU2xLM05aZUhNRnBsa2dkdnM5TkJFeG1RY000SkxBWVpDN2xiTkRudW5nMUNfbUh5SHVGV2xRTlExdEtpTHhRVmZwS1NR?oc=5",
-     "tier": 55
-    }
-   ]
   }
  ],
  "status": [
@@ -6099,13 +6099,13 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Google News EN",
@@ -6116,24 +6116,24 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 63,
-   "kept": 41
+   "read": 62,
+   "kept": 40
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 99
+   "kept": 98
   },
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
@@ -6151,7 +6151,7 @@
    "name": "Variety",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 1
   }
  ]
 }
