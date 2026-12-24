@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-12-24T15:51:54.960Z",
+ "generatedAt": "2026-12-24T16:51:51.692Z",
  "items": [
+  {
+   "id": "e95ea2cc5072",
+   "title": "Russo Brothers Explain ‘Avengers: Doomsday’ and Officially Reveal What’s Next for ‘Secret Wars’",
+   "summary": "Avengers: Doomsday directors Joe and Anthony Russo exclusively break down the film's major character deaths, the post-credits scene, and Secret Wars.",
+   "published": "2026-12-24T16:48:44.000Z",
+   "updated": "2026-12-24T16:48:44.000Z",
+   "firstSeen": "2026-12-24T16:51:51.692Z",
+   "source": "Collider",
+   "link": "https://collider.com/avengers-doomsday-explained-secret-wars-joe-anthony-russo/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/avengers-doomsday-explained-secret-wars-joe-anthony-russo/"
+    }
+   ],
+   "_k": [
+    "e95ea2cc5072"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": true,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/avengers-doomsday-explained-secret-wars-joe-anthony-russo/",
+     "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "755eddf18e4d",
+   "title": "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
+   "summary": "Hollywood might survive the one-two punch of Clint Eastwood’s passing and the release of “Avengers: Doomsday,” but its Hindi-language cousin needs to be pulled off life support. With megastar Shah Rukh Khan in the title role — echoing his real-world nickname, “King Khan” — Siddha",
+   "published": "2026-12-24T16:33:50.000Z",
+   "updated": "2026-12-24T16:33:50.000Z",
+   "firstSeen": "2026-12-24T16:51:51.692Z",
+   "source": "Variety",
+   "link": "https://variety.com/2026/film/news/king-review-1236984165/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Variety",
+     "link": "https://variety.com/2026/film/news/king-review-1236984165/"
+    }
+   ],
+   "_k": [
+    "755eddf18e4d"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Variety",
+     "domain": "variety.com",
+     "link": "https://variety.com/2026/film/news/king-review-1236984165/",
+     "tier": 80
+    }
+   ]
+  },
   {
    "id": "b56a06032595",
    "title": "Kang’s Avengers: Doomsday Fate Addressed By Former MCU Star",
@@ -37,6 +115,45 @@
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-doomsday-mcu-kang-fate-jonathan-majors-response/",
      "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "3856aaa0785a",
+   "title": "Why [SPOILER] Returned in Avengers: Doomsday? Russo Bros Explain",
+   "summary": "",
+   "published": "2026-12-24T14:35:38.000Z",
+   "updated": "2026-12-24T14:35:38.000Z",
+   "firstSeen": "2026-12-24T16:51:51.692Z",
+   "source": "Epicstream",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUGo4M0NhV0tYYWF5UDR4MndnaTNma3REaHY0NEVRNmRlVk85ZjNzNHVyNWpZOHJ2cGJtSnpkeEU0eG1IV0VGSHkwZTFjN2d5dlFvZUFWU0dhcDFVbjRyel9PWERqZE9kdGhpaERSbkxJdFBjdUZwVnM2djVPa24zQjV1bGswanFmeGt2T1Q1YUEtQWRtUWc?oc=5",
+   "label": "LEAK",
+   "score": 31,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Epicstream",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUGo4M0NhV0tYYWF5UDR4MndnaTNma3REaHY0NEVRNmRlVk85ZjNzNHVyNWpZOHJ2cGJtSnpkeEU0eG1IV0VGSHkwZTFjN2d5dlFvZUFWU0dhcDFVbjRyel9PWERqZE9kdGhpaERSbkxJdFBjdUZwVnM2djVPa24zQjV1bGswanFmeGt2T1Q1YUEtQWRtUWc?oc=5"
+    }
+   ],
+   "_k": [
+    "3856aaa0785a"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": true,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Epicstream",
+     "domain": "epicstream.com",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUGo4M0NhV0tYYWF5UDR4MndnaTNma3REaHY0NEVRNmRlVk85ZjNzNHVyNWpZOHJ2cGJtSnpkeEU0eG1IV0VGSHkwZTFjN2d5dlFvZUFWU0dhcDFVbjRyel9PWERqZE9kdGhpaERSbkxJdFBjdUZwVnM2djVPa24zQjV1bGswanFmeGt2T1Q1YUEtQWRtUWc?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -1573,6 +1690,45 @@
      "name": "TMZ",
      "domain": "tmz.com",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DTTJkdVJySm1qSVhFQm1Send1b1ZjR3NBVkhHRzA3ZDBIWDQ1Q3FlMEFhYVNfU1k4MXlaMlhOTEsyYkFOM2h3aXVuR3poYlVLMEhBTG0tQnZIcEk1dkFwVUZQZ2tBdTdBZkxpYlRlZDUxS3ZHWUo2cXB6bVZpaUk?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "b9664c7c02f1",
+   "title": "Avengers: Doomsday avrà una versione estesa? Rispondono i registi",
+   "summary": "",
+   "published": "2026-12-23T18:54:31.000Z",
+   "updated": "2026-12-23T18:54:31.000Z",
+   "firstSeen": "2026-12-24T16:51:51.692Z",
+   "source": "Comics Universe",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeU1HZU15RkU3dkZWVWRDYWUxUFE1NHd4dWh1N1FzMm1Yc2Q4QXZjZU53b0dsQ0lJUllaLURnTTFIQU0yNzd0ZGwzMVYtVlZ0M3hvaVF6Ylhma0ZuOF9lN25abmk3WnhHOWJZNG8yNy1pMU1XMnVqeHlzUXgycEhWQkJCTDhIZUxSTGFzMk1GLTFFaGZLdU00SlJ3?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Comics Universe",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeU1HZU15RkU3dkZWVWRDYWUxUFE1NHd4dWh1N1FzMm1Yc2Q4QXZjZU53b0dsQ0lJUllaLURnTTFIQU0yNzd0ZGwzMVYtVlZ0M3hvaVF6Ylhma0ZuOF9lN25abmk3WnhHOWJZNG8yNy1pMU1XMnVqeHlzUXgycEhWQkJCTDhIZUxSTGFzMk1GLTFFaGZLdU00SlJ3?oc=5"
+    }
+   ],
+   "_k": [
+    "b9664c7c02f1"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Comics Universe",
+     "domain": "comicsuniverse.it",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeU1HZU15RkU3dkZWVWRDYWUxUFE1NHd4dWh1N1FzMm1Yc2Q4QXZjZU53b0dsQ0lJUllaLURnTTFIQU0yNzd0ZGwzMVYtVlZ0M3hvaVF6Ylhma0ZuOF9lN25abmk3WnhHOWJZNG8yNy1pMU1XMnVqeHlzUXgycEhWQkJCTDhIZUxSTGFzMk1GLTFFaGZLdU00SlJ3?oc=5",
      "tier": 50
     }
    ]
@@ -5970,195 +6126,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "2869f3b16d22",
-   "title": "Avengers: Doomsday’s Stark Solutions Easter Egg Has A 29-Year History That Sets Up Secret Wars",
-   "summary": "Avengers: Doomsday including that Stark Solutions reference is significant, especially for what it sets up about Secret Wars' story and characters.",
-   "published": "2026-12-22T11:48:45.000Z",
-   "updated": "2026-12-22T11:48:45.000Z",
-   "firstSeen": "2026-12-22T12:06:56.913Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-stark-solutions-marvel-comics-explained/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-stark-solutions-marvel-comics-explained/"
-    }
-   ],
-   "_k": [
-    "2869f3b16d22"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-stark-solutions-marvel-comics-explained/",
-     "tier": 60
-    }
-   ]
-  },
-  {
-   "id": "7373485f431f",
-   "title": "5 Unwatchable Movies That Are Still Better Than ‘Avengers: Doomsday’",
-   "summary": "Infamously unwatchable movies like Speed Racer and Joker: Folie à Deux are still better than the critically panned Avengers: Doomsday.",
-   "published": "2026-12-22T11:42:12.000Z",
-   "updated": "2026-12-22T11:42:12.000Z",
-   "firstSeen": "2026-12-22T12:06:56.913Z",
-   "source": "Collider",
-   "link": "https://collider.com/unwatchable-movies-better-than-avengers-doomsday/",
-   "label": "RUMOR",
-   "score": 46,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/unwatchable-movies-better-than-avengers-doomsday/"
-    }
-   ],
-   "_k": [
-    "7373485f431f"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/unwatchable-movies-better-than-avengers-doomsday/",
-     "tier": 65
-    }
-   ]
-  },
-  {
-   "id": "f39c63a9f932",
-   "title": "Avengers: Doomsday debutta con 15,9 milioni di euro in Italia e 975 milioni di dollari nel mondo",
-   "summary": "",
-   "published": "2026-12-21T16:45:00.000Z",
-   "updated": "2026-12-22T11:35:21.000Z",
-   "firstSeen": "2026-12-21T20:49:00.042Z",
-   "source": "IGN Italia",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUEFNdkY4WTM5Sk1QOVo2TFg5NWFVMDh5S2JsNVQtZ3JJNE9xU2oxWk1YYU9kRkowTXB5Q2hzTkU0M1FkWFprUHE5QWQwMVhWSi1Hb243VnA1OFhHQXZOM1dGalJ1dVYtUkNvdWgzR2xlNnZRU3pWclpRV2ZJcE5PTC1jRXNOdDJNMmxIWV9XbUc2YUdsWDd5RGdfcFh6YjJpMUFwWXJVVzFubGRfSm5sNHA5N3haRENJZXlTeVVybXJwV2N5WE0xXzNtQXBzUHgxTTJUeg?oc=5",
-   "label": "RUMOR",
-   "score": 79,
-   "sourcesCount": 4,
-   "sources": [
-    {
-     "name": "The HotCorn",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRWRjY3BDb0ktRTA3WUFHbFlFTUZLeGYtR05NcVRGVGZlLWljdURyUUktby1OREo5NjRoSnVmZ2tUcFIway1fTl93djZnOE5zWVFjQXY3WFVmeDRZd2pMdmYzUTgzYmoxODlRcXFhVXE4WVlHTVMxbE56Q0RaQWNfYkNJQQ?oc=5"
-    },
-    {
-     "name": "IGN Italia",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUEFNdkY4WTM5Sk1QOVo2TFg5NWFVMDh5S2JsNVQtZ3JJNE9xU2oxWk1YYU9kRkowTXB5Q2hzTkU0M1FkWFprUHE5QWQwMVhWSi1Hb243VnA1OFhHQXZOM1dGalJ1dVYtUkNvdWgzR2xlNnZRU3pWclpRV2ZJcE5PTC1jRXNOdDJNMmxIWV9XbUc2YUdsWDd5RGdfcFh6YjJpMUFwWXJVVzFubGRfSm5sNHA5N3haRENJZXlTeVVybXJwV2N5WE0xXzNtQXBzUHgxTTJUeg?oc=5"
-    },
-    {
-     "name": "RB Casting",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNS2VCdUd3OEgtdTRTZ3NUT0VrNTFpbnlBMmpJaFBVeTVjNllpazB4dDNsVVhJNEpOcTlXaTVlSTRPcjZVeHFrMHdUdzNFcmlfV1p2NHpBLW5EZEU4TGVHWUhRblJneEJ0ZjRFNGMtd0YwakowRWh0VkszVy1PYUl0VDZodkRiUzVONTVtMVJLenQ0cUFHUko2c2VMWmVHaHNTYkZGbm1tLVc3WnA0NzhydjBzRUwyc0NydENPOE9ETWdpaW1oSzZtZlRORnZVSWtkd3FQZzBMRlgzbUFGZnFOaUhOWFY2QkhM?oc=5"
-    },
-    {
-     "name": "MegaNerd",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9IcnNvS2xjenVtWGxGdXAwMlFQRlNXT1BJN3NCdWdZNVFqbVJLYXotMkJJbXhidklrNFlRNGtISzROZmt2N0dpWjFkLUo3ZmprTzJHZXZ5SkVsa2x3SUd3WkpmbnVPMTd3dGthaVBUWmxSYlBRZ3lfMnVUZw?oc=5"
-    }
-   ],
-   "_k": [
-    "f39c63a9f932",
-    "397d55178da4",
-    "9066b08317d9",
-    "aff77270568a"
-   ],
-   "_t": 70,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "The HotCorn",
-     "domain": "hotcorn.com",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRWRjY3BDb0ktRTA3WUFHbFlFTUZLeGYtR05NcVRGVGZlLWljdURyUUktby1OREo5NjRoSnVmZ2tUcFIway1fTl93djZnOE5zWVFjQXY3WFVmeDRZd2pMdmYzUTgzYmoxODlRcXFhVXE4WVlHTVMxbE56Q0RaQWNfYkNJQQ?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "IGN Italia",
-     "domain": "it.ign.com",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUEFNdkY4WTM5Sk1QOVo2TFg5NWFVMDh5S2JsNVQtZ3JJNE9xU2oxWk1YYU9kRkowTXB5Q2hzTkU0M1FkWFprUHE5QWQwMVhWSi1Hb243VnA1OFhHQXZOM1dGalJ1dVYtUkNvdWgzR2xlNnZRU3pWclpRV2ZJcE5PTC1jRXNOdDJNMmxIWV9XbUc2YUdsWDd5RGdfcFh6YjJpMUFwWXJVVzFubGRfSm5sNHA5N3haRENJZXlTeVVybXJwV2N5WE0xXzNtQXBzUHgxTTJUeg?oc=5",
-     "tier": 70
-    },
-    {
-     "name": "RB Casting",
-     "domain": "rbcasting.com",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNS2VCdUd3OEgtdTRTZ3NUT0VrNTFpbnlBMmpJaFBVeTVjNllpazB4dDNsVVhJNEpOcTlXaTVlSTRPcjZVeHFrMHdUdzNFcmlfV1p2NHpBLW5EZEU4TGVHWUhRblJneEJ0ZjRFNGMtd0YwakowRWh0VkszVy1PYUl0VDZodkRiUzVONTVtMVJLenQ0cUFHUko2c2VMWmVHaHNTYkZGbm1tLVc3WnA0NzhydjBzRUwyc0NydENPOE9ETWdpaW1oSzZtZlRORnZVSWtkd3FQZzBMRlgzbUFGZnFOaUhOWFY2QkhM?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "MegaNerd",
-     "domain": "meganerd.it",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9IcnNvS2xjenVtWGxGdXAwMlFQRlNXT1BJN3NCdWdZNVFqbVJLYXotMkJJbXhidklrNFlRNGtISzROZmt2N0dpWjFkLUo3ZmprTzJHZXZ5SkVsa2x3SUd3WkpmbnVPMTd3dGthaVBUWmxSYlBRZ3lfMnVUZw?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "f1b3e480b68e",
-   "title": "UK Cinema Chain Vue Mulls $2B Sale After 2026 Box Office Bounce",
-   "summary": "Vue, Europe’s biggest cinema operator, is currently courting sale interest after films like Avengers: Doomsday and The Odyssey buoyed box office takings. The UK-based company appointed bankers at Rothschild to explore a sale or floatation earlier this year, and it is understood t",
-   "published": "2026-12-22T10:35:46.000Z",
-   "updated": "2026-12-22T10:35:46.000Z",
-   "firstSeen": "2026-12-22T11:10:32.689Z",
-   "source": "Deadline",
-   "link": "https://deadline.com/2026/12/vue-cinema-mulls-sale-amid-box-office-bounce-1237256359/",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Deadline",
-     "link": "https://deadline.com/2026/12/vue-cinema-mulls-sale-amid-box-office-bounce-1237256359/"
-    }
-   ],
-   "_k": [
-    "f1b3e480b68e"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://deadline.com/2026/12/vue-cinema-mulls-sale-amid-box-office-bounce-1237256359/",
-     "tier": 80
-    }
-   ]
   }
  ],
  "status": [
@@ -6171,7 +6138,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Deadline",
@@ -6183,12 +6150,13 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 95
+   "kept": 96
   },
   {
    "name": "Google News EN leak",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "read": 66,
+   "kept": 44
   },
   {
    "name": "Google News IT",
@@ -6210,7 +6178,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
