@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-24T10:15:40.391Z",
+ "generatedAt": "2026-12-24T11:17:19.851Z",
  "items": [
+  {
+   "id": "b8231c51e498",
+   "title": "The BBC's 135-Minute Time Travel Masterpiece Is Avengers: Doomsday But Better",
+   "summary": "Avengers: Doomsday may not be landing as expected, but the BBC provided audiences with a similar, more compelling narrative through Doctor Who.",
+   "published": "2026-12-24T11:00:18.000Z",
+   "updated": "2026-12-24T11:00:18.000Z",
+   "firstSeen": "2026-12-24T11:17:19.851Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/doctor-who-end-of-time-better-avengers-doomsday/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/doctor-who-end-of-time-better-avengers-doomsday/"
+    }
+   ],
+   "_k": [
+    "b8231c51e498"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/doctor-who-end-of-time-better-avengers-doomsday/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "68ee6d0020fc",
    "title": "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom for Franchises Has Gone to Another Level’",
@@ -161,7 +200,7 @@
    "id": "9398844a03ff",
    "title": "The Russos Explain Why Halle Berry And Famke Janssen Are Not In Avengers: Doomsday",
    "summary": "",
-   "published": "2026-12-24T07:54:38.000Z",
+   "published": "2026-12-24T04:15:56.000Z",
    "updated": "2026-12-24T07:54:38.000Z",
    "firstSeen": "2026-12-24T08:15:20.366Z",
    "source": "Cosmic Book News",
@@ -309,6 +348,84 @@
      "name": "Cosmopolitan",
      "domain": "cosmopolitan.com",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTURSbFJXWUlZemNmQ1EtQjFXWWFjYWFvRXhwdlowSEZmckJzaHQ2YXNPUDExUGxnSmpoX3lyMkJYS2FKWW16YklWZ2R6Z3UtMW5PT3RVcmFvX1lzQ2tJOXNtbFJWYXRTVlZJSWcwdFV2aG9kcEhtUzFlVnhfQmFwMENvRldxMVhhMXZ5WTdaY2FzdXQwOXVIbUNTMmlxalNrTWtzZjNZRFkzVjg?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "8b5d18b56fbd",
+   "title": "Avengers: Doomsday oltre i 20 milioni - Il box office di mercoledì 23 dicembre",
+   "summary": "",
+   "published": "2026-12-24T06:22:41.000Z",
+   "updated": "2026-12-24T06:22:41.000Z",
+   "firstSeen": "2026-12-24T11:17:19.851Z",
+   "source": "CineGuru",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObWEyN0dId0kzbGF1VzY1c1c5SHd2X1E5SDBtb29GSS0yYXJ5RXZHVGdQX1RtWnVFZmtYVW1hWEJEM283STRpeXZRYzBSQkd1ZjZsVDdXaUt0S0tzdXVyVlI3bENiN3lQMXFhSWloUDBfRWhpeHFaazRwVTdLQnp0SUdCanZwZnJYOElJU1hLTFZ1OG1zRGZvN2hCVnhNUDNPTEHSAacBQVVfeXFMUHAtMk5MR0NoSHJpVjNna2Z2MFY4WmwyWTRFSDQ1cHMwX0haV1pyTmdfN0h6aHIweFIybWpKOF9UZFQ2dWM0MldDZHQ1TkgxVjdWOGR4SXF6Qkt2RE91bHkzb1NLeXBiQmVSZDZXaGg0ZC1ZRXlXYlNzTWFxbzFucTJGMUFYWlZnWFlnbXFqcDhuVHpoU0lzWlJIMjVnS3FlSmhNbHUtRGc?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "CineGuru",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObWEyN0dId0kzbGF1VzY1c1c5SHd2X1E5SDBtb29GSS0yYXJ5RXZHVGdQX1RtWnVFZmtYVW1hWEJEM283STRpeXZRYzBSQkd1ZjZsVDdXaUt0S0tzdXVyVlI3bENiN3lQMXFhSWloUDBfRWhpeHFaazRwVTdLQnp0SUdCanZwZnJYOElJU1hLTFZ1OG1zRGZvN2hCVnhNUDNPTEHSAacBQVVfeXFMUHAtMk5MR0NoSHJpVjNna2Z2MFY4WmwyWTRFSDQ1cHMwX0haV1pyTmdfN0h6aHIweFIybWpKOF9UZFQ2dWM0MldDZHQ1TkgxVjdWOGR4SXF6Qkt2RE91bHkzb1NLeXBiQmVSZDZXaGg0ZC1ZRXlXYlNzTWFxbzFucTJGMUFYWlZnWFlnbXFqcDhuVHpoU0lzWlJIMjVnS3FlSmhNbHUtRGc?oc=5"
+    }
+   ],
+   "_k": [
+    "8b5d18b56fbd"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "CineGuru",
+     "domain": "cineguru.it",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObWEyN0dId0kzbGF1VzY1c1c5SHd2X1E5SDBtb29GSS0yYXJ5RXZHVGdQX1RtWnVFZmtYVW1hWEJEM283STRpeXZRYzBSQkd1ZjZsVDdXaUt0S0tzdXVyVlI3bENiN3lQMXFhSWloUDBfRWhpeHFaazRwVTdLQnp0SUdCanZwZnJYOElJU1hLTFZ1OG1zRGZvN2hCVnhNUDNPTEHSAacBQVVfeXFMUHAtMk5MR0NoSHJpVjNna2Z2MFY4WmwyWTRFSDQ1cHMwX0haV1pyTmdfN0h6aHIweFIybWpKOF9UZFQ2dWM0MldDZHQ1TkgxVjdWOGR4SXF6Qkt2RE91bHkzb1NLeXBiQmVSZDZXaGg0ZC1ZRXlXYlNzTWFxbzFucTJGMUFYWlZnWFlnbXFqcDhuVHpoU0lzWlJIMjVnS3FlSmhNbHUtRGc?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "00f504d43b5a",
+   "title": "Joe Russo Answers Avengers: Doomsday Backlash: ‘These Are Kids’ Movies’",
+   "summary": "",
+   "published": "2026-12-24T04:26:49.000Z",
+   "updated": "2026-12-24T04:26:49.000Z",
+   "firstSeen": "2026-12-24T11:17:19.851Z",
+   "source": "Cosmic Book News",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RV2MtbkNlbE1oSWFvZ1BOVm11UFduT1VxWDRYbkVrWlZEU1ZmUnYxSjJYWkYtT2FCZjJuZnpjVzJROGhidXF4Vi1UWEVIVjVEX0gw?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Cosmic Book News",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RV2MtbkNlbE1oSWFvZ1BOVm11UFduT1VxWDRYbkVrWlZEU1ZmUnYxSjJYWkYtT2FCZjJuZnpjVzJROGhidXF4Vi1UWEVIVjVEX0gw?oc=5"
+    }
+   ],
+   "_k": [
+    "00f504d43b5a"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Cosmic Book News",
+     "domain": "cosmicbook.news",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RV2MtbkNlbE1oSWFvZ1BOVm11UFduT1VxWDRYbkVrWlZEU1ZmUnYxSjJYWkYtT2FCZjJuZnpjVzJROGhidXF4Vi1UWEVIVjVEX0gw?oc=5",
      "tier": 50
     }
    ]
@@ -6020,123 +6137,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "2cb585053041",
-   "title": "‘Avengers: Doomsday’ Cut Scenes Rumor Teases a Very Different Marvel Movie",
-   "summary": "",
-   "published": "2026-12-22T08:00:43.000Z",
-   "updated": "2026-12-22T08:00:43.000Z",
-   "firstSeen": "2026-12-22T08:14:40.701Z",
-   "source": "Comic Basics",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeEU4T1ZXbnJORUQ2dzJDZFVNYXBDa2RXVnRVbk5WS010UmVNN3NDS0JGZWpQcUNmY3lZT1FxeUdYMllkZVJUWnc2blRib1dfeW91RVlnSFJocEZ2NHN4RTV3dDlKRmMzZEpRendIblljUlFhMXVVVUkwX2FSXzBaTzBlcmdkc2c5dkFDZWpBQ3hXMFRrSXZRb0t6RUdwak5ycFE?oc=5",
-   "label": "RUMOR",
-   "score": 27,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Comic Basics",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeEU4T1ZXbnJORUQ2dzJDZFVNYXBDa2RXVnRVbk5WS010UmVNN3NDS0JGZWpQcUNmY3lZT1FxeUdYMllkZVJUWnc2blRib1dfeW91RVlnSFJocEZ2NHN4RTV3dDlKRmMzZEpRendIblljUlFhMXVVVUkwX2FSXzBaTzBlcmdkc2c5dkFDZWpBQ3hXMFRrSXZRb0t6RUdwak5ycFE?oc=5"
-    }
-   ],
-   "_k": [
-    "2cb585053041"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": true,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Comic Basics",
-     "domain": "comicbasics.com",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeEU4T1ZXbnJORUQ2dzJDZFVNYXBDa2RXVnRVbk5WS010UmVNN3NDS0JGZWpQcUNmY3lZT1FxeUdYMllkZVJUWnc2blRib1dfeW91RVlnSFJocEZ2NHN4RTV3dDlKRmMzZEpRendIblljUlFhMXVVVUkwX2FSXzBaTzBlcmdkc2c5dkFDZWpBQ3hXMFRrSXZRb0t6RUdwak5ycFE?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "9854eaaf932e",
-   "title": "Recensione Tatler: “Avengers: Doomsday” e un universo nel caos",
-   "summary": "",
-   "published": "2026-12-22T08:00:00.000Z",
-   "updated": "2026-12-22T08:00:00.000Z",
-   "firstSeen": "2026-12-24T05:53:53.422Z",
-   "source": "Tatler Asia",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTVB0dl9yVHVSZGdxdkw1N0R3SFJieXJjZVd0cW1TUTdwR2t1cTRvYkZLUWxOSVVPZGlURC1vTkVvZG1pVE00NHJqZjdHSFpnb0hnWDdiSGFUeTBjUGgza3d2dFRUd2NXUUpwdlVfMmVFU0o4MU9yb2I0S3JPWHR2NDhuc1gwWE5ldU54NWVB?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Tatler Asia",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTVB0dl9yVHVSZGdxdkw1N0R3SFJieXJjZVd0cW1TUTdwR2t1cTRvYkZLUWxOSVVPZGlURC1vTkVvZG1pVE00NHJqZjdHSFpnb0hnWDdiSGFUeTBjUGgza3d2dFRUd2NXUUpwdlVfMmVFU0o4MU9yb2I0S3JPWHR2NDhuc1gwWE5ldU54NWVB?oc=5"
-    }
-   ],
-   "_k": [
-    "9854eaaf932e"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Tatler Asia",
-     "domain": "tatlerasia.com",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTVB0dl9yVHVSZGdxdkw1N0R3SFJieXJjZVd0cW1TUTdwR2t1cTRvYkZLUWxOSVVPZGlURC1vTkVvZG1pVE00NHJqZjdHSFpnb0hnWDdiSGFUeTBjUGgza3d2dFRUd2NXUUpwdlVfMmVFU0o4MU9yb2I0S3JPWHR2NDhuc1gwWE5ldU54NWVB?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "b531b28c765a",
-   "title": "Recensione: “Avengers: Doomsday” è una reunion nostalgica, ma è sufficiente?",
-   "summary": "",
-   "published": "2026-12-22T08:00:00.000Z",
-   "updated": "2026-12-22T08:00:00.000Z",
-   "firstSeen": "2026-12-24T09:15:28.624Z",
-   "source": "Tatler Asia",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNTBRUUFMSW4xUWcybWZRMTY2NVZYcHdjMFBveS1kbENkUVlib1ZWSVR6MW10YWw1UEtINEtLbGVNWE96RVVkdTJZQXRBTVM1aWluZl9USEV6b2FocmMtTGptWlA5ZHlJSTBLN3hfaFhTMEhKYnVvZmM2Mnp2b0pEY09nakN1ckNZSm9v?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Tatler Asia",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNTBRUUFMSW4xUWcybWZRMTY2NVZYcHdjMFBveS1kbENkUVlib1ZWSVR6MW10YWw1UEtINEtLbGVNWE96RVVkdTJZQXRBTVM1aWluZl9USEV6b2FocmMtTGptWlA5ZHlJSTBLN3hfaFhTMEhKYnVvZmM2Mnp2b0pEY09nakN1ckNZSm9v?oc=5"
-    }
-   ],
-   "_k": [
-    "b531b28c765a"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Tatler Asia",
-     "domain": "tatlerasia.com",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNTBRUUFMSW4xUWcybWZRMTY2NVZYcHdjMFBveS1kbENkUVlib1ZWSVR6MW10YWw1UEtINEtLbGVNWE96RVVkdTJZQXRBTVM1aWluZl9USEV6b2FocmMtTGptWlA5ZHlJSTBLN3hfaFhTMEhKYnVvZmM2Mnp2b0pEY09nakN1ckNZSm9v?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6166,8 +6166,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 66,
-   "kept": 46
+   "read": 67,
+   "kept": 47
   },
   {
    "name": "Google News IT",
@@ -6189,7 +6189,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
