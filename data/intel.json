@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T08:15:20.366Z",
+ "generatedAt": "2026-12-24T09:15:28.624Z",
  "items": [
   {
    "id": "fa6034cb65d5",
@@ -5983,6 +5983,45 @@
    ]
   },
   {
+   "id": "b531b28c765a",
+   "title": "Recensione: “Avengers: Doomsday” è una reunion nostalgica, ma è sufficiente?",
+   "summary": "",
+   "published": "2026-12-22T08:00:00.000Z",
+   "updated": "2026-12-22T08:00:00.000Z",
+   "firstSeen": "2026-12-24T09:15:28.624Z",
+   "source": "Tatler Asia",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNTBRUUFMSW4xUWcybWZRMTY2NVZYcHdjMFBveS1kbENkUVlib1ZWSVR6MW10YWw1UEtINEtLbGVNWE96RVVkdTJZQXRBTVM1aWluZl9USEV6b2FocmMtTGptWlA5ZHlJSTBLN3hfaFhTMEhKYnVvZmM2Mnp2b0pEY09nakN1ckNZSm9v?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Tatler Asia",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNTBRUUFMSW4xUWcybWZRMTY2NVZYcHdjMFBveS1kbENkUVlib1ZWSVR6MW10YWw1UEtINEtLbGVNWE96RVVkdTJZQXRBTVM1aWluZl9USEV6b2FocmMtTGptWlA5ZHlJSTBLN3hfaFhTMEhKYnVvZmM2Mnp2b0pEY09nakN1ckNZSm9v?oc=5"
+    }
+   ],
+   "_k": [
+    "b531b28c765a"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Tatler Asia",
+     "domain": "tatlerasia.com",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNTBRUUFMSW4xUWcybWZRMTY2NVZYcHdjMFBveS1kbENkUVlib1ZWSVR6MW10YWw1UEtINEtLbGVNWE96RVVkdTJZQXRBTVM1aWluZl9USEV6b2FocmMtTGptWlA5ZHlJSTBLN3hfaFhTMEhKYnVvZmM2Mnp2b0pEY09nakN1ckNZSm9v?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "e6f522438e97",
    "title": "‘Avengers: Doomsday’ Swings Level With Spider-Man for a Monday Box Office Record",
    "summary": "",
@@ -6098,45 +6137,6 @@
      "tier": 55
     }
    ]
-  },
-  {
-   "id": "14ee097f584d",
-   "title": "Prosegue senza rivali la marcia di Avengers - Doomsday",
-   "summary": "",
-   "published": "2026-12-22T05:40:00.000Z",
-   "updated": "2026-12-22T05:40:00.000Z",
-   "firstSeen": "2026-12-22T12:06:56.913Z",
-   "source": "MYmovies",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVSXNoeHZpUmdiOFh3S0hTUm5BSlR4MUJqTXg2X2hMbUJONlVmNkVMRi1zeTZYTWRLeFAxVDNxWU9qOFlJQVdheWVqRkRxOEFYcDhPUmd4MEUwVXPSAWBBVV95cUxPaVMxOGxUVUlWTDRQX2FkSGxXZnVIRG5iTEhnV0FxNklXZWFyRURGcmUtYW1HTkl5M1dhWDhJVGMzMFNjLXd5dGlxRDJ2Vkd0UWpFRFcwQ1pUeUtiT3JIU3E?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "MYmovies",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVSXNoeHZpUmdiOFh3S0hTUm5BSlR4MUJqTXg2X2hMbUJONlVmNkVMRi1zeTZYTWRLeFAxVDNxWU9qOFlJQVdheWVqRkRxOEFYcDhPUmd4MEUwVXPSAWBBVV95cUxPaVMxOGxUVUlWTDRQX2FkSGxXZnVIRG5iTEhnV0FxNklXZWFyRURGcmUtYW1HTkl5M1dhWDhJVGMzMFNjLXd5dGlxRDJ2Vkd0UWpFRFcwQ1pUeUtiT3JIU3E?oc=5"
-    }
-   ],
-   "_k": [
-    "14ee097f584d"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "MYmovies",
-     "domain": "mymovies.it",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVSXNoeHZpUmdiOFh3S0hTUm5BSlR4MUJqTXg2X2hMbUJONlVmNkVMRi1zeTZYTWRLeFAxVDNxWU9qOFlJQVdheWVqRkRxOEFYcDhPUmd4MEUwVXPSAWBBVV95cUxPaVMxOGxUVUlWTDRQX2FkSGxXZnVIRG5iTEhnV0FxNklXZWFyRURGcmUtYW1HTkl5M1dhWDhJVGMzMFNjLXd5dGlxRDJ2Vkd0UWpFRFcwQ1pUeUtiT3JIU3E?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6173,17 +6173,17 @@
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 97
+   "kept": 98
   },
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
