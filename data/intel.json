@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T20:46:34.408Z",
+ "generatedAt": "2026-12-24T22:03:19.490Z",
  "items": [
   {
    "id": "7d3e863e3927",
@@ -1813,24 +1813,29 @@
   },
   {
    "id": "1609229df89a",
-   "title": "Why ‘Avengers: Doomsday’ Keeps Breaking Box Office Records Despite Terrible Reviews",
+   "title": "‘Avengers: Doomsday’ breaks box office records despite terrible reviews",
    "summary": "",
-   "published": "2026-12-23T19:00:49.000Z",
+   "published": "2026-12-21T08:23:54.000Z",
    "updated": "2026-12-23T19:00:49.000Z",
    "firstSeen": "2026-12-24T08:15:20.366Z",
-   "source": "The Outside Scoop | Scott Mendelson",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcGMxdUNkUzY5TE9wcXllWEFRTGRqdWd3cEJwR2ViSlZSZk9MNkZqNXhrb1gySTNMY3FSWXhLdEhLX1Y2NzlfRWtvcVBXc21HNlUwR01obGx3RjBYVkZLM1RXQ2Z5bnRwdUJMYXVVVVlvWV9QcWJmaVE4N3JISkxIUHVLb3UtTjNVWVNvVk1kRDdjR3pmM21J?oc=5",
+   "source": "Euronews.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWWpaY2JQM3kwNFI2akJkb1NoalppVERvam5GMWNVSWMzbHk4STdhQ202bmRrUGVyeWNQdnJzNm9sRXEzNnNwcE1RTXl0ZFlCTUdpRFVnaXZqOFRoaUlTOHNSYWN6aUVSU1YzY29SVER3MHZMT3hCWHE3VzNaQk9mbFp5VEZEajlBREI2WWNKS2dQZEc4S2hNckZSMC1fVFZVQkpFLVh5aw?oc=5",
    "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
+   "score": 45,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "The Outside Scoop | Scott Mendelson",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcGMxdUNkUzY5TE9wcXllWEFRTGRqdWd3cEJwR2ViSlZSZk9MNkZqNXhrb1gySTNMY3FSWXhLdEhLX1Y2NzlfRWtvcVBXc21HNlUwR01obGx3RjBYVkZLM1RXQ2Z5bnRwdUJMYXVVVVlvWV9QcWJmaVE4N3JISkxIUHVLb3UtTjNVWVNvVk1kRDdjR3pmM21J?oc=5"
+    },
+    {
+     "name": "Euronews.com",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWWpaY2JQM3kwNFI2akJkb1NoalppVERvam5GMWNVSWMzbHk4STdhQ202bmRrUGVyeWNQdnJzNm9sRXEzNnNwcE1RTXl0ZFlCTUdpRFVnaXZqOFRoaUlTOHNSYWN6aUVSU1YzY29SVER3MHZMT3hCWHE3VzNaQk9mbFp5VEZEajlBREI2WWNKS2dQZEc4S2hNckZSMC1fVFZVQkpFLVh5aw?oc=5"
     }
    ],
    "_k": [
-    "1609229df89a"
+    "1609229df89a",
+    "cb09a930c20a"
    ],
    "_t": 50,
    "_f": {
@@ -1846,6 +1851,12 @@
      "name": "The Outside Scoop | Scott Mendelson",
      "domain": "scottmendelson.substack.com",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcGMxdUNkUzY5TE9wcXllWEFRTGRqdWd3cEJwR2ViSlZSZk9MNkZqNXhrb1gySTNMY3FSWXhLdEhLX1Y2NzlfRWtvcVBXc21HNlUwR01obGx3RjBYVkZLM1RXQ2Z5bnRwdUJMYXVVVVlvWV9QcWJmaVE4N3JISkxIUHVLb3UtTjNVWVNvVk1kRDdjR3pmM21J?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Euronews.com",
+     "domain": "euronews.com",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWWpaY2JQM3kwNFI2akJkb1NoalppVERvam5GMWNVSWMzbHk4STdhQ202bmRrUGVyeWNQdnJzNm9sRXEzNnNwcE1RTXl0ZFlCTUdpRFVnaXZqOFRoaUlTOHNSYWN6aUVSU1YzY29SVER3MHZMT3hCWHE3VzNaQk9mbFp5VEZEajlBREI2WWNKS2dQZEc4S2hNckZSMC1fVFZVQkpFLVh5aw?oc=5",
      "tier": 50
     }
    ]
@@ -6100,13 +6111,13 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 97
+   "kept": 98
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 64,
-   "kept": 42
+   "read": 63,
+   "kept": 41
   },
   {
    "name": "Google News IT",
@@ -6128,7 +6139,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
