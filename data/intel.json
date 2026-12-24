@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-24T01:01:39.894Z",
+ "generatedAt": "2026-12-24T02:04:58.460Z",
  "items": [
+  {
+   "id": "de2aa53cec91",
+   "title": "Kevin Feige Reveals ‘Avengers: Secret Wars’ Is “The End Of Our Multiverse Saga”",
+   "summary": "After bringing four separate Marvel universes together for Avengers: Doomsday, Kevin Feige is ready to get back to basics. The Marvel Studios boss recently revealed that after Avengers: Secret Wars hits theaters on Dec. 17, 2027, the MCU will “simplify down to a singular universe",
+   "published": "2026-12-24T01:08:17.000Z",
+   "updated": "2026-12-24T01:08:17.000Z",
+   "firstSeen": "2026-12-24T02:04:58.460Z",
+   "source": "Deadline",
+   "link": "https://deadline.com/2026/12/kevin-feige-avengers-secret-wars-end-multiverse-saga-1237257054/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Deadline",
+     "link": "https://deadline.com/2026/12/kevin-feige-avengers-secret-wars-end-multiverse-saga-1237257054/"
+    }
+   ],
+   "_k": [
+    "de2aa53cec91"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://deadline.com/2026/12/kevin-feige-avengers-secret-wars-end-multiverse-saga-1237257054/",
+     "tier": 80
+    }
+   ]
+  },
   {
    "id": "6a70bb5b9c0f",
    "title": "Avengers: Doomsday Director’s Response To Record-Setting Reviews Fuels Backlash",
@@ -498,6 +537,45 @@
      "name": "ABC News - Breaking News, Latest News and Videos",
      "domain": "abcnews.com",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT0JuWWI0VDBvTkhNSzJaUlh3aXNvZWlFTmRzTVlhVVlscEtPRkotYWhvMHM1REJpNmM2LUpJZWxVSk1wZV94ZE1GYWQtSnlacjdRMTUtaTljWTJ4ZktQVnpPSHJ5dTVyQ2xyOTFfOEEtQllSTzI0U1F3QUxuNnNDVTJFTEFNd2hxTWwwalJad9IBlAFBVV95cUxNWGZodTk3ODBoMlNLTjd3X3lVNmNySWU2X2h6U2N5UUY2WElNdVFldlFUU0htSlFRdE0yYjRRLWd5QXJoUlRwZkhISkl2NlFFT3FoX0tWcW1XZjV2WlNwdHR4eWJYMW1DWXMtVXktTHlBcTRaaW1ScHZWRXVmSUFacnV2SUlDMGRnVEtIamhHZjRRVl9I?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "5d23096a99dc",
+   "title": "In Italia AVENGERS: DOOMSDAY supera 2 milioni di presenze",
+   "summary": "",
+   "published": "2026-12-23T19:45:00.000Z",
+   "updated": "2026-12-23T19:45:00.000Z",
+   "firstSeen": "2026-12-24T02:04:58.460Z",
+   "source": "Sugarpulp",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkYkkzc3Y1dzJ3OVdaaDZuLUpXSzhZc0lUWTNqRlFxTDhCVWNsU3ZHY2hZa0QtOXFFQjF0eWtuVHNpZW1RbWQ1Q2k3QTliZXFTLUxGWHFnTklELTdWcS1oQ2V3RzB3OG1vYTRUUTd1NDFzR3UzU1hIa2xzWUxZQQ?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Sugarpulp",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkYkkzc3Y1dzJ3OVdaaDZuLUpXSzhZc0lUWTNqRlFxTDhCVWNsU3ZHY2hZa0QtOXFFQjF0eWtuVHNpZW1RbWQ1Q2k3QTliZXFTLUxGWHFnTklELTdWcS1oQ2V3RzB3OG1vYTRUUTd1NDFzR3UzU1hIa2xzWUxZQQ?oc=5"
+    }
+   ],
+   "_k": [
+    "5d23096a99dc"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Sugarpulp",
+     "domain": "sugarpulp.it",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkYkkzc3Y1dzJ3OVdaaDZuLUpXSzhZc0lUWTNqRlFxTDhCVWNsU3ZHY2hZa0QtOXFFQjF0eWtuVHNpZW1RbWQ1Q2k3QTliZXFTLUxGWHFnTklELTdWcS1oQ2V3RzB3OG1vYTRUUTd1NDFzR3UzU1hIa2xzWUxZQQ?oc=5",
      "tier": 50
     }
    ]
@@ -6112,84 +6190,6 @@
      "tier": 60
     }
    ]
-  },
-  {
-   "id": "c752ed09fef2",
-   "title": "‘Doomsday’ Post Credits Scene Now Included On Standard Non-Infinity Vision Screens",
-   "summary": "EXCLUSIVE: Disney may want to go back and conduct a new round of audience exits for Marvel’s Avengers: Doomsday. Why’s that? Because starting today we hear from exhibition sources, that Disney is allowing the post credits scene to run on all Doomsday showtimes, not just Infinity ",
-   "published": "2026-12-21T23:00:28.000Z",
-   "updated": "2026-12-21T23:00:28.000Z",
-   "firstSeen": "2026-12-21T23:09:01.236Z",
-   "source": "Deadline",
-   "link": "https://deadline.com/2026/12/avengers-doomsday-post-credits-infinity-vision-screen-scandal-1237256088/",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Deadline",
-     "link": "https://deadline.com/2026/12/avengers-doomsday-post-credits-infinity-vision-screen-scandal-1237256088/"
-    }
-   ],
-   "_k": [
-    "c752ed09fef2"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://deadline.com/2026/12/avengers-doomsday-post-credits-infinity-vision-screen-scandal-1237256088/",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "20469610671f",
-   "title": "The 1 Comic You Need To Understand Avengers: Doomsday’s End Credits Scene",
-   "summary": "If you liked Avengers: Doomsday's post-credits scene, here's what you need to read.",
-   "published": "2026-12-21T23:00:19.000Z",
-   "updated": "2026-12-21T23:00:19.000Z",
-   "firstSeen": "2026-12-21T23:09:01.236Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-post-credits-hulks-dinosaurs-comic/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-post-credits-hulks-dinosaurs-comic/"
-    }
-   ],
-   "_k": [
-    "20469610671f"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-post-credits-hulks-dinosaurs-comic/",
-     "tier": 60
-    }
-   ]
   }
  ],
  "status": [
@@ -6202,13 +6202,13 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Google News EN",
@@ -6218,8 +6218,9 @@
   },
   {
    "name": "Google News EN leak",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "read": 63,
+   "kept": 44
   },
   {
    "name": "Google News IT",
@@ -6230,12 +6231,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
@@ -6247,7 +6248,7 @@
    "name": "The Hollywood Reporter",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Variety",
