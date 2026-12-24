@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T14:04:01.745Z",
+ "generatedAt": "2026-12-24T14:54:59.790Z",
  "items": [
   {
    "id": "b8231c51e498",
@@ -37,6 +37,45 @@
      "domain": "screenrant.com",
      "link": "https://screenrant.com/doctor-who-end-of-time-better-avengers-doomsday/",
      "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "605d94b6e3e2",
+   "title": "Troppe critiche per Avengers: Doomsday, i fratelli Russo ricordano che \"sono film per bambini\"",
+   "summary": "",
+   "published": "2026-12-24T10:09:08.000Z",
+   "updated": "2026-12-24T10:09:08.000Z",
+   "firstSeen": "2026-12-24T14:54:59.790Z",
+   "source": "IGN Italia",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWDBEaXhuWW93d1F0cEduZk9vX1lQSUktdXctVXIwVHNnLUs5TV90TnpxU0I1eTFGaEVkbHpWR212NVY4dGQwM3MxXzA2bkJCaHUyYjMxcjhIM3NCUUlJT1RNVUZJbzBsRy03WGxTSlFOMXF3MmVRWld3M3BrWDljejFZM0RTVTdTdW5GOVYwRTZSdWtqdThickVmb0p5RFJkMUNXaDhfZXJMMVpaVlJTd3A0Rl9nejNFSFNoT0xTRDVWUHhEaUJuajVtcjNDUXM?oc=5",
+   "label": "RUMOR",
+   "score": 49,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "IGN Italia",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWDBEaXhuWW93d1F0cEduZk9vX1lQSUktdXctVXIwVHNnLUs5TV90TnpxU0I1eTFGaEVkbHpWR212NVY4dGQwM3MxXzA2bkJCaHUyYjMxcjhIM3NCUUlJT1RNVUZJbzBsRy03WGxTSlFOMXF3MmVRWld3M3BrWDljejFZM0RTVTdTdW5GOVYwRTZSdWtqdThickVmb0p5RFJkMUNXaDhfZXJMMVpaVlJTd3A0Rl9nejNFSFNoT0xTRDVWUHhEaUJuajVtcjNDUXM?oc=5"
+    }
+   ],
+   "_k": [
+    "605d94b6e3e2"
+   ],
+   "_t": 70,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "IGN Italia",
+     "domain": "it.ign.com",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWDBEaXhuWW93d1F0cEduZk9vX1lQSUktdXctVXIwVHNnLUs5TV90TnpxU0I1eTFGaEVkbHpWR212NVY4dGQwM3MxXzA2bkJCaHUyYjMxcjhIM3NCUUlJT1RNVUZJbzBsRy03WGxTSlFOMXF3MmVRWld3M3BrWDljejFZM0RTVTdTdW5GOVYwRTZSdWtqdThickVmb0p5RFJkMUNXaDhfZXJMMVpaVlJTd3A0Rl9nejNFSFNoT0xTRDVWUHhEaUJuajVtcjNDUXM?oc=5",
+     "tier": 70
     }
    ]
   },
@@ -437,6 +476,45 @@
      "name": "CineGuru",
      "domain": "cineguru.it",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObWEyN0dId0kzbGF1VzY1c1c5SHd2X1E5SDBtb29GSS0yYXJ5RXZHVGdQX1RtWnVFZmtYVW1hWEJEM283STRpeXZRYzBSQkd1ZjZsVDdXaUt0S0tzdXVyVlI3bENiN3lQMXFhSWloUDBfRWhpeHFaazRwVTdLQnp0SUdCanZwZnJYOElJU1hLTFZ1OG1zRGZvN2hCVnhNUDNPTEHSAacBQVVfeXFMUHAtMk5MR0NoSHJpVjNna2Z2MFY4WmwyWTRFSDQ1cHMwX0haV1pyTmdfN0h6aHIweFIybWpKOF9UZFQ2dWM0MldDZHQ1TkgxVjdWOGR4SXF6Qkt2RE91bHkzb1NLeXBiQmVSZDZXaGg0ZC1ZRXlXYlNzTWFxbzFucTJGMUFYWlZnWFlnbXFqcDhuVHpoU0lzWlJIMjVnS3FlSmhNbHUtRGc?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "5d63edeed3aa",
+   "title": "Avengers: Doomsday abbatte il muro dei 20 milioni di euro al box office italiano",
+   "summary": "",
+   "published": "2026-12-24T05:32:00.000Z",
+   "updated": "2026-12-24T05:32:00.000Z",
+   "firstSeen": "2026-12-24T14:54:59.790Z",
+   "source": "MYmovies",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CSktReDltdTRKSnA2NXFkR0ZCdk1LODhqMlQwVWhDNDYxckN5Y3VtcERZb2kwUzdWQmdEOHNNUFoySWgtQzl0blFFY2JPdDc4UGFQNm90TmxudFXSAWBBVV95cUxPNkxJcXRNX3JNRG82NVlPZ1RlR1d1OWJhUmJFN3FaNTZMeS1rbXlOTUpmdlJ4Sm55YVVsT3U0NE4zN0VaT2x4V1JPZWN4WDl2TjdEMkJGQ0xJbUtsemg0QVo?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "MYmovies",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CSktReDltdTRKSnA2NXFkR0ZCdk1LODhqMlQwVWhDNDYxckN5Y3VtcERZb2kwUzdWQmdEOHNNUFoySWgtQzl0blFFY2JPdDc4UGFQNm90TmxudFXSAWBBVV95cUxPNkxJcXRNX3JNRG82NVlPZ1RlR1d1OWJhUmJFN3FaNTZMeS1rbXlOTUpmdlJ4Sm55YVVsT3U0NE4zN0VaT2x4V1JPZWN4WDl2TjdEMkJGQ0xJbUtsemg0QVo?oc=5"
+    }
+   ],
+   "_k": [
+    "5d63edeed3aa"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "MYmovies",
+     "domain": "mymovies.it",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CSktReDltdTRKSnA2NXFkR0ZCdk1LODhqMlQwVWhDNDYxckN5Y3VtcERZb2kwUzdWQmdEOHNNUFoySWgtQzl0blFFY2JPdDc4UGFQNm90TmxudFXSAWBBVV95cUxPNkxJcXRNX3JNRG82NVlPZ1RlR1d1OWJhUmJFN3FaNTZMeS1rbXlOTUpmdlJ4Sm55YVVsT3U0NE4zN0VaT2x4V1JPZWN4WDl2TjdEMkJGQ0xJbUtsemg0QVo?oc=5",
      "tier": 50
     }
    ]
@@ -6070,84 +6148,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "2a3c1c98503d",
-   "title": "Robert Downey Jr., quanto ha guadagnato per Avengers: Doomsday ? Il cachet milionario per tornare alla Marvel",
-   "summary": "",
-   "published": "2026-12-22T10:23:40.000Z",
-   "updated": "2026-12-22T10:23:40.000Z",
-   "firstSeen": "2026-12-22T21:41:04.594Z",
-   "source": "Il Messaggero",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWXN0aTNFQ3JJdGZ4OEhIUmRERGpvV214UU9TZG9jMEZ5UWpBQXhyeHdVODdhTUc5UVFJblpwcTF0SDZ2VHloVG52cTZ5dUJSbzVmRWFHMXBueFBrdHFmQ3B6aUxiV1ZyekNneTRmdGVpblVKU3RwcGk1bk5IQnJLY3hWbUx4eGlyNkxPRENkM2FCeW42dldsdFBhLW85dGlHNHdOVUNvWnp4Nk5UVXVKVUJGOFhRSWc0elHSAb8BQVVfeXFMTXVBM0pfemZzZFF5WE9QX05qb3R1eWR0cE5SWHZoY2RYcUk3Z01MSTVDNWhZdnlubjMxTEpqR1VoS1hBY2VIT2FiZUZIN3NDWjZycXB6eDJtX25pbk8yV2ktbk9YNnIwODlUM1JVWk1yOVlYdkhVNFltck1GTFR2NzJ4RVZMZEdqMS1wekxNbURCdnVYekIxU2M2ZV96OEZ5OWVXMjV5bVd0cXVlelNROWU4ZjU3NW85bG42NjRGYWM?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Il Messaggero",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWXN0aTNFQ3JJdGZ4OEhIUmRERGpvV214UU9TZG9jMEZ5UWpBQXhyeHdVODdhTUc5UVFJblpwcTF0SDZ2VHloVG52cTZ5dUJSbzVmRWFHMXBueFBrdHFmQ3B6aUxiV1ZyekNneTRmdGVpblVKU3RwcGk1bk5IQnJLY3hWbUx4eGlyNkxPRENkM2FCeW42dldsdFBhLW85dGlHNHdOVUNvWnp4Nk5UVXVKVUJGOFhRSWc0elHSAb8BQVVfeXFMTXVBM0pfemZzZFF5WE9QX05qb3R1eWR0cE5SWHZoY2RYcUk3Z01MSTVDNWhZdnlubjMxTEpqR1VoS1hBY2VIT2FiZUZIN3NDWjZycXB6eDJtX25pbk8yV2ktbk9YNnIwODlUM1JVWk1yOVlYdkhVNFltck1GTFR2NzJ4RVZMZEdqMS1wekxNbURCdnVYekIxU2M2ZV96OEZ5OWVXMjV5bVd0cXVlelNROWU4ZjU3NW85bG42NjRGYWM?oc=5"
-    }
-   ],
-   "_k": [
-    "2a3c1c98503d"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Il Messaggero",
-     "domain": "ilmessaggero.it",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWXN0aTNFQ3JJdGZ4OEhIUmRERGpvV214UU9TZG9jMEZ5UWpBQXhyeHdVODdhTUc5UVFJblpwcTF0SDZ2VHloVG52cTZ5dUJSbzVmRWFHMXBueFBrdHFmQ3B6aUxiV1ZyekNneTRmdGVpblVKU3RwcGk1bk5IQnJLY3hWbUx4eGlyNkxPRENkM2FCeW42dldsdFBhLW85dGlHNHdOVUNvWnp4Nk5UVXVKVUJGOFhRSWc0elHSAb8BQVVfeXFMTXVBM0pfemZzZFF5WE9QX05qb3R1eWR0cE5SWHZoY2RYcUk3Z01MSTVDNWhZdnlubjMxTEpqR1VoS1hBY2VIT2FiZUZIN3NDWjZycXB6eDJtX25pbk8yV2ktbk9YNnIwODlUM1JVWk1yOVlYdkhVNFltck1GTFR2NzJ4RVZMZEdqMS1wekxNbURCdnVYekIxU2M2ZV96OEZ5OWVXMjV5bVd0cXVlelNROWU4ZjU3NW85bG42NjRGYWM?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "459e8f6c88ec",
-   "title": "Avengers: Doomsday, la scena post-credits arriva in tutti i cinema dopo le polemiche",
-   "summary": "",
-   "published": "2026-12-22T08:36:17.000Z",
-   "updated": "2026-12-22T08:36:17.000Z",
-   "firstSeen": "2026-12-22T09:15:08.128Z",
-   "source": "Fumettologica",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNGNyN1VTVk5XQ0pSQ3lvSmg4N25wZ0tvSzQ2RnZ4WUtIU3NrbVZqdTBxRm5iQm5LdEN4QjZzLTRfQ3YtaWwzNjE2UHlzTVVrazFxNGxpdUo5SXZvV01waFJzSTg3OXNGdTRxVVltSnpkUTE1ZE1ob3JFTVp1XzNvLXVFU1hqbWc?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Fumettologica",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNGNyN1VTVk5XQ0pSQ3lvSmg4N25wZ0tvSzQ2RnZ4WUtIU3NrbVZqdTBxRm5iQm5LdEN4QjZzLTRfQ3YtaWwzNjE2UHlzTVVrazFxNGxpdUo5SXZvV01waFJzSTg3OXNGdTRxVVltSnpkUTE1ZE1ob3JFTVp1XzNvLXVFU1hqbWc?oc=5"
-    }
-   ],
-   "_k": [
-    "459e8f6c88ec"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Fumettologica",
-     "domain": "fumettologica.it",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNGNyN1VTVk5XQ0pSQ3lvSmg4N25wZ0tvSzQ2RnZ4WUtIU3NrbVZqdTBxRm5iQm5LdEN4QjZzLTRfQ3YtaWwzNjE2UHlzTVVrazFxNGxpdUo5SXZvV01waFJzSTg3OXNGdTRxVVltSnpkUTE1ZE1ob3JFTVp1XzNvLXVFU1hqbWc?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6170,9 +6170,8 @@
   },
   {
    "name": "Google News EN",
-   "ok": true,
-   "read": 100,
-   "kept": 97
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "name": "Google News EN leak",
@@ -6204,8 +6203,9 @@
   },
   {
    "name": "The Hollywood Reporter",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "read": 10,
+   "kept": 0
   },
   {
    "name": "Variety",
