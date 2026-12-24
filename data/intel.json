@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T02:04:58.460Z",
+ "generatedAt": "2026-12-24T02:55:29.481Z",
  "items": [
   {
    "id": "de2aa53cec91",
@@ -219,6 +219,45 @@
    ]
   },
   {
+   "id": "ce341ff3833a",
+   "title": "Marvel's Avengers: Doomsday Might Have The Biggest Box Office Opening Weekend Ever",
+   "summary": "",
+   "published": "2026-12-23T21:37:03.000Z",
+   "updated": "2026-12-23T21:37:03.000Z",
+   "firstSeen": "2026-12-24T02:55:29.481Z",
+   "source": "IMDb",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEWmw3Y25mQXhEZk1YYW1MMDdfdUZQeFo4Ym5uVThtYkoxNnhuQ3V4MzdiNVZIU0xibnctRVBxZm9vNVBQWUdhVmtpemJWNFpuQ1E?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEWmw3Y25mQXhEZk1YYW1MMDdfdUZQeFo4Ym5uVThtYkoxNnhuQ3V4MzdiNVZIU0xibnctRVBxZm9vNVBQWUdhVmtpemJWNFpuQ1E?oc=5"
+    }
+   ],
+   "_k": [
+    "ce341ff3833a"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "IMDb",
+     "domain": "imdb.com",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEWmw3Y25mQXhEZk1YYW1MMDdfdUZQeFo4Ym5uVThtYkoxNnhuQ3V4MzdiNVZIU0xibnctRVBxZm9vNVBQWUdhVmtpemJWNFpuQ1E?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "36da67eb73d2",
    "title": "8 Excellent Superhero Shows To Watch After Doomsday Disappointment",
    "summary": "Avengers: Doomsday didn't land as expected with critics considering the anticipation about the MCU's biggest project since Endgame, but these shows do",
@@ -338,23 +377,28 @@
   {
    "id": "729e4ba6c158",
    "title": "Jonathan Majors ‘Can’t Wait to Support’ and Watch ‘Avengers: Doomsday’ Despite Marvel Firing Him as Kang: ‘I’d Like to See How They Put It All Together’",
-   "summary": "Jonathan Majors told TMZ in a video interview that he plans to see and support “Avengers: Doomsday,” a movie that only exists because Majors was dropped by Marvel as Kang the Conquerer. The actor told the outlet: “I would like to see how they put it all together.” Majors debuted ",
-   "published": "2026-12-23T21:04:30.000Z",
+   "summary": "",
+   "published": "2026-12-23T21:04:00.000Z",
    "updated": "2026-12-23T21:04:30.000Z",
    "firstSeen": "2026-12-23T21:07:30.090Z",
    "source": "Variety",
-   "link": "https://variety.com/2026/film/news/jonathan-majors-supports-avengers-doomsday-marvel-firing-1236983987/",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVF8yMzBOVUpyV3lSeDhleFR1R1pzQUJWSVFZelVxSGNucUxTUG1iX3hDQmNqMkN1UG1PaWZZQzlYNlZCd3ZWV2pmUE5ISXFic0RfUTBXWkVRdkRtdHRLeGFhdEZ5X0luS2R3T1Z2WFVQMWlBUUlNR3JpT2h0S0ZZLU9LaDJESHExNk10NjBMdGtEeHJmUjVickFKRXZLLWZSdHNXRkR3?oc=5",
    "label": "RUMOR",
    "score": 56,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "Variety",
      "link": "https://variety.com/2026/film/news/jonathan-majors-supports-avengers-doomsday-marvel-firing-1236983987/"
+    },
+    {
+     "name": "Variety",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVF8yMzBOVUpyV3lSeDhleFR1R1pzQUJWSVFZelVxSGNucUxTUG1iX3hDQmNqMkN1UG1PaWZZQzlYNlZCd3ZWV2pmUE5ISXFic0RfUTBXWkVRdkRtdHRLeGFhdEZ5X0luS2R3T1Z2WFVQMWlBUUlNR3JpT2h0S0ZZLU9LaDJESHExNk10NjBMdGtEeHJmUjVickFKRXZLLWZSdHNXRkR3?oc=5"
     }
    ],
    "_k": [
-    "729e4ba6c158"
+    "729e4ba6c158",
+    "6b07fbdbc4b3"
    ],
    "_t": 80,
    "_f": {
@@ -370,6 +414,12 @@
      "name": "Variety",
      "domain": "variety.com",
      "link": "https://variety.com/2026/film/news/jonathan-majors-supports-avengers-doomsday-marvel-firing-1236983987/",
+     "tier": 80
+    },
+    {
+     "name": "Variety",
+     "domain": "variety.com",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVF8yMzBOVUpyV3lSeDhleFR1R1pzQUJWSVFZelVxSGNucUxTUG1iX3hDQmNqMkN1UG1PaWZZQzlYNlZCd3ZWV2pmUE5ISXFic0RfUTBXWkVRdkRtdHRLeGFhdEZ5X0luS2R3T1Z2WFVQMWlBUUlNR3JpT2h0S0ZZLU9LaDJESHExNk10NjBMdGtEeHJmUjVickFKRXZLLWZSdHNXRkR3?oc=5",
      "tier": 80
     }
    ]
@@ -1982,7 +2032,7 @@
    "id": "668d754a6902",
    "title": "Avengers: Doomsday e il mistero della scena post-credit con Thor e Loki, Marvel fa finalmente chiarezza",
    "summary": "",
-   "published": "2026-12-23T13:21:24.000Z",
+   "published": "2026-12-23T07:23:50.000Z",
    "updated": "2026-12-23T13:21:24.000Z",
    "firstSeen": "2026-12-23T22:05:55.027Z",
    "source": "Movieplayer",
@@ -6151,45 +6201,6 @@
      "tier": 75
     }
    ]
-  },
-  {
-   "id": "238dc661b42d",
-   "title": "Marvel Reportedly Reverses Avengers: Doomsday Post-Credit Decision After Controversy",
-   "summary": "Following Marvel's controversial decision for the Avengers: Doomsday post-credits scene, the studio is reportedly rectifying it with a major change.",
-   "published": "2026-12-21T23:08:50.000Z",
-   "updated": "2026-12-21T23:08:50.000Z",
-   "firstSeen": "2026-12-21T23:58:39.470Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-post-credits-scene-non-infinity-vision-theaters-added/",
-   "label": "RUMOR",
-   "score": 34,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-post-credits-scene-non-infinity-vision-theaters-added/"
-    }
-   ],
-   "_k": [
-    "238dc661b42d"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": true,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-post-credits-scene-non-infinity-vision-theaters-added/",
-     "tier": 60
-    }
-   ]
   }
  ],
  "status": [
@@ -6219,8 +6230,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 63,
-   "kept": 44
+   "read": 62,
+   "kept": 43
   },
   {
    "name": "Google News IT",
@@ -6231,12 +6242,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
