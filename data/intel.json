@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-12-25T20:41:40.223Z",
+ "generatedAt": "2026-12-25T21:20:01.738Z",
  "items": [
+  {
+   "id": "07bf48cfdcb1",
+   "title": "Professor X’s Fate In Avengers: Doomsday Addressed By Russo Brothers",
+   "summary": "The Russos discuss about the fate of Patrick Stewart's Charles Xavier in Avengers: Doomsday, as well as how it will affect Secret Wars.",
+   "published": "2026-12-25T21:15:18.000Z",
+   "updated": "2026-12-25T21:15:18.000Z",
+   "firstSeen": "2026-12-25T21:20:01.738Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-patrick-stewart-professor-x-fate-confirmed/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-patrick-stewart-professor-x-fate-confirmed/"
+    }
+   ],
+   "_k": [
+    "07bf48cfdcb1"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-patrick-stewart-professor-x-fate-confirmed/",
+     "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "abc95751bc0e",
+   "title": "Avengers: Doomsday Backs Up Major Doctor Doom Connection To Tony Stark's Endgame Funeral",
+   "summary": "Avengers: Doomsday uses a single line to connect Doctor Doom to Tony Stark's Endgame funeral, which brings new context to a deleted scene.",
+   "published": "2026-12-25T20:55:18.000Z",
+   "updated": "2026-12-25T20:55:18.000Z",
+   "firstSeen": "2026-12-25T21:20:01.738Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-doctor-doom-iron-man-funeral-endgame/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-doctor-doom-iron-man-funeral-endgame/"
+    }
+   ],
+   "_k": [
+    "abc95751bc0e"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-doctor-doom-iron-man-funeral-endgame/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "d48e088ce4b7",
    "title": "Elizabeth Olsen's Scarlet Witch Role In Avengers: Secret Wars Addressed By Russo Brothers",
@@ -793,6 +871,45 @@
    ]
   },
   {
+   "id": "f5381c555f7c",
+   "title": "Avengers: Doomsday conserva saldamente il primato al box office italiano nella giornata della Vigilia di Natale",
+   "summary": "",
+   "published": "2026-12-25T05:45:00.000Z",
+   "updated": "2026-12-25T05:45:00.000Z",
+   "firstSeen": "2026-12-25T21:20:01.738Z",
+   "source": "MYmovies",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TdkhGVjM2Wm9EUWdQaFk0VGJxYUlvWFJycTVJZXVlem9YU2wwc1h5Z0Q5Y3E1QXR1TjdqdlQtY1NaZTRia0xJYXNkNWtUOGs0M0JRMVFjT2Vvb1nSAWBBVV95cUxNQmZ2VlhVcjc5dnFFNFVTUFJ5c0xFbkdWNW9PdHp6bm9XelJVZFZlR2VfNmtjYXhRQXJCVUR4U0tBdkt4OWVqWGNLOTQ3X2dWdVN3VlpMZnQ3cDdzYWM1SDk?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "MYmovies",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TdkhGVjM2Wm9EUWdQaFk0VGJxYUlvWFJycTVJZXVlem9YU2wwc1h5Z0Q5Y3E1QXR1TjdqdlQtY1NaZTRia0xJYXNkNWtUOGs0M0JRMVFjT2Vvb1nSAWBBVV95cUxNQmZ2VlhVcjc5dnFFNFVTUFJ5c0xFbkdWNW9PdHp6bm9XelJVZFZlR2VfNmtjYXhRQXJCVUR4U0tBdkt4OWVqWGNLOTQ3X2dWdVN3VlpMZnQ3cDdzYWM1SDk?oc=5"
+    }
+   ],
+   "_k": [
+    "f5381c555f7c"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "MYmovies",
+     "domain": "mymovies.it",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TdkhGVjM2Wm9EUWdQaFk0VGJxYUlvWFJycTVJZXVlem9YU2wwc1h5Z0Q5Y3E1QXR1TjdqdlQtY1NaZTRia0xJYXNkNWtUOGs0M0JRMVFjT2Vvb1nSAWBBVV95cUxNQmZ2VlhVcjc5dnFFNFVTUFJ5c0xFbkdWNW9PdHp6bm9XelJVZFZlR2VfNmtjYXhRQXJCVUR4U0tBdkt4OWVqWGNLOTQ3X2dWdVN3VlpMZnQ3cDdzYWM1SDk?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "2aa32e5c67d4",
    "title": "The Russo brothers have denied rumors about a director's cut of Avengers: Doomsday and explained the appearance of Tony Stark.",
    "summary": "",
@@ -1330,6 +1447,45 @@
    ],
    "_k": [
     "23bdd303071a"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Entertainment Weekly",
+     "domain": "ew.com",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMG1tT2c4Wk0zQlY0R3dtLTQ4enNibm5vUXNpTFhiX0pxTVVMU2s4V0dDM3FQUFNLVTd1TGxra2tVenYtX2dYdHhwM1NvcXhrSFNBUGlBak0xTWhqSXBNZEplNUNkS1AwYlpoZmZzaEY4UFA3NDJsV3k5SGd5VzcwMDlzb09WUnNM?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "956cbfbf40f4",
+   "title": "So is Deadpool officially an X-Man? Avengers: Doomsday directors weigh in",
+   "summary": "",
+   "published": "2026-12-24T17:43:43.000Z",
+   "updated": "2026-12-24T17:43:43.000Z",
+   "firstSeen": "2026-12-25T21:20:01.738Z",
+   "source": "Entertainment Weekly",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMG1tT2c4Wk0zQlY0R3dtLTQ4enNibm5vUXNpTFhiX0pxTVVMU2s4V0dDM3FQUFNLVTd1TGxra2tVenYtX2dYdHhwM1NvcXhrSFNBUGlBak0xTWhqSXBNZEplNUNkS1AwYlpoZmZzaEY4UFA3NDJsV3k5SGd5VzcwMDlzb09WUnNM?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Entertainment Weekly",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMG1tT2c4Wk0zQlY0R3dtLTQ4enNibm5vUXNpTFhiX0pxTVVMU2s4V0dDM3FQUFNLVTd1TGxra2tVenYtX2dYdHhwM1NvcXhrSFNBUGlBak0xTWhqSXBNZEplNUNkS1AwYlpoZmZzaEY4UFA3NDJsV3k5SGd5VzcwMDlzb09WUnNM?oc=5"
+    }
+   ],
+   "_k": [
+    "956cbfbf40f4"
    ],
    "_t": 50,
    "_f": {
@@ -5918,173 +6074,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "2027de8662a6",
-   "title": "Domestic Box Office Crosses $10B in First Since 2019",
-   "summary": "'Spider-Man: Brand New Day,' 'The Odyssey' and 'Avengers: Doomsday' were among the year's top performers.",
-   "published": "2026-12-23T00:16:57.000Z",
-   "updated": "2026-12-23T00:20:00.000Z",
-   "firstSeen": "2026-12-23T00:18:41.362Z",
-   "source": "The Hollywood Reporter",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/domestic-2026-box-office-10-billion-spider-man-doomsday-1236782584/",
-   "label": "CONFERMATO",
-   "score": 76,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/domestic-2026-box-office-10-billion-spider-man-doomsday-1236782584/"
-    },
-    {
-     "name": "Deadline",
-     "link": "https://deadline.com/2026/12/box-office-2026-10-billion-doomsday-dune-3-1237255321/"
-    }
-   ],
-   "_k": [
-    "2027de8662a6",
-    "a410f4514666"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": true,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "The Hollywood Reporter",
-     "domain": "hollywoodreporter.com",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/domestic-2026-box-office-10-billion-spider-man-doomsday-1236782584/",
-     "tier": 80
-    },
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://deadline.com/2026/12/box-office-2026-10-billion-doomsday-dune-3-1237255321/",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "9ae8afb0fc91",
-   "title": "Avengers: Doomsday Fandom",
-   "summary": "",
-   "published": "2026-12-23T00:11:10.000Z",
-   "updated": "2026-12-23T00:11:10.000Z",
-   "firstSeen": "2026-12-23T03:32:36.279Z",
-   "source": "FanBolt",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZaW10V3JGT3p1UTRfdll3QVVSYkVjaXFLYS1UWTNiRldjQ0luQ25QM19ITjFSdWZVbnVrVVROblh6T2E4Z0RYUlY5YnBNRTZSYURHbWtnZmhETFlac2Jr?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "FanBolt",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZaW10V3JGT3p1UTRfdll3QVVSYkVjaXFLYS1UWTNiRldjQ0luQ25QM19ITjFSdWZVbnVrVVROblh6T2E4Z0RYUlY5YnBNRTZSYURHbWtnZmhETFlac2Jr?oc=5"
-    }
-   ],
-   "_k": [
-    "9ae8afb0fc91"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "FanBolt",
-     "domain": "fanbolt.com",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZaW10V3JGT3p1UTRfdll3QVVSYkVjaXFLYS1UWTNiRldjQ0luQ25QM19ITjFSdWZVbnVrVVROblh6T2E4Z0RYUlY5YnBNRTZSYURHbWtnZmhETFlac2Jr?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "af53c50002bc",
-   "title": "Domestic Box Office Hits $10 Billion for First Time Since COVID",
-   "summary": "Moviegoing is officially back, baby! The domestic box office eclipsed $10 billion on Dec. 22, hitting the benchmark for the first time in the post-pandemic era. The milestone comes on the heels of “Avengers: Doomsday” and “Dune: Part Three” delivering the largest collective weeke",
-   "published": "2026-12-23T00:05:25.000Z",
-   "updated": "2026-12-23T00:05:25.000Z",
-   "firstSeen": "2026-12-23T00:18:41.362Z",
-   "source": "Variety",
-   "link": "https://variety.com/2026/film/box-office/domestic-box-office-10-billion-dollars-avengers-doomsday-spiderman-1236975816/",
-   "label": "CONFERMATO",
-   "score": 75,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Variety",
-     "link": "https://variety.com/2026/film/box-office/domestic-box-office-10-billion-dollars-avengers-doomsday-spiderman-1236975816/"
-    }
-   ],
-   "_k": [
-    "af53c50002bc"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": true,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://variety.com/2026/film/box-office/domestic-box-office-10-billion-dollars-avengers-doomsday-spiderman-1236975816/",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "a129dff470fb",
-   "title": "Marvel Storylines That ‘Avengers: Doomsday’ Ignored",
-   "summary": "",
-   "published": "2026-12-22T23:05:50.000Z",
-   "updated": "2026-12-22T23:05:50.000Z",
-   "firstSeen": "2026-12-23T00:18:41.362Z",
-   "source": "ScreenCrush",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91S3VzcGNKaXB2R2h4Y1dESko2NUpKRDJBc1ZMZ0txTm1uc1RFSUJRaWQxdlpnSVVxV1RBekxuNlE2TENLU1UzakJlVWZwN2ZJemRIVzZvZjBQNXEtTEhCTndxaUdPQjdyY0NiTVdoNUg?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenCrush",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91S3VzcGNKaXB2R2h4Y1dESko2NUpKRDJBc1ZMZ0txTm1uc1RFSUJRaWQxdlpnSVVxV1RBekxuNlE2TENLU1UzakJlVWZwN2ZJemRIVzZvZjBQNXEtTEhCTndxaUdPQjdyY0NiTVdoNUg?oc=5"
-    }
-   ],
-   "_k": [
-    "a129dff470fb"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenCrush",
-     "domain": "screencrush.com",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91S3VzcGNKaXB2R2h4Y1dESko2NUpKRDJBc1ZMZ0txTm1uc1RFSUJRaWQxdlpnSVVxV1RBekxuNlE2TENLU1UzakJlVWZwN2ZJemRIVzZvZjBQNXEtTEhCTndxaUdPQjdyY0NiTVdoNUg?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6109,13 +6098,13 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 94
+   "kept": 95
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 51,
-   "kept": 32
+   "read": 50,
+   "kept": 31
   },
   {
    "name": "Google News IT",
@@ -6126,12 +6115,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
