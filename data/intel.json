@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T06:38:51.746Z",
+ "generatedAt": "2026-12-25T07:53:12.656Z",
  "items": [
   {
    "id": "e504d67efef4",
@@ -232,6 +232,45 @@
      "domain": "gamelegends.it",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VZy1kb3NUdTZJOEwwc09zSnc3ZWRKd1BmOVJFSVZDLUFXZDRIYkRnd1J0cUpFeVU4WEhMdGlqV3pJSE5lRFlDZFd6SExtQXdXRmJ0Qk5yVG9rNDVCN1Q2b05pZzZoT2hSdk9mc1RSUUF4aG5U?oc=5",
      "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "acbe61def66b",
+   "title": "Avengers Doomsday: il ritorno di Doctor Strange non è più solo un rumor!",
+   "summary": "",
+   "published": "2026-12-24T20:02:00.000Z",
+   "updated": "2026-12-24T20:02:00.000Z",
+   "firstSeen": "2026-12-25T07:53:12.656Z",
+   "source": "Everyeye Cinema",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVjIzbm1XNm1XZVU1ZDNiMThrYm9xb1hTN3Y3N3d3R3EzRTdNbXBVbGpVc1BXMGdrcWlGVFZmcVpYbVZvQXBIdzRWOXlFU0xQeGJUQ05KOUJLbmNJekNZVzRTUnd4QUlxZUE2a2p2TW5jQmZqUWJ3bjU3VHZCclF2aWdFaG1JZE82RFNIS05xY1JZM3BwWm9RaUVXenBvQQ?oc=5",
+   "label": "RUMOR",
+   "score": 31,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Everyeye Cinema",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVjIzbm1XNm1XZVU1ZDNiMThrYm9xb1hTN3Y3N3d3R3EzRTdNbXBVbGpVc1BXMGdrcWlGVFZmcVpYbVZvQXBIdzRWOXlFU0xQeGJUQ05KOUJLbmNJekNZVzRTUnd4QUlxZUE2a2p2TW5jQmZqUWJ3bjU3VHZCclF2aWdFaG1JZE82RFNIS05xY1JZM3BwWm9RaUVXenBvQQ?oc=5"
+    }
+   ],
+   "_k": [
+    "acbe61def66b"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": true,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Everyeye Cinema",
+     "domain": "cinema.everyeye.it",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVjIzbm1XNm1XZVU1ZDNiMThrYm9xb1hTN3Y3N3d3R3EzRTdNbXBVbGpVc1BXMGdrcWlGVFZmcVpYbVZvQXBIdzRWOXlFU0xQeGJUQ05KOUJLbmNJekNZVzRTUnd4QUlxZUE2a2p2TW5jQmZqUWJ3bjU3VHZCclF2aWdFaG1JZE82RFNIS05xY1JZM3BwWm9RaUVXenBvQQ?oc=5",
+     "tier": 55
     }
    ]
   },
@@ -6000,77 +6039,27 @@
    ]
   },
   {
-   "id": "19ddccb0666f",
-   "title": "‘Avengers: Doomsday’ Earns $1 Billion in Six Days, Tying ‘Spider-Man: Brand New Day’ as Second-Fastest Movie to Hit the Milestone",
+   "id": "45b5c420f4d0",
+   "title": "Disney Is Trying To Fix One of ‘Avengers: Doomsday’s’ Biggest Mistakes",
    "summary": "",
-   "published": "2026-12-22T16:25:00.000Z",
-   "updated": "2026-12-22T16:25:42.000Z",
-   "firstSeen": "2026-12-22T16:53:34.051Z",
-   "source": "Variety",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMUpma216cHdaWU5PR0UtTTZycDNQeVYzazhxS3hUQk9OeFFEY0RUZFFwakdzeDFCbFI1MUNsSXdrSzMwN3ZkaXRxSzFUS3laaFc2SHVGUm1yQ0YtN3FwNzBoODlzeVF0OUtDT25WRnF5N3lrai1EQXp0dW1LaXduMVJCQU5Va2ZYNEhJWG92azhqaDhrWFhqU0IzLThPRkt1SzZKNlA0NlpxcU1aRHZUT05XOEpWMGl1SEFScE05YlFuVExZV3c?oc=5",
+   "published": "2026-12-22T16:30:00.000Z",
+   "updated": "2026-12-22T16:30:00.000Z",
+   "firstSeen": "2026-12-25T07:53:12.656Z",
+   "source": "Pajiba",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSTR3dWRLcDUxZl9WRWhCcnRLcU1qOVRhYnFRd0hkeXg2X18xZzJlREh4Zk1xcFgwa2pmbjZkTGVOZXZsb3RSbldtWm8wTFJKVDlsRmRBWVpyUDh4cWVDYk9HTHNWSWphZjE4N0lZUDhSSE5rMkg1T0hjMmhCOFJlSUFMMHl0amFhRW5FWFlkV2ozUHRFaUZaTmJITXBFeG8?oc=5",
    "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "Variety",
-     "link": "https://variety.com/2026/film/box-office/avengers-doomsday-1-billion-six-days-tying-spider-man-brand-new-day-record-1236981384/"
-    },
-    {
-     "name": "Variety",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMUpma216cHdaWU5PR0UtTTZycDNQeVYzazhxS3hUQk9OeFFEY0RUZFFwakdzeDFCbFI1MUNsSXdrSzMwN3ZkaXRxSzFUS3laaFc2SHVGUm1yQ0YtN3FwNzBoODlzeVF0OUtDT25WRnF5N3lrai1EQXp0dW1LaXduMVJCQU5Va2ZYNEhJWG92azhqaDhrWFhqU0IzLThPRkt1SzZKNlA0NlpxcU1aRHZUT05XOEpWMGl1SEFScE05YlFuVExZV3c?oc=5"
-    }
-   ],
-   "_k": [
-    "19ddccb0666f",
-    "5829a3ba690c"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://variety.com/2026/film/box-office/avengers-doomsday-1-billion-six-days-tying-spider-man-brand-new-day-record-1236981384/",
-     "tier": 80
-    },
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMUpma216cHdaWU5PR0UtTTZycDNQeVYzazhxS3hUQk9OeFFEY0RUZFFwakdzeDFCbFI1MUNsSXdrSzMwN3ZkaXRxSzFUS3laaFc2SHVGUm1yQ0YtN3FwNzBoODlzeVF0OUtDT25WRnF5N3lrai1EQXp0dW1LaXduMVJCQU5Va2ZYNEhJWG92azhqaDhrWFhqU0IzLThPRkt1SzZKNlA0NlpxcU1aRHZUT05XOEpWMGl1SEFScE05YlFuVExZV3c?oc=5",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "a495cf208070",
-   "title": "Chris Hemsworth Thanks MCU Fans After Thor’s Avengers: Doomsday Ending",
-   "summary": "Following Thor's Avengers: Doomsday ending, MCU star Chris Hemsworth has taken to social media in a new video to thank Marvel fans for his journey.",
-   "published": "2026-12-22T16:13:32.000Z",
-   "updated": "2026-12-22T16:13:32.000Z",
-   "firstSeen": "2026-12-22T16:53:34.051Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/chris-hemsworth-thor-avengers-doomsday-ending-fans-message/",
-   "label": "RUMOR",
-   "score": 42,
+   "score": 35,
    "sourcesCount": 1,
    "sources": [
     {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/chris-hemsworth-thor-avengers-doomsday-ending-fans-message/"
+     "name": "Pajiba",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSTR3dWRLcDUxZl9WRWhCcnRLcU1qOVRhYnFRd0hkeXg2X18xZzJlREh4Zk1xcFgwa2pmbjZkTGVOZXZsb3RSbldtWm8wTFJKVDlsRmRBWVpyUDh4cWVDYk9HTHNWSWphZjE4N0lZUDhSSE5rMkg1T0hjMmhCOFJlSUFMMHl0amFhRW5FWFlkV2ozUHRFaUZaTmJITXBFeG8?oc=5"
     }
    ],
    "_k": [
-    "a495cf208070"
+    "45b5c420f4d0"
    ],
-   "_t": 60,
+   "_t": 50,
    "_f": {
     "confirm": false,
     "officialConfirm": false,
@@ -6081,10 +6070,10 @@
    "_i": null,
    "_s": [
     {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/chris-hemsworth-thor-avengers-doomsday-ending-fans-message/",
-     "tier": 60
+     "name": "Pajiba",
+     "domain": "pajiba.com",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSTR3dWRLcDUxZl9WRWhCcnRLcU1qOVRhYnFRd0hkeXg2X18xZzJlREh4Zk1xcFgwa2pmbjZkTGVOZXZsb3RSbldtWm8wTFJKVDlsRmRBWVpyUDh4cWVDYk9HTHNWSWphZjE4N0lZUDhSSE5rMkg1T0hjMmhCOFJlSUFMMHl0amFhRW5FWFlkV2ozUHRFaUZaTmJITXBFeG8?oc=5",
+     "tier": 50
     }
    ]
   }
@@ -6111,13 +6100,13 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 94
+   "kept": 95
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 61,
-   "kept": 40
+   "read": 60,
+   "kept": 39
   },
   {
    "name": "Google News IT",
