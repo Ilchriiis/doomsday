@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T23:41:29.406Z",
+ "generatedAt": "2026-12-25T00:21:11.489Z",
  "items": [
   {
    "id": "5e65845c5122",
@@ -115,6 +115,45 @@
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-doomsday-post-credits-scene-red-hulk-secret-wars-russo-brothers/",
      "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "1adf2a47a48f",
+   "title": "Why ‘Avengers: Doomsday’s Latverian witches are still a mystery",
+   "summary": "",
+   "published": "2026-12-24T18:30:00.000Z",
+   "updated": "2026-12-24T18:30:00.000Z",
+   "firstSeen": "2026-12-25T00:21:11.489Z",
+   "source": "Entertainment Weekly",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWWFVY1h3T3dLTzRvaGZBZVIwYlRZcjQwcWFOaWNwZWNpUVhnaGJlb1ZOdFo3QnZHdXdhaFVtY0FXSU1tSkZwb2NyMEhHWUtwdV9JN0hRemhLMzE5Y3NhaGlEemowazV2N3N1bUVLcmJjdG95akVTMlAyWnRsQzJyTWdyRlIzTHB3SW9ieQ?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Entertainment Weekly",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWWFVY1h3T3dLTzRvaGZBZVIwYlRZcjQwcWFOaWNwZWNpUVhnaGJlb1ZOdFo3QnZHdXdhaFVtY0FXSU1tSkZwb2NyMEhHWUtwdV9JN0hRemhLMzE5Y3NhaGlEemowazV2N3N1bUVLcmJjdG95akVTMlAyWnRsQzJyTWdyRlIzTHB3SW9ieQ?oc=5"
+    }
+   ],
+   "_k": [
+    "1adf2a47a48f"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Entertainment Weekly",
+     "domain": "ew.com",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWWFVY1h3T3dLTzRvaGZBZVIwYlRZcjQwcWFOaWNwZWNpUVhnaGJlb1ZOdFo3QnZHdXdhaFVtY0FXSU1tSkZwb2NyMEhHWUtwdV9JN0hRemhLMzE5Y3NhaGlEemowazV2N3N1bUVLcmJjdG95akVTMlAyWnRsQzJyTWdyRlIzTHB3SW9ieQ?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -6048,45 +6087,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "177abbbf154c",
-   "title": "“Avengers: Doomsday” sta incassando tanto e piacendo poco",
-   "summary": "",
-   "published": "2026-12-22T15:47:30.000Z",
-   "updated": "2026-12-22T15:47:30.000Z",
-   "firstSeen": "2026-12-22T16:53:34.051Z",
-   "source": "Il Post",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uTDljWTJ4eTh1WjlPZzVLR1A0SGlqOGRHbkliQkxtM3prMWVJVUFoTHpLMEgweFhfRXN4Ung1RFFoQkt5ODZvMWZoS0hGSUl2SjlCdW93am1VdzdxMHpLNVREYjdxTzVmZHFMZ2EwZTQtMU9DTnk3c2VlUQ?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Il Post",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uTDljWTJ4eTh1WjlPZzVLR1A0SGlqOGRHbkliQkxtM3prMWVJVUFoTHpLMEgweFhfRXN4Ung1RFFoQkt5ODZvMWZoS0hGSUl2SjlCdW93am1VdzdxMHpLNVREYjdxTzVmZHFMZ2EwZTQtMU9DTnk3c2VlUQ?oc=5"
-    }
-   ],
-   "_k": [
-    "177abbbf154c"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Il Post",
-     "domain": "ilpost.it",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uTDljWTJ4eTh1WjlPZzVLR1A0SGlqOGRHbkliQkxtM3prMWVJVUFoTHpLMEgweFhfRXN4Ung1RFFoQkt5ODZvMWZoS0hGSUl2SjlCdW93am1VdzdxMHpLNVREYjdxTzVmZHFMZ2EwZTQtMU9DTnk3c2VlUQ?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6111,13 +6111,13 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 98
+   "kept": 95
   },
   {
    "name": "Google News EN leak",
    "ok": true,
    "read": 62,
-   "kept": 40
+   "kept": 41
   },
   {
    "name": "Google News IT",
@@ -6128,12 +6128,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
