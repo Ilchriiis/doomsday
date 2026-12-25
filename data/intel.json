@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-25T21:59:54.178Z",
+ "generatedAt": "2026-12-25T22:42:30.143Z",
  "items": [
+  {
+   "id": "1290f9068dde",
+   "title": "Robert Downey Jr. Shares Doctor Doom’s Christmas List, Which May Hint At Superheroes Set To Join ‘Secret Wars’",
+   "summary": "Not surprisingly, Doctor Doom has an unusual Christmas list for Santa. Robert Downey Jr. shared a post to Instagram that included an image of “Victor’s Xmas List.” The tally includes the names of a number of superheroes that Doctor Doom captures and “collects” from across the mul",
+   "published": "2026-12-25T22:41:04.000Z",
+   "updated": "2026-12-25T22:41:04.000Z",
+   "firstSeen": "2026-12-25T22:42:30.143Z",
+   "source": "Deadline",
+   "link": "https://deadline.com/2026/12/robert-downey-jr-list-secret-wars-characters-1237258677/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Deadline",
+     "link": "https://deadline.com/2026/12/robert-downey-jr-list-secret-wars-characters-1237258677/"
+    }
+   ],
+   "_k": [
+    "1290f9068dde"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://deadline.com/2026/12/robert-downey-jr-list-secret-wars-characters-1237258677/",
+     "tier": 80
+    }
+   ]
+  },
   {
    "id": "07bf48cfdcb1",
    "title": "Professor X’s Fate In Avengers: Doomsday Addressed By Russo Brothers",
@@ -1555,15 +1594,20 @@
    "link": "https://collider.com/avengers-doomsday-explained-secret-wars-joe-anthony-russo/",
    "label": "RUMOR",
    "score": 56,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "Collider",
      "link": "https://collider.com/avengers-doomsday-explained-secret-wars-joe-anthony-russo/"
+    },
+    {
+     "name": "Collider",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOVVPYzVnX0lpeHJGUTNkcmlNRVJQVkttdF9maE5EWERFMGplYmdOZWR3RXJ5a0tpOV80RFI3eUg2ZTBpeUhfRVRBdGRlREdCSHlXT2RnejBBMHBYUG1qRTN4Q3FndzZUQkNIaWsxV1JvdTRVNW5kYzJ2eE1FY0hZN3RzQTRRQQ?oc=5"
     }
    ],
    "_k": [
-    "e95ea2cc5072"
+    "e95ea2cc5072",
+    "8e99d9c7f8c5"
    ],
    "_t": 65,
    "_f": {
@@ -1579,6 +1623,12 @@
      "name": "Collider",
      "domain": "collider.com",
      "link": "https://collider.com/avengers-doomsday-explained-secret-wars-joe-anthony-russo/",
+     "tier": 65
+    },
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOVVPYzVnX0lpeHJGUTNkcmlNRVJQVkttdF9maE5EWERFMGplYmdOZWR3RXJ5a0tpOV80RFI3eUg2ZTBpeUhfRVRBdGRlREdCSHlXT2RnejBBMHBYUG1qRTN4Q3FndzZUQkNIaWsxV1JvdTRVNW5kYzJ2eE1FY0hZN3RzQTRRQQ?oc=5",
      "tier": 65
     }
    ]
@@ -2215,6 +2265,45 @@
      "domain": "cineguru.it",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObWEyN0dId0kzbGF1VzY1c1c5SHd2X1E5SDBtb29GSS0yYXJ5RXZHVGdQX1RtWnVFZmtYVW1hWEJEM283STRpeXZRYzBSQkd1ZjZsVDdXaUt0S0tzdXVyVlI3bENiN3lQMXFhSWloUDBfRWhpeHFaazRwVTdLQnp0SUdCanZwZnJYOElJU1hLTFZ1OG1zRGZvN2hCVnhNUDNPTEHSAacBQVVfeXFMUHAtMk5MR0NoSHJpVjNna2Z2MFY4WmwyWTRFSDQ1cHMwX0haV1pyTmdfN0h6aHIweFIybWpKOF9UZFQ2dWM0MldDZHQ1TkgxVjdWOGR4SXF6Qkt2RE91bHkzb1NLeXBiQmVSZDZXaGg0ZC1ZRXlXYlNzTWFxbzFucTJGMUFYWlZnWFlnbXFqcDhuVHpoU0lzWlJIMjVnS3FlSmhNbHUtRGc?oc=5",
      "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "e1a6a166b136",
+   "title": "Avengers: Doomsday, chi sono le Streghe di Latveria? Una di loro è Wanda Maximoff?",
+   "summary": "",
+   "published": "2026-12-24T06:12:00.000Z",
+   "updated": "2026-12-24T06:12:00.000Z",
+   "firstSeen": "2026-12-25T22:42:30.143Z",
+   "source": "Everyeye Cinema",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVU1uUjJoOUl5R2dfWDZ4TktsYUVVeTl4eFNMalRsRW82bU4zV0JFQXBlRldPYkxvZVVMR0l4Z3M3ZXpaRVJkYVR1WlBnS28yakJFZlRhUzdIelZBaVpoQ3VZcWlMS1ZHOHlmQmk2akFoNHVkMWJwT0xWNms1RGVHQ1VQWm9wZmQydEhVT3NvUjZtWDJ2ZU5mMmprTkh1cE83U3c?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Everyeye Cinema",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVU1uUjJoOUl5R2dfWDZ4TktsYUVVeTl4eFNMalRsRW82bU4zV0JFQXBlRldPYkxvZVVMR0l4Z3M3ZXpaRVJkYVR1WlBnS28yakJFZlRhUzdIelZBaVpoQ3VZcWlMS1ZHOHlmQmk2akFoNHVkMWJwT0xWNms1RGVHQ1VQWm9wZmQydEhVT3NvUjZtWDJ2ZU5mMmprTkh1cE83U3c?oc=5"
+    }
+   ],
+   "_k": [
+    "e1a6a166b136"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Everyeye Cinema",
+     "domain": "cinema.everyeye.it",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVU1uUjJoOUl5R2dfWDZ4TktsYUVVeTl4eFNMalRsRW82bU4zV0JFQXBlRldPYkxvZVVMR0l4Z3M3ZXpaRVJkYVR1WlBnS28yakJFZlRhUzdIelZBaVpoQ3VZcWlMS1ZHOHlmQmk2akFoNHVkMWJwT0xWNms1RGVHQ1VQWm9wZmQydEhVT3NvUjZtWDJ2ZU5mMmprTkh1cE83U3c?oc=5",
+     "tier": 55
     }
    ]
   },
@@ -5956,124 +6045,6 @@
      "tier": 65
     }
    ]
-  },
-  {
-   "id": "db5ab42f3a52",
-   "title": "James Marsden Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’ Movie",
-   "summary": "",
-   "published": "2026-12-18T17:11:47.000Z",
-   "updated": "2026-12-23T01:07:02.000Z",
-   "firstSeen": "2026-12-22T04:54:34.404Z",
-   "source": "IMDb",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUOEtMbmNObVlpTXpKQWwyRUJqcXQxa1E3WkxPV3FFN09DSWdNU1V6elJCRmtVakp6WDUyVFl1U0k0RUtvS3U2NndyNEIyU3dRa1VjQkNGdURuTDQ3d2JqSGdzYUZJdw?oc=5",
-   "label": "LEAK",
-   "score": 41,
-   "sourcesCount": 5,
-   "sources": [
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XTjNHVnl0cHdpdFJaQWNwYXhnOFVzSHJiTU1fcjh4anJnN1dZRDFHRXNXdmVyZUxDUS10WmxXLWYwNXBQWUc1WUkybVVJUk1USGo3TmVSdlVxUm1oblYwUWRn?oc=5"
-    },
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYRkp5OVh6Q2diUVphRndRU2lsTlQzQzhDMDhNNTBtY2p3NzJtUWo2TXVjMmYwUHdqMWkzTEg2d2RhZkROb2ZjSlQ1UGpMQ0xIQlBkbTVDTV9PLXEyc09xYlN3MXNUU0U?oc=5"
-    },
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvbzJzV0JqNXdPZnZYdm9VeGlWQnhNTUh0RWtGZEZsNkdLSzhjUjVUYjllUDVfZ3NhZ1VKY01SOE5CQ0g1R0xVbWU5bTNJLUQxd1drWW55bUg0QVRidzVuWDAzeWhxc0lfSGc?oc=5"
-    },
-    {
-     "name": "www.wtyefm.com",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNODZBODhKNDNhMEhrTEIyM2hDX1EyZEVmcXZJMDluY0RBUld4TU9GX3dBc0gtcTRWdWlGRFl3c21PNE1mdzdYdHNBMEFNdjhNTElQa3RJeGp2RTV1QjJkUXIzeUkyWmxsazZ0Y2l6TVplTEtNUlkzN3hxNXhEZGt4OEtSTEt1dXVfekpYQzllT2VuVWFBNlV3LS1kbEJqYmx4MU91SFZ0Tkx1OGF5dUwxSVVybzZZbDhUODIzRW15LWlyRmgyNUltUmhjaTVBd2VWd1VyVVhVSURZdC1BRHFTdXdhU09kekdNOUk4MGNn?oc=5"
-    },
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUOEtMbmNObVlpTXpKQWwyRUJqcXQxa1E3WkxPV3FFN09DSWdNU1V6elJCRmtVakp6WDUyVFl1U0k0RUtvS3U2NndyNEIyU3dRa1VjQkNGdURuTDQ3d2JqSGdzYUZJdw?oc=5"
-    }
-   ],
-   "_k": [
-    "db5ab42f3a52"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XTjNHVnl0cHdpdFJaQWNwYXhnOFVzSHJiTU1fcjh4anJnN1dZRDFHRXNXdmVyZUxDUS10WmxXLWYwNXBQWUc1WUkybVVJUk1USGo3TmVSdlVxUm1oblYwUWRn?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYRkp5OVh6Q2diUVphRndRU2lsTlQzQzhDMDhNNTBtY2p3NzJtUWo2TXVjMmYwUHdqMWkzTEg2d2RhZkROb2ZjSlQ1UGpMQ0xIQlBkbTVDTV9PLXEyc09xYlN3MXNUU0U?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvbzJzV0JqNXdPZnZYdm9VeGlWQnhNTUh0RWtGZEZsNkdLSzhjUjVUYjllUDVfZ3NhZ1VKY01SOE5CQ0g1R0xVbWU5bTNJLUQxd1drWW55bUg0QVRidzVuWDAzeWhxc0lfSGc?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "www.wtyefm.com",
-     "domain": "wtyefm.com",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNODZBODhKNDNhMEhrTEIyM2hDX1EyZEVmcXZJMDluY0RBUld4TU9GX3dBc0gtcTRWdWlGRFl3c21PNE1mdzdYdHNBMEFNdjhNTElQa3RJeGp2RTV1QjJkUXIzeUkyWmxsazZ0Y2l6TVplTEtNUlkzN3hxNXhEZGt4OEtSTEt1dXVfekpYQzllT2VuVWFBNlV3LS1kbEJqYmx4MU91SFZ0Tkx1OGF5dUwxSVVybzZZbDhUODIzRW15LWlyRmgyNUltUmhjaTVBd2VWd1VyVVhVSURZdC1BRHFTdXdhU09kekdNOUk4MGNn?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUOEtMbmNObVlpTXpKQWwyRUJqcXQxa1E3WkxPV3FFN09DSWdNU1V6elJCRmtVakp6WDUyVFl1U0k0RUtvS3U2NndyNEIyU3dRa1VjQkNGdURuTDQ3d2JqSGdzYUZJdw?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "aa5108a6951c",
-   "title": "Why ‘Avengers: Doomsday’ May Need To Gross At Least $2.5 Billion Just To Break Even",
-   "summary": "",
-   "published": "2026-12-23T00:57:51.000Z",
-   "updated": "2026-12-23T00:57:51.000Z",
-   "firstSeen": "2026-12-23T01:38:41.002Z",
-   "source": "Forbes",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXJlaHczX2pjLXRVRG5GdW5mQlJuWllnMENHVjJGTDdxdjJzUnU0OVRoNXpBa1JSd2lGcGpxbG5kcUhGM1JBWExDbldCM3NONFI3QkFuQVk3bXhGNHJQTVNQcjVfekNmVmlUdjZ0ajRCVy1sZXByUjJqbnZzLW5VSnczVUZuVDc2V0kyejZjS0ZOckJYZFVRYTBCZV96cDZwTEpncm5BelNjUzZ3MC14TWhQQUh5LXlhZUF6OG0zYWNDX0Q1d0s4Q19yQUI?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Forbes",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXJlaHczX2pjLXRVRG5GdW5mQlJuWllnMENHVjJGTDdxdjJzUnU0OVRoNXpBa1JSd2lGcGpxbG5kcUhGM1JBWExDbldCM3NONFI3QkFuQVk3bXhGNHJQTVNQcjVfekNmVmlUdjZ0ajRCVy1sZXByUjJqbnZzLW5VSnczVUZuVDc2V0kyejZjS0ZOckJYZFVRYTBCZV96cDZwTEpncm5BelNjUzZ3MC14TWhQQUh5LXlhZUF6OG0zYWNDX0Q1d0s4Q19yQUI?oc=5"
-    }
-   ],
-   "_k": [
-    "aa5108a6951c"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Forbes",
-     "domain": "forbes.com",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXJlaHczX2pjLXRVRG5GdW5mQlJuWllnMENHVjJGTDdxdjJzUnU0OVRoNXpBa1JSd2lGcGpxbG5kcUhGM1JBWExDbldCM3NONFI3QkFuQVk3bXhGNHJQTVNQcjVfekNmVmlUdjZ0ajRCVy1sZXByUjJqbnZzLW5VSnczVUZuVDc2V0kyejZjS0ZOckJYZFVRYTBCZV96cDZwTEpncm5BelNjUzZ3MC14TWhQQUh5LXlhZUF6OG0zYWNDX0Q1d0s4Q19yQUI?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6092,7 +6063,7 @@
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Google News EN",
@@ -6126,7 +6097,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
