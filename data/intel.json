@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T21:20:01.738Z",
+ "generatedAt": "2026-12-25T21:59:54.178Z",
  "items": [
   {
    "id": "07bf48cfdcb1",
@@ -3464,6 +3464,45 @@
    ]
   },
   {
+   "id": "20e9f8a9f711",
+   "title": "Avengers: Doomsday’s Joe Russo Firmly Reveals if MCU Movie Is Getting a Director’s Cut",
+   "summary": "",
+   "published": "2026-12-23T18:23:31.000Z",
+   "updated": "2026-12-23T18:23:31.000Z",
+   "firstSeen": "2026-12-25T21:59:54.178Z",
+   "source": "AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaGFyWUxBQ01yN0R6LUM2WEtzTkVxSjVuSG10VWZtcC1FeGlUM19OdDI4c1pzTmhvM0lObTIzUktUVHlpVmJKQUdJV0ZVSlJEWmNqaEY3U2tQUDFWNVBFLTdQeGl1RnY5NDM1ZU5maUNrVlhnRlpXZlNla1JsNGpLYzdWUFc?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "AOL.com",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaGFyWUxBQ01yN0R6LUM2WEtzTkVxSjVuSG10VWZtcC1FeGlUM19OdDI4c1pzTmhvM0lObTIzUktUVHlpVmJKQUdJV0ZVSlJEWmNqaEY3U2tQUDFWNVBFLTdQeGl1RnY5NDM1ZU5maUNrVlhnRlpXZlNla1JsNGpLYzdWUFc?oc=5"
+    }
+   ],
+   "_k": [
+    "20e9f8a9f711"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "AOL.com",
+     "domain": "aol.com",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaGFyWUxBQ01yN0R6LUM2WEtzTkVxSjVuSG10VWZtcC1FeGlUM19OdDI4c1pzTmhvM0lObTIzUktUVHlpVmJKQUdJV0ZVSlJEWmNqaEY3U2tQUDFWNVBFLTdQeGl1RnY5NDM1ZU5maUNrVlhnRlpXZlNla1JsNGpLYzdWUFc?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "c644e4f33a76",
    "title": "Avengers: Doomsday Cut Rumors Debunked by the Russos, Leaving Big Questions for Secret Wars",
    "summary": "",
@@ -6035,45 +6074,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "a15e8b24c5e1",
-   "title": "‘Avengers: Doomsday’ Review (Spoilers): A Multiversal Mess with Moments of Nostalgia",
-   "summary": "",
-   "published": "2026-12-23T00:47:56.000Z",
-   "updated": "2026-12-23T00:47:56.000Z",
-   "firstSeen": "2026-12-23T09:53:44.169Z",
-   "source": "Cosmic Circus",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MR1hhOU9oOVJ6TC0yc3gtT24wWm1pbVVZbnE2LVpnN3N1cU1XZEhYdHFSdmJGaE1kMk5Wd0F5SGlBRmRhcURNMkRFRzhoUGpodVAzTGx1eVdRVWRMWlRwSGFSZWt2a3B6Tk1TWDNn?oc=5",
-   "label": "LEAK",
-   "score": 31,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Cosmic Circus",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MR1hhOU9oOVJ6TC0yc3gtT24wWm1pbVVZbnE2LVpnN3N1cU1XZEhYdHFSdmJGaE1kMk5Wd0F5SGlBRmRhcURNMkRFRzhoUGpodVAzTGx1eVdRVWRMWlRwSGFSZWt2a3B6Tk1TWDNn?oc=5"
-    }
-   ],
-   "_k": [
-    "a15e8b24c5e1"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Cosmic Circus",
-     "domain": "thecosmiccircus.com",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MR1hhOU9oOVJ6TC0yc3gtT24wWm1pbVVZbnE2LVpnN3N1cU1XZEhYdHFSdmJGaE1kMk5Wd0F5SGlBRmRhcURNMkRFRzhoUGpodVAzTGx1eVdRVWRMWlRwSGFSZWt2a3B6Tk1TWDNn?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6098,13 +6098,13 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 95
+   "kept": 94
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 50,
-   "kept": 31
+   "read": 51,
+   "kept": 32
   },
   {
    "name": "Google News IT",
@@ -6115,12 +6115,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
