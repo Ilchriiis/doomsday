@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T02:32:16.925Z",
+ "generatedAt": "2026-12-25T03:33:16.267Z",
  "items": [
   {
    "id": "40f04426d813",
@@ -206,16 +206,21 @@
    "source": "ScreenRant",
    "link": "https://screenrant.com/avengers-doomsday-post-credits-scene-red-hulk-secret-wars-russo-brothers/",
    "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
+   "score": 52,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "ScreenRant",
      "link": "https://screenrant.com/avengers-doomsday-post-credits-scene-red-hulk-secret-wars-russo-brothers/"
+    },
+    {
+     "name": "Los Angeles Times",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWEdiM2M1aS1aTjJqekVIN2haTmNXemNHZ1dtU1BsZ05sZ04xNmhDMWloY2YxVlRXZUh4YWVaMWxYT0dQS3lsUUdoRWlwTUlpcDJyZEQ2Q1pKc2RTQVVVemxoRFpsRWFxckFWRktSZDF5LXdoU0hwQWxuVm93SWFZdDZfb2JQY1ktQVNvUWFWRVRKY1lEQ2p3SWx0ZUFMZ2RQM2RzTC1rWjFQTWtYaU0tb0R4M25YaU12ckJ5SWVUa0hVektoZDRuc3RtSQ?oc=5"
     }
    ],
    "_k": [
-    "9226eaba61a6"
+    "9226eaba61a6",
+    "875449afe8b3"
    ],
    "_t": 60,
    "_f": {
@@ -232,6 +237,12 @@
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-doomsday-post-credits-scene-red-hulk-secret-wars-russo-brothers/",
      "tier": 60
+    },
+    {
+     "name": "Los Angeles Times",
+     "domain": "latimes.com",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWEdiM2M1aS1aTjJqekVIN2haTmNXemNHZ1dtU1BsZ05sZ04xNmhDMWloY2YxVlRXZUh4YWVaMWxYT0dQS3lsUUdoRWlwTUlpcDJyZEQ2Q1pKc2RTQVVVemxoRFpsRWFxckFWRktSZDF5LXdoU0hwQWxuVm93SWFZdDZfb2JQY1ktQVNvUWFWRVRKY1lEQ2p3SWx0ZUFMZ2RQM2RzTC1rWjFQTWtYaU0tb0R4M25YaU12ckJ5SWVUa0hVektoZDRuc3RtSQ?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -6139,7 +6150,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
