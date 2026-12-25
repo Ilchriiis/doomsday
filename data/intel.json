@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-25T14:16:50.743Z",
+ "generatedAt": "2026-12-25T15:08:44.336Z",
  "items": [
+  {
+   "id": "409230bdeab3",
+   "title": "10 Avengers: Doomsday Rumors & Theories That Turned Out To Be False",
+   "summary": "The run up to Avengers: Doomsday's release saw hundreds of rumors hit the internet, and some of the biggest and best ended up being lies.",
+   "published": "2026-12-25T15:00:18.000Z",
+   "updated": "2026-12-25T15:00:18.000Z",
+   "firstSeen": "2026-12-25T15:08:44.336Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-false-theories-rumors/",
+   "label": "RUMOR",
+   "score": 34,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-false-theories-rumors/"
+    }
+   ],
+   "_k": [
+    "409230bdeab3"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": true,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-false-theories-rumors/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "3b13e8b515d1",
    "title": "Thor's Avengers: Doomsday Fate Explained & How He Can Return In Secret Wars",
@@ -75,6 +114,45 @@
      "name": "Euronews.com",
      "domain": "it.euronews.com",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaWVPN3dnZXhwX0htenZoQzQ3d3VBLXlVcU9scVB4RnM2YlU5cldmS3VXeDhWaFViVm9IYm1jUGlYdTRzeFBLZVVBeUxwNmlTS0NSajNFSC1UcWFYeDZGa0h5WE9XODNyeHdvUk5LTmxCd0ZGbzJrcnFoWXFTbnd3SHIxUDRWWXlfM3lPSHJZc29pVjBaeXppQmsxWVFoSTludTJ0ejc5TllCLWUtamVGNVF5bkk3SUMxNndYRS1iRzZSanc?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "7dd8e29a4204",
+   "title": "'Avengers: Doomsday' backlash: Directors defend 'kids movies' - making Marvel fans angry",
+   "summary": "",
+   "published": "2026-12-25T11:07:16.000Z",
+   "updated": "2026-12-25T11:07:16.000Z",
+   "firstSeen": "2026-12-25T15:08:44.336Z",
+   "source": "Euronews.com",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbWVGbG9OS0RFelNsenlkaWhST0kwVEtiZFNLTE1hVm9MNEwyeGNUZDQ1ZklyRTJWVkQ0NVRzWU9fZ2ZlV2JrdFJtNEJFbl9MQzFzZnh0OXhsUzByenQtTmtGZTRnTVM2R2VPMlZDWDBqQTl6WUJ6UDF2dXNsUmhmaGJ1UlJMZml2OEFMcWUwX0RSY3RHc240WHZNWm14ajVvTTBBRGFXWEZxa2NjMEZZcktQakRDSWc?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Euronews.com",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbWVGbG9OS0RFelNsenlkaWhST0kwVEtiZFNLTE1hVm9MNEwyeGNUZDQ1ZklyRTJWVkQ0NVRzWU9fZ2ZlV2JrdFJtNEJFbl9MQzFzZnh0OXhsUzByenQtTmtGZTRnTVM2R2VPMlZDWDBqQTl6WUJ6UDF2dXNsUmhmaGJ1UlJMZml2OEFMcWUwX0RSY3RHc240WHZNWm14ajVvTTBBRGFXWEZxa2NjMEZZcktQakRDSWc?oc=5"
+    }
+   ],
+   "_k": [
+    "7dd8e29a4204"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Euronews.com",
+     "domain": "euronews.com",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbWVGbG9OS0RFelNsenlkaWhST0kwVEtiZFNLTE1hVm9MNEwyeGNUZDQ1ZklyRTJWVkQ0NVRzWU9fZ2ZlV2JrdFJtNEJFbl9MQzFzZnh0OXhsUzByenQtTmtGZTRnTVM2R2VPMlZDWDBqQTl6WUJ6UDF2dXNsUmhmaGJ1UlJMZml2OEFMcWUwX0RSY3RHc240WHZNWm14ajVvTTBBRGFXWEZxa2NjMEZZcktQakRDSWc?oc=5",
      "tier": 50
     }
    ]
@@ -5998,84 +6076,6 @@
      "tier": 65
     }
    ]
-  },
-  {
-   "id": "56ac05aeae17",
-   "title": "The Russo Brothers’ Guiding Principle For Avengers Movie Scores",
-   "summary": "Alan Silvestri reveals the piece of wisdom the Russos gave him when working on Infinity War that he has carried all the way through to Avengers: Doomsday.",
-   "published": "2026-12-22T17:30:20.000Z",
-   "updated": "2026-12-22T17:30:20.000Z",
-   "firstSeen": "2026-12-22T17:47:29.253Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/video/russo-brothers-guiding-principle-avengers-movie-scores/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/video/russo-brothers-guiding-principle-avengers-movie-scores/"
-    }
-   ],
-   "_k": [
-    "56ac05aeae17"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/video/russo-brothers-guiding-principle-avengers-movie-scores/",
-     "tier": 60
-    }
-   ]
-  },
-  {
-   "id": "747c845f44ee",
-   "title": "Avengers: Doomsday vola, un miliardo in soli sei giorni",
-   "summary": "",
-   "published": "2026-12-22T17:20:14.000Z",
-   "updated": "2026-12-22T17:20:14.000Z",
-   "firstSeen": "2026-12-22T19:52:56.529Z",
-   "source": "SpazioGames",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY2JMM05IeWw0RU0tTkdfNEx0bWdTbl9nT1RmczgtWW5tV3BGM2Y3VFdsQ0NXbDZhVDl0TlVtMjB5R0pfMnQ1MFFyM2tXYkUzTGNoWUt3TzFVWWk4V3l0WU1ad1JZLU5fZDBzNjNlVGMzRGwxZ2VtaGFxcUdkUFozNm9LRFlSUXJIYUdDWUdqTVczWVBGOTE3VGtKdjcxREVZdGRHZ3VXQ180QVZZ?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "SpazioGames",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY2JMM05IeWw0RU0tTkdfNEx0bWdTbl9nT1RmczgtWW5tV3BGM2Y3VFdsQ0NXbDZhVDl0TlVtMjB5R0pfMnQ1MFFyM2tXYkUzTGNoWUt3TzFVWWk4V3l0WU1ad1JZLU5fZDBzNjNlVGMzRGwxZ2VtaGFxcUdkUFozNm9LRFlSUXJIYUdDWUdqTVczWVBGOTE3VGtKdjcxREVZdGRHZ3VXQ180QVZZ?oc=5"
-    }
-   ],
-   "_k": [
-    "747c845f44ee"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "SpazioGames",
-     "domain": "spaziogames.it",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY2JMM05IeWw0RU0tTkdfNEx0bWdTbl9nT1RmczgtWW5tV3BGM2Y3VFdsQ0NXbDZhVDl0TlVtMjB5R0pfMnQ1MFFyM2tXYkUzTGNoWUt3TzFVWWk4V3l0WU1ad1JZLU5fZDBzNjNlVGMzRGwxZ2VtaGFxcUdkUFozNm9LRFlSUXJIYUdDWUdqTVczWVBGOTE3VGtKdjcxREVZdGRHZ3VXQ180QVZZ?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6098,8 +6098,9 @@
   },
   {
    "name": "Google News EN",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "read": 100,
+   "kept": 97
   },
   {
    "name": "Google News EN leak",
@@ -6116,18 +6117,18 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
