@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-25T04:38:55.708Z",
+ "generatedAt": "2026-12-25T06:38:51.746Z",
  "items": [
+  {
+   "id": "e504d67efef4",
+   "title": "Avengers Doomsday: 3 aspetti che brillano e 3 che deludono",
+   "summary": "",
+   "published": "2026-12-25T06:32:00.000Z",
+   "updated": "2026-12-25T06:32:00.000Z",
+   "firstSeen": "2026-12-25T06:38:51.746Z",
+   "source": "Everyeye Cinema",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ05mbmFqYXlSWEV1aEtLc3d3VVlCd2xXRUpTQXVmb2RuRGFweXdJUTBVQjFfcVNTc0lfejNOOGlvNXJFSmk3ck01R1V5aEdhT00xbHRxRlBaREhOZnFmREpLa2k4dXViUDBmZ1dwQk1WSWNxdnhPbkN0dkUwVTdaZzVMdnhHWkgwSjU0cVl3bml0NU84YlBFblJR?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Everyeye Cinema",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ05mbmFqYXlSWEV1aEtLc3d3VVlCd2xXRUpTQXVmb2RuRGFweXdJUTBVQjFfcVNTc0lfejNOOGlvNXJFSmk3ck01R1V5aEdhT00xbHRxRlBaREhOZnFmREpLa2k4dXViUDBmZ1dwQk1WSWNxdnhPbkN0dkUwVTdaZzVMdnhHWkgwSjU0cVl3bml0NU84YlBFblJR?oc=5"
+    }
+   ],
+   "_k": [
+    "e504d67efef4"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Everyeye Cinema",
+     "domain": "cinema.everyeye.it",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ05mbmFqYXlSWEV1aEtLc3d3VVlCd2xXRUpTQXVmb2RuRGFweXdJUTBVQjFfcVNTc0lfejNOOGlvNXJFSmk3ck01R1V5aEdhT00xbHRxRlBaREhOZnFmREpLa2k4dXViUDBmZ1dwQk1WSWNxdnhPbkN0dkUwVTdaZzVMdnhHWkgwSjU0cVl3bml0NU84YlBFblJR?oc=5",
+     "tier": 55
+    }
+   ]
+  },
   {
    "id": "40f04426d813",
    "title": "Power Ranking Avengers: Secret Wars' 10 Most Powerful Characters After Doomsday",
@@ -6048,45 +6087,6 @@
      "tier": 60
     }
    ]
-  },
-  {
-   "id": "32afbc9fbef0",
-   "title": "Avengers: Doomsday Breaks New Box Office Record As It Reaches $1B Milestone",
-   "summary": "With 2026 nearing its end, Marvel Studios' Avengers: Doomsday has already crossed the billion-dollar milestone at the box office in less than a week.",
-   "published": "2026-12-22T16:07:40.000Z",
-   "updated": "2026-12-22T16:07:40.000Z",
-   "firstSeen": "2026-12-22T16:53:34.051Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-box-office-record-1-billion-worldwide/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-box-office-record-1-billion-worldwide/"
-    }
-   ],
-   "_k": [
-    "32afbc9fbef0"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-box-office-record-1-billion-worldwide/",
-     "tier": 60
-    }
-   ]
   }
  ],
  "status": [
@@ -6111,7 +6111,7 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 95
+   "kept": 94
   },
   {
    "name": "Google News EN leak",
