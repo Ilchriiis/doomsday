@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T12:22:41.567Z",
+ "generatedAt": "2026-12-25T14:16:50.743Z",
  "items": [
   {
    "id": "3b13e8b515d1",
@@ -192,6 +192,45 @@
      "name": "Everyeye Cinema",
      "domain": "cinema.everyeye.it",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ05mbmFqYXlSWEV1aEtLc3d3VVlCd2xXRUpTQXVmb2RuRGFweXdJUTBVQjFfcVNTc0lfejNOOGlvNXJFSmk3ck01R1V5aEdhT00xbHRxRlBaREhOZnFmREpLa2k4dXViUDBmZ1dwQk1WSWNxdnhPbkN0dkUwVTdaZzVMdnhHWkgwSjU0cVl3bml0NU84YlBFblJR?oc=5",
+     "tier": 55
+    }
+   ]
+  },
+  {
+   "id": "549e0b2d6aae",
+   "title": "Avengers: Doomsday, il creatore di Sentry deluso dal film Marvel",
+   "summary": "",
+   "published": "2026-12-25T06:12:00.000Z",
+   "updated": "2026-12-25T06:12:00.000Z",
+   "firstSeen": "2026-12-25T14:16:50.743Z",
+   "source": "Everyeye Cinema",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1RhbDVSR21MSjV5bHVGNHBJa3gyczBnZndxTUdyNG9rbndrSmNObGpYM0o2TmNfekl6MzNKeHEyZmtLWHNmS29teTFTaS1GSW9WTWZLOGJoZUNWVmtsMlRQYUc5NUs5RzFNUGxybGRtZXhneUVKaU5jeUR0X3JIZHZWVXF4ZUFlZGJlR1NKaW1EM0xyZ19OTzBwRUxjVER5?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Everyeye Cinema",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1RhbDVSR21MSjV5bHVGNHBJa3gyczBnZndxTUdyNG9rbndrSmNObGpYM0o2TmNfekl6MzNKeHEyZmtLWHNmS29teTFTaS1GSW9WTWZLOGJoZUNWVmtsMlRQYUc5NUs5RzFNUGxybGRtZXhneUVKaU5jeUR0X3JIZHZWVXF4ZUFlZGJlR1NKaW1EM0xyZ19OTzBwRUxjVER5?oc=5"
+    }
+   ],
+   "_k": [
+    "549e0b2d6aae"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Everyeye Cinema",
+     "domain": "cinema.everyeye.it",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1RhbDVSR21MSjV5bHVGNHBJa3gyczBnZndxTUdyNG9rbndrSmNObGpYM0o2TmNfekl6MzNKeHEyZmtLWHNmS29teTFTaS1GSW9WTWZLOGJoZUNWVmtsMlRQYUc5NUs5RzFNUGxybGRtZXhneUVKaU5jeUR0X3JIZHZWVXF4ZUFlZGJlR1NKaW1EM0xyZ19OTzBwRUxjVER5?oc=5",
      "tier": 55
     }
    ]
@@ -6037,45 +6076,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "de44ceebb25f",
-   "title": "Chris Hemsworth Speaks Out After Thor’s [SPOILER] in ‘Avengers Doomsday’: ‘So Full of Gratitude and Love for All of You’",
-   "summary": "SPOILER ALERT: This article contains major spoilers for “Avengers: Doomsday,” now playing in theaters. Chris Hemsworth has spoken out after the record-breaking opening weekend of “Avengers: Doomsday,” which included the shocking death of his Norse hero Thor. He first debuted as t",
-   "published": "2026-12-22T17:12:26.000Z",
-   "updated": "2026-12-22T17:12:26.000Z",
-   "firstSeen": "2026-12-22T17:47:29.253Z",
-   "source": "Variety",
-   "link": "https://variety.com/2026/film/news/thor-death-chris-hemsworth-avengers-doomsday-1236982834/",
-   "label": "LEAK",
-   "score": 52,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Variety",
-     "link": "https://variety.com/2026/film/news/thor-death-chris-hemsworth-avengers-doomsday-1236982834/"
-    }
-   ],
-   "_k": [
-    "de44ceebb25f"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://variety.com/2026/film/news/thor-death-chris-hemsworth-avengers-doomsday-1236982834/",
-     "tier": 80
-    }
-   ]
   }
  ],
  "status": [
@@ -6098,15 +6098,14 @@
   },
   {
    "name": "Google News EN",
-   "ok": true,
-   "read": 100,
-   "kept": 96
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 59,
-   "kept": 38
+   "read": 57,
+   "kept": 37
   },
   {
    "name": "Google News IT",
@@ -6117,18 +6116,18 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
