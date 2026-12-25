@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-25T11:42:44.553Z",
+ "generatedAt": "2026-12-25T12:22:41.567Z",
  "items": [
+  {
+   "id": "3b13e8b515d1",
+   "title": "Thor's Avengers: Doomsday Fate Explained & How He Can Return In Secret Wars",
+   "summary": "Avengers: Doomsday gives Thor a significant fate that also raises some key questions, including how Chris Hemsworth can return in Secret Wars.",
+   "published": "2026-12-25T12:00:19.000Z",
+   "updated": "2026-12-25T12:00:19.000Z",
+   "firstSeen": "2026-12-25T12:22:41.567Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/thor-death-avengers-doomsday-secret-wars-chris-hemsworth-return/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/thor-death-avengers-doomsday-secret-wars-chris-hemsworth-return/"
+    }
+   ],
+   "_k": [
+    "3b13e8b515d1"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/thor-death-avengers-doomsday-secret-wars-chris-hemsworth-return/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "cd866be2c2b9",
    "title": "Avengers: Doomsday, i Russo lo definiscono \"film per bambini\": esplode la rabbia dei fan Marvel",
@@ -6037,45 +6076,6 @@
      "tier": 80
     }
    ]
-  },
-  {
-   "id": "6603b3b58b83",
-   "title": "Chris Hemsworth Speaks Out After Thor's Death in Avengers: Doomsday",
-   "summary": "",
-   "published": "2026-12-22T17:12:00.000Z",
-   "updated": "2026-12-22T17:12:00.000Z",
-   "firstSeen": "2026-12-23T12:29:25.783Z",
-   "source": "Variety",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZjF2QjQ3RDlnTDRwNDVIc2pIcjVCT3ZmTkZhZjZQM2h5RmtkZzlDR0xvNk9FSy1yR0tHN2ZIZ1E2TWdPTlNHVXRTaE92cjZFVlpwNk5zNXp1SXpiYkpsN2VhWTFoSURyTFB6d3JRNHVUcnlIQUFHdUZtcFVvRUI2TVRYVU9CemFOUGZOaGo0eWw4T0Y4cXc?oc=5",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Variety",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZjF2QjQ3RDlnTDRwNDVIc2pIcjVCT3ZmTkZhZjZQM2h5RmtkZzlDR0xvNk9FSy1yR0tHN2ZIZ1E2TWdPTlNHVXRTaE92cjZFVlpwNk5zNXp1SXpiYkpsN2VhWTFoSURyTFB6d3JRNHVUcnlIQUFHdUZtcFVvRUI2TVRYVU9CemFOUGZOaGo0eWw4T0Y4cXc?oc=5"
-    }
-   ],
-   "_k": [
-    "6603b3b58b83"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Variety",
-     "domain": "variety.com",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZjF2QjQ3RDlnTDRwNDVIc2pIcjVCT3ZmTkZhZjZQM2h5RmtkZzlDR0xvNk9FSy1yR0tHN2ZIZ1E2TWdPTlNHVXRTaE92cjZFVlpwNk5zNXp1SXpiYkpsN2VhWTFoSURyTFB6d3JRNHVUcnlIQUFHdUZtcFVvRUI2TVRYVU9CemFOUGZOaGo0eWw4T0Y4cXc?oc=5",
-     "tier": 80
-    }
-   ]
   }
  ],
  "status": [
@@ -6105,8 +6105,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 60,
-   "kept": 39
+   "read": 59,
+   "kept": 38
   },
   {
    "name": "Google News IT",
@@ -6128,7 +6128,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
