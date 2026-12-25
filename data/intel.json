@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T16:47:57.034Z",
+ "generatedAt": "2026-12-25T17:41:18.460Z",
  "items": [
   {
    "id": "353dfc19b13c",
@@ -232,6 +232,45 @@
      "domain": "t.co",
      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5SUmxwWW82OGV0aXQycFdjSGMzZHBsYUY1UmVINml6MGpxNzBvZERTOGJZN3o2ZHNCdkxZ?oc=5",
      "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "3580fc78b4c8",
+   "title": "Avengers: Doomsday doveva iniziare diversamente: la scena originale l'avete già vista",
+   "summary": "",
+   "published": "2026-12-25T13:00:00.000Z",
+   "updated": "2026-12-25T13:00:00.000Z",
+   "firstSeen": "2026-12-25T17:41:18.460Z",
+   "source": "Everyeye Cinema",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT0tlTVN3SXpxQmMyY0ZEenNOZlNqQzRpNjhBT3hVSDg5TVh6REV4LTZtbXZYM0k1TDAxVUtnUjB6WmxCdXNfN2wtcUtpTmhMZFpHajA4QmV6ZmxKLVhDMEpNQUFubmtnUjVxZjgteVhTRnBxMEZDOEY3RWhwWHhuYV9qWnNUYXZRaXBham9CQlcxS1RyWUdhdVRTcHFfRlYzLVlwYTZxV1RRempyT2o5RmJEeUs3UQ?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Everyeye Cinema",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT0tlTVN3SXpxQmMyY0ZEenNOZlNqQzRpNjhBT3hVSDg5TVh6REV4LTZtbXZYM0k1TDAxVUtnUjB6WmxCdXNfN2wtcUtpTmhMZFpHajA4QmV6ZmxKLVhDMEpNQUFubmtnUjVxZjgteVhTRnBxMEZDOEY3RWhwWHhuYV9qWnNUYXZRaXBham9CQlcxS1RyWUdhdVRTcHFfRlYzLVlwYTZxV1RRempyT2o5RmJEeUs3UQ?oc=5"
+    }
+   ],
+   "_k": [
+    "3580fc78b4c8"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Everyeye Cinema",
+     "domain": "cinema.everyeye.it",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT0tlTVN3SXpxQmMyY0ZEenNOZlNqQzRpNjhBT3hVSDg5TVh6REV4LTZtbXZYM0k1TDAxVUtnUjB6WmxCdXNfN2wtcUtpTmhMZFpHajA4QmV6ZmxKLVhDMEpNQUFubmtnUjVxZjgteVhTRnBxMEZDOEY3RWhwWHhuYV9qWnNUYXZRaXBham9CQlcxS1RyWUdhdVRTcHFfRlYzLVlwYTZxV1RRempyT2o5RmJEeUs3UQ?oc=5",
+     "tier": 55
     }
    ]
   },
@@ -1023,6 +1062,45 @@
      "domain": "collider.com",
      "link": "https://collider.com/avengers-age-of-ultron-streaming-success-avengers-doomsday-box-office/",
      "tier": 65
+    }
+   ]
+  },
+  {
+   "id": "23bdd303071a",
+   "title": "Is Deadpool in the X-Men? ‘Avengers: Doomsday’ directors weigh in",
+   "summary": "",
+   "published": "2026-12-24T17:43:43.000Z",
+   "updated": "2026-12-24T17:43:43.000Z",
+   "firstSeen": "2026-12-25T17:41:18.460Z",
+   "source": "Entertainment Weekly",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMG1tT2c4Wk0zQlY0R3dtLTQ4enNibm5vUXNpTFhiX0pxTVVMU2s4V0dDM3FQUFNLVTd1TGxra2tVenYtX2dYdHhwM1NvcXhrSFNBUGlBak0xTWhqSXBNZEplNUNkS1AwYlpoZmZzaEY4UFA3NDJsV3k5SGd5VzcwMDlzb09WUnNM?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Entertainment Weekly",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMG1tT2c4Wk0zQlY0R3dtLTQ4enNibm5vUXNpTFhiX0pxTVVMU2s4V0dDM3FQUFNLVTd1TGxra2tVenYtX2dYdHhwM1NvcXhrSFNBUGlBak0xTWhqSXBNZEplNUNkS1AwYlpoZmZzaEY4UFA3NDJsV3k5SGd5VzcwMDlzb09WUnNM?oc=5"
+    }
+   ],
+   "_k": [
+    "23bdd303071a"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Entertainment Weekly",
+     "domain": "ew.com",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMG1tT2c4Wk0zQlY0R3dtLTQ4enNibm5vUXNpTFhiX0pxTVVMU2s4V0dDM3FQUFNLVTd1TGxra2tVenYtX2dYdHhwM1NvcXhrSFNBUGlBak0xTWhqSXBNZEplNUNkS1AwYlpoZmZzaEY4UFA3NDJsV3k5SGd5VzcwMDlzb09WUnNM?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -3895,6 +3973,45 @@
    ]
   },
   {
+   "id": "54f1a1b51ae1",
+   "title": "‘Avengers: Doomsday’ to feature post-credits scene at all screenings after fan frustration - WGN-TV",
+   "summary": "",
+   "published": "2026-12-23T14:50:28.000Z",
+   "updated": "2026-12-23T14:50:28.000Z",
+   "firstSeen": "2026-12-25T17:41:18.460Z",
+   "source": "WGN-TV",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjNERFp0QUg5TUdVTDlvQmxURWd6bWtCdXNmNWpWdFA5WmxndG1BXzUxejJZVU55QnZhdzR4dzBxUmI3T3NFWEZOUFBwZEREQ1BpRjh5U2REQkt3YkNFNlh5anJhblBYOTA1ajd2R3FCd3p1X2EyNktYT1Q0aUc2NUpiaS0wbG0zWXh2Zy1hc3kyaUJ2c3ZfbDEzb1FsVFZsN2VmdGhQcnAwXzluMnBvckxZbUNhaDFya18wVFJZcXNBSDTSAcgBQVVfeXFMTWdTLWp3SkdoNWx1SjB0cGtkYzBmdmZvaGNUclE1TEVWc1ZsTHR6d2tBOWpWaHBrSXhOUWJrN19YWjd3LUVSMXhoQ0JlMnBMMkNhU1FJWmpiNWZVdWtqTFVMa3NWS1hqYlBDcmlxclFUOTE5YXNBRF9GejVFREVHVEZQTHhTVmFVV1NlY1d2U3VZdkdHTXI1UVo4dEdVblQ4S1M1bVkyeWhpYUVyTTExOHEzWlFfQ1VyMmplcXJxSl9kXzFuZ1FDelg?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "WGN-TV",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjNERFp0QUg5TUdVTDlvQmxURWd6bWtCdXNmNWpWdFA5WmxndG1BXzUxejJZVU55QnZhdzR4dzBxUmI3T3NFWEZOUFBwZEREQ1BpRjh5U2REQkt3YkNFNlh5anJhblBYOTA1ajd2R3FCd3p1X2EyNktYT1Q0aUc2NUpiaS0wbG0zWXh2Zy1hc3kyaUJ2c3ZfbDEzb1FsVFZsN2VmdGhQcnAwXzluMnBvckxZbUNhaDFya18wVFJZcXNBSDTSAcgBQVVfeXFMTWdTLWp3SkdoNWx1SjB0cGtkYzBmdmZvaGNUclE1TEVWc1ZsTHR6d2tBOWpWaHBrSXhOUWJrN19YWjd3LUVSMXhoQ0JlMnBMMkNhU1FJWmpiNWZVdWtqTFVMa3NWS1hqYlBDcmlxclFUOTE5YXNBRF9GejVFREVHVEZQTHhTVmFVV1NlY1d2U3VZdkdHTXI1UVo4dEdVblQ4S1M1bVkyeWhpYUVyTTExOHEzWlFfQ1VyMmplcXJxSl9kXzFuZ1FDelg?oc=5"
+    }
+   ],
+   "_k": [
+    "54f1a1b51ae1"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "WGN-TV",
+     "domain": "wgntv.com",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjNERFp0QUg5TUdVTDlvQmxURWd6bWtCdXNmNWpWdFA5WmxndG1BXzUxejJZVU55QnZhdzR4dzBxUmI3T3NFWEZOUFBwZEREQ1BpRjh5U2REQkt3YkNFNlh5anJhblBYOTA1ajd2R3FCd3p1X2EyNktYT1Q0aUc2NUpiaS0wbG0zWXh2Zy1hc3kyaUJ2c3ZfbDEzb1FsVFZsN2VmdGhQcnAwXzluMnBvckxZbUNhaDFya18wVFJZcXNBSDTSAcgBQVVfeXFMTWdTLWp3SkdoNWx1SjB0cGtkYzBmdmZvaGNUclE1TEVWc1ZsTHR6d2tBOWpWaHBrSXhOUWJrN19YWjd3LUVSMXhoQ0JlMnBMMkNhU1FJWmpiNWZVdWtqTFVMa3NWS1hqYlBDcmlxclFUOTE5YXNBRF9GejVFREVHVEZQTHhTVmFVV1NlY1d2U3VZdkdHTXI1UVo4dEdVblQ4S1M1bVkyeWhpYUVyTTExOHEzWlFfQ1VyMmplcXJxSl9kXzFuZ1FDelg?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "5ea1c4981841",
    "title": "‘Avengers: Doomsday’ Review: Marvel’s Multiverse Pageant",
    "summary": "",
@@ -5959,123 +6076,6 @@
      "tier": 80
     }
    ]
-  },
-  {
-   "id": "b1e4783b8b3a",
-   "title": "‘Friday the 13th’ Finds Perfect Jason Replacement Thanks to ‘Avengers: Doomsday’",
-   "summary": "Avengers: Doomsday played a surprising role in casting Jason Voorhees in the upcoming Friday the 13th reboot. Read on for more.",
-   "published": "2026-12-22T19:43:12.000Z",
-   "updated": "2026-12-22T19:43:12.000Z",
-   "firstSeen": "2026-12-22T19:52:56.529Z",
-   "source": "Collider",
-   "link": "https://collider.com/friday-the-13th-reboot-jason-casting-avengers-doomsday/",
-   "label": "RUMOR",
-   "score": 46,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/friday-the-13th-reboot-jason-casting-avengers-doomsday/"
-    }
-   ],
-   "_k": [
-    "b1e4783b8b3a"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/friday-the-13th-reboot-jason-casting-avengers-doomsday/",
-     "tier": 65
-    }
-   ]
-  },
-  {
-   "id": "fba48a6685f6",
-   "title": "Box Office: ‘Avengers: Doomsday’ Ties ‘Spider-Man: Brand New Day’ as Second-Fastest Film to Cross $1 Billion",
-   "summary": "",
-   "published": "2026-12-22T18:32:23.000Z",
-   "updated": "2026-12-22T18:32:23.000Z",
-   "firstSeen": "2026-12-23T07:51:54.441Z",
-   "source": "IndieWire",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMG50WWRqNDFYZTBFN0stWWpjMW12U09TYkVXblhqNXNyenF2TzR1QmxQOVBuRFV6dnpLcnc1X0EyeGp0NHh0aHppNm10Y01rZjNTdWtXeDRKN0NUWlRlTU1tZWJIQmYtdVB3UVhWbzloOEkwbDhLOHh2OHh5MVVCNmRFOExnZko1OEtfUm50YUJoZG40YWlXX25vM3U1dTFTNDZJOHFTeUIyb3haQmUxZW0yNFdibGw5WjBpYmtn?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "IndieWire",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMG50WWRqNDFYZTBFN0stWWpjMW12U09TYkVXblhqNXNyenF2TzR1QmxQOVBuRFV6dnpLcnc1X0EyeGp0NHh0aHppNm10Y01rZjNTdWtXeDRKN0NUWlRlTU1tZWJIQmYtdVB3UVhWbzloOEkwbDhLOHh2OHh5MVVCNmRFOExnZko1OEtfUm50YUJoZG40YWlXX25vM3U1dTFTNDZJOHFTeUIyb3haQmUxZW0yNFdibGw5WjBpYmtn?oc=5"
-    }
-   ],
-   "_k": [
-    "fba48a6685f6"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "IndieWire",
-     "domain": "indiewire.com",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMG50WWRqNDFYZTBFN0stWWpjMW12U09TYkVXblhqNXNyenF2TzR1QmxQOVBuRFV6dnpLcnc1X0EyeGp0NHh0aHppNm10Y01rZjNTdWtXeDRKN0NUWlRlTU1tZWJIQmYtdVB3UVhWbzloOEkwbDhLOHh2OHh5MVVCNmRFOExnZko1OEtfUm50YUJoZG40YWlXX25vM3U1dTFTNDZJOHFTeUIyb3haQmUxZW0yNFdibGw5WjBpYmtn?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "6f343b5baaab",
-   "title": "All the Money in the Multiverse Can’t Fix the VFX in ‘Avengers: Doomsday’",
-   "summary": "",
-   "published": "2026-12-22T18:23:23.000Z",
-   "updated": "2026-12-22T18:23:23.000Z",
-   "firstSeen": "2026-12-23T04:35:57.849Z",
-   "source": "IndieWire",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV0Vmd3ptYUFSZ1dFRmpJd2I5d3hTVFpyOVVOOUk2cW9FU21xT1hsUnJqeE1vVEdSbF9oN29qTmhkYkxrb2R5WWhFRUJHZnM0WWZkRmtVYUFxMmluYVNMSHVPMWNaS2JkZlphRThMSlNPQ0hDV1BDLWRmMVh5RnU5ZGg5dXpHR2YxN1YyWC0yNi02bENMUGc?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "IndieWire",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV0Vmd3ptYUFSZ1dFRmpJd2I5d3hTVFpyOVVOOUk2cW9FU21xT1hsUnJqeE1vVEdSbF9oN29qTmhkYkxrb2R5WWhFRUJHZnM0WWZkRmtVYUFxMmluYVNMSHVPMWNaS2JkZlphRThMSlNPQ0hDV1BDLWRmMVh5RnU5ZGg5dXpHR2YxN1YyWC0yNi02bENMUGc?oc=5"
-    }
-   ],
-   "_k": [
-    "6f343b5baaab"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "IndieWire",
-     "domain": "indiewire.com",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV0Vmd3ptYUFSZ1dFRmpJd2I5d3hTVFpyOVVOOUk2cW9FU21xT1hsUnJqeE1vVEdSbF9oN29qTmhkYkxrb2R5WWhFRUJHZnM0WWZkRmtVYUFxMmluYVNMSHVPMWNaS2JkZlphRThMSlNPQ0hDV1BDLWRmMVh5RnU5ZGg5dXpHR2YxN1YyWC0yNi02bENMUGc?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6105,8 +6105,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 55,
-   "kept": 36
+   "read": 54,
+   "kept": 35
   },
   {
    "name": "Google News IT",
@@ -6128,7 +6128,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
