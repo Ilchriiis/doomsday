@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T10:01:36.834Z",
+ "generatedAt": "2026-12-26T10:38:16.786Z",
  "items": [
   {
    "id": "9f151266fad4",
@@ -3447,6 +3447,45 @@
    ]
   },
   {
+   "id": "c8662b6d3a27",
+   "title": "Joe and Anthony Russo address if there will be an extended cut of ‘Avengers: Doomsday’",
+   "summary": "",
+   "published": "2026-12-23T20:28:36.000Z",
+   "updated": "2026-12-23T20:28:36.000Z",
+   "firstSeen": "2026-12-26T10:38:16.786Z",
+   "source": "Entertainment Weekly",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRGkwX21iS1BtYzVaeEhVRV9jUDgxdEdxa2hvNURtZ3FBZXB5OXQtQlRfQXBVYXA3Y1BiZk9jSF83UjNKdG9PNTBwMWY3dkxSblg5cEQ3SmVBV1MxQXJJbnRUWDlFdkotVEsybWppNUl2OE11RXdvT2c0blQtUWFjUHFPVUhmNnZPZ3Rfcg?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Entertainment Weekly",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRGkwX21iS1BtYzVaeEhVRV9jUDgxdEdxa2hvNURtZ3FBZXB5OXQtQlRfQXBVYXA3Y1BiZk9jSF83UjNKdG9PNTBwMWY3dkxSblg5cEQ3SmVBV1MxQXJJbnRUWDlFdkotVEsybWppNUl2OE11RXdvT2c0blQtUWFjUHFPVUhmNnZPZ3Rfcg?oc=5"
+    }
+   ],
+   "_k": [
+    "c8662b6d3a27"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Entertainment Weekly",
+     "domain": "ew.com",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRGkwX21iS1BtYzVaeEhVRV9jUDgxdEdxa2hvNURtZ3FBZXB5OXQtQlRfQXBVYXA3Y1BiZk9jSF83UjNKdG9PNTBwMWY3dkxSblg5cEQ3SmVBV1MxQXJJbnRUWDlFdkotVEsybWppNUl2OE11RXdvT2c0blQtUWFjUHFPVUhmNnZPZ3Rfcg?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "5d23096a99dc",
    "title": "In Italia AVENGERS: DOOMSDAY supera 2 milioni di presenze",
    "summary": "",
@@ -6018,45 +6057,6 @@
      "tier": 80
     }
    ]
-  },
-  {
-   "id": "d216073daff4",
-   "title": "Iron Man 4 Rumors Grow After Robert Downey Jr.’s Avengers: Doomsday Return",
-   "summary": "",
-   "published": "2026-12-23T04:53:29.000Z",
-   "updated": "2026-12-23T04:53:29.000Z",
-   "firstSeen": "2026-12-25T18:22:15.531Z",
-   "source": "TechnoSports Media Group",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHdHU4MXJYSHVYSmJnSkNCc0FZUncwMTZadngtMlFNdUgtV3dPTks3UUxyNmJxQ3pEV2lMZjUzbDU5dEl6dlJvSlN4aHhjcXdWd3RTRlBTSU4?oc=5",
-   "label": "RUMOR",
-   "score": 27,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "TechnoSports Media Group",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHdHU4MXJYSHVYSmJnSkNCc0FZUncwMTZadngtMlFNdUgtV3dPTks3UUxyNmJxQ3pEV2lMZjUzbDU5dEl6dlJvSlN4aHhjcXdWd3RTRlBTSU4?oc=5"
-    }
-   ],
-   "_k": [
-    "d216073daff4"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": true,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "TechnoSports Media Group",
-     "domain": "technosports.co.in",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHdHU4MXJYSHVYSmJnSkNCc0FZUncwMTZadngtMlFNdUgtV3dPTks3UUxyNmJxQ3pEV2lMZjUzbDU5dEl6dlJvSlN4aHhjcXdWd3RTRlBTSU4?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6079,8 +6079,9 @@
   },
   {
    "name": "Google News EN",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "read": 100,
+   "kept": 95
   },
   {
    "name": "Google News EN leak",
