@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T11:57:36.169Z",
+ "generatedAt": "2026-12-26T12:50:08.988Z",
  "items": [
   {
    "id": "9f151266fad4",
@@ -916,6 +916,45 @@
      "name": "Euronews.com",
      "domain": "euronews.com",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbWVGbG9OS0RFelNsenlkaWhST0kwVEtiZFNLTE1hVm9MNEwyeGNUZDQ1ZklyRTJWVkQ0NVRzWU9fZ2ZlV2JrdFJtNEJFbl9MQzFzZnh0OXhsUzByenQtTmtGZTRnTVM2R2VPMlZDWDBqQTl6WUJ6UDF2dXNsUmhmaGJ1UlJMZml2OEFMcWUwX0RSY3RHc240WHZNWm14ajVvTTBBRGFXWEZxa2NjMEZZcktQakRDSWc?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "a546e1a815ec",
+   "title": "Avengers: Doomsday, tra nostalgia e delusione, Marvel riparte da zero",
+   "summary": "",
+   "published": "2026-12-25T10:10:00.000Z",
+   "updated": "2026-12-25T10:10:00.000Z",
+   "firstSeen": "2026-12-26T12:50:08.988Z",
+   "source": "Corriere di Taranto",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSWdLckRuNTdtQV9VX1lJOU9aeUR2Ri1zTHdJRXM3eHpEb1FTa1ZwVFdHOWxRaUUxUE9IQlFtR0xYS3RqNENRYTdrOHdfNGZBbmhrUlEyYkpLd3ViQ19Mbm5obEt6WEtlWTdFal8wN0pLcG02RzdpNzZsLW5NNkZTQ0dKWTJqS2M4MVZWZ1QxMlZ5X3llUHNLTXY4VjhySmw4dU4zZEJBUVBtSkw3OE1zbA?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Corriere di Taranto",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSWdLckRuNTdtQV9VX1lJOU9aeUR2Ri1zTHdJRXM3eHpEb1FTa1ZwVFdHOWxRaUUxUE9IQlFtR0xYS3RqNENRYTdrOHdfNGZBbmhrUlEyYkpLd3ViQ19Mbm5obEt6WEtlWTdFal8wN0pLcG02RzdpNzZsLW5NNkZTQ0dKWTJqS2M4MVZWZ1QxMlZ5X3llUHNLTXY4VjhySmw4dU4zZEJBUVBtSkw3OE1zbA?oc=5"
+    }
+   ],
+   "_k": [
+    "a546e1a815ec"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Corriere di Taranto",
+     "domain": "corriereditaranto.it",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSWdLckRuNTdtQV9VX1lJOU9aeUR2Ri1zTHdJRXM3eHpEb1FTa1ZwVFdHOWxRaUUxUE9IQlFtR0xYS3RqNENRYTdrOHdfNGZBbmhrUlEyYkpLd3ViQ19Mbm5obEt6WEtlWTdFal8wN0pLcG02RzdpNzZsLW5NNkZTQ0dKWTJqS2M4MVZWZ1QxMlZ5X3llUHNLTXY4VjhySmw4dU4zZEJBUVBtSkw3OE1zbA?oc=5",
      "tier": 50
     }
    ]
@@ -5997,55 +6036,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "800951b7676c",
-   "title": "Cinemattine 27 dicembre: Avengers: Doomsday, Dune – Parte III, Nella gioia e nel dolore",
-   "summary": "",
-   "published": "2026-12-23T08:00:39.000Z",
-   "updated": "2026-12-23T08:00:39.000Z",
-   "firstSeen": "2026-12-23T09:53:44.169Z",
-   "source": "Comune di Venezia.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVXhRVWswUUhCSU8yZGNwclMtWG1hdWtFV3QtX1lPUmRWVGhTQXl0YVdEYlFsY1ZoVE5DazV3c2w5d0hpYlVtY2RSaE1jSmQ1RjdJSElXdXVvNG90bWNkTTBCSWhiX21ZN1EtZHJtZ3R6MmYyRDlsUUtsVUZHLW9hMFRTUlVpTDRfSkltM2N5OW1feDF5SWtuWmw3ZWhUa2NkZW9ZX1FVLTVrUS1zZEFQZ1RuVVVwWklrTDQzMDBqblY?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "Comune di Venezia.",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVXhRVWswUUhCSU8yZGNwclMtWG1hdWtFV3QtX1lPUmRWVGhTQXl0YVdEYlFsY1ZoVE5DazV3c2w5d0hpYlVtY2RSaE1jSmQ1RjdJSElXdXVvNG90bWNkTTBCSWhiX21ZN1EtZHJtZ3R6MmYyRDlsUUtsVUZHLW9hMFRTUlVpTDRfSkltM2N5OW1feDF5SWtuWmw3ZWhUa2NkZW9ZX1FVLTVrUS1zZEFQZ1RuVVVwWklrTDQzMDBqblY?oc=5"
-    },
-    {
-     "name": "Comune di Venezia.",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSHdlOUJ5NGMwUV80VDh0MFRCUGJ4ZWRILXNjWk1iSFRLaEdYOTVtVGVKNVlVOFlMYkZxRzNDd0wxUFlmWVRXM2EtSjBsZVg2UWZESk9RMzY2X1ByT0o4UEhndkh3TlJvUHN2bXk0SUFMM2FmMkpsQTBlMWNKbC0wWEZoQkFNVFFwX0xNbjBEdVhfblVhcHdSWW5iQW8tRDU3Rk5uR3kzVlJjeWFPdGRvQm1HeW1sNHlTWmFfTkY2akloR0Z5X0pTTjZUNHdWQQ?oc=5"
-    }
-   ],
-   "_k": [
-    "800951b7676c"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Comune di Venezia.",
-     "domain": "live.comune.venezia.it",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVXhRVWswUUhCSU8yZGNwclMtWG1hdWtFV3QtX1lPUmRWVGhTQXl0YVdEYlFsY1ZoVE5DazV3c2w5d0hpYlVtY2RSaE1jSmQ1RjdJSElXdXVvNG90bWNkTTBCSWhiX21ZN1EtZHJtZ3R6MmYyRDlsUUtsVUZHLW9hMFRTUlVpTDRfSkltM2N5OW1feDF5SWtuWmw3ZWhUa2NkZW9ZX1FVLTVrUS1zZEFQZ1RuVVVwWklrTDQzMDBqblY?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Comune di Venezia.",
-     "domain": "live.comune.venezia.it",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSHdlOUJ5NGMwUV80VDh0MFRCUGJ4ZWRILXNjWk1iSFRLaEdYOTVtVGVKNVlVOFlMYkZxRzNDd0wxUFlmWVRXM2EtSjBsZVg2UWZESk9RMzY2X1ByT0o4UEhndkh3TlJvUHN2bXk0SUFMM2FmMkpsQTBlMWNKbC0wWEZoQkFNVFFwX0xNbjBEdVhfblVhcHdSWW5iQW8tRDU3Rk5uR3kzVlJjeWFPdGRvQm1HeW1sNHlTWmFfTkY2akloR0Z5X0pTTjZUNHdWQQ?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6075,8 +6065,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 45,
-   "kept": 27
+   "read": 44,
+   "kept": 25
   },
   {
    "name": "Google News IT",
@@ -6087,12 +6077,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
