@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-26T01:00:09.605Z",
+ "generatedAt": "2026-12-26T02:50:19.937Z",
  "items": [
+  {
+   "id": "24b5fad6f703",
+   "title": "Avengers: Doomsday Director Clarifies Why Doctor Doom Blames Steve Rogers Despite Other Multiversal Offenses",
+   "summary": "Avengers: Doomsday is an exploration of the reckoning of the multiverse, but Doctor Doom blames Steve Rogers more than anyone for a key reason.",
+   "published": "2026-12-26T02:00:17.000Z",
+   "updated": "2026-12-26T02:00:17.000Z",
+   "firstSeen": "2026-12-26T02:50:19.937Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-doctor-doom-steve-rogers-blame-multiverse-offenses-clarified/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-doctor-doom-steve-rogers-blame-multiverse-offenses-clarified/"
+    }
+   ],
+   "_k": [
+    "24b5fad6f703"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-doctor-doom-steve-rogers-blame-multiverse-offenses-clarified/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "1290f9068dde",
    "title": "Robert Downey Jr. Shares Doctor Doom’s Christmas List, Which May Hint At Superheroes Set To Join ‘Secret Wars’",
@@ -6006,45 +6045,6 @@
      "tier": 60
     }
    ]
-  },
-  {
-   "id": "6aea0ada9c12",
-   "title": "'Avengers: Doomsday' Star’s Acclaimed Thriller Officially Removed From 96% of Theaters",
-   "summary": "Channing Tatum's critically acclaimed thriller Josephine has lost 96% of its theaters in just two weeks, despite earning glowing reviews from critics.",
-   "published": "2026-12-23T01:45:12.000Z",
-   "updated": "2026-12-23T01:45:12.000Z",
-   "firstSeen": "2026-12-23T02:31:57.952Z",
-   "source": "Collider",
-   "link": "https://collider.com/channing-tatum-josephine-removed-from-450-theaters/",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/channing-tatum-josephine-removed-from-450-theaters/"
-    }
-   ],
-   "_k": [
-    "6aea0ada9c12"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": true,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/channing-tatum-josephine-removed-from-450-theaters/",
-     "tier": 65
-    }
-   ]
   }
  ],
  "status": [
@@ -6069,13 +6069,13 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 93
+   "kept": 94
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 51,
-   "kept": 32
+   "read": 49,
+   "kept": 30
   },
   {
    "name": "Google News IT",
@@ -6086,18 +6086,18 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
