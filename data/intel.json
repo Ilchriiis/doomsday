@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-26T21:58:23.343Z",
+ "generatedAt": "2026-12-26T22:38:03.529Z",
  "items": [
+  {
+   "id": "571eca877ed0",
+   "title": "Avengers: Doomsday Spared 2 Heroes From Doom’s Most Twisted Secret Wars Punishment",
+   "summary": "Avengers: Doomsday pushed Marvel's PG-13 limits, yet Doctor Doom still spared two MCU heroes from his darkest comic book fates.",
+   "published": "2026-12-26T22:13:11.000Z",
+   "updated": "2026-12-26T22:13:11.000Z",
+   "firstSeen": "2026-12-26T22:38:03.529Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/doomsday-spared-human-torch-thing-doom-secret-wars/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/doomsday-spared-human-torch-thing-doom-secret-wars/"
+    }
+   ],
+   "_k": [
+    "571eca877ed0"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/doomsday-spared-human-torch-thing-doom-secret-wars/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "ebe1432f6fd1",
    "title": "Avengers: Secret Wars Will Resolve Biggest Doctor Doom Issue After Doomsday's Negative Reviews",
@@ -384,15 +423,20 @@
    "link": "https://collider.com/avengers-incursions-marvel-secret-wars-comic-release-date/",
    "label": "RUMOR",
    "score": 56,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "Collider",
      "link": "https://collider.com/avengers-incursions-marvel-secret-wars-comic-release-date/"
+    },
+    {
+     "name": "Collider",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd1FoN2l3cjgtRnlYNGhEMk5yZGx0a0NNNXJhNllZZXlieHNKSzJhT2dEdzNlcDdTSHFUMEJaVWdvTmJXVTlRVEVQeDJaVVl1c0Flbk5ZSVlRZ3dpSjl3Tm56TlpCN0ZuRXQxMXV1OXR4UHh5X1N6Q09vbmtnUUJ6RmRXTTZKZw?oc=5"
     }
    ],
    "_k": [
-    "413df6596ed4"
+    "413df6596ed4",
+    "571f53e7a1fa"
    ],
    "_t": 65,
    "_f": {
@@ -408,6 +452,12 @@
      "name": "Collider",
      "domain": "collider.com",
      "link": "https://collider.com/avengers-incursions-marvel-secret-wars-comic-release-date/",
+     "tier": 65
+    },
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd1FoN2l3cjgtRnlYNGhEMk5yZGx0a0NNNXJhNllZZXlieHNKSzJhT2dEdzNlcDdTSHFUMEJaVWdvTmJXVTlRVEVQeDJaVVl1c0Flbk5ZSVlRZ3dpSjl3Tm56TlpCN0ZuRXQxMXV1OXR4UHh5X1N6Q09vbmtnUUJ6RmRXTTZKZw?oc=5",
      "tier": 65
     }
    ]
@@ -5511,6 +5561,45 @@
    ]
   },
   {
+   "id": "ee4452513ac9",
+   "title": "‘Avengers: Doomsday’ to feature post-credits scene at all screenings after fan frustration",
+   "summary": "",
+   "published": "2026-12-23T16:09:28.000Z",
+   "updated": "2026-12-23T16:09:28.000Z",
+   "firstSeen": "2026-12-26T22:38:03.529Z",
+   "source": "KTLA",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KODREVlpTNEJlbU9SV25JeV9neUVzTFJfUDlSUVN0SWtTRXZmc3hFUlBUZWNrblgwNDV0VkI3Yk9ydVdLeGFqWnNsRjkwUDdwdEJwa1ZtR01wX1RvVjBHbWQzVi1WZkp4Q3NqYU9aYm9VUXBRdW5Ma9IBfkFVX3lxTE1aZjZYQ1psRVlUS2RONHdXenU0ZDZJUFpTME40TThoWmxzX3Z1bS1UNG5xRlhudXF3YmdyS1hSZXl4dXpUQnNqOUY3WFNGOGYwQjkyTVJQQng1SVQ3SmdGQVh4WGNVV2FSTFhpd0Z5QWhhcm13M0xaVUZkTnhfdw?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "KTLA",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KODREVlpTNEJlbU9SV25JeV9neUVzTFJfUDlSUVN0SWtTRXZmc3hFUlBUZWNrblgwNDV0VkI3Yk9ydVdLeGFqWnNsRjkwUDdwdEJwa1ZtR01wX1RvVjBHbWQzVi1WZkp4Q3NqYU9aYm9VUXBRdW5Ma9IBfkFVX3lxTE1aZjZYQ1psRVlUS2RONHdXenU0ZDZJUFpTME40TThoWmxzX3Z1bS1UNG5xRlhudXF3YmdyS1hSZXl4dXpUQnNqOUY3WFNGOGYwQjkyTVJQQng1SVQ3SmdGQVh4WGNVV2FSTFhpd0Z5QWhhcm13M0xaVUZkTnhfdw?oc=5"
+    }
+   ],
+   "_k": [
+    "ee4452513ac9"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "KTLA",
+     "domain": "ktla.com",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KODREVlpTNEJlbU9SV25JeV9neUVzTFJfUDlSUVN0SWtTRXZmc3hFUlBUZWNrblgwNDV0VkI3Yk9ydVdLeGFqWnNsRjkwUDdwdEJwa1ZtR01wX1RvVjBHbWQzVi1WZkp4Q3NqYU9aYm9VUXBRdW5Ma9IBfkFVX3lxTE1aZjZYQ1psRVlUS2RONHdXenU0ZDZJUFpTME40TThoWmxzX3Z1bS1UNG5xRlhudXF3YmdyS1hSZXl4dXpUQnNqOUY3WFNGOGYwQjkyTVJQQng1SVQ3SmdGQVh4WGNVV2FSTFhpd0Z5QWhhcm13M0xaVUZkTnhfdw?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "c471b1222145",
    "title": "Is An Avengers: Doomsday Extended Cut Coming? The Russo Brothers Break Their Silence On Rumors",
    "summary": "",
@@ -5988,95 +6077,6 @@
      "tier": 65
     }
    ]
-  },
-  {
-   "id": "36e2c9da575e",
-   "title": "‘Avengers: Doomsday’ Continues To Conquer Records With $43M+ Tuesday; ‘Dune 3’ Nears $100M – Box Office",
-   "summary": "",
-   "published": "2026-12-23T15:17:00.000Z",
-   "updated": "2026-12-23T15:17:18.000Z",
-   "firstSeen": "2026-12-23T15:30:57.168Z",
-   "source": "Deadline",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN01mQlA0MmdDZWVfc0IzZDREazRuX0Y0OVNONnd3c1k0QUxRRHcxbVZJTjU0bkFKWUdmQ2dldGxDSzJpdEdDREhsWWZyRHFEZVVHVi0yTkhmazZXT1lZcUpVUE8tdnNTN3c3djNkVmY0bWs2R3hEdXVYZmFmZjZOMWhpcHM3NGhnVXc?oc=5",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "Deadline",
-     "link": "https://deadline.com/2026/12/box-office-doomsday-dune-3-tuesday-record-1237257314/"
-    },
-    {
-     "name": "Deadline",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN01mQlA0MmdDZWVfc0IzZDREazRuX0Y0OVNONnd3c1k0QUxRRHcxbVZJTjU0bkFKWUdmQ2dldGxDSzJpdEdDREhsWWZyRHFEZVVHVi0yTkhmazZXT1lZcUpVUE8tdnNTN3c3djNkVmY0bWs2R3hEdXVYZmFmZjZOMWhpcHM3NGhnVXc?oc=5"
-    }
-   ],
-   "_k": [
-    "36e2c9da575e",
-    "a5c659fd2397"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://deadline.com/2026/12/box-office-doomsday-dune-3-tuesday-record-1237257314/",
-     "tier": 80
-    },
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN01mQlA0MmdDZWVfc0IzZDREazRuX0Y0OVNONnd3c1k0QUxRRHcxbVZJTjU0bkFKWUdmQ2dldGxDSzJpdEdDREhsWWZyRHFEZVVHVi0yTkhmazZXT1lZcUpVUE8tdnNTN3c3djNkVmY0bWs2R3hEdXVYZmFmZjZOMWhpcHM3NGhnVXc?oc=5",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "739324c0c72e",
-   "title": "A Joe Russo Update About An ‘Avengers: Doomsday’ Director’s Cut",
-   "summary": "",
-   "published": "2026-12-23T15:16:00.000Z",
-   "updated": "2026-12-23T15:16:00.000Z",
-   "firstSeen": "2026-12-23T16:30:41.485Z",
-   "source": "Forbes",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ015X09Mc2p2U3R3eUlRV3YyQTFRTUJ6QWRQcUVMY0VPQTRhOFJyQWwxekpUUnRYVW80Ukgzb2dONFlCbGVqUUNNUjNyU0dOdEh3Wktpd3l6NEpzRkJERU9hMHU3MlFBY01RTEVPTEVJNDZGRTZjaTRlQnowT3FpdXItbl9xcDI0NjZxYk5VRndLSUtGbjN0TU9VYjhVOFU5VElZMWN0dnZkT2JJMVVr?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Forbes",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ015X09Mc2p2U3R3eUlRV3YyQTFRTUJ6QWRQcUVMY0VPQTRhOFJyQWwxekpUUnRYVW80Ukgzb2dONFlCbGVqUUNNUjNyU0dOdEh3Wktpd3l6NEpzRkJERU9hMHU3MlFBY01RTEVPTEVJNDZGRTZjaTRlQnowT3FpdXItbl9xcDI0NjZxYk5VRndLSUtGbjN0TU9VYjhVOFU5VElZMWN0dnZkT2JJMVVr?oc=5"
-    }
-   ],
-   "_k": [
-    "739324c0c72e"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Forbes",
-     "domain": "forbes.com",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ015X09Mc2p2U3R3eUlRV3YyQTFRTUJ6QWRQcUVMY0VPQTRhOFJyQWwxekpUUnRYVW80Ukgzb2dONFlCbGVqUUNNUjNyU0dOdEh3Wktpd3l6NEpzRkJERU9hMHU3MlFBY01RTEVPTEVJNDZGRTZjaTRlQnowT3FpdXItbl9xcDI0NjZxYk5VRndLSUtGbjN0TU9VYjhVOFU5VElZMWN0dnZkT2JJMVVr?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6101,7 +6101,7 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 93
+   "kept": 94
   },
   {
    "name": "Google News EN leak",
