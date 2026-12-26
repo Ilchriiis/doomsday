@@ -1,6 +1,94 @@
 {
- "generatedAt": "2026-12-26T16:59:56.253Z",
+ "generatedAt": "2026-12-26T17:36:44.343Z",
  "items": [
+  {
+   "id": "a5295e03c415",
+   "title": "Avengers: Doomsday",
+   "summary": "",
+   "published": "2026-12-22T14:52:41.000Z",
+   "updated": "2026-12-26T17:31:54.000Z",
+   "firstSeen": "2026-12-26T17:36:44.343Z",
+   "source": "Onda Cinema",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IN0tDSUtsN3ktMVVtbUpHRWV1NUY0enB0UlA0WWh4RmhScUxvWVd3VUlQYzQyWXd1ZmpsdjVuMkpYVzFPQ3hJY3VDaU1JbUV5UXRCTExYUWx3a2R0TGc?oc=5",
+   "label": "RUMOR",
+   "score": 45,
+   "sourcesCount": 2,
+   "sources": [
+    {
+     "name": "Onda Cinema",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IN0tDSUtsN3ktMVVtbUpHRWV1NUY0enB0UlA0WWh4RmhScUxvWVd3VUlQYzQyWXd1ZmpsdjVuMkpYVzFPQ3hJY3VDaU1JbUV5UXRCTExYUWx3a2R0TGc?oc=5"
+    },
+    {
+     "name": "Nocturno",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WZ0MtaVU4MU5GWkQ0V0tPeVh2bzlNS0Z0NUxlc2xSVmtqLVBDVlpoenlHUTJ1TFRPU2dYbGF1bVo2bjNwRFhhekpUY2U3NU5Db3RPWHJBMA?oc=5"
+    }
+   ],
+   "_k": [
+    "a5295e03c415"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Onda Cinema",
+     "domain": "ondacinema.it",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IN0tDSUtsN3ktMVVtbUpHRWV1NUY0enB0UlA0WWh4RmhScUxvWVd3VUlQYzQyWXd1ZmpsdjVuMkpYVzFPQ3hJY3VDaU1JbUV5UXRCTExYUWx3a2R0TGc?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Nocturno",
+     "domain": "nocturno.it",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WZ0MtaVU4MU5GWkQ0V0tPeVh2bzlNS0Z0NUxlc2xSVmtqLVBDVlpoenlHUTJ1TFRPU2dYbGF1bVo2bjNwRFhhekpUY2U3NU5Db3RPWHJBMA?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "df7174a35dac",
+   "title": "Kevin Feige Confirms Popular Rumor About Steve Rogers' Role in 'Avengers: Doomsday'",
+   "summary": "",
+   "published": "2026-12-26T17:00:16.000Z",
+   "updated": "2026-12-26T17:00:16.000Z",
+   "firstSeen": "2026-12-26T17:36:44.343Z",
+   "source": "MovieWeb",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUDZqWDFTbGcxZzZRVC1Qb2dueldFLTJhYWpYb1h2TWJ1N2hwQzNfS3RoZFQ1cVVmQlVkdXRvSzVuZGhEM0V6NThUM21SbEFjRW9vZi1sdnVwVjJUNkltSnJDQ1Zoc2xYQ2ZvVXoyaDVoeWNZUmk4VkktOGhfQjh4ZFpUTVVWdw?oc=5",
+   "label": "RUMOR",
+   "score": 27,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "MovieWeb",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUDZqWDFTbGcxZzZRVC1Qb2dueldFLTJhYWpYb1h2TWJ1N2hwQzNfS3RoZFQ1cVVmQlVkdXRvSzVuZGhEM0V6NThUM21SbEFjRW9vZi1sdnVwVjJUNkltSnJDQ1Zoc2xYQ2ZvVXoyaDVoeWNZUmk4VkktOGhfQjh4ZFpUTVVWdw?oc=5"
+    }
+   ],
+   "_k": [
+    "df7174a35dac"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": true,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "MovieWeb",
+     "domain": "movieweb.com",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUDZqWDFTbGcxZzZRVC1Qb2dueldFLTJhYWpYb1h2TWJ1N2hwQzNfS3RoZFQ1cVVmQlVkdXRvSzVuZGhEM0V6NThUM21SbEFjRW9vZi1sdnVwVjJUNkltSnJDQ1Zoc2xYQ2ZvVXoyaDVoeWNZUmk4VkktOGhfQjh4ZFpUTVVWdw?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "68c9a7cb1104",
    "title": "Box Office USA – Avengers: Doomsday verso primato anche in secondo weekend",
@@ -388,6 +476,45 @@
      "domain": "libero.it",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS1dzVjFHNlJTOWRtT3JjLUk5YTZuWm1vSUVXaEVSYTdoSUJScllnakROcUxEZWtFZ3J1ckhobUIzX1U0SEtOcFZyNTJJS2lwV2hjdHM1NjQyN21aSHUyVDV5dXl0WC1YVHlvTU9mX0lpYTdjb1hCZVZBdXg1c0x3ZVJ30gGHAUFVX3lxTE9NZVhsMktpQXhjaVJDbDJpMDQzSWNNaWxxbmQ2TkU2ak1qMzF1V1l4Q3phUmdxTGtEN2RScV80bFN3ZnNHd2E0S0VlVkdmNk5ZYWtidU1hWDhVRTdGQWk0bVQwQmVwbDJsNllKWlJOdTBKdjJEeW5NcFBybVFXSFNvUkhtOUxqUQ?oc=5",
      "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "8ec9ba679043",
+   "title": "Avengers: Secret Wars, i Russo spiegano la scena post-credit di Doomsday: 'Ecco come introduciamo Battleworld'",
+   "summary": "",
+   "published": "2026-12-26T09:30:00.000Z",
+   "updated": "2026-12-26T09:30:00.000Z",
+   "firstSeen": "2026-12-26T17:36:44.343Z",
+   "source": "Everyeye Cinema",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQM0tkWXdmVy1oN0VzTzdKekpKZ1N2WkFxbnBjd0ROSTRGWmNRbXlpeFI5bnUwZXdmcTBjVm9ZRTg2UUQ1TXdsUWtfaTJSOUptQlZWd3pod0c2cnN3VWNUaXU5Y29kQk5UU0FsNnlmZVEtQUJjSjJyWU9uRGxhNURVYmdIRDNhbHR6TzNWbmNBcW1FejdmejNpZVctQmRRQ3B2TzlpVFJCME45bGY0aFU3U1NXb1llY3l4UGlMdkJjV1ZpMHhCUThMa2EtNHl6YVYzLTI3akhqNUJyNHFt?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Everyeye Cinema",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQM0tkWXdmVy1oN0VzTzdKekpKZ1N2WkFxbnBjd0ROSTRGWmNRbXlpeFI5bnUwZXdmcTBjVm9ZRTg2UUQ1TXdsUWtfaTJSOUptQlZWd3pod0c2cnN3VWNUaXU5Y29kQk5UU0FsNnlmZVEtQUJjSjJyWU9uRGxhNURVYmdIRDNhbHR6TzNWbmNBcW1FejdmejNpZVctQmRRQ3B2TzlpVFJCME45bGY0aFU3U1NXb1llY3l4UGlMdkJjV1ZpMHhCUThMa2EtNHl6YVYzLTI3akhqNUJyNHFt?oc=5"
+    }
+   ],
+   "_k": [
+    "8ec9ba679043"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Everyeye Cinema",
+     "domain": "cinema.everyeye.it",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQM0tkWXdmVy1oN0VzTzdKekpKZ1N2WkFxbnBjd0ROSTRGWmNRbXlpeFI5bnUwZXdmcTBjVm9ZRTg2UUQ1TXdsUWtfaTJSOUptQlZWd3pod0c2cnN3VWNUaXU5Y29kQk5UU0FsNnlmZVEtQUJjSjJyWU9uRGxhNURVYmdIRDNhbHR6TzNWbmNBcW1FejdmejNpZVctQmRRQ3B2TzlpVFJCME45bGY0aFU3U1NXb1llY3l4UGlMdkJjV1ZpMHhCUThMa2EtNHl6YVYzLTI3akhqNUJyNHFt?oc=5",
+     "tier": 55
     }
    ]
   },
@@ -5918,123 +6045,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "0fa53a01acca",
-   "title": "Avengers: Doomsday stravolge il finale di Endgame? 3 momenti che riscrivono la storia",
-   "summary": "",
-   "published": "2026-12-23T12:27:00.000Z",
-   "updated": "2026-12-23T12:27:00.000Z",
-   "firstSeen": "2026-12-26T14:58:35.589Z",
-   "source": "ComingSoon.it",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT2xkdVdMemxhRFR0NG5wRXJaQ192TkdhSXFvc2VoXzRqRXA4UHZPSnpPM21ZdWNpRVVnLVJvNFAtRGVNV1pMWjZXejEwcXRQMGRKekF4Uld3Y0NJZ2Z2Q2VLWHJFYjZqdlhVVm8wWkRkYzVhdnpscmlOaEVsQjhNTlFVQ3FDNGJTem1kX1ZZcG5VZFI1R0dTMUMtQ3lyR0VJdkNzT09SblZWMkFmRkptUnRVT2FKT1ZJRDY0MA?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ComingSoon.it",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT2xkdVdMemxhRFR0NG5wRXJaQ192TkdhSXFvc2VoXzRqRXA4UHZPSnpPM21ZdWNpRVVnLVJvNFAtRGVNV1pMWjZXejEwcXRQMGRKekF4Uld3Y0NJZ2Z2Q2VLWHJFYjZqdlhVVm8wWkRkYzVhdnpscmlOaEVsQjhNTlFVQ3FDNGJTem1kX1ZZcG5VZFI1R0dTMUMtQ3lyR0VJdkNzT09SblZWMkFmRkptUnRVT2FKT1ZJRDY0MA?oc=5"
-    }
-   ],
-   "_k": [
-    "0fa53a01acca"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ComingSoon.it",
-     "domain": "comingsoon.it",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT2xkdVdMemxhRFR0NG5wRXJaQ192TkdhSXFvc2VoXzRqRXA4UHZPSnpPM21ZdWNpRVVnLVJvNFAtRGVNV1pMWjZXejEwcXRQMGRKekF4Uld3Y0NJZ2Z2Q2VLWHJFYjZqdlhVVm8wWkRkYzVhdnpscmlOaEVsQjhNTlFVQ3FDNGJTem1kX1ZZcG5VZFI1R0dTMUMtQ3lyR0VJdkNzT09SblZWMkFmRkptUnRVT2FKT1ZJRDY0MA?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "8e05fab628dc",
-   "title": "Disney+ Officially Launches Must-Watch Marvel Miniseries Following ‘Avengers: Doomsday’",
-   "summary": "There is a lot of information about Marvel's biggest characters, and a new series called Marvel Recap explores their comic histories.",
-   "published": "2026-12-23T11:30:12.000Z",
-   "updated": "2026-12-23T11:30:12.000Z",
-   "firstSeen": "2026-12-23T11:46:25.065Z",
-   "source": "Collider",
-   "link": "https://collider.com/avengers-doomsday-marvel-recap-series-disney-plus/",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/avengers-doomsday-marvel-recap-series-disney-plus/"
-    }
-   ],
-   "_k": [
-    "8e05fab628dc"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": true,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/avengers-doomsday-marvel-recap-series-disney-plus/",
-     "tier": 65
-    }
-   ]
-  },
-  {
-   "id": "c2b68ad9fc81",
-   "title": "‘Doomsday’ Demands a Necessary MCU Reset",
-   "summary": "",
-   "published": "2026-12-23T11:20:00.000Z",
-   "updated": "2026-12-23T11:20:00.000Z",
-   "firstSeen": "2026-12-23T15:30:57.168Z",
-   "source": "The Ringer",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYWRiNXpJLUFqM1d3Rll1WnQ3S0phR08zalpFUzlTdmYyV3ZtVlRxM1ctMHFWd05FNERFemhCUFBUX2J3UEEyRFdHNGR4a0lUYU1uRjNad3FVVHY4TDJVdUY3aFppa283dS1teUI5dUUwMDRFUUdubEcxYkM5TTZIZUd2eF9DRW5wUWFnSnhmNmRaLXJEOWNuRnlnS1lDajY2Q1IxUVNyVHU3cFV5UlYzT05DcHNTQQ?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "The Ringer",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYWRiNXpJLUFqM1d3Rll1WnQ3S0phR08zalpFUzlTdmYyV3ZtVlRxM1ctMHFWd05FNERFemhCUFBUX2J3UEEyRFdHNGR4a0lUYU1uRjNad3FVVHY4TDJVdUY3aFppa283dS1teUI5dUUwMDRFUUdubEcxYkM5TTZIZUd2eF9DRW5wUWFnSnhmNmRaLXJEOWNuRnlnS1lDajY2Q1IxUVNyVHU3cFV5UlYzT05DcHNTQQ?oc=5"
-    }
-   ],
-   "_k": [
-    "c2b68ad9fc81"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "The Ringer",
-     "domain": "theringer.com",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYWRiNXpJLUFqM1d3Rll1WnQ3S0phR08zalpFUzlTdmYyV3ZtVlRxM1ctMHFWd05FNERFemhCUFBUX2J3UEEyRFdHNGR4a0lUYU1uRjNad3FVVHY4TDJVdUY3aFppa283dS1teUI5dUUwMDRFUUdubEcxYkM5TTZIZUd2eF9DRW5wUWFnSnhmNmRaLXJEOWNuRnlnS1lDajY2Q1IxUVNyVHU3cFV5UlYzT05DcHNTQQ?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6064,8 +6074,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 47,
-   "kept": 29
+   "read": 49,
+   "kept": 31
   },
   {
    "name": "Google News IT",
@@ -6076,18 +6086,18 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
