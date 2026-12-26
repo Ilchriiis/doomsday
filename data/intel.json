@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T23:57:07.384Z",
+ "generatedAt": "2026-12-26T01:00:09.605Z",
  "items": [
   {
    "id": "1290f9068dde",
@@ -1068,23 +1068,28 @@
   {
    "id": "5b9b3b5709cb",
    "title": "Every Fight Scene in ‘Avengers Doomsday,’ Ranked",
-   "summary": "Avengers: Doomsday features several standout fight scenes, including a major battle against the Sentinels and a three-way match against Doctor Doom.",
-   "published": "2026-12-25T00:22:12.000Z",
+   "summary": "",
+   "published": "2026-12-25T00:22:00.000Z",
    "updated": "2026-12-25T00:22:12.000Z",
    "firstSeen": "2026-12-25T01:36:08.474Z",
    "source": "Collider",
-   "link": "https://collider.com/avengers-doomsday-fight-scenes-ranked/",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LMV9VU0tTMklhRnI1WFk2NG96R0JiREkwdWw1OEE1d2owcndlNF84OXB1UENqV0laNUMzMDItM29CbWpKX0tKWGhzWTEwaENOM0cydlI3X0xGMW5mQ1g1Z21WOU9HZVEtVTNj?oc=5",
    "label": "RUMOR",
    "score": 46,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "Collider",
      "link": "https://collider.com/avengers-doomsday-fight-scenes-ranked/"
+    },
+    {
+     "name": "Collider",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LMV9VU0tTMklhRnI1WFk2NG96R0JiREkwdWw1OEE1d2owcndlNF84OXB1UENqV0laNUMzMDItM29CbWpKX0tKWGhzWTEwaENOM0cydlI3X0xGMW5mQ1g1Z21WOU9HZVEtVTNj?oc=5"
     }
    ],
    "_k": [
-    "5b9b3b5709cb"
+    "5b9b3b5709cb",
+    "db3a0b87a294"
    ],
    "_t": 65,
    "_f": {
@@ -1100,6 +1105,12 @@
      "name": "Collider",
      "domain": "collider.com",
      "link": "https://collider.com/avengers-doomsday-fight-scenes-ranked/",
+     "tier": 65
+    },
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LMV9VU0tTMklhRnI1WFk2NG96R0JiREkwdWw1OEE1d2owcndlNF84OXB1UENqV0laNUMzMDItM29CbWpKX0tKWGhzWTEwaENOM0cydlI3X0xGMW5mQ1g1Z21WOU9HZVEtVTNj?oc=5",
      "tier": 65
     }
    ]
@@ -6058,7 +6069,7 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 94
+   "kept": 93
   },
   {
    "name": "Google News EN leak",
@@ -6070,17 +6081,17 @@
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 98
+   "kept": 97
   },
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
