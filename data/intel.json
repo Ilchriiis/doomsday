@@ -1,26 +1,31 @@
 {
- "generatedAt": "2026-12-26T02:50:19.937Z",
+ "generatedAt": "2026-12-26T03:48:36.420Z",
  "items": [
   {
    "id": "24b5fad6f703",
    "title": "Avengers: Doomsday Director Clarifies Why Doctor Doom Blames Steve Rogers Despite Other Multiversal Offenses",
-   "summary": "Avengers: Doomsday is an exploration of the reckoning of the multiverse, but Doctor Doom blames Steve Rogers more than anyone for a key reason.",
-   "published": "2026-12-26T02:00:17.000Z",
+   "summary": "",
+   "published": "2026-12-26T02:00:00.000Z",
    "updated": "2026-12-26T02:00:17.000Z",
    "firstSeen": "2026-12-26T02:50:19.937Z",
    "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-doctor-doom-steve-rogers-blame-multiverse-offenses-clarified/",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUTM4eU5ILXgxVURZNlBmTXM5UE9JeDAzM201OGJiZm02SVJwU21QZU13UlNIQnYyV1NEZkJDbHNLcl9qNDFXbHBDbTFrZVBJX1dPM3BybDVUOFpreDRxZF8yd2J0SHJyVmQtT01tOFNremJFWFVWSXJtb1E1dlNPYnZrQlVZM1E5U2R6ZFA5N0NWcGxkWUpjSmxHbHNYTGNWQmlzUw?oc=5",
    "label": "RUMOR",
    "score": 42,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "ScreenRant",
      "link": "https://screenrant.com/avengers-doomsday-doctor-doom-steve-rogers-blame-multiverse-offenses-clarified/"
+    },
+    {
+     "name": "ScreenRant",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUTM4eU5ILXgxVURZNlBmTXM5UE9JeDAzM201OGJiZm02SVJwU21QZU13UlNIQnYyV1NEZkJDbHNLcl9qNDFXbHBDbTFrZVBJX1dPM3BybDVUOFpreDRxZF8yd2J0SHJyVmQtT01tOFNremJFWFVWSXJtb1E1dlNPYnZrQlVZM1E5U2R6ZFA5N0NWcGxkWUpjSmxHbHNYTGNWQmlzUw?oc=5"
     }
    ],
    "_k": [
-    "24b5fad6f703"
+    "24b5fad6f703",
+    "ce241b73998f"
    ],
    "_t": 60,
    "_f": {
@@ -36,6 +41,12 @@
      "name": "ScreenRant",
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-doomsday-doctor-doom-steve-rogers-blame-multiverse-offenses-clarified/",
+     "tier": 60
+    },
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUTM4eU5ILXgxVURZNlBmTXM5UE9JeDAzM201OGJiZm02SVJwU21QZU13UlNIQnYyV1NEZkJDbHNLcl9qNDFXbHBDbTFrZVBJX1dPM3BybDVUOFpreDRxZF8yd2J0SHJyVmQtT01tOFNremJFWFVWSXJtb1E1dlNPYnZrQlVZM1E5U2R6ZFA5N0NWcGxkWUpjSmxHbHNYTGNWQmlzUw?oc=5",
      "tier": 60
     }
    ]
@@ -6074,8 +6085,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 49,
-   "kept": 30
+   "read": 50,
+   "kept": 31
   },
   {
    "name": "Google News IT",
