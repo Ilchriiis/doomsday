@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T19:57:26.672Z",
+ "generatedAt": "2026-12-26T21:15:43.598Z",
  "items": [
   {
    "id": "6f881a0baa8d",
@@ -37,6 +37,45 @@
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-doomsday-movie-character-deaths/",
      "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "1d5c0e638eac",
+   "title": "‘Avengers: Doomsday’ May Not Have Killed These Heroes, Says New RDJ Post",
+   "summary": "",
+   "published": "2026-12-26T19:28:56.000Z",
+   "updated": "2026-12-26T19:28:56.000Z",
+   "firstSeen": "2026-12-26T21:15:43.598Z",
+   "source": "Forbes",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT1QxMVVrazRiMHN6enppblNtVXdjQkRIRnVOMEZKNFJVWWZ1NnVYc29sYjBLZXZBSGZiZWo3V2VrRVhMNm1taE53MGJOM2tqWV91elVjeWUxUTU2ZTB3WVpDNTJVdTFnZE1jTnp6RUl1UTl4a2hDQ29KVUFDUlU2WldCSUo3VzZxWnpTWVBHek9QMVZkV2V1LUF1SkFJNWFEd2ZDQ041YUNoeXVQQjluRG1jMzk2YVE4?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Forbes",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT1QxMVVrazRiMHN6enppblNtVXdjQkRIRnVOMEZKNFJVWWZ1NnVYc29sYjBLZXZBSGZiZWo3V2VrRVhMNm1taE53MGJOM2tqWV91elVjeWUxUTU2ZTB3WVpDNTJVdTFnZE1jTnp6RUl1UTl4a2hDQ29KVUFDUlU2WldCSUo3VzZxWnpTWVBHek9QMVZkV2V1LUF1SkFJNWFEd2ZDQ041YUNoeXVQQjluRG1jMzk2YVE4?oc=5"
+    }
+   ],
+   "_k": [
+    "1d5c0e638eac"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Forbes",
+     "domain": "forbes.com",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT1QxMVVrazRiMHN6enppblNtVXdjQkRIRnVOMEZKNFJVWWZ1NnVYc29sYjBLZXZBSGZiZWo3V2VrRVhMNm1taE53MGJOM2tqWV91elVjeWUxUTU2ZTB3WVpDNTJVdTFnZE1jTnp6RUl1UTl4a2hDQ29KVUFDUlU2WldCSUo3VzZxWnpTWVBHek9QMVZkV2V1LUF1SkFJNWFEd2ZDQ041YUNoeXVQQjluRG1jMzk2YVE4?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -1097,15 +1136,20 @@
    "link": "https://collider.com/marvel-teases-one-avengers-doomsday-death-may-not-be-permanent/",
    "label": "RUMOR",
    "score": 46,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "Collider",
      "link": "https://collider.com/marvel-teases-one-avengers-doomsday-death-may-not-be-permanent/"
+    },
+    {
+     "name": "Collider",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNjc2RFR0X01iYkx4Ujdyc1BZU3RlVGl2SU9PWktILVBZZWkwclJ0bS1VcnBJeTkyaDZzbmFCdTVzbENIWmFXdFYzYUZXejluMmNlRkxlbzhlWTRJYnc1SUdNTEgtcUJXTHdJYUV0cHFRNEZqYlVDUDVKbVFlMFJad0xkUTF0OGZ4UGcwQw?oc=5"
     }
    ],
    "_k": [
-    "353dfc19b13c"
+    "353dfc19b13c",
+    "e262c43ce02d"
    ],
    "_t": 65,
    "_f": {
@@ -1121,6 +1165,12 @@
      "name": "Collider",
      "domain": "collider.com",
      "link": "https://collider.com/marvel-teases-one-avengers-doomsday-death-may-not-be-permanent/",
+     "tier": 65
+    },
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNjc2RFR0X01iYkx4Ujdyc1BZU3RlVGl2SU9PWktILVBZZWkwclJ0bS1VcnBJeTkyaDZzbmFCdTVzbENIWmFXdFYzYUZXejluMmNlRkxlbzhlWTRJYnc1SUdNTEgtcUJXTHdJYUV0cHFRNEZqYlVDUDVKbVFlMFJad0xkUTF0OGZ4UGcwQw?oc=5",
      "tier": 65
     }
    ]
@@ -2966,6 +3016,45 @@
    ]
   },
   {
+   "id": "ac4c34d6a963",
+   "title": "Avengers: Doomsday, i fratelli Russo non faranno una versione estesa: \"Questa è già la nostra director's cut\"",
+   "summary": "",
+   "published": "2026-12-24T15:00:15.000Z",
+   "updated": "2026-12-24T15:00:15.000Z",
+   "firstSeen": "2026-12-26T21:15:43.598Z",
+   "source": "Movieplayer",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUHRQV2pJUVpPS3hYSDcxVXBKN1ZyeTRkenp4dnF0eUlCQkxxcDMtV1pmc1pjUnZqcEM3RGU0VWNpVTg1ZFZpQXpwUVV5QzJBRDIyU1VOaFFGTTluX2RJLTFyOFNHbzcwTkJIcjRLTmw5QkQtYjZhSjVsb0tXLTJTS3oyT2p3U2hzUWI1dG11YzFXNnBqUkhuZE1NNFo?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Movieplayer",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUHRQV2pJUVpPS3hYSDcxVXBKN1ZyeTRkenp4dnF0eUlCQkxxcDMtV1pmc1pjUnZqcEM3RGU0VWNpVTg1ZFZpQXpwUVV5QzJBRDIyU1VOaFFGTTluX2RJLTFyOFNHbzcwTkJIcjRLTmw5QkQtYjZhSjVsb0tXLTJTS3oyT2p3U2hzUWI1dG11YzFXNnBqUkhuZE1NNFo?oc=5"
+    }
+   ],
+   "_k": [
+    "ac4c34d6a963"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Movieplayer",
+     "domain": "movieplayer.it",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUHRQV2pJUVpPS3hYSDcxVXBKN1ZyeTRkenp4dnF0eUlCQkxxcDMtV1pmc1pjUnZqcEM3RGU0VWNpVTg1ZFZpQXpwUVV5QzJBRDIyU1VOaFFGTTluX2RJLTFyOFNHbzcwTkJIcjRLTmw5QkQtYjZhSjVsb0tXLTJTS3oyT2p3U2hzUWI1dG11YzFXNnBqUkhuZE1NNFo?oc=5",
+     "tier": 55
+    }
+   ]
+  },
+  {
    "id": "3856aaa0785a",
    "title": "Why [SPOILER] Returned in Avengers: Doomsday? Russo Bros Explain",
    "summary": "",
@@ -3958,6 +4047,45 @@
      "name": "ABC News - Breaking News, Latest News and Videos",
      "domain": "abcnews.com",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT0JuWWI0VDBvTkhNSzJaUlh3aXNvZWlFTmRzTVlhVVlscEtPRkotYWhvMHM1REJpNmM2LUpJZWxVSk1wZV94ZE1GYWQtSnlacjdRMTUtaTljWTJ4ZktQVnpPSHJ5dTVyQ2xyOTFfOEEtQllSTzI0U1F3QUxuNnNDVTJFTEFNd2hxTWwwalJad9IBlAFBVV95cUxNWGZodTk3ODBoMlNLTjd3X3lVNmNySWU2X2h6U2N5UUY2WElNdVFldlFUU0htSlFRdE0yYjRRLWd5QXJoUlRwZkhISkl2NlFFT3FoX0tWcW1XZjV2WlNwdHR4eWJYMW1DWXMtVXktTHlBcTRaaW1ScHZWRXVmSUFacnV2SUlDMGRnVEtIamhHZjRRVl9I?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "b461b9b31130",
+   "title": "Avengers: Doomsday: i Russo spiegano perché Tony Stark affianca il Doom di Downey",
+   "summary": "",
+   "published": "2026-12-23T22:13:32.000Z",
+   "updated": "2026-12-23T22:13:32.000Z",
+   "firstSeen": "2026-12-26T21:15:43.598Z",
+   "source": "CronacaPop",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMU9ncXRzVkV1SDVEZlMtcWFTRU1KOHpxUnlXUmo0TDlzbmJKMVFPMllaUEpuWDdDcGtfV1h2ZFBOd0lZb1RLSlFYUmlsQjZhdnpaQzAteVFTQWM2WU5URFV4aUk4Z3BYNWh3S2pLV0F5TU9wWmFBZ0pOdE5tQnlrRWJUck9sdngzS1VSZFlTOUtFMHRMYzZ5MllHZWpjMjIza3FGTk53?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "CronacaPop",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMU9ncXRzVkV1SDVEZlMtcWFTRU1KOHpxUnlXUmo0TDlzbmJKMVFPMllaUEpuWDdDcGtfV1h2ZFBOd0lZb1RLSlFYUmlsQjZhdnpaQzAteVFTQWM2WU5URFV4aUk4Z3BYNWh3S2pLV0F5TU9wWmFBZ0pOdE5tQnlrRWJUck9sdngzS1VSZFlTOUtFMHRMYzZ5MllHZWpjMjIza3FGTk53?oc=5"
+    }
+   ],
+   "_k": [
+    "b461b9b31130"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "CronacaPop",
+     "domain": "cpop.it",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMU9ncXRzVkV1SDVEZlMtcWFTRU1KOHpxUnlXUmo0TDlzbmJKMVFPMllaUEpuWDdDcGtfV1h2ZFBOd0lZb1RLSlFYUmlsQjZhdnpaQzAteVFTQWM2WU5URFV4aUk4Z3BYNWh3S2pLV0F5TU9wWmFBZ0pOdE5tQnlrRWJUck9sdngzS1VSZFlTOUtFMHRMYzZ5MllHZWpjMjIza3FGTk53?oc=5",
      "tier": 50
     }
    ]
@@ -5706,6 +5834,45 @@
    ]
   },
   {
+   "id": "cb20bc4d21ed",
+   "title": "‘Avengers: Doomsday’ Directors Just Dropped a Major ‘Secret Wars’ Clue Hiding in Plain Sight",
+   "summary": "",
+   "published": "2026-12-23T15:31:16.000Z",
+   "updated": "2026-12-23T15:31:16.000Z",
+   "firstSeen": "2026-12-26T21:15:43.598Z",
+   "source": "Collider",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTG5WN2xjUXEyR1BmYmhzbkVVR0lNUEpseC1Jd3ZFd3VScEFlTlV1SW9sQW5KdV9MaGZibU5pNlZXRDUyV2RnS044RlJSZDJzUEQ1UnJxcUJ3NDM3cTdpYS1Ccnk3SmhRVEpRQnlaZDUtV3p6dlYzbC1YSV9mN1cyZA?oc=5",
+   "label": "RUMOR",
+   "score": 46,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTG5WN2xjUXEyR1BmYmhzbkVVR0lNUEpseC1Jd3ZFd3VScEFlTlV1SW9sQW5KdV9MaGZibU5pNlZXRDUyV2RnS044RlJSZDJzUEQ1UnJxcUJ3NDM3cTdpYS1Ccnk3SmhRVEpRQnlaZDUtV3p6dlYzbC1YSV9mN1cyZA?oc=5"
+    }
+   ],
+   "_k": [
+    "cb20bc4d21ed"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTG5WN2xjUXEyR1BmYmhzbkVVR0lNUEpseC1Jd3ZFd3VScEFlTlV1SW9sQW5KdV9MaGZibU5pNlZXRDUyV2RnS044RlJSZDJzUEQ1UnJxcUJ3NDM3cTdpYS1Ccnk3SmhRVEpRQnlaZDUtV3p6dlYzbC1YSV9mN1cyZA?oc=5",
+     "tier": 65
+    }
+   ]
+  },
+  {
    "id": "865afb31d394",
    "title": "‘Avengers: Doomsday’ Has Fewer Deleted Scenes Than Fans Believe",
    "summary": "The Russo Brothers share how much footage was cut from Avengers: Doomsday and reveal an emotional Avengers: Endgame scene they considered rest",
@@ -5910,162 +6077,6 @@
      "tier": 60
     }
    ]
-  },
-  {
-   "id": "24ca02cfc863",
-   "title": "Chris Hemsworth, il successo di Avengers: Doomsday e il legame con Thor",
-   "summary": "",
-   "published": "2026-12-23T14:52:08.000Z",
-   "updated": "2026-12-23T14:52:08.000Z",
-   "firstSeen": "2026-12-23T19:26:50.067Z",
-   "source": "MegaNerd",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00TGJyWnowcjlOMlpiYV9jMVJ4bnE0VEI5TDBfbGpRa1RlNkNjRUdySURpZmp2SFZMcHZWUGIzOGh1T0FyWnN2d21jVUxuMlBUSVZEZnBjVUhaN0Qxa21YV2s2ekZzbjJSZ002OEpCZ19mYTUwNi1iU2dBMEQ?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "MegaNerd",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00TGJyWnowcjlOMlpiYV9jMVJ4bnE0VEI5TDBfbGpRa1RlNkNjRUdySURpZmp2SFZMcHZWUGIzOGh1T0FyWnN2d21jVUxuMlBUSVZEZnBjVUhaN0Qxa21YV2s2ekZzbjJSZ002OEpCZ19mYTUwNi1iU2dBMEQ?oc=5"
-    }
-   ],
-   "_k": [
-    "24ca02cfc863"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "MegaNerd",
-     "domain": "meganerd.it",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00TGJyWnowcjlOMlpiYV9jMVJ4bnE0VEI5TDBfbGpRa1RlNkNjRUdySURpZmp2SFZMcHZWUGIzOGh1T0FyWnN2d21jVUxuMlBUSVZEZnBjVUhaN0Qxa21YV2s2ekZzbjJSZ002OEpCZ19mYTUwNi1iU2dBMEQ?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "54f1a1b51ae1",
-   "title": "‘Avengers: Doomsday’ to feature post-credits scene at all screenings after fan frustration - WGN-TV",
-   "summary": "",
-   "published": "2026-12-23T14:50:28.000Z",
-   "updated": "2026-12-23T14:50:28.000Z",
-   "firstSeen": "2026-12-25T17:41:18.460Z",
-   "source": "WGN-TV",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjNERFp0QUg5TUdVTDlvQmxURWd6bWtCdXNmNWpWdFA5WmxndG1BXzUxejJZVU55QnZhdzR4dzBxUmI3T3NFWEZOUFBwZEREQ1BpRjh5U2REQkt3YkNFNlh5anJhblBYOTA1ajd2R3FCd3p1X2EyNktYT1Q0aUc2NUpiaS0wbG0zWXh2Zy1hc3kyaUJ2c3ZfbDEzb1FsVFZsN2VmdGhQcnAwXzluMnBvckxZbUNhaDFya18wVFJZcXNBSDTSAcgBQVVfeXFMTWdTLWp3SkdoNWx1SjB0cGtkYzBmdmZvaGNUclE1TEVWc1ZsTHR6d2tBOWpWaHBrSXhOUWJrN19YWjd3LUVSMXhoQ0JlMnBMMkNhU1FJWmpiNWZVdWtqTFVMa3NWS1hqYlBDcmlxclFUOTE5YXNBRF9GejVFREVHVEZQTHhTVmFVV1NlY1d2U3VZdkdHTXI1UVo4dEdVblQ4S1M1bVkyeWhpYUVyTTExOHEzWlFfQ1VyMmplcXJxSl9kXzFuZ1FDelg?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "WGN-TV",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjNERFp0QUg5TUdVTDlvQmxURWd6bWtCdXNmNWpWdFA5WmxndG1BXzUxejJZVU55QnZhdzR4dzBxUmI3T3NFWEZOUFBwZEREQ1BpRjh5U2REQkt3YkNFNlh5anJhblBYOTA1ajd2R3FCd3p1X2EyNktYT1Q0aUc2NUpiaS0wbG0zWXh2Zy1hc3kyaUJ2c3ZfbDEzb1FsVFZsN2VmdGhQcnAwXzluMnBvckxZbUNhaDFya18wVFJZcXNBSDTSAcgBQVVfeXFMTWdTLWp3SkdoNWx1SjB0cGtkYzBmdmZvaGNUclE1TEVWc1ZsTHR6d2tBOWpWaHBrSXhOUWJrN19YWjd3LUVSMXhoQ0JlMnBMMkNhU1FJWmpiNWZVdWtqTFVMa3NWS1hqYlBDcmlxclFUOTE5YXNBRF9GejVFREVHVEZQTHhTVmFVV1NlY1d2U3VZdkdHTXI1UVo4dEdVblQ4S1M1bVkyeWhpYUVyTTExOHEzWlFfQ1VyMmplcXJxSl9kXzFuZ1FDelg?oc=5"
-    }
-   ],
-   "_k": [
-    "54f1a1b51ae1"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "WGN-TV",
-     "domain": "wgntv.com",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjNERFp0QUg5TUdVTDlvQmxURWd6bWtCdXNmNWpWdFA5WmxndG1BXzUxejJZVU55QnZhdzR4dzBxUmI3T3NFWEZOUFBwZEREQ1BpRjh5U2REQkt3YkNFNlh5anJhblBYOTA1ajd2R3FCd3p1X2EyNktYT1Q0aUc2NUpiaS0wbG0zWXh2Zy1hc3kyaUJ2c3ZfbDEzb1FsVFZsN2VmdGhQcnAwXzluMnBvckxZbUNhaDFya18wVFJZcXNBSDTSAcgBQVVfeXFMTWdTLWp3SkdoNWx1SjB0cGtkYzBmdmZvaGNUclE1TEVWc1ZsTHR6d2tBOWpWaHBrSXhOUWJrN19YWjd3LUVSMXhoQ0JlMnBMMkNhU1FJWmpiNWZVdWtqTFVMa3NWS1hqYlBDcmlxclFUOTE5YXNBRF9GejVFREVHVEZQTHhTVmFVV1NlY1d2U3VZdkdHTXI1UVo4dEdVblQ4S1M1bVkyeWhpYUVyTTExOHEzWlFfQ1VyMmplcXJxSl9kXzFuZ1FDelg?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "5ea1c4981841",
-   "title": "‘Avengers: Doomsday’ Review: Marvel’s Multiverse Pageant",
-   "summary": "",
-   "published": "2026-12-23T14:36:49.000Z",
-   "updated": "2026-12-23T14:36:49.000Z",
-   "firstSeen": "2026-12-23T16:30:41.485Z",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUldkUW01bjRfeWptR1IzcHZXNXBDbmVsTldfeTB1Z2FIVG5Qc1BVRC1iS0d2QTNWOG95RFV5T2w1aFNoVm5rSEhHeWNvUTVOUTRfVktOeTZHUERXMVMyZld1dmZkZDdNUERXQ1dFS1VPRVFCV1pRbEE4cmM4UFdhQTg4bGpoV09GVVdmS3NtLVR0ZnBFa3ljMzJVTlhBZEU?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "WSJ",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUldkUW01bjRfeWptR1IzcHZXNXBDbmVsTldfeTB1Z2FIVG5Qc1BVRC1iS0d2QTNWOG95RFV5T2w1aFNoVm5rSEhHeWNvUTVOUTRfVktOeTZHUERXMVMyZld1dmZkZDdNUERXQ1dFS1VPRVFCV1pRbEE4cmM4UFdhQTg4bGpoV09GVVdmS3NtLVR0ZnBFa3ljMzJVTlhBZEU?oc=5"
-    }
-   ],
-   "_k": [
-    "5ea1c4981841"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "WSJ",
-     "domain": "wsj.com",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUldkUW01bjRfeWptR1IzcHZXNXBDbmVsTldfeTB1Z2FIVG5Qc1BVRC1iS0d2QTNWOG95RFV5T2w1aFNoVm5rSEhHeWNvUTVOUTRfVktOeTZHUERXMVMyZld1dmZkZDdNUERXQ1dFS1VPRVFCV1pRbEE4cmM4UFdhQTg4bGpoV09GVVdmS3NtLVR0ZnBFa3ljMzJVTlhBZEU?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "9def310016f3",
-   "title": "Avengers: Doomsday Extended Cut Plans Addressed By Joe Russo Amid Deleted Scene Confirmations",
-   "summary": "Joe Russo offers an update on the potential plans for an Avengers: Doomsday extended cut as various stars confirm deleted scene details.",
-   "published": "2026-12-23T14:32:15.000Z",
-   "updated": "2026-12-23T14:32:15.000Z",
-   "firstSeen": "2026-12-23T14:36:55.274Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-extended-cut-plans-joe-russo-response/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-extended-cut-plans-joe-russo-response/"
-    }
-   ],
-   "_k": [
-    "9def310016f3"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-extended-cut-plans-joe-russo-response/",
-     "tier": 60
-    }
-   ]
   }
  ],
  "status": [
@@ -6084,19 +6095,19 @@
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 93
+   "kept": 94
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 74,
-   "kept": 49
+   "read": 51,
+   "kept": 30
   },
   {
    "name": "Google News IT",
@@ -6107,18 +6118,18 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
