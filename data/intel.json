@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-26T03:48:36.420Z",
+ "generatedAt": "2026-12-26T04:49:30.659Z",
  "items": [
+  {
+   "id": "1fe498928ecd",
+   "title": "MF DOOM oltre “Avengers: Doomsday”: chi è il rapper celebrato nel film",
+   "summary": "",
+   "published": "2026-12-26T04:00:03.000Z",
+   "updated": "2026-12-26T04:00:03.000Z",
+   "firstSeen": "2026-12-26T04:49:30.659Z",
+   "source": "Sky TG24",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVy1vZUhsSGJqajNNMHhFMWJINng5LU5nZGdmWGZqRmo5NVdDeWdaVHZFeW1ESFlFR1IwNERMV1dXVk1JcDFvcV9pUnY0Z2FEYURKZjhOS3p4REJUMXFVTmZTVlQ4UDByUGh4aWtzcmpMemZGUVp6WUxHTG5EUFN3UGNSbEwyU1I1NzhUM1M2bw?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Sky TG24",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVy1vZUhsSGJqajNNMHhFMWJINng5LU5nZGdmWGZqRmo5NVdDeWdaVHZFeW1ESFlFR1IwNERMV1dXVk1JcDFvcV9pUnY0Z2FEYURKZjhOS3p4REJUMXFVTmZTVlQ4UDByUGh4aWtzcmpMemZGUVp6WUxHTG5EUFN3UGNSbEwyU1I1NzhUM1M2bw?oc=5"
+    }
+   ],
+   "_k": [
+    "1fe498928ecd"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Sky TG24",
+     "domain": "tg24.sky.it",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVy1vZUhsSGJqajNNMHhFMWJINng5LU5nZGdmWGZqRmo5NVdDeWdaVHZFeW1ESFlFR1IwNERMV1dXVk1JcDFvcV9pUnY0Z2FEYURKZjhOS3p4REJUMXFVTmZTVlQ4UDByUGh4aWtzcmpMemZGUVp6WUxHTG5EUFN3UGNSbEwyU1I1NzhUM1M2bw?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "24b5fad6f703",
    "title": "Avengers: Doomsday Director Clarifies Why Doctor Doom Blames Steve Rogers Despite Other Multiversal Offenses",
@@ -6017,45 +6056,6 @@
      "tier": 65
     }
    ]
-  },
-  {
-   "id": "246bc31857f6",
-   "title": "Avengers: Doomsday Ruins The MCU’s Best Redemption Arc After 13 Years",
-   "summary": "One of Avengers: Doomsday's most controversial decisions has just brought a 13-year redemption arc to a very unsatisfying (possible) conclusion.",
-   "published": "2026-12-23T02:00:18.000Z",
-   "updated": "2026-12-23T02:00:18.000Z",
-   "firstSeen": "2026-12-23T02:31:57.952Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-loki-death-mcu-story-ruined/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-loki-death-mcu-story-ruined/"
-    }
-   ],
-   "_k": [
-    "246bc31857f6"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-loki-death-mcu-story-ruined/",
-     "tier": 60
-    }
-   ]
   }
  ],
  "status": [
@@ -6085,8 +6085,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 50,
-   "kept": 31
+   "read": 49,
+   "kept": 30
   },
   {
    "name": "Google News IT",
@@ -6108,7 +6108,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
