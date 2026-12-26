@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T10:38:16.786Z",
+ "generatedAt": "2026-12-26T11:14:47.175Z",
  "items": [
   {
    "id": "9f151266fad4",
@@ -994,6 +994,45 @@
      "name": "Everyeye Cinema",
      "domain": "cinema.everyeye.it",
      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOGhPaXNabWRIcXpjUFJMbnNhNTJBeEo0eWp0NWpKQ1lGUmhkVkhOY0ZnenoxZ1NQd3dPRUlZbnRnNWNqV3BQUFo1WkRsN2FtdS1LUFRCZXZXTlNaWmFrTHRpRV9VMHlraTg1b3g0WEpFQnN0SUczMXQwWVhqWVlmalR2YjEtV0NRS1dsTW1rbk9veXFaZUEyc0tVUUN6WGhsbG1SNTdFNndhRVlUWDFQM1Q0bVBxY2UzaEJXU2dLMFVWTWJJZHVpT0dPVlg0V2RyWXR4SmpncTM?oc=5",
+     "tier": 55
+    }
+   ]
+  },
+  {
+   "id": "d434dfc137ef",
+   "title": "Avengers: Doomsday, ecco il vero volto del Dottor Destino prima dell'incidente nella nuova foto dal set",
+   "summary": "",
+   "published": "2026-12-25T07:30:00.000Z",
+   "updated": "2026-12-25T07:30:00.000Z",
+   "firstSeen": "2026-12-26T11:14:47.175Z",
+   "source": "Everyeye Cinema",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUS02R2hGaWp0dXJCQkpva3NxcGpwRThJMV9reXg5YjNONTFhQzFDWldtcTlrN0ZGYW95OUNBTXFfYjMxNGZDNzd6VWh2d3NUWmhCV0VnanV0RG1FR1pjdmtZVHNjNUxyTDBzMThaYUI2eVZ2d2pmU1Y0dEZhN2ZvRVFWdXliZUZqVEo4TVpPY0JkRl9DeWxmeTRhY3ZvdmQ0NUtwdDVzREx5eWhjdmc?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Everyeye Cinema",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUS02R2hGaWp0dXJCQkpva3NxcGpwRThJMV9reXg5YjNONTFhQzFDWldtcTlrN0ZGYW95OUNBTXFfYjMxNGZDNzd6VWh2d3NUWmhCV0VnanV0RG1FR1pjdmtZVHNjNUxyTDBzMThaYUI2eVZ2d2pmU1Y0dEZhN2ZvRVFWdXliZUZqVEo4TVpPY0JkRl9DeWxmeTRhY3ZvdmQ0NUtwdDVzREx5eWhjdmc?oc=5"
+    }
+   ],
+   "_k": [
+    "d434dfc137ef"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Everyeye Cinema",
+     "domain": "cinema.everyeye.it",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUS02R2hGaWp0dXJCQkpva3NxcGpwRThJMV9reXg5YjNONTFhQzFDWldtcTlrN0ZGYW95OUNBTXFfYjMxNGZDNzd6VWh2d3NUWmhCV0VnanV0RG1FR1pjdmtZVHNjNUxyTDBzMThaYUI2eVZ2d2pmU1Y0dEZhN2ZvRVFWdXliZUZqVEo4TVpPY0JkRl9DeWxmeTRhY3ZvdmQ0NUtwdDVzREx5eWhjdmc?oc=5",
      "tier": 55
     }
    ]
@@ -2080,6 +2119,45 @@
      "name": "Epicstream",
      "domain": "epicstream.com",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUGo4M0NhV0tYYWF5UDR4MndnaTNma3REaHY0NEVRNmRlVk85ZjNzNHVyNWpZOHJ2cGJtSnpkeEU0eG1IV0VGSHkwZTFjN2d5dlFvZUFWU0dhcDFVbjRyel9PWERqZE9kdGhpaERSbkxJdFBjdUZwVnM2djVPa24zQjV1bGswanFmeGt2T1Q1YUEtQWRtUWc?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "cfdf1a33e8d2",
+   "title": "Avengers: Doomsday: i Russo rivendicano il montaggio e spiegano la durata",
+   "summary": "",
+   "published": "2026-12-24T13:56:23.000Z",
+   "updated": "2026-12-24T13:56:23.000Z",
+   "firstSeen": "2026-12-26T11:14:47.175Z",
+   "source": "CronacaPop",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWEpVeFF2cDcxc2lkM3dnT2M2Zjd5YXkwS0tRMW9YMFdJLVJXSWlqSi1uY1RHLUVLWmN1OENpcGNYbGNDMlNjU2VPdWdtOUprYWx4TTR4eUVncnZiMThIQ1JUNXA3RGVBT2FFREo4QVhkY3FkREpyZHNvcjFFc0RmX0xJME82Y3czcjVsQWJrd2N4eDRDbmdZc1JnYw?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "CronacaPop",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWEpVeFF2cDcxc2lkM3dnT2M2Zjd5YXkwS0tRMW9YMFdJLVJXSWlqSi1uY1RHLUVLWmN1OENpcGNYbGNDMlNjU2VPdWdtOUprYWx4TTR4eUVncnZiMThIQ1JUNXA3RGVBT2FFREo4QVhkY3FkREpyZHNvcjFFc0RmX0xJME82Y3czcjVsQWJrd2N4eDRDbmdZc1JnYw?oc=5"
+    }
+   ],
+   "_k": [
+    "cfdf1a33e8d2"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "CronacaPop",
+     "domain": "cpop.it",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWEpVeFF2cDcxc2lkM3dnT2M2Zjd5YXkwS0tRMW9YMFdJLVJXSWlqSi1uY1RHLUVLWmN1OENpcGNYbGNDMlNjU2VPdWdtOUprYWx4TTR4eUVncnZiMThIQ1JUNXA3RGVBT2FFREo4QVhkY3FkREpyZHNvcjFFc0RmX0xJME82Y3czcjVsQWJrd2N4eDRDbmdZc1JnYw?oc=5",
      "tier": 50
     }
    ]
@@ -5968,95 +6046,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "6635f965711e",
-   "title": "‘Avengers: Doomsday’ $355M+ Promo Campaign Sets Record, Surpassing ‘Spider-Man: Brand New Day’",
-   "summary": "",
-   "published": "2026-12-23T05:02:00.000Z",
-   "updated": "2026-12-23T05:02:17.000Z",
-   "firstSeen": "2026-12-23T05:34:03.871Z",
-   "source": "Deadline",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPelVGZVBrNUkwZjYteno0eHE0bkJFNUJQejY2RnYwVmg3QW5iZTNiYUlRY1BGZGtYVWJrQ1FUZzYzWFVvbGpUU2dZTlNqZjhlNXZrQ1ltNTJDZEVtaUN0dFZDWjFoNFV0eFBUT2dXb3NjOEJBd3Z6ZGJzWS1VUDJjU1pvbDl6eVlPOWxqbw?oc=5",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "Deadline",
-     "link": "https://deadline.com/2026/12/avengers-doomsday-marketing-campaign-record-1237255848/"
-    },
-    {
-     "name": "Deadline",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPelVGZVBrNUkwZjYteno0eHE0bkJFNUJQejY2RnYwVmg3QW5iZTNiYUlRY1BGZGtYVWJrQ1FUZzYzWFVvbGpUU2dZTlNqZjhlNXZrQ1ltNTJDZEVtaUN0dFZDWjFoNFV0eFBUT2dXb3NjOEJBd3Z6ZGJzWS1VUDJjU1pvbDl6eVlPOWxqbw?oc=5"
-    }
-   ],
-   "_k": [
-    "6635f965711e",
-    "7536ef4c936c"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://deadline.com/2026/12/avengers-doomsday-marketing-campaign-record-1237255848/",
-     "tier": 80
-    },
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPelVGZVBrNUkwZjYteno0eHE0bkJFNUJQejY2RnYwVmg3QW5iZTNiYUlRY1BGZGtYVWJrQ1FUZzYzWFVvbGpUU2dZTlNqZjhlNXZrQ1ltNTJDZEVtaUN0dFZDWjFoNFV0eFBUT2dXb3NjOEJBd3Z6ZGJzWS1VUDJjU1pvbDl6eVlPOWxqbw?oc=5",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "e2fa96a503e1",
-   "title": "'Avengers: Doomsday' Promo Campaign at $355M+ Is New Hollywood Record",
-   "summary": "",
-   "published": "2026-12-23T05:02:00.000Z",
-   "updated": "2026-12-23T05:02:00.000Z",
-   "firstSeen": "2026-12-24T20:46:34.408Z",
-   "source": "Deadline",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPelVGZVBrNUkwZjYteno0eHE0bkJFNUJQejY2RnYwVmg3QW5iZTNiYUlRY1BGZGtYVWJrQ1FUZzYzWFVvbGpUU2dZTlNqZjhlNXZrQ1ltNTJDZEVtaUN0dFZDWjFoNFV0eFBUT2dXb3NjOEJBd3Z6ZGJzWS1VUDJjU1pvbDl6eVlPOWxqbw?oc=5",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Deadline",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPelVGZVBrNUkwZjYteno0eHE0bkJFNUJQejY2RnYwVmg3QW5iZTNiYUlRY1BGZGtYVWJrQ1FUZzYzWFVvbGpUU2dZTlNqZjhlNXZrQ1ltNTJDZEVtaUN0dFZDWjFoNFV0eFBUT2dXb3NjOEJBd3Z6ZGJzWS1VUDJjU1pvbDl6eVlPOWxqbw?oc=5"
-    }
-   ],
-   "_k": [
-    "e2fa96a503e1"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPelVGZVBrNUkwZjYteno0eHE0bkJFNUJQejY2RnYwVmg3QW5iZTNiYUlRY1BGZGtYVWJrQ1FUZzYzWFVvbGpUU2dZTlNqZjhlNXZrQ1ltNTJDZEVtaUN0dFZDWjFoNFV0eFBUT2dXb3NjOEJBd3Z6ZGJzWS1VUDJjU1pvbDl6eVlPOWxqbw?oc=5",
-     "tier": 80
-    }
-   ]
   }
  ],
  "status": [
@@ -6086,8 +6075,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 47,
-   "kept": 28
+   "read": 46,
+   "kept": 27
   },
   {
    "name": "Google News IT",
