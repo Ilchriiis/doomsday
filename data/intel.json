@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-27T15:16:18.253Z",
+ "generatedAt": "2026-12-27T15:58:39.761Z",
  "items": [
+  {
+   "id": "d7bbdbd92d7e",
+   "title": "Disney Becomes First Studio In 2026 To Cross $6 Billion At Global Box Office",
+   "summary": "Marvel’s Avengers: Doomsday has just propelled the Walt Disney Studios past the $6 billion mark at the annual global box office. Walt Disney is the first studio to pull off this milestone this year, and it’s the sixth time they’ve crossed that threshold in their history. Disney p",
+   "published": "2026-12-27T15:36:18.000Z",
+   "updated": "2026-12-27T15:36:18.000Z",
+   "firstSeen": "2026-12-27T15:58:39.761Z",
+   "source": "Deadline",
+   "link": "https://deadline.com/2026/12/box-office-2026-walt-disney-1237258971/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Deadline",
+     "link": "https://deadline.com/2026/12/box-office-2026-walt-disney-1237258971/"
+    }
+   ],
+   "_k": [
+    "d7bbdbd92d7e"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://deadline.com/2026/12/box-office-2026-walt-disney-1237258971/",
+     "tier": 80
+    }
+   ]
+  },
   {
    "id": "c2f442739fe2",
    "title": "How Avengers: Doomsday's Ending Twist Could Restore An Iconic Part Of Scarlet Witch's Story",
@@ -6046,45 +6085,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "e9e6bbf1627d",
-   "title": "Why AVENGERS: DOOMSDAY Sucked for Some Fans: Breaking Down Marvel’s Biggest Mistakes",
-   "summary": "",
-   "published": "2026-12-23T17:28:00.000Z",
-   "updated": "2026-12-23T17:28:00.000Z",
-   "firstSeen": "2026-12-24T00:01:52.077Z",
-   "source": "GeekTyrant",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNmY5QTZ0MDE1YXNpbEFZNHBodWxaSFJjdHduUDAtS05nWEIyZ04ycUlpN2NVUnNfYk5hRHRma1B1X2xXWWozNGY0OVFpZ1dPekZRWGFQRkFRWnVGbTVzdmpjSHREUl9yRVRYTE13ZUg4cEpwb3NERW83YTNJeHRwR1FucjA2a0RjdjlLWHBQMFFHMnBhd1p6ZFBJa0FSLV96NHhrOXRCeldQV3Y2RUE?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "GeekTyrant",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNmY5QTZ0MDE1YXNpbEFZNHBodWxaSFJjdHduUDAtS05nWEIyZ04ycUlpN2NVUnNfYk5hRHRma1B1X2xXWWozNGY0OVFpZ1dPekZRWGFQRkFRWnVGbTVzdmpjSHREUl9yRVRYTE13ZUg4cEpwb3NERW83YTNJeHRwR1FucjA2a0RjdjlLWHBQMFFHMnBhd1p6ZFBJa0FSLV96NHhrOXRCeldQV3Y2RUE?oc=5"
-    }
-   ],
-   "_k": [
-    "e9e6bbf1627d"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "GeekTyrant",
-     "domain": "geektyrant.com",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNmY5QTZ0MDE1YXNpbEFZNHBodWxaSFJjdHduUDAtS05nWEIyZ04ycUlpN2NVUnNfYk5hRHRma1B1X2xXWWozNGY0OVFpZ1dPekZRWGFQRkFRWnVGbTVzdmpjSHREUl9yRVRYTE13ZUg4cEpwb3NERW83YTNJeHRwR1FucjA2a0RjdjlLWHBQMFFHMnBhd1p6ZFBJa0FSLV96NHhrOXRCeldQV3Y2RUE?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6103,25 +6103,22 @@
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Google News EN",
-   "ok": true,
-   "read": 100,
-   "kept": 94
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News EN leak",
-   "ok": true,
-   "read": 52,
-   "kept": 33
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News IT",
-   "ok": true,
-   "read": 100,
-   "kept": 98
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "r/marvelstudios",
@@ -6137,7 +6134,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
