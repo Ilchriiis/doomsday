@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-27T13:49:21.984Z",
+ "generatedAt": "2026-12-27T14:39:05.043Z",
  "items": [
+  {
+   "id": "7a7131554276",
+   "title": "Robert Downey Jr. & The Russo Brothers' Scrapped Christmas Carol Movie Teased By Writers",
+   "summary": "Prior to reuniting for Avengers: Doomsday and Avengers: Secret Wars, Robert Downey Jr. and the Russo brothers had plans for A Christmas Carol movie.",
+   "published": "2026-12-27T14:35:19.000Z",
+   "updated": "2026-12-27T14:35:19.000Z",
+   "firstSeen": "2026-12-27T14:39:05.043Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/robert-downey-jr-russo-brothers-sam-raimi-christmas-carol-movie-shannon-swift-explained/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/robert-downey-jr-russo-brothers-sam-raimi-christmas-carol-movie-shannon-swift-explained/"
+    }
+   ],
+   "_k": [
+    "7a7131554276"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/robert-downey-jr-russo-brothers-sam-raimi-christmas-carol-movie-shannon-swift-explained/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "a5295e03c415",
    "title": "Avengers: Doomsday",
@@ -1994,6 +2033,45 @@
      "domain": "cinema.everyeye.it",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT0tlTVN3SXpxQmMyY0ZEenNOZlNqQzRpNjhBT3hVSDg5TVh6REV4LTZtbXZYM0k1TDAxVUtnUjB6WmxCdXNfN2wtcUtpTmhMZFpHajA4QmV6ZmxKLVhDMEpNQUFubmtnUjVxZjgteVhTRnBxMEZDOEY3RWhwWHhuYV9qWnNUYXZRaXBham9CQlcxS1RyWUdhdVRTcHFfRlYzLVlwYTZxV1RRempyT2o5RmJEeUs3UQ?oc=5",
      "tier": 55
+    }
+   ]
+  },
+  {
+   "id": "f9e8c2aa4688",
+   "title": "'Avengers: Doomsday' is here: Everything to know about the film - ABC News",
+   "summary": "",
+   "published": "2026-12-18T08:00:00.000Z",
+   "updated": "2026-12-25T12:16:57.000Z",
+   "firstSeen": "2026-12-23T19:26:50.067Z",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT0JuWWI0VDBvTkhNSzJaUlh3aXNvZWlFTmRzTVlhVVlscEtPRkotYWhvMHM1REJpNmM2LUpJZWxVSk1wZV94ZE1GYWQtSnlacjdRMTUtaTljWTJ4ZktQVnpPSHJ5dTVyQ2xyOTFfOEEtQllSTzI0U1F3QUxuNnNDVTJFTEFNd2hxTWwwalJad9IBlAFBVV95cUxNWGZodTk3ODBoMlNLTjd3X3lVNmNySWU2X2h6U2N5UUY2WElNdVFldlFUU0htSlFRdE0yYjRRLWd5QXJoUlRwZkhISkl2NlFFT3FoX0tWcW1XZjV2WlNwdHR4eWJYMW1DWXMtVXktTHlBcTRaaW1ScHZWRXVmSUFacnV2SUlDMGRnVEtIamhHZjRRVl9I?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ABC News - Breaking News, Latest News and Videos",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT0JuWWI0VDBvTkhNSzJaUlh3aXNvZWlFTmRzTVlhVVlscEtPRkotYWhvMHM1REJpNmM2LUpJZWxVSk1wZV94ZE1GYWQtSnlacjdRMTUtaTljWTJ4ZktQVnpPSHJ5dTVyQ2xyOTFfOEEtQllSTzI0U1F3QUxuNnNDVTJFTEFNd2hxTWwwalJad9IBlAFBVV95cUxNWGZodTk3ODBoMlNLTjd3X3lVNmNySWU2X2h6U2N5UUY2WElNdVFldlFUU0htSlFRdE0yYjRRLWd5QXJoUlRwZkhISkl2NlFFT3FoX0tWcW1XZjV2WlNwdHR4eWJYMW1DWXMtVXktTHlBcTRaaW1ScHZWRXVmSUFacnV2SUlDMGRnVEtIamhHZjRRVl9I?oc=5"
+    }
+   ],
+   "_k": [
+    "f9e8c2aa4688"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ABC News - Breaking News, Latest News and Videos",
+     "domain": "abcnews.com",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT0JuWWI0VDBvTkhNSzJaUlh3aXNvZWlFTmRzTVlhVVlscEtPRkotYWhvMHM1REJpNmM2LUpJZWxVSk1wZV94ZE1GYWQtSnlacjdRMTUtaTljWTJ4ZktQVnpPSHJ5dTVyQ2xyOTFfOEEtQllSTzI0U1F3QUxuNnNDVTJFTEFNd2hxTWwwalJad9IBlAFBVV95cUxNWGZodTk3ODBoMlNLTjd3X3lVNmNySWU2X2h6U2N5UUY2WElNdVFldlFUU0htSlFRdE0yYjRRLWd5QXJoUlRwZkhISkl2NlFFT3FoX0tWcW1XZjV2WlNwdHR4eWJYMW1DWXMtVXktTHlBcTRaaW1ScHZWRXVmSUFacnV2SUlDMGRnVEtIamhHZjRRVl9I?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -4638,12 +4716,16 @@
    "source": "AOL.com",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrYVlGbGVidEhSWVZqR1ZqeEE3d09sc3czbEJ6SzUxUndqZ3p4QUNxdFBIVklVWW92bUNhMklOZWtBb2RVSjVnY1VTdEFkazFZV2tXWlQ0MlhxODNCeUFHbWhvdDhBUEtKVmlEajdWT3JNVjI5ejB6bGdaQQ?oc=5",
    "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
+   "score": 45,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "AOL.com",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrYVlGbGVidEhSWVZqR1ZqeEE3d09sc3czbEJ6SzUxUndqZ3p4QUNxdFBIVklVWW92bUNhMklOZWtBb2RVSjVnY1VTdEFkazFZV2tXWlQ0MlhxODNCeUFHbWhvdDhBUEtKVmlEajdWT3JNVjI5ejB6bGdaQQ?oc=5"
+    },
+    {
+     "name": "AOL.co.uk",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZRHNPN05Ba0hUb3J5Nm1vd19BWWVkNUg2MVNhV0Z5ZnJlMjk0Z3BnbTE0Y2xGanFIMFlUMllRalV6aURBOTNlbGRCTUNRX1lHRnc5M2tZVTdRUWVpZTQ2NDh1UUxoOVZvcm03R2djU09heVR6LU5TWUNpdk5adw?oc=5"
     }
    ],
    "_k": [
@@ -4663,6 +4745,12 @@
      "name": "AOL.com",
      "domain": "aol.com",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrYVlGbGVidEhSWVZqR1ZqeEE3d09sc3czbEJ6SzUxUndqZ3p4QUNxdFBIVklVWW92bUNhMklOZWtBb2RVSjVnY1VTdEFkazFZV2tXWlQ0MlhxODNCeUFHbWhvdDhBUEtKVmlEajdWT3JNVjI5ejB6bGdaQQ?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "AOL.co.uk",
+     "domain": "aol.co.uk",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZRHNPN05Ba0hUb3J5Nm1vd19BWWVkNUg2MVNhV0Z5ZnJlMjk0Z3BnbTE0Y2xGanFIMFlUMllRalV6aURBOTNlbGRCTUNRX1lHRnc5M2tZVTdRUWVpZTQ2NDh1UUxoOVZvcm03R2djU09heVR6LU5TWUNpdk5adw?oc=5",
      "tier": 50
     }
    ]
@@ -4703,45 +4791,6 @@
      "domain": "collider.com",
      "link": "https://collider.com/avengers-doomsday-global-box-office-dune-part-1-2-combined/",
      "tier": 65
-    }
-   ]
-  },
-  {
-   "id": "f9e8c2aa4688",
-   "title": "'Avengers: Doomsday' is here: Everything to know about the film - ABC News",
-   "summary": "",
-   "published": "2026-12-18T08:00:00.000Z",
-   "updated": "2026-12-23T22:17:23.000Z",
-   "firstSeen": "2026-12-23T19:26:50.067Z",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT0JuWWI0VDBvTkhNSzJaUlh3aXNvZWlFTmRzTVlhVVlscEtPRkotYWhvMHM1REJpNmM2LUpJZWxVSk1wZV94ZE1GYWQtSnlacjdRMTUtaTljWTJ4ZktQVnpPSHJ5dTVyQ2xyOTFfOEEtQllSTzI0U1F3QUxuNnNDVTJFTEFNd2hxTWwwalJad9IBlAFBVV95cUxNWGZodTk3ODBoMlNLTjd3X3lVNmNySWU2X2h6U2N5UUY2WElNdVFldlFUU0htSlFRdE0yYjRRLWd5QXJoUlRwZkhISkl2NlFFT3FoX0tWcW1XZjV2WlNwdHR4eWJYMW1DWXMtVXktTHlBcTRaaW1ScHZWRXVmSUFacnV2SUlDMGRnVEtIamhHZjRRVl9I?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ABC News - Breaking News, Latest News and Videos",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT0JuWWI0VDBvTkhNSzJaUlh3aXNvZWlFTmRzTVlhVVlscEtPRkotYWhvMHM1REJpNmM2LUpJZWxVSk1wZV94ZE1GYWQtSnlacjdRMTUtaTljWTJ4ZktQVnpPSHJ5dTVyQ2xyOTFfOEEtQllSTzI0U1F3QUxuNnNDVTJFTEFNd2hxTWwwalJad9IBlAFBVV95cUxNWGZodTk3ODBoMlNLTjd3X3lVNmNySWU2X2h6U2N5UUY2WElNdVFldlFUU0htSlFRdE0yYjRRLWd5QXJoUlRwZkhISkl2NlFFT3FoX0tWcW1XZjV2WlNwdHR4eWJYMW1DWXMtVXktTHlBcTRaaW1ScHZWRXVmSUFacnV2SUlDMGRnVEtIamhHZjRRVl9I?oc=5"
-    }
-   ],
-   "_k": [
-    "f9e8c2aa4688"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ABC News - Breaking News, Latest News and Videos",
-     "domain": "abcnews.com",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT0JuWWI0VDBvTkhNSzJaUlh3aXNvZWlFTmRzTVlhVVlscEtPRkotYWhvMHM1REJpNmM2LUpJZWxVSk1wZV94ZE1GYWQtSnlacjdRMTUtaTljWTJ4ZktQVnpPSHJ5dTVyQ2xyOTFfOEEtQllSTzI0U1F3QUxuNnNDVTJFTEFNd2hxTWwwalJad9IBlAFBVV95cUxNWGZodTk3ODBoMlNLTjd3X3lVNmNySWU2X2h6U2N5UUY2WElNdVFldlFUU0htSlFRdE0yYjRRLWd5QXJoUlRwZkhISkl2NlFFT3FoX0tWcW1XZjV2WlNwdHR4eWJYMW1DWXMtVXktTHlBcTRaaW1ScHZWRXVmSUFacnV2SUlDMGRnVEtIamhHZjRRVl9I?oc=5",
-     "tier": 50
     }
    ]
   },
@@ -6036,45 +6085,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "06240a796be8",
-   "title": "Avengers: Doomsday Director's Cut Addressed By The Russo Brothers Following Fan Backlash",
-   "summary": "",
-   "published": "2026-12-23T16:48:23.000Z",
-   "updated": "2026-12-23T16:48:23.000Z",
-   "firstSeen": "2026-12-25T18:22:15.531Z",
-   "source": "AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU3ltYkxUMUNGMTJOcDhmZjVEeXJxU0I0RVlwWlN0VElnRzNHZFkyQ3ExMVV6T3FuZWRNMThYY1MtZjJMY0ZTNW4xZTJzZFBKR3drRElqd0hnQWEya1hyTXd3bWVVeVBKZHgtdEpUbXY0T3I3eXhCWnpjSDRrUS0weUR2MEUzZTJDOTB1cnR3?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "AOL.com",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU3ltYkxUMUNGMTJOcDhmZjVEeXJxU0I0RVlwWlN0VElnRzNHZFkyQ3ExMVV6T3FuZWRNMThYY1MtZjJMY0ZTNW4xZTJzZFBKR3drRElqd0hnQWEya1hyTXd3bWVVeVBKZHgtdEpUbXY0T3I3eXhCWnpjSDRrUS0weUR2MEUzZTJDOTB1cnR3?oc=5"
-    }
-   ],
-   "_k": [
-    "06240a796be8"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "AOL.com",
-     "domain": "aol.com",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU3ltYkxUMUNGMTJOcDhmZjVEeXJxU0I0RVlwWlN0VElnRzNHZFkyQ3ExMVV6T3FuZWRNMThYY1MtZjJMY0ZTNW4xZTJzZFBKR3drRElqd0hnQWEya1hyTXd3bWVVeVBKZHgtdEpUbXY0T3I3eXhCWnpjSDRrUS0weUR2MEUzZTJDOTB1cnR3?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6104,8 +6114,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 51,
-   "kept": 32
+   "read": 52,
+   "kept": 33
   },
   {
    "name": "Google News IT",
@@ -6127,7 +6137,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
