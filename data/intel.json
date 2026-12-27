@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-12-27T17:15:31.027Z",
+ "generatedAt": "2026-12-27T17:56:32.352Z",
  "items": [
+  {
+   "id": "0f4fc8af118c",
+   "title": "‘Jumanji’ Devours Second-Best Franchise Opening With $56M as ‘Doomsday’ Hits $1.5B Globally",
+   "summary": "'Jumanji: Open World' took second place behind 'Avengers: Doomsday,' which scored $118 million domestically for the Christmas frame and helped Disney become this year's first studio to reach $6 billion.",
+   "published": "2026-12-27T17:47:17.000Z",
+   "updated": "2026-12-27T17:47:17.000Z",
+   "firstSeen": "2026-12-27T17:56:32.352Z",
+   "source": "The Hollywood Reporter",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/"
+    }
+   ],
+   "_k": [
+    "0f4fc8af118c"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "The Hollywood Reporter",
+     "domain": "hollywoodreporter.com",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "639ac63be851",
+   "title": "Infinity War Broke The MCU's Avengers Movies, And Phase 7 Might Not Be Able To Fix Them",
+   "summary": "Avengers: Infinity War irrevocably changed the MCU, and Avengers: Doomsday's problems are in part because of that, but can Marvel fix it in Phase 7?",
+   "published": "2026-12-27T17:45:18.000Z",
+   "updated": "2026-12-27T17:45:18.000Z",
+   "firstSeen": "2026-12-27T17:56:32.352Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-infinity-war-changed-broke-mcu-doomsday-phase-7/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-infinity-war-changed-broke-mcu-doomsday-phase-7/"
+    }
+   ],
+   "_k": [
+    "639ac63be851"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-infinity-war-changed-broke-mcu-doomsday-phase-7/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "98af4d8f986b",
    "title": "Avengers: Doomsday domina il Natale USA",
@@ -82,23 +160,28 @@
   {
    "id": "3e6dddab5927",
    "title": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
-   "summary": "Disney’s Marvel sequel “Avengers: Doomsday” dominated at the box office over the Christmas stretch with $118 million from 4,020 North American theaters. The comic book epic, along with a smattering of new releases — such as Sony’s action-comedy “Jumanji: Open World,” the Focus Fe",
-   "published": "2026-12-27T16:26:13.000Z",
+   "summary": "",
+   "published": "2026-12-27T16:26:00.000Z",
    "updated": "2026-12-27T16:26:13.000Z",
    "firstSeen": "2026-12-27T16:40:18.452Z",
    "source": "Variety",
-   "link": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZGdrYTZLMzhPSGtHZ3hjOV9URTVQSVJ3dlNCcllWYXI3QWJlVUFIZDhYSkc5X3RKclYyRUJQeTFxNURoZWNpOUZmR2gtR1B3NlF4eGlhQmxwTE5paUZ1U05CWTNQUElBaWg3OXJnZXlQNkNjaVBLNkdTbDNrbkZVVHNEZFY5NncybzhxYUc0WElRZ1BIQVdFT05oMVJQa1N0V0ZxUFpRdTR6aDMyLXVOMkhHTVlWU01hdGFfUTB6aDU5Mzg?oc=5",
    "label": "RUMOR",
    "score": 56,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "Variety",
      "link": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/"
+    },
+    {
+     "name": "Variety",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZGdrYTZLMzhPSGtHZ3hjOV9URTVQSVJ3dlNCcllWYXI3QWJlVUFIZDhYSkc5X3RKclYyRUJQeTFxNURoZWNpOUZmR2gtR1B3NlF4eGlhQmxwTE5paUZ1U05CWTNQUElBaWg3OXJnZXlQNkNjaVBLNkdTbDNrbkZVVHNEZFY5NncybzhxYUc0WElRZ1BIQVdFT05oMVJQa1N0V0ZxUFpRdTR6aDMyLXVOMkhHTVlWU01hdGFfUTB6aDU5Mzg?oc=5"
     }
    ],
    "_k": [
-    "3e6dddab5927"
+    "3e6dddab5927",
+    "1b8d141e5830"
    ],
    "_t": 80,
    "_f": {
@@ -114,6 +197,12 @@
      "name": "Variety",
      "domain": "variety.com",
      "link": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/",
+     "tier": 80
+    },
+    {
+     "name": "Variety",
+     "domain": "variety.com",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZGdrYTZLMzhPSGtHZ3hjOV9URTVQSVJ3dlNCcllWYXI3QWJlVUFIZDhYSkc5X3RKclYyRUJQeTFxNURoZWNpOUZmR2gtR1B3NlF4eGlhQmxwTE5paUZ1U05CWTNQUElBaWg3OXJnZXlQNkNjaVBLNkdTbDNrbkZVVHNEZFY5NncybzhxYUc0WElRZ1BIQVdFT05oMVJQa1N0V0ZxUFpRdTR6aDMyLXVOMkhHTVlWU01hdGFfUTB6aDU5Mzg?oc=5",
      "tier": 80
     }
    ]
@@ -5997,95 +6086,6 @@
      "tier": 55
     }
    ]
-  },
-  {
-   "id": "1609229df89a",
-   "title": "‘Avengers: Doomsday’ breaks box office records despite terrible reviews",
-   "summary": "",
-   "published": "2026-12-21T08:23:54.000Z",
-   "updated": "2026-12-23T19:00:49.000Z",
-   "firstSeen": "2026-12-24T08:15:20.366Z",
-   "source": "Euronews.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWWpaY2JQM3kwNFI2akJkb1NoalppVERvam5GMWNVSWMzbHk4STdhQ202bmRrUGVyeWNQdnJzNm9sRXEzNnNwcE1RTXl0ZFlCTUdpRFVnaXZqOFRoaUlTOHNSYWN6aUVSU1YzY29SVER3MHZMT3hCWHE3VzNaQk9mbFp5VEZEajlBREI2WWNKS2dQZEc4S2hNckZSMC1fVFZVQkpFLVh5aw?oc=5",
-   "label": "RUMOR",
-   "score": 45,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "The Outside Scoop | Scott Mendelson",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcGMxdUNkUzY5TE9wcXllWEFRTGRqdWd3cEJwR2ViSlZSZk9MNkZqNXhrb1gySTNMY3FSWXhLdEhLX1Y2NzlfRWtvcVBXc21HNlUwR01obGx3RjBYVkZLM1RXQ2Z5bnRwdUJMYXVVVVlvWV9QcWJmaVE4N3JISkxIUHVLb3UtTjNVWVNvVk1kRDdjR3pmM21J?oc=5"
-    },
-    {
-     "name": "Euronews.com",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWWpaY2JQM3kwNFI2akJkb1NoalppVERvam5GMWNVSWMzbHk4STdhQ202bmRrUGVyeWNQdnJzNm9sRXEzNnNwcE1RTXl0ZFlCTUdpRFVnaXZqOFRoaUlTOHNSYWN6aUVSU1YzY29SVER3MHZMT3hCWHE3VzNaQk9mbFp5VEZEajlBREI2WWNKS2dQZEc4S2hNckZSMC1fVFZVQkpFLVh5aw?oc=5"
-    }
-   ],
-   "_k": [
-    "1609229df89a",
-    "cb09a930c20a"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "The Outside Scoop | Scott Mendelson",
-     "domain": "scottmendelson.substack.com",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcGMxdUNkUzY5TE9wcXllWEFRTGRqdWd3cEJwR2ViSlZSZk9MNkZqNXhrb1gySTNMY3FSWXhLdEhLX1Y2NzlfRWtvcVBXc21HNlUwR01obGx3RjBYVkZLM1RXQ2Z5bnRwdUJMYXVVVVlvWV9QcWJmaVE4N3JISkxIUHVLb3UtTjNVWVNvVk1kRDdjR3pmM21J?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Euronews.com",
-     "domain": "euronews.com",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWWpaY2JQM3kwNFI2akJkb1NoalppVERvam5GMWNVSWMzbHk4STdhQ202bmRrUGVyeWNQdnJzNm9sRXEzNnNwcE1RTXl0ZFlCTUdpRFVnaXZqOFRoaUlTOHNSYWN6aUVSU1YzY29SVER3MHZMT3hCWHE3VzNaQk9mbFp5VEZEajlBREI2WWNKS2dQZEc4S2hNckZSMC1fVFZVQkpFLVh5aw?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "1a6b36fc16e0",
-   "title": "Russo Brothers Officially Address a Possible Avengers: Doomsday Director’s Cut",
-   "summary": "",
-   "published": "2026-12-23T14:11:23.000Z",
-   "updated": "2026-12-23T19:00:12.000Z",
-   "firstSeen": "2026-12-23T15:30:57.168Z",
-   "source": "Comic Book Resources",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd0ZLR3cxTzBPcHBqMkQzTDZVREE3UGRST3JZTmV4YTVhaWFPeFVVaGFOcHN0MHdOdU5DXzU4ZFExTmZTSm5PclRSeXBzOVJHQXdKR3JmZnF3TEFaUk44VjlnV09KaGpuMG05aUEzN0UxWnM4OTRvSjhIeWFwSFZFTXZIX0RqTk9UOTMwOFZpWEs0V2hlTW16V0Judw?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Comic Book Resources",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd0ZLR3cxTzBPcHBqMkQzTDZVREE3UGRST3JZTmV4YTVhaWFPeFVVaGFOcHN0MHdOdU5DXzU4ZFExTmZTSm5PclRSeXBzOVJHQXdKR3JmZnF3TEFaUk44VjlnV09KaGpuMG05aUEzN0UxWnM4OTRvSjhIeWFwSFZFTXZIX0RqTk9UOTMwOFZpWEs0V2hlTW16V0Judw?oc=5"
-    }
-   ],
-   "_k": [
-    "1a6b36fc16e0"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Comic Book Resources",
-     "domain": "cbr.com",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd0ZLR3cxTzBPcHBqMkQzTDZVREE3UGRST3JZTmV4YTVhaWFPeFVVaGFOcHN0MHdOdU5DXzU4ZFExTmZTSm5PclRSeXBzOVJHQXdKR3JmZnF3TEFaUk44VjlnV09KaGpuMG05aUEzN0UxWnM4OTRvSjhIeWFwSFZFTXZIX0RqTk9UOTMwOFZpWEs0V2hlTW16V0Judw?oc=5",
-     "tier": 55
-    }
-   ]
   }
  ],
  "status": [
@@ -6115,8 +6115,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 50,
-   "kept": 31
+   "read": 49,
+   "kept": 30
   },
   {
    "name": "Google News IT",
@@ -6138,13 +6138,13 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Variety",
