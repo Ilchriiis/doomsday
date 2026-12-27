@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-12-27T21:58:24.898Z",
+ "generatedAt": "2026-12-27T22:40:18.974Z",
  "items": [
+  {
+   "id": "fe1339d458de",
+   "title": "Avengers: Doomsday ha incassato oltre 1,5 miliardi di dollari",
+   "summary": "",
+   "published": "2026-12-27T22:33:50.000Z",
+   "updated": "2026-12-27T22:33:50.000Z",
+   "firstSeen": "2026-12-27T22:40:18.974Z",
+   "source": "Multiplayer.it",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObHpyVGlqd0pPMEw1YVBMSDJlUVRhOEd1ZmNrRi1Ja1ZJY0RhcmhUcWhCQlVQZG44dTlBQUd3N1FvZUxYaFlHZXBYbDNQaEREVmxvZ25UdjQ0ZjRhaEZCaEJkX2NxVlNBTEU3MHUyZVg5LWhsNGh3R0N2YVkycFZkN2YzZnpQN0hneFBpc3dBakdDTk5DZWQzQk1IMA?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Multiplayer.it",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObHpyVGlqd0pPMEw1YVBMSDJlUVRhOEd1ZmNrRi1Ja1ZJY0RhcmhUcWhCQlVQZG44dTlBQUd3N1FvZUxYaFlHZXBYbDNQaEREVmxvZ25UdjQ0ZjRhaEZCaEJkX2NxVlNBTEU3MHUyZVg5LWhsNGh3R0N2YVkycFZkN2YzZnpQN0hneFBpc3dBakdDTk5DZWQzQk1IMA?oc=5"
+    }
+   ],
+   "_k": [
+    "fe1339d458de"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Multiplayer.it",
+     "domain": "multiplayer.it",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObHpyVGlqd0pPMEw1YVBMSDJlUVRhOEd1ZmNrRi1Ja1ZJY0RhcmhUcWhCQlVQZG44dTlBQUd3N1FvZUxYaFlHZXBYbDNQaEREVmxvZ25UdjQ0ZjRhaEZCaEJkX2NxVlNBTEU3MHUyZVg5LWhsNGh3R0N2YVkycFZkN2YzZnpQN0hneFBpc3dBakdDTk5DZWQzQk1IMA?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "a9084226eb59",
+   "title": "'Avengers: Doomsday' second weekend box office – How did it hold up?",
+   "summary": "",
+   "published": "2026-12-27T21:20:00.000Z",
+   "updated": "2026-12-27T21:20:00.000Z",
+   "firstSeen": "2026-12-27T22:40:18.974Z",
+   "source": "USA Today",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdFFrSzUzZWc2ejlYOUZrd0Y2RzI4ZEFsLXkzQVROWmlrVHBrS3c0ajd6UnE5V3lRaEJLRDB3aEhLaHZ1NUc3SjkxazJOQTEtV2JhNVZLeXZnTF96MHktOWlrRERVR1M2X1BRQzRXQ1dwbmR2OHZ4UWpqZ214eW9jbVB1ZTJ3VWdsbGp2UDBHSEUzd1REZkhjTEJLLXBnU1ZGMWE3SUJfcDhIeG1HRDZIeS1QMElGQ2MtdzlR?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "USA Today",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdFFrSzUzZWc2ejlYOUZrd0Y2RzI4ZEFsLXkzQVROWmlrVHBrS3c0ajd6UnE5V3lRaEJLRDB3aEhLaHZ1NUc3SjkxazJOQTEtV2JhNVZLeXZnTF96MHktOWlrRERVR1M2X1BRQzRXQ1dwbmR2OHZ4UWpqZ214eW9jbVB1ZTJ3VWdsbGp2UDBHSEUzd1REZkhjTEJLLXBnU1ZGMWE3SUJfcDhIeG1HRDZIeS1QMElGQ2MtdzlR?oc=5"
+    }
+   ],
+   "_k": [
+    "a9084226eb59"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "USA Today",
+     "domain": "usatoday.com",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdFFrSzUzZWc2ejlYOUZrd0Y2RzI4ZEFsLXkzQVROWmlrVHBrS3c0ajd6UnE5V3lRaEJLRDB3aEhLaHZ1NUc3SjkxazJOQTEtV2JhNVZLeXZnTF96MHktOWlrRERVR1M2X1BRQzRXQ1dwbmR2OHZ4UWpqZ214eW9jbVB1ZTJ3VWdsbGp2UDBHSEUzd1REZkhjTEJLLXBnU1ZGMWE3SUJfcDhIeG1HRDZIeS1QMElGQ2MtdzlR?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "d7bbdbd92d7e",
    "title": "Disney Becomes First Studio In 2026 To Cross $6 Billion At Global Box Office",
@@ -48,6 +126,45 @@
      "domain": "hollywoodreporter.com",
      "link": "https://www.hollywoodreporter.com/movies/movie-news/disney-grosses-6-billion-2026-global-box-office-doomsday-1236786123/",
      "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "62bddefe3fc8",
+   "title": "Box office USA: «Avengers: Doomsday» ancora in vetta nonostante il crollo del pubblico – Notizie",
+   "summary": "",
+   "published": "2026-12-27T20:03:00.000Z",
+   "updated": "2026-12-27T20:03:00.000Z",
+   "firstSeen": "2026-12-27T22:40:18.974Z",
+   "source": "OutNow",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeGxTUUtmTWw0a1BMcHB4cmlxQTNEeDdvWEg2YW1TajBHMlUxNHc1R1F0Zk42d3E1VExoY2s1VFlidjlvZ0tmVDZIRnFEaVVtSFRKdm1BMXVRYW1nd1dBbGRQR0tjZU13STF2NzhteEtTNmVLQlR0bzBsazRjTXFNaUxKRFRidHRfdGVjMGxxQ1RPcWg3TjcxWHRlc3NOekJWcnhDbU1hVkFac2M2U21qZ09zOWJadGU5WndhNldhcw?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "OutNow",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeGxTUUtmTWw0a1BMcHB4cmlxQTNEeDdvWEg2YW1TajBHMlUxNHc1R1F0Zk42d3E1VExoY2s1VFlidjlvZ0tmVDZIRnFEaVVtSFRKdm1BMXVRYW1nd1dBbGRQR0tjZU13STF2NzhteEtTNmVLQlR0bzBsazRjTXFNaUxKRFRidHRfdGVjMGxxQ1RPcWg3TjcxWHRlc3NOekJWcnhDbU1hVkFac2M2U21qZ09zOWJadGU5WndhNldhcw?oc=5"
+    }
+   ],
+   "_k": [
+    "62bddefe3fc8"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "OutNow",
+     "domain": "outnow.ch",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeGxTUUtmTWw0a1BMcHB4cmlxQTNEeDdvWEg2YW1TajBHMlUxNHc1R1F0Zk42d3E1VExoY2s1VFlidjlvZ0tmVDZIRnFEaVVtSFRKdm1BMXVRYW1nd1dBbGRQR0tjZU13STF2NzhteEtTNmVLQlR0bzBsazRjTXFNaUxKRFRidHRfdGVjMGxxQ1RPcWg3TjcxWHRlc3NOekJWcnhDbU1hVkFac2M2U21qZ09zOWJadGU5WndhNldhcw?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -159,7 +276,8 @@
     }
    ],
    "_k": [
-    "4122bd8b609d"
+    "4122bd8b609d",
+    "67531308bf20"
    ],
    "_t": 50,
    "_f": {
@@ -5990,123 +6108,6 @@
      "tier": 80
     }
    ]
-  },
-  {
-   "id": "0af92420173c",
-   "title": "Why [SPOILER]’s Spider-Man was chosen for that sequence in ‘Avengers: Doomsday’",
-   "summary": "",
-   "published": "2026-12-23T20:30:00.000Z",
-   "updated": "2026-12-23T20:30:00.000Z",
-   "firstSeen": "2026-12-23T22:05:55.027Z",
-   "source": "Entertainment Weekly",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96aE5jSUVwbi1ZWjBLbFJicjhaUVdQYzNleFdDOGJWQ1dBR2t6NjYxNmM5QnpFS1hWOUJueDVUeUFBUGkxamZqWjdiblVwRTRGTmhFWThHNF8xSnNjeTRCQ2pIVTVwZVp0STRiVThiN2hYeGt4NS1UN09GMA?oc=5",
-   "label": "LEAK",
-   "score": 31,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Entertainment Weekly",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96aE5jSUVwbi1ZWjBLbFJicjhaUVdQYzNleFdDOGJWQ1dBR2t6NjYxNmM5QnpFS1hWOUJueDVUeUFBUGkxamZqWjdiblVwRTRGTmhFWThHNF8xSnNjeTRCQ2pIVTVwZVp0STRiVThiN2hYeGt4NS1UN09GMA?oc=5"
-    }
-   ],
-   "_k": [
-    "0af92420173c"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": true,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Entertainment Weekly",
-     "domain": "ew.com",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96aE5jSUVwbi1ZWjBLbFJicjhaUVdQYzNleFdDOGJWQ1dBR2t6NjYxNmM5QnpFS1hWOUJueDVUeUFBUGkxamZqWjdiblVwRTRGTmhFWThHNF8xSnNjeTRCQ2pIVTVwZVp0STRiVThiN2hYeGt4NS1UN09GMA?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "c8662b6d3a27",
-   "title": "Joe and Anthony Russo address if there will be an extended cut of ‘Avengers: Doomsday’",
-   "summary": "",
-   "published": "2026-12-23T20:28:36.000Z",
-   "updated": "2026-12-23T20:28:36.000Z",
-   "firstSeen": "2026-12-26T10:38:16.786Z",
-   "source": "Entertainment Weekly",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRGkwX21iS1BtYzVaeEhVRV9jUDgxdEdxa2hvNURtZ3FBZXB5OXQtQlRfQXBVYXA3Y1BiZk9jSF83UjNKdG9PNTBwMWY3dkxSblg5cEQ3SmVBV1MxQXJJbnRUWDlFdkotVEsybWppNUl2OE11RXdvT2c0blQtUWFjUHFPVUhmNnZPZ3Rfcg?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Entertainment Weekly",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRGkwX21iS1BtYzVaeEhVRV9jUDgxdEdxa2hvNURtZ3FBZXB5OXQtQlRfQXBVYXA3Y1BiZk9jSF83UjNKdG9PNTBwMWY3dkxSblg5cEQ3SmVBV1MxQXJJbnRUWDlFdkotVEsybWppNUl2OE11RXdvT2c0blQtUWFjUHFPVUhmNnZPZ3Rfcg?oc=5"
-    }
-   ],
-   "_k": [
-    "c8662b6d3a27"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Entertainment Weekly",
-     "domain": "ew.com",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRGkwX21iS1BtYzVaeEhVRV9jUDgxdEdxa2hvNURtZ3FBZXB5OXQtQlRfQXBVYXA3Y1BiZk9jSF83UjNKdG9PNTBwMWY3dkxSblg5cEQ3SmVBV1MxQXJJbnRUWDlFdkotVEsybWppNUl2OE11RXdvT2c0blQtUWFjUHFPVUhmNnZPZ3Rfcg?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "961091af0dbe",
-   "title": "Avengers: Doomsday, e se i piloti di F1 fossero Marvel? - F1-News.eu",
-   "summary": "",
-   "published": "2026-12-23T20:20:00.000Z",
-   "updated": "2026-12-23T20:20:00.000Z",
-   "firstSeen": "2026-12-26T16:16:50.156Z",
-   "source": "F1-News.eu",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTzV5bHdWa0ZqNERJa0lMZXRhWTRJU1VTSXNkTUZzTW8zQ1hvTko1cXczYUsyWUZyTGNpY3dVd2hKQWtsWkJOTEtyYWJMNUdFSEExYzBYZjdJc0dBNzlnRTB2UHZQY2Q3cWhCbklpQzBhakpRZWZiak1adFZ5dkhvTk1QZmNWOHVDU09jTGF6S1JDX0d0a0xXeQ?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "F1-News.eu",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTzV5bHdWa0ZqNERJa0lMZXRhWTRJU1VTSXNkTUZzTW8zQ1hvTko1cXczYUsyWUZyTGNpY3dVd2hKQWtsWkJOTEtyYWJMNUdFSEExYzBYZjdJc0dBNzlnRTB2UHZQY2Q3cWhCbklpQzBhakpRZWZiak1adFZ5dkhvTk1QZmNWOHVDU09jTGF6S1JDX0d0a0xXeQ?oc=5"
-    }
-   ],
-   "_k": [
-    "961091af0dbe"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "F1-News.eu",
-     "domain": "f1-news.eu",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTzV5bHdWa0ZqNERJa0lMZXRhWTRJU1VTSXNkTUZzTW8zQ1hvTko1cXczYUsyWUZyTGNpY3dVd2hKQWtsWkJOTEtyYWJMNUdFSEExYzBYZjdJc0dBNzlnRTB2UHZQY2Q3cWhCbklpQzBhakpRZWZiak1adFZ5dkhvTk1QZmNWOHVDU09jTGF6S1JDX0d0a0xXeQ?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6136,8 +6137,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 51,
-   "kept": 29
+   "read": 48,
+   "kept": 30
   },
   {
    "name": "Google News IT",
@@ -6148,12 +6149,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
