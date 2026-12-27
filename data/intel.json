@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T19:25:45.663Z",
+ "generatedAt": "2026-12-27T20:00:46.717Z",
  "items": [
   {
    "id": "b0852f3fa84b",
@@ -12,15 +12,20 @@
    "link": "https://screenrant.com/avengers-doomsday-box-office-week-2-global-result/",
    "label": "RUMOR",
    "score": 42,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "ScreenRant",
      "link": "https://screenrant.com/avengers-doomsday-box-office-week-2-global-result/"
+    },
+    {
+     "name": "ScreenRant",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vcExLTVJFc2xVZzVDRVlOWmRWX0lfVmpTMTl3bl92WUtHSWZfQ0VvMVk2bDNBVExjajJvUk5uZU5fNlFCV25TYksyTU4zTXRPWVRHeXhhQmpoLUs1SndIOTUxUl90WWNRbF8yaHNuV3JwMGdfUmRkZEcwQmRzdw?oc=5"
     }
    ],
    "_k": [
-    "b0852f3fa84b"
+    "b0852f3fa84b",
+    "e871687d2d3f"
    ],
    "_t": 60,
    "_f": {
@@ -36,6 +41,12 @@
      "name": "ScreenRant",
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-doomsday-box-office-week-2-global-result/",
+     "tier": 60
+    },
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vcExLTVJFc2xVZzVDRVlOWmRWX0lfVmpTMTl3bl92WUtHSWZfQ0VvMVk2bDNBVExjajJvUk5uZU5fNlFCV25TYksyTU4zTXRPWVRHeXhhQmpoLUs1SndIOTUxUl90WWNRbF8yaHNuV3JwMGdfUmRkZEcwQmRzdw?oc=5",
      "tier": 60
     }
    ]
@@ -6137,7 +6148,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
