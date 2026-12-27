@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T23:55:39.281Z",
+ "generatedAt": "2026-12-27T03:52:21.651Z",
  "items": [
   {
    "id": "231ca6c98dea",
@@ -819,6 +819,45 @@
      "name": "Polygon.com",
      "domain": "polygon.com",
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMnhBd3BibzJrbHdOM1I1UENTWmhjdEVPV3FlOUFhVUZGQWphcm96b1RXREdMeUE3d1hTME1rNDc1YlkyVHhJSDNjVlR4Rjlpc1E1V1dnekZJN2gwbXNKendOQlI5anRsV0wzck5oN3R4UHNFQV9sS3ROUkZabS1WbGxTRQ?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "2432ccd98f76",
+   "title": "Avengers: Doomsday, il significato della torta di Ant-Man e la ricetta per prepararla",
+   "summary": "",
+   "published": "2026-12-26T10:39:02.000Z",
+   "updated": "2026-12-26T10:39:02.000Z",
+   "firstSeen": "2026-12-27T03:52:21.651Z",
+   "source": "MangaForever.net",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtTVpkaTNibHRRRVJZdEhKRmk4Z2VDN3A4bGc4d19taEdyZV9fUjJaVXB0WEdoZ1RPLUlMSjhTMzZFWW9JenNYU0s2TlBtOUhDS3pVN2F2NjhwaFJGV3ZONy1WUzg1RXo4Y0pfU2RB?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "MangaForever.net",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtTVpkaTNibHRRRVJZdEhKRmk4Z2VDN3A4bGc4d19taEdyZV9fUjJaVXB0WEdoZ1RPLUlMSjhTMzZFWW9JenNYU0s2TlBtOUhDS3pVN2F2NjhwaFJGV3ZONy1WUzg1RXo4Y0pfU2RB?oc=5"
+    }
+   ],
+   "_k": [
+    "2432ccd98f76"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "MangaForever.net",
+     "domain": "mangaforever.net",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtTVpkaTNibHRRRVJZdEhKRmk4Z2VDN3A4bGc4d19taEdyZV9fUjJaVXB0WEdoZ1RPLUlMSjhTMzZFWW9JenNYU0s2TlBtOUhDS3pVN2F2NjhwaFJGV3ZONy1WUzg1RXo4Y0pfU2RB?oc=5",
      "tier": 50
     }
    ]
@@ -6059,45 +6098,6 @@
      "tier": 60
     }
    ]
-  },
-  {
-   "id": "03d9ae004882",
-   "title": "'Avengers: Doomsday' Directors Reveal Why Only One Legacy Spider-Man Made the Cut",
-   "summary": "The Russo brothers explain why they wanted one Spider-Man to appear in Avengers: Doomsday, and reveal how they settled on who it would be.",
-   "published": "2026-12-23T15:36:40.000Z",
-   "updated": "2026-12-23T15:36:40.000Z",
-   "firstSeen": "2026-12-23T16:30:41.485Z",
-   "source": "Collider",
-   "link": "https://collider.com/avengers-doomsday-tobey-maguire-spider-man-wolverine-hugh-jackman-fight/",
-   "label": "RUMOR",
-   "score": 46,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/avengers-doomsday-tobey-maguire-spider-man-wolverine-hugh-jackman-fight/"
-    }
-   ],
-   "_k": [
-    "03d9ae004882"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/avengers-doomsday-tobey-maguire-spider-man-wolverine-hugh-jackman-fight/",
-     "tier": 65
-    }
-   ]
   }
  ],
  "status": [
@@ -6116,19 +6116,19 @@
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 94
+   "kept": 93
   },
   {
    "name": "Google News EN leak",
    "ok": true,
    "read": 50,
-   "kept": 33
+   "kept": 32
   },
   {
    "name": "Google News IT",
@@ -6139,24 +6139,24 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Variety",
