@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T21:16:10.215Z",
+ "generatedAt": "2026-12-27T21:58:24.898Z",
  "items": [
   {
    "id": "d7bbdbd92d7e",
@@ -48,6 +48,45 @@
      "domain": "hollywoodreporter.com",
      "link": "https://www.hollywoodreporter.com/movies/movie-news/disney-grosses-6-billion-2026-global-box-office-doomsday-1236786123/",
      "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "cd651364611e",
+   "title": "Avengers: Doomsday Summary, Trailer, Cast, Where to Watch and More",
+   "summary": "",
+   "published": "2026-12-27T01:47:16.000Z",
+   "updated": "2026-12-27T18:42:28.000Z",
+   "firstSeen": "2026-12-27T11:24:05.408Z",
+   "source": "ScreenRant",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZ3hpT3pnOUp2VE5KUFlUcWZHUjBGcE5WZm9OYUVtMTA2bWJhdEk3N0NpQU45RVZHVjFGb3phWmxTNzBNdU15NDhKR2VwX3pJb2U3c0R3?oc=5",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZ3hpT3pnOUp2VE5KUFlUcWZHUjBGcE5WZm9OYUVtMTA2bWJhdEk3N0NpQU45RVZHVjFGb3phWmxTNzBNdU15NDhKR2VwX3pJb2U3c0R3?oc=5"
+    }
+   ],
+   "_k": [
+    "cd651364611e"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZ3hpT3pnOUp2VE5KUFlUcWZHUjBGcE5WZm9OYUVtMTA2bWJhdEk3N0NpQU45RVZHVjFGb3phWmxTNzBNdU15NDhKR2VwX3pJb2U3c0R3?oc=5",
+     "tier": 60
     }
    ]
   },
@@ -176,6 +215,45 @@
      "domain": "deadline.com",
      "link": "https://deadline.com/2026/12/box-office-global-doomsday-dune-3-jumanji-1237259034/",
      "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "285466750cc5",
+   "title": "‘Avengers: Doomsday’ Rakes In $118 Million At Box Office In Massive Christmas Weekend",
+   "summary": "",
+   "published": "2026-12-27T18:21:43.000Z",
+   "updated": "2026-12-27T18:21:43.000Z",
+   "firstSeen": "2026-12-27T21:58:24.898Z",
+   "source": "Forbes",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS0NyWGhYTV9oTS1ZMmZQeHVYR19BRDl3eUs0X2N1U085NXFqRldXQTdkSzZiUFNYMWw3cy0yNy1RYTFkZElGLWFEOXJWdW5IcmJ2S2w5MlFjVDRiRHQ3d2pBMjlwS3pmSHk4VUY2aEtTRWN6WWVfUkhZVG5LclUyQVFwa01oZXk3ZUxMWTFxUUQ4X3ZSa1ZKUDJ5WGhWTmtudThQTUlKTm01cVRoLV9QRTl2RjB0NjFMb2R5QlBCZ2tUWFk1bGVHZlNXMV9sSFRZOV9pTjh3?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Forbes",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS0NyWGhYTV9oTS1ZMmZQeHVYR19BRDl3eUs0X2N1U085NXFqRldXQTdkSzZiUFNYMWw3cy0yNy1RYTFkZElGLWFEOXJWdW5IcmJ2S2w5MlFjVDRiRHQ3d2pBMjlwS3pmSHk4VUY2aEtTRWN6WWVfUkhZVG5LclUyQVFwa01oZXk3ZUxMWTFxUUQ4X3ZSa1ZKUDJ5WGhWTmtudThQTUlKTm01cVRoLV9QRTl2RjB0NjFMb2R5QlBCZ2tUWFk1bGVHZlNXMV9sSFRZOV9pTjh3?oc=5"
+    }
+   ],
+   "_k": [
+    "285466750cc5"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Forbes",
+     "domain": "forbes.com",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS0NyWGhYTV9oTS1ZMmZQeHVYR19BRDl3eUs0X2N1U085NXFqRldXQTdkSzZiUFNYMWw3cy0yNy1RYTFkZElGLWFEOXJWdW5IcmJ2S2w5MlFjVDRiRHQ3d2pBMjlwS3pmSHk4VUY2aEtTRWN6WWVfUkhZVG5LclUyQVFwa01oZXk3ZUxMWTFxUUQ4X3ZSa1ZKUDJ5WGhWTmtudThQTUlKTm01cVRoLV9QRTl2RjB0NjFMb2R5QlBCZ2tUWFk1bGVHZlNXMV9sSFRZOV9pTjh3?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -695,45 +773,6 @@
      "name": "ScreenRant",
      "domain": "screenrant.com",
      "link": "https://screenrant.com/robert-downey-jr-russo-brothers-sam-raimi-christmas-carol-movie-shannon-swift-explained/",
-     "tier": 60
-    }
-   ]
-  },
-  {
-   "id": "cd651364611e",
-   "title": "Avengers: Doomsday Summary, Trailer, Cast, Where to Watch and More",
-   "summary": "",
-   "published": "2026-12-27T01:47:16.000Z",
-   "updated": "2026-12-27T11:16:07.000Z",
-   "firstSeen": "2026-12-27T11:24:05.408Z",
-   "source": "ScreenRant",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZ3hpT3pnOUp2VE5KUFlUcWZHUjBGcE5WZm9OYUVtMTA2bWJhdEk3N0NpQU45RVZHVjFGb3phWmxTNzBNdU15NDhKR2VwX3pJb2U3c0R3?oc=5",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZ3hpT3pnOUp2VE5KUFlUcWZHUjBGcE5WZm9OYUVtMTA2bWJhdEk3N0NpQU45RVZHVjFGb3phWmxTNzBNdU15NDhKR2VwX3pJb2U3c0R3?oc=5"
-    }
-   ],
-   "_k": [
-    "cd651364611e"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZ3hpT3pnOUp2VE5KUFlUcWZHUjBGcE5WZm9OYUVtMTA2bWJhdEk3N0NpQU45RVZHVjFGb3phWmxTNzBNdU15NDhKR2VwX3pJb2U3c0R3?oc=5",
      "tier": 60
     }
    ]
@@ -6068,45 +6107,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "5d23096a99dc",
-   "title": "In Italia AVENGERS: DOOMSDAY supera 2 milioni di presenze",
-   "summary": "",
-   "published": "2026-12-23T19:45:00.000Z",
-   "updated": "2026-12-23T19:45:00.000Z",
-   "firstSeen": "2026-12-24T02:04:58.460Z",
-   "source": "Sugarpulp",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkYkkzc3Y1dzJ3OVdaaDZuLUpXSzhZc0lUWTNqRlFxTDhCVWNsU3ZHY2hZa0QtOXFFQjF0eWtuVHNpZW1RbWQ1Q2k3QTliZXFTLUxGWHFnTklELTdWcS1oQ2V3RzB3OG1vYTRUUTd1NDFzR3UzU1hIa2xzWUxZQQ?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Sugarpulp",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkYkkzc3Y1dzJ3OVdaaDZuLUpXSzhZc0lUWTNqRlFxTDhCVWNsU3ZHY2hZa0QtOXFFQjF0eWtuVHNpZW1RbWQ1Q2k3QTliZXFTLUxGWHFnTklELTdWcS1oQ2V3RzB3OG1vYTRUUTd1NDFzR3UzU1hIa2xzWUxZQQ?oc=5"
-    }
-   ],
-   "_k": [
-    "5d23096a99dc"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Sugarpulp",
-     "domain": "sugarpulp.it",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkYkkzc3Y1dzJ3OVdaaDZuLUpXSzhZc0lUWTNqRlFxTDhCVWNsU3ZHY2hZa0QtOXFFQjF0eWtuVHNpZW1RbWQ1Q2k3QTliZXFTLUxGWHFnTklELTdWcS1oQ2V3RzB3OG1vYTRUUTd1NDFzR3UzU1hIa2xzWUxZQQ?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6136,23 +6136,24 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 47,
+   "read": 51,
    "kept": 29
   },
   {
    "name": "Google News IT",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "read": 100,
+   "kept": 97
   },
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "ScreenRant",
