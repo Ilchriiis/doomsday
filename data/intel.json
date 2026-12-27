@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-12-27T17:56:32.352Z",
+ "generatedAt": "2026-12-27T18:45:23.011Z",
  "items": [
+  {
+   "id": "b0852f3fa84b",
+   "title": "Avengers: Doomsday Breaks Into MCU’s Box Office Top 5 In Just 12 Days",
+   "summary": "The new Marvel Cinematic Universe movie Avengers: Doomsday takes less than two weeks to become one of the franchise's five highest-grossing titles.",
+   "published": "2026-12-27T18:42:07.000Z",
+   "updated": "2026-12-27T18:42:07.000Z",
+   "firstSeen": "2026-12-27T18:45:23.011Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-box-office-week-2-global-result/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-box-office-week-2-global-result/"
+    }
+   ],
+   "_k": [
+    "b0852f3fa84b"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-box-office-week-2-global-result/",
+     "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "c2bee9b7877c",
+   "title": "‘Doomsday’ Rises To $1.5B; ‘Dune 3’ Worms Way To Near $400M; ‘Jumanji: Open World’ $114M Bow – Global Box Office",
+   "summary": "The onscreen mash-up between the X-Men, Fantastic Four, Avengers and Thunderbolts –we’re talkin’ Avengers: Doomsday— continues to pay dividends to Disney as the Russo brothers directed MCU title has soared to $1.54B in its first 12 days; making it the No. 3 release currently of 2",
+   "published": "2026-12-27T18:36:41.000Z",
+   "updated": "2026-12-27T18:36:41.000Z",
+   "firstSeen": "2026-12-27T18:45:23.011Z",
+   "source": "Deadline",
+   "link": "https://deadline.com/2026/12/box-office-global-doomsday-dune-3-jumanji-1237259034/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Deadline",
+     "link": "https://deadline.com/2026/12/box-office-global-doomsday-dune-3-jumanji-1237259034/"
+    }
+   ],
+   "_k": [
+    "c2bee9b7877c"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://deadline.com/2026/12/box-office-global-doomsday-dune-3-jumanji-1237259034/",
+     "tier": 80
+    }
+   ]
+  },
   {
    "id": "0f4fc8af118c",
    "title": "‘Jumanji’ Devours Second-Best Franchise Opening With $56M as ‘Doomsday’ Hits $1.5B Globally",
@@ -6007,85 +6085,6 @@
      "tier": 60
     }
    ]
-  },
-  {
-   "id": "c1a82da468cf",
-   "title": "These Big Marvel Stars Were Left Out of ‘Avengers: Doomsday’",
-   "summary": "",
-   "published": "2026-12-23T19:10:48.000Z",
-   "updated": "2026-12-23T19:10:48.000Z",
-   "firstSeen": "2026-12-23T20:11:13.907Z",
-   "source": "ScreenCrush",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10aDBfdEprc0xoaHptUWdCc0k1cHpFc3g2bUhfSGZLdkhSTjFJZ1prZ28yUXYwMERBQUVhRGtBVXBpa3BsQTFnOWNoXzBqN3lwemdxSlRQYVNPeEhVQ0E?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenCrush",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10aDBfdEprc0xoaHptUWdCc0k1cHpFc3g2bUhfSGZLdkhSTjFJZ1prZ28yUXYwMERBQUVhRGtBVXBpa3BsQTFnOWNoXzBqN3lwemdxSlRQYVNPeEhVQ0E?oc=5"
-    }
-   ],
-   "_k": [
-    "c1a82da468cf",
-    "aa69d51a3d80"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenCrush",
-     "domain": "screencrush.com",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10aDBfdEprc0xoaHptUWdCc0k1cHpFc3g2bUhfSGZLdkhSTjFJZ1prZ28yUXYwMERBQUVhRGtBVXBpa3BsQTFnOWNoXzBqN3lwemdxSlRQYVNPeEhVQ0E?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "76c6a82270e7",
-   "title": "Avengers: Doomsday, ci sarà una versione estesa? I Russo rompono il silenzio!",
-   "summary": "",
-   "published": "2026-12-23T19:03:00.000Z",
-   "updated": "2026-12-23T19:03:00.000Z",
-   "firstSeen": "2026-12-23T22:05:55.027Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQzktZE1uX21La05SRGtyQ29RNDJtS1R3a2J5N0RCMjBPRDJESldxc3gzT1VWLW9BUjlZUFk5NUJ1WGdkX2Z4b0VpNFJaQjdJbzdjbGpTS3FMcXlTdHY0dWlLaGlLZDlMTGhFT0JlcVJ2d2lVU0Q5aWdlUzl2SVVQU1k0cC1paGh0YnQ5a01EUzJPajNYLXRCNnBQRU85M0hoa3N0NERR?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQzktZE1uX21La05SRGtyQ29RNDJtS1R3a2J5N0RCMjBPRDJESldxc3gzT1VWLW9BUjlZUFk5NUJ1WGdkX2Z4b0VpNFJaQjdJbzdjbGpTS3FMcXlTdHY0dWlLaGlLZDlMTGhFT0JlcVJ2d2lVU0Q5aWdlUzl2SVVQU1k0cC1paGh0YnQ5a01EUzJPajNYLXRCNnBQRU85M0hoa3N0NERR?oc=5"
-    }
-   ],
-   "_k": [
-    "76c6a82270e7"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQzktZE1uX21La05SRGtyQ29RNDJtS1R3a2J5N0RCMjBPRDJESldxc3gzT1VWLW9BUjlZUFk5NUJ1WGdkX2Z4b0VpNFJaQjdJbzdjbGpTS3FMcXlTdHY0dWlLaGlLZDlMTGhFT0JlcVJ2d2lVU0Q5aWdlUzl2SVVQU1k0cC1paGh0YnQ5a01EUzJPajNYLXRCNnBQRU85M0hoa3N0NERR?oc=5",
-     "tier": 55
-    }
-   ]
   }
  ],
  "status": [
@@ -6098,13 +6097,13 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 3
+   "kept": 1
   },
   {
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Google News EN",
