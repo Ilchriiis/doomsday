@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T22:40:18.974Z",
+ "generatedAt": "2026-12-27T23:15:41.167Z",
  "items": [
   {
    "id": "fe1339d458de",
@@ -37,6 +37,45 @@
      "domain": "multiplayer.it",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObHpyVGlqd0pPMEw1YVBMSDJlUVRhOEd1ZmNrRi1Ja1ZJY0RhcmhUcWhCQlVQZG44dTlBQUd3N1FvZUxYaFlHZXBYbDNQaEREVmxvZ25UdjQ0ZjRhaEZCaEJkX2NxVlNBTEU3MHUyZVg5LWhsNGh3R0N2YVkycFZkN2YzZnpQN0hneFBpc3dBakdDTk5DZWQzQk1IMA?oc=5",
      "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "c80a2c37ac1f",
+   "title": "Avengers Doomsday, chi viene ucciso da Destino? Ecco la lista completa",
+   "summary": "",
+   "published": "2026-12-27T21:42:00.000Z",
+   "updated": "2026-12-27T21:42:00.000Z",
+   "firstSeen": "2026-12-27T23:15:41.167Z",
+   "source": "Everyeye Cinema",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMjg2RWRDUldtQkZKWDBvYkIzS0ZSaHh1NnBSRjV2a1BQU3BFQTVaMWFWclZ6dHl0NnFCTHhYV3NibXJOcndUMjFyMEF5c3czV0d0X1JLTkR4Y04wREd2X1VEX3BTYXhMZlBHaUYweFZXZTViTlRCMUpwOGFVMURjX0FaNG5lQ19XRHo3aUtqaWM1SVdsLWxNYlN6YjBxdl9rVDcxVVd5Yw?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Everyeye Cinema",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMjg2RWRDUldtQkZKWDBvYkIzS0ZSaHh1NnBSRjV2a1BQU3BFQTVaMWFWclZ6dHl0NnFCTHhYV3NibXJOcndUMjFyMEF5c3czV0d0X1JLTkR4Y04wREd2X1VEX3BTYXhMZlBHaUYweFZXZTViTlRCMUpwOGFVMURjX0FaNG5lQ19XRHo3aUtqaWM1SVdsLWxNYlN6YjBxdl9rVDcxVVd5Yw?oc=5"
+    }
+   ],
+   "_k": [
+    "c80a2c37ac1f"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Everyeye Cinema",
+     "domain": "cinema.everyeye.it",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMjg2RWRDUldtQkZKWDBvYkIzS0ZSaHh1NnBSRjV2a1BQU3BFQTVaMWFWclZ6dHl0NnFCTHhYV3NibXJOcndUMjFyMEF5c3czV0d0X1JLTkR4Y04wREd2X1VEX3BTYXhMZlBHaUYweFZXZTViTlRCMUpwOGFVMURjX0FaNG5lQ19XRHo3aUtqaWM1SVdsLWxNYlN6YjBxdl9rVDcxVVd5Yw?oc=5",
+     "tier": 55
     }
    ]
   },
@@ -1062,11 +1101,15 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rNktwOXlRdkI5cVVkU2V3blZ6VjJKY25sb2pVakJ4S3BYYkFMSk1raDZZOFl4T1RxOThRU2REanhDbjhwZlQ3aWc1MU9EeGVucTRwTkRPSDVDZ2_SAWBBVV95cUxOaUJGUTJVLUJIaFZYS2QtWE5SdW5nRXZ4ZFdWaHhLYlZuajhmeWVrOWVpRE9JMld6NHQ5V3FPV1lQR0FoU0NCWkNzbnZMaDBCOFFVc2tkMWI3YmpXSEsyemI?oc=5",
    "label": "RUMOR",
    "score": 35,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "MYmovies",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rNktwOXlRdkI5cVVkU2V3blZ6VjJKY25sb2pVakJ4S3BYYkFMSk1raDZZOFl4T1RxOThRU2REanhDbjhwZlQ3aWc1MU9EeGVucTRwTkRPSDVDZ2_SAWBBVV95cUxOaUJGUTJVLUJIaFZYS2QtWE5SdW5nRXZ4ZFdWaHhLYlZuajhmeWVrOWVpRE9JMld6NHQ5V3FPV1lQR0FoU0NCWkNzbnZMaDBCOFFVc2tkMWI3YmpXSEsyemI?oc=5"
+    },
+    {
+     "name": "MYmovies",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rNktwOXlRdkI5cVVkU2V3blZ6VjJKY25sb2pVakJ4S3BYYkFMSk1raDZZOFl4T1RxOThRU2REanhDbjhwZlQ3aWc1MU9EeGVucTRwTkRPSDVDZ28?oc=5"
     }
    ],
    "_k": [
@@ -1086,6 +1129,12 @@
      "name": "MYmovies",
      "domain": "mymovies.it",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rNktwOXlRdkI5cVVkU2V3blZ6VjJKY25sb2pVakJ4S3BYYkFMSk1raDZZOFl4T1RxOThRU2REanhDbjhwZlQ3aWc1MU9EeGVucTRwTkRPSDVDZ2_SAWBBVV95cUxOaUJGUTJVLUJIaFZYS2QtWE5SdW5nRXZ4ZFdWaHhLYlZuajhmeWVrOWVpRE9JMld6NHQ5V3FPV1lQR0FoU0NCWkNzbnZMaDBCOFFVc2tkMWI3YmpXSEsyemI?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "MYmovies",
+     "domain": "mymovies.it",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rNktwOXlRdkI5cVVkU2V3blZ6VjJKY25sb2pVakJ4S3BYYkFMSk1raDZZOFl4T1RxOThRU2REanhDbjhwZlQ3aWc1MU9EeGVucTRwTkRPSDVDZ28?oc=5",
      "tier": 50
     }
    ]
@@ -6069,45 +6118,6 @@
      "tier": 80
     }
    ]
-  },
-  {
-   "id": "a7c69d048e6b",
-   "title": "Joe Russo Didn’t Direct ‘Avengers: Doomsday,’ But He’s Still Getting All Your Tweets About It",
-   "summary": "Meet Joe Russo, the screenwriter and producer who shares a name with one of the biggest filmmakers in Hollywood.",
-   "published": "2026-12-23T20:52:21.000Z",
-   "updated": "2026-12-23T20:52:21.000Z",
-   "firstSeen": "2026-12-23T21:07:30.090Z",
-   "source": "The Hollywood Reporter",
-   "link": "https://www.hollywoodreporter.com/movies/movie-features/joe-russo-avengers-doomsday-tweets-1236783264/",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "link": "https://www.hollywoodreporter.com/movies/movie-features/joe-russo-avengers-doomsday-tweets-1236783264/"
-    }
-   ],
-   "_k": [
-    "a7c69d048e6b"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "The Hollywood Reporter",
-     "domain": "hollywoodreporter.com",
-     "link": "https://www.hollywoodreporter.com/movies/movie-features/joe-russo-avengers-doomsday-tweets-1236783264/",
-     "tier": 80
-    }
-   ]
   }
  ],
  "status": [
@@ -6144,7 +6154,7 @@
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 97
+   "kept": 98
   },
   {
    "name": "r/marvelstudios",
