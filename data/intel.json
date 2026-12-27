@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-27T14:39:05.043Z",
+ "generatedAt": "2026-12-27T15:16:18.253Z",
  "items": [
+  {
+   "id": "c2f442739fe2",
+   "title": "How Avengers: Doomsday's Ending Twist Could Restore An Iconic Part Of Scarlet Witch's Story",
+   "summary": "Depending on the fate of a certain Avengers: Doomsday character, Avengers: Secret Wars may be set up to restore a major part of Scarlet Witch's story.",
+   "published": "2026-12-27T15:00:18.000Z",
+   "updated": "2026-12-27T15:00:18.000Z",
+   "firstSeen": "2026-12-27T15:16:18.253Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-scarlet-witch-magneto-origin-change-setup/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-scarlet-witch-magneto-origin-change-setup/"
+    }
+   ],
+   "_k": [
+    "c2f442739fe2"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-scarlet-witch-magneto-origin-change-setup/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "7a7131554276",
    "title": "Robert Downey Jr. & The Russo Brothers' Scrapped Christmas Carol Movie Teased By Writers",
@@ -6046,45 +6085,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "00aafa5c19c6",
-   "title": "Disney estende il post-credit di AVENGERS: DOOMSDAY",
-   "summary": "",
-   "published": "2026-12-23T17:15:00.000Z",
-   "updated": "2026-12-23T17:15:00.000Z",
-   "firstSeen": "2026-12-23T22:46:18.894Z",
-   "source": "Sugarpulp",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTalE2Tmw1bFZhcFV6NlRpb2p2Uml0LXVDeC1YdW1SVDNDcEZ5bzBSTWQ0R2VabXBPQWJxd3gzVFpDQ0x3UzhfS1loNXBBYjgzWlBqWW5zNkN2SHNGNkxBci1aVjkzN0lQbFFjMWh6SnJwUmVw?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Sugarpulp",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTalE2Tmw1bFZhcFV6NlRpb2p2Uml0LXVDeC1YdW1SVDNDcEZ5bzBSTWQ0R2VabXBPQWJxd3gzVFpDQ0x3UzhfS1loNXBBYjgzWlBqWW5zNkN2SHNGNkxBci1aVjkzN0lQbFFjMWh6SnJwUmVw?oc=5"
-    }
-   ],
-   "_k": [
-    "00aafa5c19c6"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Sugarpulp",
-     "domain": "sugarpulp.it",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTalE2Tmw1bFZhcFV6NlRpb2p2Uml0LXVDeC1YdW1SVDNDcEZ5bzBSTWQ0R2VabXBPQWJxd3gzVFpDQ0x3UzhfS1loNXBBYjgzWlBqWW5zNkN2SHNGNkxBci1aVjkzN0lQbFFjMWh6SnJwUmVw?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6137,7 +6137,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "The Hollywood Reporter",
