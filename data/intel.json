@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T07:31:28.489Z",
+ "generatedAt": "2026-12-27T09:20:51.281Z",
  "items": [
   {
    "id": "231ca6c98dea",
@@ -3544,6 +3544,45 @@
    ]
   },
   {
+   "id": "50b9d292672d",
+   "title": "Avengers: Doomsday, Joe Russo replica alle recensioni negative: \"Dimenticate che sono film per bambini\"",
+   "summary": "",
+   "published": "2026-12-24T10:00:17.000Z",
+   "updated": "2026-12-24T10:00:17.000Z",
+   "firstSeen": "2026-12-27T09:20:51.281Z",
+   "source": "Movieplayer",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ0ZhMmVqNXJuSkJrX3lxd3NzVmpRSko2Tlgtc18ycC1xTDhCNm9uVmo0X1R6Ylhqa28tU2s3X0dhMnlfdTJWeTM0YW9kQUJySzJWcGluNUNvSTVVejdDTVdnbnJGdDhLWlktNzh5N3RHRm5xMllrQVF4bGtzXzNVd1VxczYzUnNqRHBBQ2pZWUdYN1dDbXM4cXZmX1EzbHJLUUhROXJnQQ?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Movieplayer",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ0ZhMmVqNXJuSkJrX3lxd3NzVmpRSko2Tlgtc18ycC1xTDhCNm9uVmo0X1R6Ylhqa28tU2s3X0dhMnlfdTJWeTM0YW9kQUJySzJWcGluNUNvSTVVejdDTVdnbnJGdDhLWlktNzh5N3RHRm5xMllrQVF4bGtzXzNVd1VxczYzUnNqRHBBQ2pZWUdYN1dDbXM4cXZmX1EzbHJLUUhROXJnQQ?oc=5"
+    }
+   ],
+   "_k": [
+    "50b9d292672d"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Movieplayer",
+     "domain": "movieplayer.it",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ0ZhMmVqNXJuSkJrX3lxd3NzVmpRSko2Tlgtc18ycC1xTDhCNm9uVmo0X1R6Ylhqa28tU2s3X0dhMnlfdTJWeTM0YW9kQUJySzJWcGluNUNvSTVVejdDTVdnbnJGdDhLWlktNzh5N3RHRm5xMllrQVF4bGtzXzNVd1VxczYzUnNqRHBBQ2pZWUdYN1dDbXM4cXZmX1EzbHJLUUhROXJnQQ?oc=5",
+     "tier": 55
+    }
+   ]
+  },
+  {
    "id": "68ee6d0020fc",
    "title": "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom for Franchises Has Gone to Another Level’",
    "summary": "",
@@ -6059,45 +6098,6 @@
      "tier": 65
     }
    ]
-  },
-  {
-   "id": "12e912a1b760",
-   "title": "‘Avengers: Doomsday’ Directors Hint That Doctor Doom May Have Framed Steve Rogers",
-   "summary": "The Russos reveal why Steve Rogers may be innocent in Avengers: Doomsday and address what he knew when he gave Sam the shield in Endgame.",
-   "published": "2026-12-23T15:38:52.000Z",
-   "updated": "2026-12-23T15:38:52.000Z",
-   "firstSeen": "2026-12-23T16:30:41.485Z",
-   "source": "Collider",
-   "link": "https://collider.com/avengers-doomsday-doctor-doom-steve-rogers-theory/",
-   "label": "RUMOR",
-   "score": 46,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Collider",
-     "link": "https://collider.com/avengers-doomsday-doctor-doom-steve-rogers-theory/"
-    }
-   ],
-   "_k": [
-    "12e912a1b760"
-   ],
-   "_t": 65,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Collider",
-     "domain": "collider.com",
-     "link": "https://collider.com/avengers-doomsday-doctor-doom-steve-rogers-theory/",
-     "tier": 65
-    }
-   ]
   }
  ],
  "status": [
@@ -6127,8 +6127,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 51,
-   "kept": 32
+   "read": 49,
+   "kept": 31
   },
   {
    "name": "Google News IT",
@@ -6162,7 +6162,7 @@
    "name": "Variety",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   }
  ]
 }
