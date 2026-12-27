@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-27T10:41:24.602Z",
+ "generatedAt": "2026-12-27T11:24:05.408Z",
  "items": [
+  {
+   "id": "1e2be25d1907",
+   "title": "Every MCU Post-Credits Scene Killed By Avengers: Doomsday",
+   "summary": "Avengers: Doomsday kicked off the reset of the MCU by killing off or subtly resolving five major post-credits teasers that were doomed to go nowhere.",
+   "published": "2026-12-27T11:00:18.000Z",
+   "updated": "2026-12-27T11:00:18.000Z",
+   "firstSeen": "2026-12-27T11:24:05.408Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/avengers-doomsday-mcu-post-credits-scenes-ruined/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/avengers-doomsday-mcu-post-credits-scenes-ruined/"
+    }
+   ],
+   "_k": [
+    "1e2be25d1907"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/avengers-doomsday-mcu-post-credits-scenes-ruined/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "11260b352896",
    "title": "Manifest Creator’s New Sci-Fi Adventure Is Everything Avengers: Doomsday Should’ve Been",
@@ -36,6 +75,84 @@
      "name": "ScreenRant",
      "domain": "screenrant.com",
      "link": "https://screenrant.com/manifest-creator-jeff-rake-rob-hart-roundabout-avengers-doomsday-comparison/",
+     "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "7d504a68b5fd",
+   "title": "Avengers Doomsday: esordio da record al box-office",
+   "summary": "",
+   "published": "2026-12-27T09:00:00.000Z",
+   "updated": "2026-12-27T09:00:00.000Z",
+   "firstSeen": "2026-12-27T11:24:05.408Z",
+   "source": "L'Unione Sarda",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVkhMWE9xckxJNjJuY1pqNml5ODRZOWdlQkJiSm54emx4R1E3RlFUWUd4OGZOelJNcV9tTWdGRW1Kc1U0QmZkV0x0Ullyal9IS28zNnliTjlGMEJLMENpa2NrNXNpakZPN0hLaTVYSDN1NTFuNXdZUkFkZURvcTNCUF9Cc0x1LV9UVGxpTlNKeU4xWVFvTVlrUWlYVTXSAaQBQVVfeXFMT2ZfN1ZYR0RnaFc3VlZwcFA4TEVONTVyWmxTYkJfRWpLbVhMeVJuVkZNakcxSmdhSjh6R0hNak9vOFlsVldsYzFLWWQ5bEtTZlZUTWpLaUg0OFYtMm15OWNOUnNyRjBFTm96cTJQajFyRVM1a0lZNlFvTzJpMUF3NUdwU3FyUTJqckJsbG9qS1EyQmR5TndmR3ZjdXFxNmJNbWVGUko?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "L'Unione Sarda",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVkhMWE9xckxJNjJuY1pqNml5ODRZOWdlQkJiSm54emx4R1E3RlFUWUd4OGZOelJNcV9tTWdGRW1Kc1U0QmZkV0x0Ullyal9IS28zNnliTjlGMEJLMENpa2NrNXNpakZPN0hLaTVYSDN1NTFuNXdZUkFkZURvcTNCUF9Cc0x1LV9UVGxpTlNKeU4xWVFvTVlrUWlYVTXSAaQBQVVfeXFMT2ZfN1ZYR0RnaFc3VlZwcFA4TEVONTVyWmxTYkJfRWpLbVhMeVJuVkZNakcxSmdhSjh6R0hNak9vOFlsVldsYzFLWWQ5bEtTZlZUTWpLaUg0OFYtMm15OWNOUnNyRjBFTm96cTJQajFyRVM1a0lZNlFvTzJpMUF3NUdwU3FyUTJqckJsbG9qS1EyQmR5TndmR3ZjdXFxNmJNbWVGUko?oc=5"
+    }
+   ],
+   "_k": [
+    "7d504a68b5fd"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "L'Unione Sarda",
+     "domain": "unionesarda.it",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVkhMWE9xckxJNjJuY1pqNml5ODRZOWdlQkJiSm54emx4R1E3RlFUWUd4OGZOelJNcV9tTWdGRW1Kc1U0QmZkV0x0Ullyal9IS28zNnliTjlGMEJLMENpa2NrNXNpakZPN0hLaTVYSDN1NTFuNXdZUkFkZURvcTNCUF9Cc0x1LV9UVGxpTlNKeU4xWVFvTVlrUWlYVTXSAaQBQVVfeXFMT2ZfN1ZYR0RnaFc3VlZwcFA4TEVONTVyWmxTYkJfRWpLbVhMeVJuVkZNakcxSmdhSjh6R0hNak9vOFlsVldsYzFLWWQ5bEtTZlZUTWpLaUg0OFYtMm15OWNOUnNyRjBFTm96cTJQajFyRVM1a0lZNlFvTzJpMUF3NUdwU3FyUTJqckJsbG9qS1EyQmR5TndmR3ZjdXFxNmJNbWVGUko?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "cd651364611e",
+   "title": "Avengers: Doomsday Summary, Trailer, Cast, Where to Watch and More",
+   "summary": "",
+   "published": "2026-12-27T02:12:06.000Z",
+   "updated": "2026-12-27T02:12:06.000Z",
+   "firstSeen": "2026-12-27T11:24:05.408Z",
+   "source": "ScreenRant",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZ3hpT3pnOUp2VE5KUFlUcWZHUjBGcE5WZm9OYUVtMTA2bWJhdEk3N0NpQU45RVZHVjFGb3phWmxTNzBNdU15NDhKR2VwX3pJb2U3c0R3?oc=5",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZ3hpT3pnOUp2VE5KUFlUcWZHUjBGcE5WZm9OYUVtMTA2bWJhdEk3N0NpQU45RVZHVjFGb3phWmxTNzBNdU15NDhKR2VwX3pJb2U3c0R3?oc=5"
+    }
+   ],
+   "_k": [
+    "cd651364611e"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZ3hpT3pnOUp2VE5KUFlUcWZHUjBGcE5WZm9OYUVtMTA2bWJhdEk3N0NpQU45RVZHVjFGb3phWmxTNzBNdU15NDhKR2VwX3pJb2U3c0R3?oc=5",
      "tier": 60
     }
    ]
@@ -5970,123 +6087,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "c471b1222145",
-   "title": "Is An Avengers: Doomsday Extended Cut Coming? The Russo Brothers Break Their Silence On Rumors",
-   "summary": "",
-   "published": "2026-12-23T16:05:00.000Z",
-   "updated": "2026-12-23T16:05:00.000Z",
-   "firstSeen": "2026-12-25T18:22:15.531Z",
-   "source": "ComicBookMovie.com",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOU3FUUE4tNU9yUVNGdU5uaW5XNUptNlRqbnYwb2ZGSmFleV9mdm1qd1dVM2EzSk5leFdFOS1heG5VM0NKZTVsUFJoN09WR0lJUExRa3ZvQjV5amRKX3JRWVJRbGdVaXpQYmNvN1BVVTFDZ2FJU0ZuMWF3NHZmSWx3YmVZcmNEUXU2UTV2bmZfWHVVbmRUZWtSckdnVGowX041ZHVWTi1MSzRXUUZ0V185c2x1N1lBSm1GSUt1dFlkenBpRWoxNlJNRk9MMFpLNUpwQjdPYmF6QXdHUFZtZzQ1SFJDRDRVYlpKeXc?oc=5",
-   "label": "RUMOR",
-   "score": 27,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ComicBookMovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOU3FUUE4tNU9yUVNGdU5uaW5XNUptNlRqbnYwb2ZGSmFleV9mdm1qd1dVM2EzSk5leFdFOS1heG5VM0NKZTVsUFJoN09WR0lJUExRa3ZvQjV5amRKX3JRWVJRbGdVaXpQYmNvN1BVVTFDZ2FJU0ZuMWF3NHZmSWx3YmVZcmNEUXU2UTV2bmZfWHVVbmRUZWtSckdnVGowX041ZHVWTi1MSzRXUUZ0V185c2x1N1lBSm1GSUt1dFlkenBpRWoxNlJNRk9MMFpLNUpwQjdPYmF6QXdHUFZtZzQ1SFJDRDRVYlpKeXc?oc=5"
-    }
-   ],
-   "_k": [
-    "c471b1222145"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": true,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ComicBookMovie.com",
-     "domain": "comicbookmovie.com",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOU3FUUE4tNU9yUVNGdU5uaW5XNUptNlRqbnYwb2ZGSmFleV9mdm1qd1dVM2EzSk5leFdFOS1heG5VM0NKZTVsUFJoN09WR0lJUExRa3ZvQjV5amRKX3JRWVJRbGdVaXpQYmNvN1BVVTFDZ2FJU0ZuMWF3NHZmSWx3YmVZcmNEUXU2UTV2bmZfWHVVbmRUZWtSckdnVGowX041ZHVWTi1MSzRXUUZ0V185c2x1N1lBSm1GSUt1dFlkenBpRWoxNlJNRk9MMFpLNUpwQjdPYmF6QXdHUFZtZzQ1SFJDRDRVYlpKeXc?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "18b2c554b070",
-   "title": "Avengers: Secret Wars Filming Timeline Officially Confirmed Amid 2027 Release Concerns",
-   "summary": "The Russo brothers have shared a major production update for Avengers: Secret Wars just days after Avengers: Doomsday hit theaters.",
-   "published": "2026-12-23T16:04:05.000Z",
-   "updated": "2026-12-23T16:04:05.000Z",
-   "firstSeen": "2026-12-23T16:30:41.485Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-secret-wars-filming-timeline-2027-release-concerns-russo-brothers/",
-   "label": "RUMOR",
-   "score": 52,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-secret-wars-filming-timeline-2027-release-concerns-russo-brothers/"
-    }
-   ],
-   "_k": [
-    "18b2c554b070"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": true,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-secret-wars-filming-timeline-2027-release-concerns-russo-brothers/",
-     "tier": 60
-    }
-   ]
-  },
-  {
-   "id": "881e1508d317",
-   "title": "Avengers: Doomsday Hemsworth ringrazia i fan",
-   "summary": "",
-   "published": "2026-12-23T15:58:59.000Z",
-   "updated": "2026-12-23T15:58:59.000Z",
-   "firstSeen": "2026-12-23T17:29:44.511Z",
-   "source": "Sky TG24",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeXREUW5DQmFueTNkRDBES2VOVHUyZk5yLTFkcThDdVhQZ1VsN1RnMHh3ZFRxV2xBYW9RUzdxN2ZBRU9tQU1VQXBNQnp0RU1UZzFnU0pVcEpiU3pRNXpWcFlfbTctM3R4VFdDMXVHTFAxa3ZMSGdEbFVvdlBEUUdrNXBUVEoxWlgtWFRoVS1OdzRuMnZTZFJtUWhIeC05TjBsbjJEcmFZNU5aaG1P?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Sky TG24",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeXREUW5DQmFueTNkRDBES2VOVHUyZk5yLTFkcThDdVhQZ1VsN1RnMHh3ZFRxV2xBYW9RUzdxN2ZBRU9tQU1VQXBNQnp0RU1UZzFnU0pVcEpiU3pRNXpWcFlfbTctM3R4VFdDMXVHTFAxa3ZMSGdEbFVvdlBEUUdrNXBUVEoxWlgtWFRoVS1OdzRuMnZTZFJtUWhIeC05TjBsbjJEcmFZNU5aaG1P?oc=5"
-    }
-   ],
-   "_k": [
-    "881e1508d317"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Sky TG24",
-     "domain": "tg24.sky.it",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeXREUW5DQmFueTNkRDBES2VOVHUyZk5yLTFkcThDdVhQZ1VsN1RnMHh3ZFRxV2xBYW9RUzdxN2ZBRU9tQU1VQXBNQnp0RU1UZzFnU0pVcEpiU3pRNXpWcFlfbTctM3R4VFdDMXVHTFAxa3ZMSGdEbFVvdlBEUUdrNXBUVEoxWlgtWFRoVS1OdzRuMnZTZFJtUWhIeC05TjBsbjJEcmFZNU5aaG1P?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6116,8 +6116,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 49,
-   "kept": 32
+   "read": 48,
+   "kept": 31
   },
   {
    "name": "Google News IT",
@@ -6139,7 +6139,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "The Hollywood Reporter",
