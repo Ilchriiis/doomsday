@@ -1,6 +1,56 @@
 {
- "generatedAt": "2026-12-27T20:00:46.717Z",
+ "generatedAt": "2026-12-27T20:39:24.740Z",
  "items": [
+  {
+   "id": "d7bbdbd92d7e",
+   "title": "Disney Becomes First Studio In 2026 To Cross $6 Billion At Global Box Office",
+   "summary": "Marvel’s Avengers: Doomsday has just propelled the Walt Disney Studios past the $6 billion mark at the annual global box office. Walt Disney is the first studio to pull off this milestone this year, and it’s the sixth time they’ve crossed that threshold in their history. Disney p",
+   "published": "2026-12-27T15:36:18.000Z",
+   "updated": "2026-12-27T20:27:50.000Z",
+   "firstSeen": "2026-12-27T15:58:39.761Z",
+   "source": "Deadline",
+   "link": "https://deadline.com/2026/12/box-office-2026-walt-disney-1237258971/",
+   "label": "RUMOR",
+   "score": 66,
+   "sourcesCount": 2,
+   "sources": [
+    {
+     "name": "Deadline",
+     "link": "https://deadline.com/2026/12/box-office-2026-walt-disney-1237258971/"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/disney-grosses-6-billion-2026-global-box-office-doomsday-1236786123/"
+    }
+   ],
+   "_k": [
+    "d7bbdbd92d7e",
+    "9b8a43c43923"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Deadline",
+     "domain": "deadline.com",
+     "link": "https://deadline.com/2026/12/box-office-2026-walt-disney-1237258971/",
+     "tier": 80
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "domain": "hollywoodreporter.com",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/disney-grosses-6-billion-2026-global-box-office-doomsday-1236786123/",
+     "tier": 80
+    }
+   ]
+  },
   {
    "id": "b0852f3fa84b",
    "title": "Avengers: Doomsday Breaks Into MCU’s Box Office Top 5 In Just 12 Days",
@@ -460,45 +510,6 @@
      "domain": "collider.com",
      "link": "https://collider.com/pedro-pascal-behemoth-removed-from-2000-theaters-box-office/",
      "tier": 65
-    }
-   ]
-  },
-  {
-   "id": "d7bbdbd92d7e",
-   "title": "Disney Becomes First Studio In 2026 To Cross $6 Billion At Global Box Office",
-   "summary": "Marvel’s Avengers: Doomsday has just propelled the Walt Disney Studios past the $6 billion mark at the annual global box office. Walt Disney is the first studio to pull off this milestone this year, and it’s the sixth time they’ve crossed that threshold in their history. Disney p",
-   "published": "2026-12-27T15:36:18.000Z",
-   "updated": "2026-12-27T15:36:18.000Z",
-   "firstSeen": "2026-12-27T15:58:39.761Z",
-   "source": "Deadline",
-   "link": "https://deadline.com/2026/12/box-office-2026-walt-disney-1237258971/",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Deadline",
-     "link": "https://deadline.com/2026/12/box-office-2026-walt-disney-1237258971/"
-    }
-   ],
-   "_k": [
-    "d7bbdbd92d7e"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://deadline.com/2026/12/box-office-2026-walt-disney-1237258971/",
-     "tier": 80
     }
    ]
   },
@@ -6125,8 +6136,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 48,
-   "kept": 30
+   "read": 47,
+   "kept": 29
   },
   {
    "name": "Google News IT",
@@ -6154,7 +6165,7 @@
    "name": "The Hollywood Reporter",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Variety",
