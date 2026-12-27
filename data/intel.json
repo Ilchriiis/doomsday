@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T20:39:24.740Z",
+ "generatedAt": "2026-12-27T21:16:10.215Z",
  "items": [
   {
    "id": "d7bbdbd92d7e",
@@ -98,6 +98,45 @@
      "domain": "screenrant.com",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vcExLTVJFc2xVZzVDRVlOWmRWX0lfVmpTMTl3bl92WUtHSWZfQ0VvMVk2bDNBVExjajJvUk5uZU5fNlFCV25TYksyTU4zTXRPWVRHeXhhQmpoLUs1SndIOTUxUl90WWNRbF8yaHNuV3JwMGdfUmRkZEcwQmRzdw?oc=5",
      "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "4122bd8b609d",
+   "title": "‘Avengers: Doomsday’ Remains a Box Office Giant Despite Slowing Sales",
+   "summary": "",
+   "published": "2026-12-27T18:38:12.000Z",
+   "updated": "2026-12-27T18:38:12.000Z",
+   "firstSeen": "2026-12-27T21:16:10.215Z",
+   "source": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZXhZczNlUFRDQ1NHcVFweVBLcmdTYVZiUzd4bDFxTFNBWDBROVlvNHEtU0hsTFlNTVJKVzVyT2ZlZ1hNUXhyVkk3QzZ4Qk16N1QwaENTM3FYQzFRRDZYdVpsOURXQXlHdWwwWEVmVGZBR25uMXZ6NUs4MEU1X2RQUDF3NkhGeklFMjZTdmhOSlNWSl9nNnY0SUd2bTU?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZXhZczNlUFRDQ1NHcVFweVBLcmdTYVZiUzd4bDFxTFNBWDBROVlvNHEtU0hsTFlNTVJKVzVyT2ZlZ1hNUXhyVkk3QzZ4Qk16N1QwaENTM3FYQzFRRDZYdVpsOURXQXlHdWwwWEVmVGZBR25uMXZ6NUs4MEU1X2RQUDF3NkhGeklFMjZTdmhOSlNWSl9nNnY0SUd2bTU?oc=5"
+    }
+   ],
+   "_k": [
+    "4122bd8b609d"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "The New York Times",
+     "domain": "nytimes.com",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZXhZczNlUFRDQ1NHcVFweVBLcmdTYVZiUzd4bDFxTFNBWDBROVlvNHEtU0hsTFlNTVJKVzVyT2ZlZ1hNUXhyVkk3QzZ4Qk16N1QwaENTM3FYQzFRRDZYdVpsOURXQXlHdWwwWEVmVGZBR25uMXZ6NUs4MEU1X2RQUDF3NkhGeklFMjZTdmhOSlNWSl9nNnY0SUd2bTU?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -6068,45 +6107,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "df3d3df6aa17",
-   "title": "Avengers: Doomsday, esiste una versione estesa del film? I fratelli Russo svelano la verità sul montaggio",
-   "summary": "",
-   "published": "2026-12-23T19:30:34.000Z",
-   "updated": "2026-12-23T19:30:34.000Z",
-   "firstSeen": "2026-12-27T16:40:18.452Z",
-   "source": "BadTaste",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR0luWWxlQllYZHd4VlhvQjZHWUFQLU9Ma3V2VmxsejFuMkIxTXBRN1RuRGYxdUVNd2czLWJwc0ZlOWxlcm12em8tSmRnS0lfZHh4Z2d4b3NubGZ1OEo0R1VxWTljVWJhU1NENTlUdEhiLUhfYTdQQXVqQmJuR296cXNLQ1d4a3A4cG1fN2stXzIxQkRMbnRyLUFuS2xXR1ZSRGY2OUt0aUxOVzNtUWFZNElaWFZHaXgyMzkxWldTN2J0NGtoSU9Qa25CRC1zUE8y?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "BadTaste",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR0luWWxlQllYZHd4VlhvQjZHWUFQLU9Ma3V2VmxsejFuMkIxTXBRN1RuRGYxdUVNd2czLWJwc0ZlOWxlcm12em8tSmRnS0lfZHh4Z2d4b3NubGZ1OEo0R1VxWTljVWJhU1NENTlUdEhiLUhfYTdQQXVqQmJuR296cXNLQ1d4a3A4cG1fN2stXzIxQkRMbnRyLUFuS2xXR1ZSRGY2OUt0aUxOVzNtUWFZNElaWFZHaXgyMzkxWldTN2J0NGtoSU9Qa25CRC1zUE8y?oc=5"
-    }
-   ],
-   "_k": [
-    "df3d3df6aa17"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "BadTaste",
-     "domain": "badtaste.it",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR0luWWxlQllYZHd4VlhvQjZHWUFQLU9Ma3V2VmxsejFuMkIxTXBRN1RuRGYxdUVNd2czLWJwc0ZlOWxlcm12em8tSmRnS0lfZHh4Z2d4b3NubGZ1OEo0R1VxWTljVWJhU1NENTlUdEhiLUhfYTdQQXVqQmJuR296cXNLQ1d4a3A4cG1fN2stXzIxQkRMbnRyLUFuS2xXR1ZSRGY2OUt0aUxOVzNtUWFZNElaWFZHaXgyMzkxWldTN2J0NGtoSU9Qa25CRC1zUE8y?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6141,9 +6141,8 @@
   },
   {
    "name": "Google News IT",
-   "ok": true,
-   "read": 100,
-   "kept": 98
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "name": "r/marvelstudios",
