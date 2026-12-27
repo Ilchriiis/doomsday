@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T04:53:00.784Z",
+ "generatedAt": "2026-12-27T07:31:28.489Z",
  "items": [
   {
    "id": "231ca6c98dea",
@@ -213,6 +213,45 @@
      "domain": "screenrant.com",
      "link": "https://screenrant.com/doomsday-spared-human-torch-thing-doom-secret-wars/",
      "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "7b5036e07979",
+   "title": "Avengers: Doomsday, i Russo svelano il legame di Dottor Destino con le streghe",
+   "summary": "",
+   "published": "2026-12-26T22:12:00.000Z",
+   "updated": "2026-12-26T22:12:00.000Z",
+   "firstSeen": "2026-12-27T07:31:28.489Z",
+   "source": "Everyeye Cinema",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeFlQaWVkNUFoVlE4Qnh3WnVuVWlRMWhsOG16OXB1VWhvR0diNS1aV3htMzlMVWYtZTlJSDV4bV9FQWJ4QjFiYy13Y3pPQ2tzb2RTbllCNEhFVUxyRGNqQzAyMFhHc011cXBNS2ZxVjJsZDRaMmlNb3VDTVNfdjk4VE02aTNoRnJZNHlMdVZGMDRWUFg3ZUJiTzdWNGVIbU5lNE1tSDk4QldOb0I1?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Everyeye Cinema",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeFlQaWVkNUFoVlE4Qnh3WnVuVWlRMWhsOG16OXB1VWhvR0diNS1aV3htMzlMVWYtZTlJSDV4bV9FQWJ4QjFiYy13Y3pPQ2tzb2RTbllCNEhFVUxyRGNqQzAyMFhHc011cXBNS2ZxVjJsZDRaMmlNb3VDTVNfdjk4VE02aTNoRnJZNHlMdVZGMDRWUFg3ZUJiTzdWNGVIbU5lNE1tSDk4QldOb0I1?oc=5"
+    }
+   ],
+   "_k": [
+    "7b5036e07979"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Everyeye Cinema",
+     "domain": "cinema.everyeye.it",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeFlQaWVkNUFoVlE4Qnh3WnVuVWlRMWhsOG16OXB1VWhvR0diNS1aV3htMzlMVWYtZTlJSDV4bV9FQWJ4QjFiYy13Y3pPQ2tzb2RTbllCNEhFVUxyRGNqQzAyMFhHc011cXBNS2ZxVjJsZDRaMmlNb3VDTVNfdjk4VE02aTNoRnJZNHlMdVZGMDRWUFg3ZUJiTzdWNGVIbU5lNE1tSDk4QldOb0I1?oc=5",
+     "tier": 55
     }
    ]
   },
@@ -6059,45 +6098,6 @@
      "tier": 65
     }
    ]
-  },
-  {
-   "id": "8a24e6a267c8",
-   "title": "Tom Holland’s Avengers: Secret Wars Fate Confirmed After Spider-Man’s Doomsday Absence",
-   "summary": "While he may not have been in Doomsday, the Russo brothers are now finally addressing Tom Holland's Spider-Man fate for Avengers: Secret Wars.",
-   "published": "2026-12-23T15:36:48.000Z",
-   "updated": "2026-12-23T15:36:48.000Z",
-   "firstSeen": "2026-12-23T16:30:41.485Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-secret-wars-tom-holland-spiderman-return-doomsday-absence-confirmed/",
-   "label": "RUMOR",
-   "score": 52,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-secret-wars-tom-holland-spiderman-return-doomsday-absence-confirmed/"
-    }
-   ],
-   "_k": [
-    "8a24e6a267c8"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": true,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-secret-wars-tom-holland-spiderman-return-doomsday-absence-confirmed/",
-     "tier": 60
-    }
-   ]
   }
  ],
  "status": [
@@ -6128,7 +6128,7 @@
    "name": "Google News EN leak",
    "ok": true,
    "read": 51,
-   "kept": 33
+   "kept": 32
   },
   {
    "name": "Google News IT",
