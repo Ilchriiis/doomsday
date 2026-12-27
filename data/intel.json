@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T18:45:23.011Z",
+ "generatedAt": "2026-12-27T19:25:45.663Z",
  "items": [
   {
    "id": "b0852f3fa84b",
@@ -1142,6 +1142,45 @@
      "domain": "screenrant.com",
      "link": "https://screenrant.com/avengers-secret-wars-doctor-doom-backstory-latverian-witches-anthony-russo/",
      "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "01a51fe8dcae",
+   "title": "Even With Avengers: Doomsday’s Big Cast, I Was Still Surprised One Hero Got Left Out",
+   "summary": "",
+   "published": "2026-12-26T21:00:00.000Z",
+   "updated": "2026-12-26T21:00:00.000Z",
+   "firstSeen": "2026-12-27T19:25:45.663Z",
+   "source": "Cinemablend",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZi1GSEFiMy11RXJXMWoydDdYbDVfS2didHVkN004a2l5MTBDOXkzRnA5SkcxVEdNeThiY2JoVFJoS056ME5BMUU3UnZ6VFBzbFZuX1NaUWpqcTdpS1JUdzBqOXlqZTZYOVI0VUl4Y1JkaVZIdm1uZjVoMEtqaEEwTG8ydVp6WnVoOG04a3NsSXJWS1hQSnc?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Cinemablend",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZi1GSEFiMy11RXJXMWoydDdYbDVfS2didHVkN004a2l5MTBDOXkzRnA5SkcxVEdNeThiY2JoVFJoS056ME5BMUU3UnZ6VFBzbFZuX1NaUWpqcTdpS1JUdzBqOXlqZTZYOVI0VUl4Y1JkaVZIdm1uZjVoMEtqaEEwTG8ydVp6WnVoOG04a3NsSXJWS1hQSnc?oc=5"
+    }
+   ],
+   "_k": [
+    "01a51fe8dcae"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Cinemablend",
+     "domain": "cinemablend.com",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZi1GSEFiMy11RXJXMWoydDdYbDVfS2didHVkN004a2l5MTBDOXkzRnA5SkcxVEdNeThiY2JoVFJoS056ME5BMUU3UnZ6VFBzbFZuX1NaUWpqcTdpS1JUdzBqOXlqZTZYOVI0VUl4Y1JkaVZIdm1uZjVoMEtqaEEwTG8ydVp6WnVoOG04a3NsSXJWS1hQSnc?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -6046,45 +6085,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "fb2eca5c6e54",
-   "title": "Avengers: Secret Wars Replaces Both Doctor Strange & Reed Richards",
-   "summary": "Avengers: Secret Wars is set to feature Doctor Strange and Reed Richards replacements after how Avengers: Doomsday ended, with major MCU characters.",
-   "published": "2026-12-23T19:30:19.000Z",
-   "updated": "2026-12-23T19:30:19.000Z",
-   "firstSeen": "2026-12-23T20:11:13.907Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-secret-wars-doctor-strange-reed-richards-replacements-doomsday/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-secret-wars-doctor-strange-reed-richards-replacements-doomsday/"
-    }
-   ],
-   "_k": [
-    "fb2eca5c6e54"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-secret-wars-doctor-strange-reed-richards-replacements-doomsday/",
-     "tier": 60
-    }
-   ]
   }
  ],
  "status": [
@@ -6097,7 +6097,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Deadline",
@@ -6114,7 +6114,7 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 49,
+   "read": 48,
    "kept": 30
   },
   {
