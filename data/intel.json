@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-27T16:40:18.452Z",
+ "generatedAt": "2026-12-27T17:15:31.027Z",
  "items": [
+  {
+   "id": "98af4d8f986b",
+   "title": "Avengers: Doomsday domina il Natale USA",
+   "summary": "",
+   "published": "2026-12-27T16:52:33.000Z",
+   "updated": "2026-12-27T16:52:33.000Z",
+   "firstSeen": "2026-12-27T17:15:31.027Z",
+   "source": "Lo Spazio Bianco",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SSUZPbHh0SEZZb0NBVC1TTDRIT204ZXFkdGtTUzVwVVNGd0pMYXc0UGVQaTVOdFZyeVR2VDE2NXNkZTZEZjdUbU1xU2tURWtTbE1rbkpkNHM3anl5WjNocXZsQzQ1ZGMtZmtKb3lWMjFEaThaekRkaQ?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Lo Spazio Bianco",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SSUZPbHh0SEZZb0NBVC1TTDRIT204ZXFkdGtTUzVwVVNGd0pMYXc0UGVQaTVOdFZyeVR2VDE2NXNkZTZEZjdUbU1xU2tURWtTbE1rbkpkNHM3anl5WjNocXZsQzQ1ZGMtZmtKb3lWMjFEaThaekRkaQ?oc=5"
+    }
+   ],
+   "_k": [
+    "98af4d8f986b"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Lo Spazio Bianco",
+     "domain": "lospaziobianco.it",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SSUZPbHh0SEZZb0NBVC1TTDRIT204ZXFkdGtTUzVwVVNGd0pMYXc0UGVQaTVOdFZyeVR2VDE2NXNkZTZEZjdUbU1xU2tURWtTbE1rbkpkNHM3anl5WjNocXZsQzQ1ZGMtZmtKb3lWMjFEaThaekRkaQ?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "8236450ced69",
    "title": "Box Office: Dune 3 Knocked Down By Jumanji, Avengers Stays Put At #1",
@@ -90,15 +129,20 @@
    "link": "https://collider.com/avengers-doomsday-box-office-600-million/",
    "label": "RUMOR",
    "score": 46,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "Collider",
      "link": "https://collider.com/avengers-doomsday-box-office-600-million/"
+    },
+    {
+     "name": "Collider",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXZEs4WGlIejhyR2hvQUQtczlaaTJCcDdHbmp0aEtaMDZqd1VucnA1SjF5NUV2akRpcnIzT3pKU0pZN2ZaU3ZSY2lXdTJFS2I2ZEFIbzNIN0lpU3ZaUHM2NEdiZFNmaVBOTWtid0JRNA?oc=5"
     }
    ],
    "_k": [
-    "9b198a9ed23d"
+    "9b198a9ed23d",
+    "0636489c9f27"
    ],
    "_t": 65,
    "_f": {
@@ -114,6 +158,12 @@
      "name": "Collider",
      "domain": "collider.com",
      "link": "https://collider.com/avengers-doomsday-box-office-600-million/",
+     "tier": 65
+    },
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXZEs4WGlIejhyR2hvQUQtczlaaTJCcDdHbmp0aEtaMDZqd1VucnA1SjF5NUV2akRpcnIzT3pKU0pZN2ZaU3ZSY2lXdTJFS2I2ZEFIbzNIN0lpU3ZaUHM2NEdiZFNmaVBOTWtid0JRNA?oc=5",
      "tier": 65
     }
    ]
@@ -275,6 +325,75 @@
    ]
   },
   {
+   "id": "a5295e03c415",
+   "title": "Avengers: Doomsday",
+   "summary": "",
+   "published": "2026-12-22T14:52:41.000Z",
+   "updated": "2026-12-27T15:16:32.000Z",
+   "firstSeen": "2026-12-26T17:36:44.343Z",
+   "source": "Onda Cinema",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IN0tDSUtsN3ktMVVtbUpHRWV1NUY0enB0UlA0WWh4RmhScUxvWVd3VUlQYzQyWXd1ZmpsdjVuMkpYVzFPQ3hJY3VDaU1JbUV5UXRCTExYUWx3a2R0TGc?oc=5",
+   "label": "RUMOR",
+   "score": 65,
+   "sourcesCount": 4,
+   "sources": [
+    {
+     "name": "Onda Cinema",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IN0tDSUtsN3ktMVVtbUpHRWV1NUY0enB0UlA0WWh4RmhScUxvWVd3VUlQYzQyWXd1ZmpsdjVuMkpYVzFPQ3hJY3VDaU1JbUV5UXRCTExYUWx3a2R0TGc?oc=5"
+    },
+    {
+     "name": "Nocturno",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WZ0MtaVU4MU5GWkQ0V0tPeVh2bzlNS0Z0NUxlc2xSVmtqLVBDVlpoenlHUTJ1TFRPU2dYbGF1bVo2bjNwRFhhekpUY2U3NU5Db3RPWHJBMA?oc=5"
+    },
+    {
+     "name": "MovieWeb",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BdVdXNW1ob2JBTlNFNGduTWJpR0RDRWZKdjhtbmxFcTIwWGVXN0R1UXFsQ0c1N1FsZlV1RmRIOEE5dFAzN0d0bF9FaVp6MDNEeGozUS1tV3c?oc=5"
+    },
+    {
+     "name": "Spietati",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhR01qSThaNE9kN0hENWtyLUdnVGN2Z3RKWmJ3MUlWZ280Q1A0SXdOaEZVbkdxLWtzTml5d29WRHVWb3pDdmN3aGdnUzY1Sms?oc=5"
+    }
+   ],
+   "_k": [
+    "a5295e03c415"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Onda Cinema",
+     "domain": "ondacinema.it",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IN0tDSUtsN3ktMVVtbUpHRWV1NUY0enB0UlA0WWh4RmhScUxvWVd3VUlQYzQyWXd1ZmpsdjVuMkpYVzFPQ3hJY3VDaU1JbUV5UXRCTExYUWx3a2R0TGc?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Nocturno",
+     "domain": "nocturno.it",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WZ0MtaVU4MU5GWkQ0V0tPeVh2bzlNS0Z0NUxlc2xSVmtqLVBDVlpoenlHUTJ1TFRPU2dYbGF1bVo2bjNwRFhhekpUY2U3NU5Db3RPWHJBMA?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "MovieWeb",
+     "domain": "movieweb.com",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BdVdXNW1ob2JBTlNFNGduTWJpR0RDRWZKdjhtbmxFcTIwWGVXN0R1UXFsQ0c1N1FsZlV1RmRIOEE5dFAzN0d0bF9FaVp6MDNEeGozUS1tV3c?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Spietati",
+     "domain": "spietati.it",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhR01qSThaNE9kN0hENWtyLUdnVGN2Z3RKWmJ3MUlWZ280Q1A0SXdOaEZVbkdxLWtzTml5d29WRHVWb3pDdmN3aGdnUzY1Sms?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "c2f442739fe2",
    "title": "How Avengers: Doomsday's Ending Twist Could Restore An Iconic Part Of Scarlet Witch's Story",
    "summary": "Depending on the fate of a certain Avengers: Doomsday character, Avengers: Secret Wars may be set up to restore a major part of Scarlet Witch's story.",
@@ -349,75 +468,6 @@
      "domain": "screenrant.com",
      "link": "https://screenrant.com/robert-downey-jr-russo-brothers-sam-raimi-christmas-carol-movie-shannon-swift-explained/",
      "tier": 60
-    }
-   ]
-  },
-  {
-   "id": "a5295e03c415",
-   "title": "Avengers: Doomsday",
-   "summary": "",
-   "published": "2026-12-22T14:52:41.000Z",
-   "updated": "2026-12-27T12:06:39.000Z",
-   "firstSeen": "2026-12-26T17:36:44.343Z",
-   "source": "Onda Cinema",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IN0tDSUtsN3ktMVVtbUpHRWV1NUY0enB0UlA0WWh4RmhScUxvWVd3VUlQYzQyWXd1ZmpsdjVuMkpYVzFPQ3hJY3VDaU1JbUV5UXRCTExYUWx3a2R0TGc?oc=5",
-   "label": "RUMOR",
-   "score": 65,
-   "sourcesCount": 4,
-   "sources": [
-    {
-     "name": "Onda Cinema",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IN0tDSUtsN3ktMVVtbUpHRWV1NUY0enB0UlA0WWh4RmhScUxvWVd3VUlQYzQyWXd1ZmpsdjVuMkpYVzFPQ3hJY3VDaU1JbUV5UXRCTExYUWx3a2R0TGc?oc=5"
-    },
-    {
-     "name": "Nocturno",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WZ0MtaVU4MU5GWkQ0V0tPeVh2bzlNS0Z0NUxlc2xSVmtqLVBDVlpoenlHUTJ1TFRPU2dYbGF1bVo2bjNwRFhhekpUY2U3NU5Db3RPWHJBMA?oc=5"
-    },
-    {
-     "name": "MovieWeb",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BdVdXNW1ob2JBTlNFNGduTWJpR0RDRWZKdjhtbmxFcTIwWGVXN0R1UXFsQ0c1N1FsZlV1RmRIOEE5dFAzN0d0bF9FaVp6MDNEeGozUS1tV3c?oc=5"
-    },
-    {
-     "name": "Spietati",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhR01qSThaNE9kN0hENWtyLUdnVGN2Z3RKWmJ3MUlWZ280Q1A0SXdOaEZVbkdxLWtzTml5d29WRHVWb3pDdmN3aGdnUzY1Sms?oc=5"
-    }
-   ],
-   "_k": [
-    "a5295e03c415"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Onda Cinema",
-     "domain": "ondacinema.it",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IN0tDSUtsN3ktMVVtbUpHRWV1NUY0enB0UlA0WWh4RmhScUxvWVd3VUlQYzQyWXd1ZmpsdjVuMkpYVzFPQ3hJY3VDaU1JbUV5UXRCTExYUWx3a2R0TGc?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Nocturno",
-     "domain": "nocturno.it",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WZ0MtaVU4MU5GWkQ0V0tPeVh2bzlNS0Z0NUxlc2xSVmtqLVBDVlpoenlHUTJ1TFRPU2dYbGF1bVo2bjNwRFhhekpUY2U3NU5Db3RPWHJBMA?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "MovieWeb",
-     "domain": "movieweb.com",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BdVdXNW1ob2JBTlNFNGduTWJpR0RDRWZKdjhtbmxFcTIwWGVXN0R1UXFsQ0c1N1FsZlV1RmRIOEE5dFAzN0d0bF9FaVp6MDNEeGozUS1tV3c?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Spietati",
-     "domain": "spietati.it",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhR01qSThaNE9kN0hENWtyLUdnVGN2Z3RKWmJ3MUlWZ280Q1A0SXdOaEZVbkdxLWtzTml5d29WRHVWb3pDdmN3aGdnUzY1Sms?oc=5",
-     "tier": 50
     }
    ]
   },
@@ -6036,45 +6086,6 @@
      "tier": 55
     }
    ]
-  },
-  {
-   "id": "2d5c48e08445",
-   "title": "'Avengers: Doomsday' mid-credits and post-credits scenes explained",
-   "summary": "",
-   "published": "2026-12-23T19:00:00.000Z",
-   "updated": "2026-12-23T19:00:00.000Z",
-   "firstSeen": "2026-12-23T20:11:13.907Z",
-   "source": "Space",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMl9ydzZCRG1HQ2VqSU5adzJwbUpTZF9Dd2lHZXlReXVjTW4yUUJuQ3VtUE1pbXBrV19wVHMzREIwWkJtVjJxUzhuanNZVGxwSWRycEZnVUNvVHc0d0wyMWZodjc5OGlmOVAyWnNaSVNWOEwwQnFaNGtjbU5tOVZZdkp2RmZiR1cyR3BDWmVvTU9QRmlrSG9MX05qUzhQdXRJNzFvdkVvYmN3eWxmQXhnLU1TRXBWczNiUkE?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Space",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMl9ydzZCRG1HQ2VqSU5adzJwbUpTZF9Dd2lHZXlReXVjTW4yUUJuQ3VtUE1pbXBrV19wVHMzREIwWkJtVjJxUzhuanNZVGxwSWRycEZnVUNvVHc0d0wyMWZodjc5OGlmOVAyWnNaSVNWOEwwQnFaNGtjbU5tOVZZdkp2RmZiR1cyR3BDWmVvTU9QRmlrSG9MX05qUzhQdXRJNzFvdkVvYmN3eWxmQXhnLU1TRXBWczNiUkE?oc=5"
-    }
-   ],
-   "_k": [
-    "2d5c48e08445"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Space",
-     "domain": "space.com",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMl9ydzZCRG1HQ2VqSU5adzJwbUpTZF9Dd2lHZXlReXVjTW4yUUJuQ3VtUE1pbXBrV19wVHMzREIwWkJtVjJxUzhuanNZVGxwSWRycEZnVUNvVHc0d0wyMWZodjc5OGlmOVAyWnNaSVNWOEwwQnFaNGtjbU5tOVZZdkp2RmZiR1cyR3BDWmVvTU9QRmlrSG9MX05qUzhQdXRJNzFvdkVvYmN3eWxmQXhnLU1TRXBWczNiUkE?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6104,8 +6115,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 52,
-   "kept": 33
+   "read": 50,
+   "kept": 31
   },
   {
    "name": "Google News IT",
@@ -6127,7 +6138,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
