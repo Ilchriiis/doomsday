@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-28T11:32:00.028Z",
+ "generatedAt": "2026-12-28T13:49:59.007Z",
  "items": [
+  {
+   "id": "d38acc2bc568",
+   "title": "Avengers: Doomsday Sends Marvel's 12-Episode Sci-Fi Masterpiece Back To #1 On Disney+",
+   "summary": "After the God of Stories played a key role in Avengers: Doomsday, Loki is back at the top of the Disney+ charts — but it's a frustrating rewatch.",
+   "published": "2026-12-28T13:45:18.000Z",
+   "updated": "2026-12-28T13:45:18.000Z",
+   "firstSeen": "2026-12-28T13:49:59.007Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/loki-disney-plus-number-one-streaming-avengers-doomsday/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/loki-disney-plus-number-one-streaming-avengers-doomsday/"
+    }
+   ],
+   "_k": [
+    "d38acc2bc568"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/loki-disney-plus-number-one-streaming-avengers-doomsday/",
+     "tier": 60
+    }
+   ]
+  },
   {
    "id": "51ef4cfef2ff",
    "title": "6 Monocultural Movies That Were Actually Quite Bad",
@@ -6069,45 +6108,6 @@
      "tier": 55
     }
    ]
-  },
-  {
-   "id": "bff02715bb87",
-   "title": "Tutti i film degli Avengers dal peggiore al migliore, incluso Doomsday",
-   "summary": "",
-   "published": "2026-12-24T08:23:00.000Z",
-   "updated": "2026-12-24T08:23:00.000Z",
-   "firstSeen": "2026-12-27T23:57:16.183Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaVdGbWFWMXM1Z0kzTG9sR1NiZXdzeDlfdTBpRDB6dEk3NVhqdHpXT2NiS1BEYlE1MTdjSlAxVnNFYzVEVFY0dmt2VzF2ajhEU01vbU5hb3VOVlBpVUNqMWp3YXpzQ3JXNWpuWUl3X3BxWS1haVFMTEpqbllwa1lGNUhlbnFldE5yVmNkWFZ0T0VVckY1X2pXUzZBMA?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaVdGbWFWMXM1Z0kzTG9sR1NiZXdzeDlfdTBpRDB6dEk3NVhqdHpXT2NiS1BEYlE1MTdjSlAxVnNFYzVEVFY0dmt2VzF2ajhEU01vbU5hb3VOVlBpVUNqMWp3YXpzQ3JXNWpuWUl3X3BxWS1haVFMTEpqbllwa1lGNUhlbnFldE5yVmNkWFZ0T0VVckY1X2pXUzZBMA?oc=5"
-    }
-   ],
-   "_k": [
-    "bff02715bb87"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaVdGbWFWMXM1Z0kzTG9sR1NiZXdzeDlfdTBpRDB6dEk3NVhqdHpXT2NiS1BEYlE1MTdjSlAxVnNFYzVEVFY0dmt2VzF2ajhEU01vbU5hb3VOVlBpVUNqMWp3YXpzQ3JXNWpuWUl3X3BxWS1haVFMTEpqbllwa1lGNUhlbnFldE5yVmNkWFZ0T0VVckY1X2pXUzZBMA?oc=5",
-     "tier": 55
-    }
-   ]
   }
  ],
  "status": [
@@ -6138,7 +6138,7 @@
    "name": "Google News EN leak",
    "ok": true,
    "read": 46,
-   "kept": 29
+   "kept": 28
   },
   {
    "name": "Google News IT",
@@ -6160,7 +6160,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
