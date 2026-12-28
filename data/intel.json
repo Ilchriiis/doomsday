@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T01:09:16.518Z",
+ "generatedAt": "2026-12-28T02:21:14.402Z",
  "items": [
   {
    "id": "7bfbe8e2d651",
@@ -75,6 +75,45 @@
      "name": "Multiplayer.it",
      "domain": "multiplayer.it",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObHpyVGlqd0pPMEw1YVBMSDJlUVRhOEd1ZmNrRi1Ja1ZJY0RhcmhUcWhCQlVQZG44dTlBQUd3N1FvZUxYaFlHZXBYbDNQaEREVmxvZ25UdjQ0ZjRhaEZCaEJkX2NxVlNBTEU3MHUyZVg5LWhsNGh3R0N2YVkycFZkN2YzZnpQN0hneFBpc3dBakdDTk5DZWQzQk1IMA?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "62f82da8b26b",
+   "title": "‘Avengers: Doomsday’ gifts the 2026 box office with major milestone as it crosses $1 billion mark",
+   "summary": "",
+   "published": "2026-12-27T22:31:49.000Z",
+   "updated": "2026-12-27T22:31:49.000Z",
+   "firstSeen": "2026-12-28T02:21:14.402Z",
+   "source": "Entertainment Weekly",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRDQ3MU5fU0NPQnlNZDd3M0otdDU3N1Q2WnJEX2hoM01WdUk1S25HWm53NmdFOVlCa3RtUW9ocFFmSlAyU1I3N2NrMGNvR3QtNERfTXB1bVptbnR3YVIwcDdFRUJGQ29wOUtFNWw1U0dFNHpxYm40MGxqaTNLZURlUlpoQ2tsZnMwRDY4bmZFbC1zQW5P?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Entertainment Weekly",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRDQ3MU5fU0NPQnlNZDd3M0otdDU3N1Q2WnJEX2hoM01WdUk1S25HWm53NmdFOVlCa3RtUW9ocFFmSlAyU1I3N2NrMGNvR3QtNERfTXB1bVptbnR3YVIwcDdFRUJGQ29wOUtFNWw1U0dFNHpxYm40MGxqaTNLZURlUlpoQ2tsZnMwRDY4bmZFbC1zQW5P?oc=5"
+    }
+   ],
+   "_k": [
+    "62f82da8b26b"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Entertainment Weekly",
+     "domain": "ew.com",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRDQ3MU5fU0NPQnlNZDd3M0otdDU3N1Q2WnJEX2hoM01WdUk1S25HWm53NmdFOVlCa3RtUW9ocFFmSlAyU1I3N2NrMGNvR3QtNERfTXB1bVptbnR3YVIwcDdFRUJGQ29wOUtFNWw1U0dFNHpxYm40MGxqaTNLZURlUlpoQ2tsZnMwRDY4bmZFbC1zQW5P?oc=5",
      "tier": 50
     }
    ]
@@ -251,7 +290,7 @@
    "title": "Avengers: Doomsday Summary, Trailer, Cast, Where to Watch and More",
    "summary": "",
    "published": "2026-12-27T01:47:16.000Z",
-   "updated": "2026-12-27T18:42:28.000Z",
+   "updated": "2026-12-27T18:43:42.000Z",
    "firstSeen": "2026-12-27T11:24:05.408Z",
    "source": "ScreenRant",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZ3hpT3pnOUp2VE5KUFlUcWZHUjBGcE5WZm9OYUVtMTA2bWJhdEk3N0NpQU45RVZHVjFGb3phWmxTNzBNdU15NDhKR2VwX3pJb2U3c0R3?oc=5",
@@ -6079,45 +6118,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "36da67eb73d2",
-   "title": "8 Excellent Superhero Shows To Watch After Doomsday Disappointment",
-   "summary": "Avengers: Doomsday didn't land as expected with critics considering the anticipation about the MCU's biggest project since Endgame, but these shows do",
-   "published": "2026-12-23T21:30:18.000Z",
-   "updated": "2026-12-23T21:30:18.000Z",
-   "firstSeen": "2026-12-23T22:05:55.027Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/superhero-shows-watch-after-avengers-doomsday/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/superhero-shows-watch-after-avengers-doomsday/"
-    }
-   ],
-   "_k": [
-    "36da67eb73d2"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/superhero-shows-watch-after-avengers-doomsday/",
-     "tier": 60
-    }
-   ]
   }
  ],
  "status": [
@@ -6136,7 +6136,7 @@
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Google News EN",
@@ -6148,7 +6148,7 @@
    "name": "Google News EN leak",
    "ok": true,
    "read": 47,
-   "kept": 29
+   "kept": 28
   },
   {
    "name": "Google News IT",
