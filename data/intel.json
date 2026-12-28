@@ -1,6 +1,115 @@
 {
- "generatedAt": "2026-12-28T17:50:21.436Z",
+ "generatedAt": "2026-12-28T18:53:03.406Z",
  "items": [
+  {
+   "id": "a9084226eb59",
+   "title": "'Avengers: Doomsday' second weekend box office – How did it hold up?",
+   "summary": "",
+   "published": "2026-12-27T21:20:00.000Z",
+   "updated": "2026-12-28T17:30:00.000Z",
+   "firstSeen": "2026-12-27T22:40:18.974Z",
+   "source": "USA Today",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdFFrSzUzZWc2ejlYOUZrd0Y2RzI4ZEFsLXkzQVROWmlrVHBrS3c0ajd6UnE5V3lRaEJLRDB3aEhLaHZ1NUc3SjkxazJOQTEtV2JhNVZLeXZnTF96MHktOWlrRERVR1M2X1BRQzRXQ1dwbmR2OHZ4UWpqZ214eW9jbVB1ZTJ3VWdsbGp2UDBHSEUzd1REZkhjTEJLLXBnU1ZGMWE3SUJfcDhIeG1HRDZIeS1QMElGQ2MtdzlR?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "USA Today",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdFFrSzUzZWc2ejlYOUZrd0Y2RzI4ZEFsLXkzQVROWmlrVHBrS3c0ajd6UnE5V3lRaEJLRDB3aEhLaHZ1NUc3SjkxazJOQTEtV2JhNVZLeXZnTF96MHktOWlrRERVR1M2X1BRQzRXQ1dwbmR2OHZ4UWpqZ214eW9jbVB1ZTJ3VWdsbGp2UDBHSEUzd1REZkhjTEJLLXBnU1ZGMWE3SUJfcDhIeG1HRDZIeS1QMElGQ2MtdzlR?oc=5"
+    }
+   ],
+   "_k": [
+    "a9084226eb59",
+    "edf3271f6c70"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "USA Today",
+     "domain": "usatoday.com",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdFFrSzUzZWc2ejlYOUZrd0Y2RzI4ZEFsLXkzQVROWmlrVHBrS3c0ajd6UnE5V3lRaEJLRDB3aEhLaHZ1NUc3SjkxazJOQTEtV2JhNVZLeXZnTF96MHktOWlrRERVR1M2X1BRQzRXQ1dwbmR2OHZ4UWpqZ214eW9jbVB1ZTJ3VWdsbGp2UDBHSEUzd1REZkhjTEJLLXBnU1ZGMWE3SUJfcDhIeG1HRDZIeS1QMElGQ2MtdzlR?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "a5295e03c415",
+   "title": "Avengers: Doomsday",
+   "summary": "",
+   "published": "2026-12-22T14:52:41.000Z",
+   "updated": "2026-12-28T17:01:08.000Z",
+   "firstSeen": "2026-12-26T17:36:44.343Z",
+   "source": "Onda Cinema",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IN0tDSUtsN3ktMVVtbUpHRWV1NUY0enB0UlA0WWh4RmhScUxvWVd3VUlQYzQyWXd1ZmpsdjVuMkpYVzFPQ3hJY3VDaU1JbUV5UXRCTExYUWx3a2R0TGc?oc=5",
+   "label": "RUMOR",
+   "score": 65,
+   "sourcesCount": 4,
+   "sources": [
+    {
+     "name": "Onda Cinema",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IN0tDSUtsN3ktMVVtbUpHRWV1NUY0enB0UlA0WWh4RmhScUxvWVd3VUlQYzQyWXd1ZmpsdjVuMkpYVzFPQ3hJY3VDaU1JbUV5UXRCTExYUWx3a2R0TGc?oc=5"
+    },
+    {
+     "name": "Nocturno",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WZ0MtaVU4MU5GWkQ0V0tPeVh2bzlNS0Z0NUxlc2xSVmtqLVBDVlpoenlHUTJ1TFRPU2dYbGF1bVo2bjNwRFhhekpUY2U3NU5Db3RPWHJBMA?oc=5"
+    },
+    {
+     "name": "MovieWeb",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BdVdXNW1ob2JBTlNFNGduTWJpR0RDRWZKdjhtbmxFcTIwWGVXN0R1UXFsQ0c1N1FsZlV1RmRIOEE5dFAzN0d0bF9FaVp6MDNEeGozUS1tV3c?oc=5"
+    },
+    {
+     "name": "Spietati",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhR01qSThaNE9kN0hENWtyLUdnVGN2Z3RKWmJ3MUlWZ280Q1A0SXdOaEZVbkdxLWtzTml5d29WRHVWb3pDdmN3aGdnUzY1Sms?oc=5"
+    }
+   ],
+   "_k": [
+    "a5295e03c415"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Onda Cinema",
+     "domain": "ondacinema.it",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IN0tDSUtsN3ktMVVtbUpHRWV1NUY0enB0UlA0WWh4RmhScUxvWVd3VUlQYzQyWXd1ZmpsdjVuMkpYVzFPQ3hJY3VDaU1JbUV5UXRCTExYUWx3a2R0TGc?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Nocturno",
+     "domain": "nocturno.it",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WZ0MtaVU4MU5GWkQ0V0tPeVh2bzlNS0Z0NUxlc2xSVmtqLVBDVlpoenlHUTJ1TFRPU2dYbGF1bVo2bjNwRFhhekpUY2U3NU5Db3RPWHJBMA?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "MovieWeb",
+     "domain": "movieweb.com",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BdVdXNW1ob2JBTlNFNGduTWJpR0RDRWZKdjhtbmxFcTIwWGVXN0R1UXFsQ0c1N1FsZlV1RmRIOEE5dFAzN0d0bF9FaVp6MDNEeGozUS1tV3c?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Spietati",
+     "domain": "spietati.it",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhR01qSThaNE9kN0hENWtyLUdnVGN2Z3RKWmJ3MUlWZ280Q1A0SXdOaEZVbkdxLWtzTml5d29WRHVWb3pDdmN3aGdnUzY1Sms?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "c45c0c930ee2",
    "title": "Avengers: Doomsday - 10 Major Off-Screen MCU Villain Moments Before Doctor Doom",
@@ -125,6 +234,45 @@
      "name": "SYFY",
      "domain": "syfy.com",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ1FhZEdGZHpmWHpNaFoybkstVktmeWdPWWoxTlBuNHhtSFZLOWRQeHR1WThJWmQ3ZnJVTFJZWjJjTHFvRHBPVU1UVzRxaXJDNHpmQTFEVXA0QWhCMG1xc3lDUWRTOGNwdVl1cmRQdldLbWlwamd6b2xGOHpBVDZGWnhFcUMwTFV5?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "77b7c57039c0",
+   "title": "Avengers: Doomsday, il dettaglio nascosto nell’armatura di Doctor Doom ha un significato straziante",
+   "summary": "",
+   "published": "2026-12-28T15:18:40.000Z",
+   "updated": "2026-12-28T15:18:40.000Z",
+   "firstSeen": "2026-12-28T18:53:03.406Z",
+   "source": "Orgoglionerd",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ldW05NUR5bjh4MmJreHpFUHpHbHlVMmxqclZzOHBpRUQ3WGlMejEyWDBVd242cGhpNlNSOUdHemNUbllyaENmanBVWkQ3UHJHWWYtdFN6a3hZSzBRNU9NdkhmMEdNTTIzNi1XMlB30gFzQVVfeXFMTklNOGcwWG5KLVNDMmxTTDNZMHo4VTN4TkozX1RnSnYzYld5cjYyX2phOUVURngwVU5XNmNZbHU2anE0RW02ODFMR3pBaW43bXZTNFhJZHA5MnFoQmdldFNjOTJmY2IzbnBuelM4MGtiOE5HOA?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Orgoglionerd",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ldW05NUR5bjh4MmJreHpFUHpHbHlVMmxqclZzOHBpRUQ3WGlMejEyWDBVd242cGhpNlNSOUdHemNUbllyaENmanBVWkQ3UHJHWWYtdFN6a3hZSzBRNU9NdkhmMEdNTTIzNi1XMlB30gFzQVVfeXFMTklNOGcwWG5KLVNDMmxTTDNZMHo4VTN4TkozX1RnSnYzYld5cjYyX2phOUVURngwVU5XNmNZbHU2anE0RW02ODFMR3pBaW43bXZTNFhJZHA5MnFoQmdldFNjOTJmY2IzbnBuelM4MGtiOE5HOA?oc=5"
+    }
+   ],
+   "_k": [
+    "77b7c57039c0"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Orgoglionerd",
+     "domain": "orgoglionerd.it",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ldW05NUR5bjh4MmJreHpFUHpHbHlVMmxqclZzOHBpRUQ3WGlMejEyWDBVd242cGhpNlNSOUdHemNUbllyaENmanBVWkQ3UHJHWWYtdFN6a3hZSzBRNU9NdkhmMEdNTTIzNi1XMlB30gFzQVVfeXFMTklNOGcwWG5KLVNDMmxTTDNZMHo4VTN4TkozX1RnSnYzYld5cjYyX2phOUVURngwVU5XNmNZbHU2anE0RW02ODFMR3pBaW43bXZTNFhJZHA5MnFoQmdldFNjOTJmY2IzbnBuelM4MGtiOE5HOA?oc=5",
      "tier": 50
     }
    ]
@@ -1255,45 +1403,6 @@
    ]
   },
   {
-   "id": "a9084226eb59",
-   "title": "'Avengers: Doomsday' second weekend box office – How did it hold up?",
-   "summary": "",
-   "published": "2026-12-27T21:20:00.000Z",
-   "updated": "2026-12-27T21:20:00.000Z",
-   "firstSeen": "2026-12-27T22:40:18.974Z",
-   "source": "USA Today",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdFFrSzUzZWc2ejlYOUZrd0Y2RzI4ZEFsLXkzQVROWmlrVHBrS3c0ajd6UnE5V3lRaEJLRDB3aEhLaHZ1NUc3SjkxazJOQTEtV2JhNVZLeXZnTF96MHktOWlrRERVR1M2X1BRQzRXQ1dwbmR2OHZ4UWpqZ214eW9jbVB1ZTJ3VWdsbGp2UDBHSEUzd1REZkhjTEJLLXBnU1ZGMWE3SUJfcDhIeG1HRDZIeS1QMElGQ2MtdzlR?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "USA Today",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdFFrSzUzZWc2ejlYOUZrd0Y2RzI4ZEFsLXkzQVROWmlrVHBrS3c0ajd6UnE5V3lRaEJLRDB3aEhLaHZ1NUc3SjkxazJOQTEtV2JhNVZLeXZnTF96MHktOWlrRERVR1M2X1BRQzRXQ1dwbmR2OHZ4UWpqZ214eW9jbVB1ZTJ3VWdsbGp2UDBHSEUzd1REZkhjTEJLLXBnU1ZGMWE3SUJfcDhIeG1HRDZIeS1QMElGQ2MtdzlR?oc=5"
-    }
-   ],
-   "_k": [
-    "a9084226eb59"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "USA Today",
-     "domain": "usatoday.com",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdFFrSzUzZWc2ejlYOUZrd0Y2RzI4ZEFsLXkzQVROWmlrVHBrS3c0ajd6UnE5V3lRaEJLRDB3aEhLaHZ1NUc3SjkxazJOQTEtV2JhNVZLeXZnTF96MHktOWlrRERVR1M2X1BRQzRXQ1dwbmR2OHZ4UWpqZ214eW9jbVB1ZTJ3VWdsbGp2UDBHSEUzd1REZkhjTEJLLXBnU1ZGMWE3SUJfcDhIeG1HRDZIeS1QMElGQ2MtdzlR?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
    "id": "10535a87c8bc",
    "title": "Avengers: Doomsday Hits $1.5 Billion Milestone As Dune: Part Three And Jumanji Light Up Box Office",
    "summary": "",
@@ -2037,75 +2146,6 @@
      "domain": "collider.com",
      "link": "https://collider.com/pedro-pascal-behemoth-removed-from-2000-theaters-box-office/",
      "tier": 65
-    }
-   ]
-  },
-  {
-   "id": "a5295e03c415",
-   "title": "Avengers: Doomsday",
-   "summary": "",
-   "published": "2026-12-22T14:52:41.000Z",
-   "updated": "2026-12-27T15:16:32.000Z",
-   "firstSeen": "2026-12-26T17:36:44.343Z",
-   "source": "Onda Cinema",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IN0tDSUtsN3ktMVVtbUpHRWV1NUY0enB0UlA0WWh4RmhScUxvWVd3VUlQYzQyWXd1ZmpsdjVuMkpYVzFPQ3hJY3VDaU1JbUV5UXRCTExYUWx3a2R0TGc?oc=5",
-   "label": "RUMOR",
-   "score": 65,
-   "sourcesCount": 4,
-   "sources": [
-    {
-     "name": "Onda Cinema",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IN0tDSUtsN3ktMVVtbUpHRWV1NUY0enB0UlA0WWh4RmhScUxvWVd3VUlQYzQyWXd1ZmpsdjVuMkpYVzFPQ3hJY3VDaU1JbUV5UXRCTExYUWx3a2R0TGc?oc=5"
-    },
-    {
-     "name": "Nocturno",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WZ0MtaVU4MU5GWkQ0V0tPeVh2bzlNS0Z0NUxlc2xSVmtqLVBDVlpoenlHUTJ1TFRPU2dYbGF1bVo2bjNwRFhhekpUY2U3NU5Db3RPWHJBMA?oc=5"
-    },
-    {
-     "name": "MovieWeb",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BdVdXNW1ob2JBTlNFNGduTWJpR0RDRWZKdjhtbmxFcTIwWGVXN0R1UXFsQ0c1N1FsZlV1RmRIOEE5dFAzN0d0bF9FaVp6MDNEeGozUS1tV3c?oc=5"
-    },
-    {
-     "name": "Spietati",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhR01qSThaNE9kN0hENWtyLUdnVGN2Z3RKWmJ3MUlWZ280Q1A0SXdOaEZVbkdxLWtzTml5d29WRHVWb3pDdmN3aGdnUzY1Sms?oc=5"
-    }
-   ],
-   "_k": [
-    "a5295e03c415"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Onda Cinema",
-     "domain": "ondacinema.it",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IN0tDSUtsN3ktMVVtbUpHRWV1NUY0enB0UlA0WWh4RmhScUxvWVd3VUlQYzQyWXd1ZmpsdjVuMkpYVzFPQ3hJY3VDaU1JbUV5UXRCTExYUWx3a2R0TGc?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Nocturno",
-     "domain": "nocturno.it",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WZ0MtaVU4MU5GWkQ0V0tPeVh2bzlNS0Z0NUxlc2xSVmtqLVBDVlpoenlHUTJ1TFRPU2dYbGF1bVo2bjNwRFhhekpUY2U3NU5Db3RPWHJBMA?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "MovieWeb",
-     "domain": "movieweb.com",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BdVdXNW1ob2JBTlNFNGduTWJpR0RDRWZKdjhtbmxFcTIwWGVXN0R1UXFsQ0c1N1FsZlV1RmRIOEE5dFAzN0d0bF9FaVp6MDNEeGozUS1tV3c?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Spietati",
-     "domain": "spietati.it",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhR01qSThaNE9kN0hENWtyLUdnVGN2Z3RKWmJ3MUlWZ280Q1A0SXdOaEZVbkdxLWtzTml5d29WRHVWb3pDdmN3aGdnUzY1Sms?oc=5",
-     "tier": 50
     }
    ]
   },
@@ -6080,45 +6120,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "72117bd3a6c7",
-   "title": "Non esiste una Director’s Cut di Avengers: Doomsday: la conferma dei fratelli Russo",
-   "summary": "",
-   "published": "2026-12-24T16:39:36.000Z",
-   "updated": "2026-12-24T16:39:36.000Z",
-   "firstSeen": "2026-12-26T09:20:08.249Z",
-   "source": "Orgoglionerd",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcmdSeU9Ya01ORGg0RFdJUVFFWE0zRFBTOWVESDJZWVRDeFluTldETnY0eGgwQmNsZGZRS1JQT1VweWRVVlFQc3lxaWMzdjFfSjduNmxucGE5aEdmSlBfM0FaVjZPQnNSSi1TbW8wdzNudS1tY25Qd3FyQzhtdFgzcWtqcjBqYl9ZR0HSAY8BQVVfeXFMTVBDaVB4V0dpckZUT01UOGI2MVhFZnhTY19ndHItMzJtb2dfVUhKUzFuU0hta1JyN0JuSmNzU1BIb3NxM3hNeTkyX202YTlKQ3h3bUtOZmVTV0RqM3A1aGp4Tmc3R0s1bW5yZFl3dTRfTWN2MUU4TzhVMWQ3bTFXLWRYNXViaVpraVVyVjdkQVU?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Orgoglionerd",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcmdSeU9Ya01ORGg0RFdJUVFFWE0zRFBTOWVESDJZWVRDeFluTldETnY0eGgwQmNsZGZRS1JQT1VweWRVVlFQc3lxaWMzdjFfSjduNmxucGE5aEdmSlBfM0FaVjZPQnNSSi1TbW8wdzNudS1tY25Qd3FyQzhtdFgzcWtqcjBqYl9ZR0HSAY8BQVVfeXFMTVBDaVB4V0dpckZUT01UOGI2MVhFZnhTY19ndHItMzJtb2dfVUhKUzFuU0hta1JyN0JuSmNzU1BIb3NxM3hNeTkyX202YTlKQ3h3bUtOZmVTV0RqM3A1aGp4Tmc3R0s1bW5yZFl3dTRfTWN2MUU4TzhVMWQ3bTFXLWRYNXViaVpraVVyVjdkQVU?oc=5"
-    }
-   ],
-   "_k": [
-    "72117bd3a6c7"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Orgoglionerd",
-     "domain": "orgoglionerd.it",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcmdSeU9Ya01ORGg0RFdJUVFFWE0zRFBTOWVESDJZWVRDeFluTldETnY0eGgwQmNsZGZRS1JQT1VweWRVVlFQc3lxaWMzdjFfSjduNmxucGE5aEdmSlBfM0FaVjZPQnNSSi1TbW8wdzNudS1tY25Qd3FyQzhtdFgzcWtqcjBqYl9ZR0HSAY8BQVVfeXFMTVBDaVB4V0dpckZUT01UOGI2MVhFZnhTY19ndHItMzJtb2dfVUhKUzFuU0hta1JyN0JuSmNzU1BIb3NxM3hNeTkyX202YTlKQ3h3bUtOZmVTV0RqM3A1aGp4Tmc3R0s1bW5yZFl3dTRfTWN2MUU4TzhVMWQ3bTFXLWRYNXViaVpraVVyVjdkQVU?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6148,14 +6149,14 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 50,
-   "kept": 27
+   "read": 52,
+   "kept": 28
   },
   {
    "name": "Google News IT",
    "ok": true,
    "read": 100,
-   "kept": 99
+   "kept": 98
   },
   {
    "name": "r/marvelstudios",
@@ -6171,13 +6172,13 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Variety",
