@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T02:21:14.402Z",
+ "generatedAt": "2026-12-28T03:16:07.380Z",
  "items": [
   {
    "id": "7bfbe8e2d651",
@@ -1252,6 +1252,45 @@
      "name": "BadTaste",
      "domain": "badtaste.it",
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcTVibEdvQ2VWOU45d0VBOHdVTXdwY1RRT3Q0R010MUxrazJCaDNVQUhkbWd4S2tFVWdHRHNUTFpNTWZydF80Y2tWUG1GWUVXeE0xa2dQcVI3TlhNR2ZFYWNCNy0xSWVYc0lBeTBzQnExMWpaSTVZUW0xbkJCYUxLdWs2TU5idGh2MFctSm1mai1jTkFjem1lUmw2aWs3Sjd6cnRsd1M4VHlYLXJiSHBJTlVPUVBRUVdXME1xSHZaUDBKZkNLM0tSdEdB?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "d35793bb4b08",
+   "title": "Il tikkun dietro ad “Avengers: Doomsday”",
+   "summary": "",
+   "published": "2026-12-27T06:14:00.000Z",
+   "updated": "2026-12-27T06:14:00.000Z",
+   "firstSeen": "2026-12-28T03:16:07.380Z",
+   "source": "moked",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Eb29rX0RtNXhiaDB1bV9reUlBTEtpaXVmMExWY2pxR2xpZXVTYzhGb19vTE9TSTRlMzNUYTUwSVFFZFpLYnc1NUZCdlNaTXN6b3BYUEFGVjN6Um9BRVlMNjdsRF9TRUg3OG9OMFZFdElHRlBDaFIyZWNuUENpQQ?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "moked",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Eb29rX0RtNXhiaDB1bV9reUlBTEtpaXVmMExWY2pxR2xpZXVTYzhGb19vTE9TSTRlMzNUYTUwSVFFZFpLYnc1NUZCdlNaTXN6b3BYUEFGVjN6Um9BRVlMNjdsRF9TRUg3OG9OMFZFdElHRlBDaFIyZWNuUENpQQ?oc=5"
+    }
+   ],
+   "_k": [
+    "d35793bb4b08"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "moked",
+     "domain": "moked.it",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Eb29rX0RtNXhiaDB1bV9reUlBTEtpaXVmMExWY2pxR2xpZXVTYzhGb19vTE9TSTRlMzNUYTUwSVFFZFpLYnc1NUZCdlNaTXN6b3BYUEFGVjN6Um9BRVlMNjdsRF9TRUg3OG9OMFZFdElHRlBDaFIyZWNuUENpQQ?oc=5",
      "tier": 50
     }
    ]
@@ -4310,15 +4349,20 @@
    "link": "https://collider.com/avengers-age-of-ultron-streaming-success-avengers-doomsday-box-office/",
    "label": "RUMOR",
    "score": 46,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "Collider",
      "link": "https://collider.com/avengers-age-of-ultron-streaming-success-avengers-doomsday-box-office/"
+    },
+    {
+     "name": "Collider",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQWFnZDhEMzJkdkZIWW9PNkc3eHNOV1RQaTFUeWMtbWxZWWFmbjdMeTFtUFRPQlNFQ0hJWWJyUE9YOUdySWdCc29UMHRZbUFKM1ZfZFE2SGt3WGFUdE10M1lZWjRENjRDamJTRmlCbVhxaFFYcy1OT1ZHeFNDQ1NwclROdVBmNXAwMldqS2VOdU00SnFFQnc?oc=5"
     }
    ],
    "_k": [
-    "6496c3438ef6"
+    "6496c3438ef6",
+    "6e258f6acd71"
    ],
    "_t": 65,
    "_f": {
@@ -4334,6 +4378,12 @@
      "name": "Collider",
      "domain": "collider.com",
      "link": "https://collider.com/avengers-age-of-ultron-streaming-success-avengers-doomsday-box-office/",
+     "tier": 65
+    },
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQWFnZDhEMzJkdkZIWW9PNkc3eHNOV1RQaTFUeWMtbWxZWWFmbjdMeTFtUFRPQlNFQ0hJWWJyUE9YOUdySWdCc29UMHRZbUFKM1ZfZFE2SGt3WGFUdE10M1lZWjRENjRDamJTRmlCbVhxaFFYcy1OT1ZHeFNDQ1NwclROdVBmNXAwMldqS2VOdU00SnFFQnc?oc=5",
      "tier": 65
     }
    ]
@@ -6079,45 +6129,6 @@
      "tier": 80
     }
    ]
-  },
-  {
-   "id": "ce341ff3833a",
-   "title": "Marvel's Avengers: Doomsday Might Have The Biggest Box Office Opening Weekend Ever",
-   "summary": "",
-   "published": "2026-12-23T21:37:03.000Z",
-   "updated": "2026-12-23T21:37:03.000Z",
-   "firstSeen": "2026-12-24T02:55:29.481Z",
-   "source": "IMDb",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEWmw3Y25mQXhEZk1YYW1MMDdfdUZQeFo4Ym5uVThtYkoxNnhuQ3V4MzdiNVZIU0xibnctRVBxZm9vNVBQWUdhVmtpemJWNFpuQ1E?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEWmw3Y25mQXhEZk1YYW1MMDdfdUZQeFo4Ym5uVThtYkoxNnhuQ3V4MzdiNVZIU0xibnctRVBxZm9vNVBQWUdhVmtpemJWNFpuQ1E?oc=5"
-    }
-   ],
-   "_k": [
-    "ce341ff3833a"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "IMDb",
-     "domain": "imdb.com",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEWmw3Y25mQXhEZk1YYW1MMDdfdUZQeFo4Ym5uVThtYkoxNnhuQ3V4MzdiNVZIU0xibnctRVBxZm9vNVBQWUdhVmtpemJWNFpuQ1E?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6147,8 +6158,8 @@
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 47,
-   "kept": 28
+   "read": 48,
+   "kept": 29
   },
   {
    "name": "Google News IT",
@@ -6170,7 +6181,7 @@
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "The Hollywood Reporter",
