@@ -1,6 +1,45 @@
 {
- "generatedAt": "2026-12-28T21:25:29.995Z",
+ "generatedAt": "2026-12-28T22:09:59.323Z",
  "items": [
+  {
+   "id": "ef66a78ab978",
+   "title": "‘Avengers: Doomsday’ Officially Overtakes Peter Jackson’s Greatest Lord of the Rings Blockbuster",
+   "summary": "Avengers: Doomsday took just five days to overtake the highest-grossing Lord of the Rings movie at the worldwide box office. Find out more.",
+   "published": "2026-12-28T21:31:18.000Z",
+   "updated": "2026-12-28T21:31:18.000Z",
+   "firstSeen": "2026-12-28T22:09:59.323Z",
+   "source": "Collider",
+   "link": "https://collider.com/avengers-doomsday-box-office-overtakes-lord-of-the-rings-return-of-the-king/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Collider",
+     "link": "https://collider.com/avengers-doomsday-box-office-overtakes-lord-of-the-rings-return-of-the-king/"
+    }
+   ],
+   "_k": [
+    "ef66a78ab978"
+   ],
+   "_t": 65,
+   "_f": {
+    "confirm": true,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://collider.com/avengers-doomsday-box-office-overtakes-lord-of-the-rings-return-of-the-king/",
+     "tier": 65
+    }
+   ]
+  },
   {
    "id": "3ac6b6d89274",
    "title": "Only One Marvel Comics Villain Makes Doomsday’s Sentry Look Weak, And It’s Not Doom",
@@ -89,12 +128,16 @@
    "source": "Crave Online",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOG5zTzdGMVN1MXhJdDlNUkdYdjAtaGZjbm5YNFBKcEoxWnJvQTVveVE5ekp3UHF5SkRHOVFWbkdfNWZfdmJMeDhMNklCTDFOal9YdFBsWEYzaE11SzB5QVRJLTQtaHlabmR5WEd5US1hNHBhTnkxR3Rod2lFcHRQb3A1Ri1LUzZONV9oVFZCQlFxSldKd1B1b2JaZw?oc=5",
    "label": "RUMOR",
-   "score": 27,
-   "sourcesCount": 1,
+   "score": 37,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "Crave Online",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOG5zTzdGMVN1MXhJdDlNUkdYdjAtaGZjbm5YNFBKcEoxWnJvQTVveVE5ekp3UHF5SkRHOVFWbkdfNWZfdmJMeDhMNklCTDFOal9YdFBsWEYzaE11SzB5QVRJLTQtaHlabmR5WEd5US1hNHBhTnkxR3Rod2lFcHRQb3A1Ri1LUzZONV9oVFZCQlFxSldKd1B1b2JaZw?oc=5"
+    },
+    {
+     "name": "AOL.com",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNDRYMW8wZVh3bDJPQWZPT1pYWWhKQmdGZ1E5czRfMFNtTVNYLWZVbDMyREdPOEpIbnZyUTZDd2E3VDZSa1B1MzBzVVZoYjFETW1rcHpvYXg3d1dFaWhXWGxpaXV4Ymw0ZkxQTmM3ejRjVUI4VWhHdHVncHUyZGl4amp3?oc=5"
     }
    ],
    "_k": [
@@ -114,6 +157,12 @@
      "name": "Crave Online",
      "domain": "mandatory.com",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOG5zTzdGMVN1MXhJdDlNUkdYdjAtaGZjbm5YNFBKcEoxWnJvQTVveVE5ekp3UHF5SkRHOVFWbkdfNWZfdmJMeDhMNklCTDFOal9YdFBsWEYzaE11SzB5QVRJLTQtaHlabmR5WEd5US1hNHBhTnkxR3Rod2lFcHRQb3A1Ri1LUzZONV9oVFZCQlFxSldKd1B1b2JaZw?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "AOL.com",
+     "domain": "aol.com",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNDRYMW8wZVh3bDJPQWZPT1pYWWhKQmdGZ1E5czRfMFNtTVNYLWZVbDMyREdPOEpIbnZyUTZDd2E3VDZSa1B1MzBzVVZoYjFETW1rcHpvYXg3d1dFaWhXWGxpaXV4Ymw0ZkxQTmM3ejRjVUI4VWhHdHVncHUyZGl4amp3?oc=5",
      "tier": 50
     }
    ]
@@ -286,6 +335,75 @@
    ]
   },
   {
+   "id": "a5295e03c415",
+   "title": "Avengers: Doomsday",
+   "summary": "",
+   "published": "2026-12-22T14:52:41.000Z",
+   "updated": "2026-12-28T19:10:57.000Z",
+   "firstSeen": "2026-12-26T17:36:44.343Z",
+   "source": "Onda Cinema",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IN0tDSUtsN3ktMVVtbUpHRWV1NUY0enB0UlA0WWh4RmhScUxvWVd3VUlQYzQyWXd1ZmpsdjVuMkpYVzFPQ3hJY3VDaU1JbUV5UXRCTExYUWx3a2R0TGc?oc=5",
+   "label": "RUMOR",
+   "score": 65,
+   "sourcesCount": 4,
+   "sources": [
+    {
+     "name": "Onda Cinema",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IN0tDSUtsN3ktMVVtbUpHRWV1NUY0enB0UlA0WWh4RmhScUxvWVd3VUlQYzQyWXd1ZmpsdjVuMkpYVzFPQ3hJY3VDaU1JbUV5UXRCTExYUWx3a2R0TGc?oc=5"
+    },
+    {
+     "name": "Nocturno",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WZ0MtaVU4MU5GWkQ0V0tPeVh2bzlNS0Z0NUxlc2xSVmtqLVBDVlpoenlHUTJ1TFRPU2dYbGF1bVo2bjNwRFhhekpUY2U3NU5Db3RPWHJBMA?oc=5"
+    },
+    {
+     "name": "MovieWeb",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BdVdXNW1ob2JBTlNFNGduTWJpR0RDRWZKdjhtbmxFcTIwWGVXN0R1UXFsQ0c1N1FsZlV1RmRIOEE5dFAzN0d0bF9FaVp6MDNEeGozUS1tV3c?oc=5"
+    },
+    {
+     "name": "Spietati",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhR01qSThaNE9kN0hENWtyLUdnVGN2Z3RKWmJ3MUlWZ280Q1A0SXdOaEZVbkdxLWtzTml5d29WRHVWb3pDdmN3aGdnUzY1Sms?oc=5"
+    }
+   ],
+   "_k": [
+    "a5295e03c415"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Onda Cinema",
+     "domain": "ondacinema.it",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IN0tDSUtsN3ktMVVtbUpHRWV1NUY0enB0UlA0WWh4RmhScUxvWVd3VUlQYzQyWXd1ZmpsdjVuMkpYVzFPQ3hJY3VDaU1JbUV5UXRCTExYUWx3a2R0TGc?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Nocturno",
+     "domain": "nocturno.it",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WZ0MtaVU4MU5GWkQ0V0tPeVh2bzlNS0Z0NUxlc2xSVmtqLVBDVlpoenlHUTJ1TFRPU2dYbGF1bVo2bjNwRFhhekpUY2U3NU5Db3RPWHJBMA?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "MovieWeb",
+     "domain": "movieweb.com",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BdVdXNW1ob2JBTlNFNGduTWJpR0RDRWZKdjhtbmxFcTIwWGVXN0R1UXFsQ0c1N1FsZlV1RmRIOEE5dFAzN0d0bF9FaVp6MDNEeGozUS1tV3c?oc=5",
+     "tier": 50
+    },
+    {
+     "name": "Spietati",
+     "domain": "spietati.it",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhR01qSThaNE9kN0hENWtyLUdnVGN2Z3RKWmJ3MUlWZ280Q1A0SXdOaEZVbkdxLWtzTml5d29WRHVWb3pDdmN3aGdnUzY1Sms?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "2a1cb4e126b2",
    "title": "Box Office USA | Avengers: Doomsday domina il Natale e supera il miliardo e mezzo di dollari",
    "summary": "",
@@ -399,75 +517,6 @@
      "name": "USA Today",
      "domain": "usatoday.com",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdFFrSzUzZWc2ejlYOUZrd0Y2RzI4ZEFsLXkzQVROWmlrVHBrS3c0ajd6UnE5V3lRaEJLRDB3aEhLaHZ1NUc3SjkxazJOQTEtV2JhNVZLeXZnTF96MHktOWlrRERVR1M2X1BRQzRXQ1dwbmR2OHZ4UWpqZ214eW9jbVB1ZTJ3VWdsbGp2UDBHSEUzd1REZkhjTEJLLXBnU1ZGMWE3SUJfcDhIeG1HRDZIeS1QMElGQ2MtdzlR?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "a5295e03c415",
-   "title": "Avengers: Doomsday",
-   "summary": "",
-   "published": "2026-12-22T14:52:41.000Z",
-   "updated": "2026-12-28T17:01:08.000Z",
-   "firstSeen": "2026-12-26T17:36:44.343Z",
-   "source": "Onda Cinema",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IN0tDSUtsN3ktMVVtbUpHRWV1NUY0enB0UlA0WWh4RmhScUxvWVd3VUlQYzQyWXd1ZmpsdjVuMkpYVzFPQ3hJY3VDaU1JbUV5UXRCTExYUWx3a2R0TGc?oc=5",
-   "label": "RUMOR",
-   "score": 65,
-   "sourcesCount": 4,
-   "sources": [
-    {
-     "name": "Onda Cinema",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IN0tDSUtsN3ktMVVtbUpHRWV1NUY0enB0UlA0WWh4RmhScUxvWVd3VUlQYzQyWXd1ZmpsdjVuMkpYVzFPQ3hJY3VDaU1JbUV5UXRCTExYUWx3a2R0TGc?oc=5"
-    },
-    {
-     "name": "Nocturno",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WZ0MtaVU4MU5GWkQ0V0tPeVh2bzlNS0Z0NUxlc2xSVmtqLVBDVlpoenlHUTJ1TFRPU2dYbGF1bVo2bjNwRFhhekpUY2U3NU5Db3RPWHJBMA?oc=5"
-    },
-    {
-     "name": "MovieWeb",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BdVdXNW1ob2JBTlNFNGduTWJpR0RDRWZKdjhtbmxFcTIwWGVXN0R1UXFsQ0c1N1FsZlV1RmRIOEE5dFAzN0d0bF9FaVp6MDNEeGozUS1tV3c?oc=5"
-    },
-    {
-     "name": "Spietati",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhR01qSThaNE9kN0hENWtyLUdnVGN2Z3RKWmJ3MUlWZ280Q1A0SXdOaEZVbkdxLWtzTml5d29WRHVWb3pDdmN3aGdnUzY1Sms?oc=5"
-    }
-   ],
-   "_k": [
-    "a5295e03c415"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Onda Cinema",
-     "domain": "ondacinema.it",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IN0tDSUtsN3ktMVVtbUpHRWV1NUY0enB0UlA0WWh4RmhScUxvWVd3VUlQYzQyWXd1ZmpsdjVuMkpYVzFPQ3hJY3VDaU1JbUV5UXRCTExYUWx3a2R0TGc?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Nocturno",
-     "domain": "nocturno.it",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WZ0MtaVU4MU5GWkQ0V0tPeVh2bzlNS0Z0NUxlc2xSVmtqLVBDVlpoenlHUTJ1TFRPU2dYbGF1bVo2bjNwRFhhekpUY2U3NU5Db3RPWHJBMA?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "MovieWeb",
-     "domain": "movieweb.com",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BdVdXNW1ob2JBTlNFNGduTWJpR0RDRWZKdjhtbmxFcTIwWGVXN0R1UXFsQ0c1N1FsZlV1RmRIOEE5dFAzN0d0bF9FaVp6MDNEeGozUS1tV3c?oc=5",
-     "tier": 50
-    },
-    {
-     "name": "Spietati",
-     "domain": "spietati.it",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhR01qSThaNE9kN0hENWtyLUdnVGN2Z3RKWmJ3MUlWZ280Q1A0SXdOaEZVbkdxLWtzTml5d29WRHVWb3pDdmN3aGdnUzY1Sms?oc=5",
      "tier": 50
     }
    ]
@@ -597,6 +646,45 @@
      "domain": "syfy.com",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ1FhZEdGZHpmWHpNaFoybkstVktmeWdPWWoxTlBuNHhtSFZLOWRQeHR1WThJWmQ3ZnJVTFJZWjJjTHFvRHBPVU1UVzRxaXJDNHpmQTFEVXA0QWhCMG1xc3lDUWRTOGNwdVl1cmRQdldLbWlwamd6b2xGOHpBVDZGWnhFcUMwTFV5?oc=5",
      "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "869ee6309f28",
+   "title": "Avengers: Doomsday, i fratelli Russo liquidano le critiche ricevute sui social",
+   "summary": "",
+   "published": "2026-12-28T16:04:23.000Z",
+   "updated": "2026-12-28T16:04:23.000Z",
+   "firstSeen": "2026-12-28T22:09:59.323Z",
+   "source": "IGN Italia",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMzBkaXpQeWJhLXZjN3JtU1hOWFdKMWp6RzBZbmo2eTA1eWF3VDFObl9LM2RxdTJnRF91eV9RQURNVzJVRzA4VmRCWnBuVFhzRFpDc0ZYcU15Um91SjM2T0xGRG43WkQwTTIwTVBrby1pemtCbER3aG4yTFBOREpEMWFoUmNWenBJY2xMM2JYWXhOcnUxdFRzMXFHZnl3WTRpR0w5T2Z3VGdoVWZod1hmcg?oc=5",
+   "label": "RUMOR",
+   "score": 49,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "IGN Italia",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMzBkaXpQeWJhLXZjN3JtU1hOWFdKMWp6RzBZbmo2eTA1eWF3VDFObl9LM2RxdTJnRF91eV9RQURNVzJVRzA4VmRCWnBuVFhzRFpDc0ZYcU15Um91SjM2T0xGRG43WkQwTTIwTVBrby1pemtCbER3aG4yTFBOREpEMWFoUmNWenBJY2xMM2JYWXhOcnUxdFRzMXFHZnl3WTRpR0w5T2Z3VGdoVWZod1hmcg?oc=5"
+    }
+   ],
+   "_k": [
+    "869ee6309f28"
+   ],
+   "_t": 70,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "IGN Italia",
+     "domain": "it.ign.com",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMzBkaXpQeWJhLXZjN3JtU1hOWFdKMWp6RzBZbmo2eTA1eWF3VDFObl9LM2RxdTJnRF91eV9RQURNVzJVRzA4VmRCWnBuVFhzRFpDc0ZYcU15Um91SjM2T0xGRG43WkQwTTIwTVBrby1pemtCbER3aG4yTFBOREpEMWFoUmNWenBJY2xMM2JYWXhOcnUxdFRzMXFHZnl3WTRpR0w5T2Z3VGdoVWZod1hmcg?oc=5",
+     "tier": 70
     }
    ]
   },
@@ -913,6 +1001,45 @@
    ]
   },
   {
+   "id": "82f461fa0964",
+   "title": "Avengers: Doomsday domina il botteghino Natale, ma in Italia deve vedersela con Bentornati al Sud",
+   "summary": "",
+   "published": "2026-12-28T11:59:52.000Z",
+   "updated": "2026-12-28T12:27:42.000Z",
+   "firstSeen": "2026-12-28T14:56:36.442Z",
+   "source": "Orgoglionerd",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GQW9xRGFkR1dBR3JDSWRqSjNaT0xGYktKSlo3ZGxYTmZUcVV1LVRqcjJxY0NkdXN1dWFNVGpxYVJ2cnRaWmhsUDA4RjZ1TjlObjgtRkFhNDVJUTZldnFkeU5JMDNsODNpTktrckZiZFRHc0tC0gF6QVVfeXFMT3FFVGp4Q3VlOGZqVmhhdTRPZ1A1aG1kXzFHWElrLXNTakFzLUJyU2h0NlE1SmN2ZXd0aUg2U1l2X2M3U3Q5b3p1ODBMdlozZ3BIMkQ1QUtrUi1pdG1hNTdObjVmcVdRb2dLVkxva0xMVklIaTNXQXNBSUE?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Orgoglionerd",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GQW9xRGFkR1dBR3JDSWRqSjNaT0xGYktKSlo3ZGxYTmZUcVV1LVRqcjJxY0NkdXN1dWFNVGpxYVJ2cnRaWmhsUDA4RjZ1TjlObjgtRkFhNDVJUTZldnFkeU5JMDNsODNpTktrckZiZFRHc0tC0gF6QVVfeXFMT3FFVGp4Q3VlOGZqVmhhdTRPZ1A1aG1kXzFHWElrLXNTakFzLUJyU2h0NlE1SmN2ZXd0aUg2U1l2X2M3U3Q5b3p1ODBMdlozZ3BIMkQ1QUtrUi1pdG1hNTdObjVmcVdRb2dLVkxva0xMVklIaTNXQXNBSUE?oc=5"
+    }
+   ],
+   "_k": [
+    "82f461fa0964"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Orgoglionerd",
+     "domain": "orgoglionerd.it",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GQW9xRGFkR1dBR3JDSWRqSjNaT0xGYktKSlo3ZGxYTmZUcVV1LVRqcjJxY0NkdXN1dWFNVGpxYVJ2cnRaWmhsUDA4RjZ1TjlObjgtRkFhNDVJUTZldnFkeU5JMDNsODNpTktrckZiZFRHc0tC0gF6QVVfeXFMT3FFVGp4Q3VlOGZqVmhhdTRPZ1A1aG1kXzFHWElrLXNTakFzLUJyU2h0NlE1SmN2ZXd0aUg2U1l2X2M3U3Q5b3p1ODBMdlozZ3BIMkQ1QUtrUi1pdG1hNTdObjVmcVdRb2dLVkxva0xMVklIaTNXQXNBSUE?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "f34b8223ae4e",
    "title": "Star di «Avengers: Doomsday» fa la fila da Chanel, ma i commessi la ignorano",
    "summary": "",
@@ -1026,45 +1153,6 @@
      "domain": "cinema.everyeye.it",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOHZiNnRpdmV1T2g5bmEzOUtUSHAzd3lvLWNIckdibGdkTG1VTy1meGYxWDh0SUJzSkYwUmVGQXI2V2hSa3lNRmlhWDlsODB3Y0F1UHYtdFo4YmZjXzAzMEhvaVluRDNRWVk4S2dvNEYwWkx3WTdiWGp2ZGd2cFdmVm00bWRSOFp3ckRYaHo5TTRQTm5JNG9nSUJOMG5id0ZIM2JfZzh3MkJnQU0?oc=5",
      "tier": 55
-    }
-   ]
-  },
-  {
-   "id": "82f461fa0964",
-   "title": "Avengers: Doomsday domina il botteghino Natale, ma in Italia deve vedersela con Bentornati al Sud",
-   "summary": "",
-   "published": "2026-12-28T11:59:52.000Z",
-   "updated": "2026-12-28T11:59:52.000Z",
-   "firstSeen": "2026-12-28T14:56:36.442Z",
-   "source": "Orgoglionerd",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GQW9xRGFkR1dBR3JDSWRqSjNaT0xGYktKSlo3ZGxYTmZUcVV1LVRqcjJxY0NkdXN1dWFNVGpxYVJ2cnRaWmhsUDA4RjZ1TjlObjgtRkFhNDVJUTZldnFkeU5JMDNsODNpTktrckZiZFRHc0tC0gF6QVVfeXFMT3FFVGp4Q3VlOGZqVmhhdTRPZ1A1aG1kXzFHWElrLXNTakFzLUJyU2h0NlE1SmN2ZXd0aUg2U1l2X2M3U3Q5b3p1ODBMdlozZ3BIMkQ1QUtrUi1pdG1hNTdObjVmcVdRb2dLVkxva0xMVklIaTNXQXNBSUE?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Orgoglionerd",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GQW9xRGFkR1dBR3JDSWRqSjNaT0xGYktKSlo3ZGxYTmZUcVV1LVRqcjJxY0NkdXN1dWFNVGpxYVJ2cnRaWmhsUDA4RjZ1TjlObjgtRkFhNDVJUTZldnFkeU5JMDNsODNpTktrckZiZFRHc0tC0gF6QVVfeXFMT3FFVGp4Q3VlOGZqVmhhdTRPZ1A1aG1kXzFHWElrLXNTakFzLUJyU2h0NlE1SmN2ZXd0aUg2U1l2X2M3U3Q5b3p1ODBMdlozZ3BIMkQ1QUtrUi1pdG1hNTdObjVmcVdRb2dLVkxva0xMVklIaTNXQXNBSUE?oc=5"
-    }
-   ],
-   "_k": [
-    "82f461fa0964"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Orgoglionerd",
-     "domain": "orgoglionerd.it",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GQW9xRGFkR1dBR3JDSWRqSjNaT0xGYktKSlo3ZGxYTmZUcVV1LVRqcjJxY0NkdXN1dWFNVGpxYVJ2cnRaWmhsUDA4RjZ1TjlObjgtRkFhNDVJUTZldnFkeU5JMDNsODNpTktrckZiZFRHc0tC0gF6QVVfeXFMT3FFVGp4Q3VlOGZqVmhhdTRPZ1A1aG1kXzFHWElrLXNTakFzLUJyU2h0NlE1SmN2ZXd0aUg2U1l2X2M3U3Q5b3p1ODBMdlozZ3BIMkQ1QUtrUi1pdG1hNTdObjVmcVdRb2dLVkxva0xMVklIaTNXQXNBSUE?oc=5",
-     "tier": 50
     }
    ]
   },
@@ -3298,6 +3386,45 @@
      "domain": "cinema.everyeye.it",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeFlQaWVkNUFoVlE4Qnh3WnVuVWlRMWhsOG16OXB1VWhvR0diNS1aV3htMzlMVWYtZTlJSDV4bV9FQWJ4QjFiYy13Y3pPQ2tzb2RTbllCNEhFVUxyRGNqQzAyMFhHc011cXBNS2ZxVjJsZDRaMmlNb3VDTVNfdjk4VE02aTNoRnJZNHlMdVZGMDRWUFg3ZUJiTzdWNGVIbU5lNE1tSDk4QldOb0I1?oc=5",
      "tier": 55
+    }
+   ]
+  },
+  {
+   "id": "3fa12b755679",
+   "title": "Biggest Rumor About 'Avengers: Doomsday's Runtime Officially Shot Down by The Russo Bros",
+   "summary": "",
+   "published": "2026-12-26T22:00:16.000Z",
+   "updated": "2026-12-26T22:00:16.000Z",
+   "firstSeen": "2026-12-28T22:09:59.323Z",
+   "source": "MovieWeb",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JNTJBUjFLY1huaFMxN2lNREhfWGlFS3RIQ3VCZjF3SU5SbXhXd2VzXzItRHk2NmV2SjFwU2d0Z2t6MWgwU0pHWjJvdEFNcDBPaG1lWENhNVZmb3FETFFrbERtZTNDbHd2RVlnaFhXaFVOdw?oc=5",
+   "label": "RUMOR",
+   "score": 27,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "MovieWeb",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JNTJBUjFLY1huaFMxN2lNREhfWGlFS3RIQ3VCZjF3SU5SbXhXd2VzXzItRHk2NmV2SjFwU2d0Z2t6MWgwU0pHWjJvdEFNcDBPaG1lWENhNVZmb3FETFFrbERtZTNDbHd2RVlnaFhXaFVOdw?oc=5"
+    }
+   ],
+   "_k": [
+    "3fa12b755679"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": true,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "MovieWeb",
+     "domain": "movieweb.com",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JNTJBUjFLY1huaFMxN2lNREhfWGlFS3RIQ3VCZjF3SU5SbXhXd2VzXzItRHk2NmV2SjFwU2d0Z2t6MWgwU0pHWjJvdEFNcDBPaG1lWENhNVZmb3FETFFrbERtZTNDbHd2RVlnaFhXaFVOdw?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -5981,123 +6108,6 @@
      "tier": 55
     }
    ]
-  },
-  {
-   "id": "a865beabd90e",
-   "title": "Avengers: Doomsday, quante scene dopo i titoli di coda ci sono e cosa significano",
-   "summary": "",
-   "published": "2026-12-24T20:56:38.000Z",
-   "updated": "2026-12-24T20:56:39.000Z",
-   "firstSeen": "2026-12-25T04:38:55.708Z",
-   "source": "GameLegends.it",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VZy1kb3NUdTZJOEwwc09zSnc3ZWRKd1BmOVJFSVZDLUFXZDRIYkRnd1J0cUpFeVU4WEhMdGlqV3pJSE5lRFlDZFd6SExtQXdXRmJ0Qk5yVG9rNDVCN1Q2b05pZzZoT2hSdk9mc1RSUUF4aG5U?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "GameLegends.it",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VZy1kb3NUdTZJOEwwc09zSnc3ZWRKd1BmOVJFSVZDLUFXZDRIYkRnd1J0cUpFeVU4WEhMdGlqV3pJSE5lRFlDZFd6SExtQXdXRmJ0Qk5yVG9rNDVCN1Q2b05pZzZoT2hSdk9mc1RSUUF4aG5U?oc=5"
-    }
-   ],
-   "_k": [
-    "a865beabd90e"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "GameLegends.it",
-     "domain": "gamelegends.it",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VZy1kb3NUdTZJOEwwc09zSnc3ZWRKd1BmOVJFSVZDLUFXZDRIYkRnd1J0cUpFeVU4WEhMdGlqV3pJSE5lRFlDZFd6SExtQXdXRmJ0Qk5yVG9rNDVCN1Q2b05pZzZoT2hSdk9mc1RSUUF4aG5U?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "acbe61def66b",
-   "title": "Avengers Doomsday: il ritorno di Doctor Strange non è più solo un rumor!",
-   "summary": "",
-   "published": "2026-12-24T20:02:00.000Z",
-   "updated": "2026-12-24T20:02:00.000Z",
-   "firstSeen": "2026-12-25T07:53:12.656Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVjIzbm1XNm1XZVU1ZDNiMThrYm9xb1hTN3Y3N3d3R3EzRTdNbXBVbGpVc1BXMGdrcWlGVFZmcVpYbVZvQXBIdzRWOXlFU0xQeGJUQ05KOUJLbmNJekNZVzRTUnd4QUlxZUE2a2p2TW5jQmZqUWJ3bjU3VHZCclF2aWdFaG1JZE82RFNIS05xY1JZM3BwWm9RaUVXenBvQQ?oc=5",
-   "label": "RUMOR",
-   "score": 31,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVjIzbm1XNm1XZVU1ZDNiMThrYm9xb1hTN3Y3N3d3R3EzRTdNbXBVbGpVc1BXMGdrcWlGVFZmcVpYbVZvQXBIdzRWOXlFU0xQeGJUQ05KOUJLbmNJekNZVzRTUnd4QUlxZUE2a2p2TW5jQmZqUWJ3bjU3VHZCclF2aWdFaG1JZE82RFNIS05xY1JZM3BwWm9RaUVXenBvQQ?oc=5"
-    }
-   ],
-   "_k": [
-    "acbe61def66b"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": true,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVjIzbm1XNm1XZVU1ZDNiMThrYm9xb1hTN3Y3N3d3R3EzRTdNbXBVbGpVc1BXMGdrcWlGVFZmcVpYbVZvQXBIdzRWOXlFU0xQeGJUQ05KOUJLbmNJekNZVzRTUnd4QUlxZUE2a2p2TW5jQmZqUWJ3bjU3VHZCclF2aWdFaG1JZE82RFNIS05xY1JZM3BwWm9RaUVXenBvQQ?oc=5",
-     "tier": 55
-    }
-   ]
-  },
-  {
-   "id": "7d3e863e3927",
-   "title": "Steve Rogers' Mjölnir Worthiness In Avengers: Doomsday Ending Clarified By Joe Russo",
-   "summary": "One of the biggest questions after Avengers: Doomsday revolves around Steve Rogers' worthiness, and the director has finally addressed it.",
-   "published": "2026-12-24T19:58:49.000Z",
-   "updated": "2026-12-24T19:58:49.000Z",
-   "firstSeen": "2026-12-24T20:05:19.513Z",
-   "source": "ScreenRant",
-   "link": "https://screenrant.com/avengers-doomsday-ending-steve-rogers-worthy-mjolnir-russo-brothers/",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://screenrant.com/avengers-doomsday-ending-steve-rogers-worthy-mjolnir-russo-brothers/"
-    }
-   ],
-   "_k": [
-    "7d3e863e3927"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://screenrant.com/avengers-doomsday-ending-steve-rogers-worthy-mjolnir-russo-brothers/",
-     "tier": 60
-    }
-   ]
   }
  ],
  "status": [
@@ -6110,7 +6120,7 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Deadline",
@@ -6122,12 +6132,12 @@
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 93
+   "kept": 95
   },
   {
    "name": "Google News EN leak",
    "ok": true,
-   "read": 52,
+   "read": 51,
    "kept": 28
   },
   {
@@ -6139,12 +6149,12 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
