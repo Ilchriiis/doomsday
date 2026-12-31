@@ -1,6 +1,201 @@
 {
- "generatedAt": "2026-12-30T22:32:30.545Z",
+ "generatedAt": "2026-12-31T03:08:08.382Z",
  "items": [
+  {
+   "id": "817c8f80fdea",
+   "title": "Marvel Posts Black Widow Tribute Video After ‘Avengers: Doomsday,’ Igniting Fan Demand to Bring Scarlett Johansson Back After Disney Lawsuit",
+   "summary": "Scarlett Johansson’s Black Widow may be dead in the MCU, but as was evidenced in “Avengers: Doomsday,” her memory is still alive and well. In the recently released “Avengers: Doomsday,” Chris Evans’ Steve Rogers references Natasha Romanoff’s death when he asks Yelena Belova, play",
+   "published": "2026-12-31T01:35:00.000Z",
+   "updated": "2026-12-31T01:35:00.000Z",
+   "firstSeen": "2026-12-31T03:08:08.382Z",
+   "source": "Variety",
+   "link": "https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Variety",
+     "link": "https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/"
+    }
+   ],
+   "_k": [
+    "817c8f80fdea"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Variety",
+     "domain": "variety.com",
+     "link": "https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/",
+     "tier": 80
+    }
+   ]
+  },
+  {
+   "id": "61975d9edcf7",
+   "title": "Thanos’ Return In Avengers: Secret Wars Looks Inevitable Now",
+   "summary": "Following some surprise appearances in Avengers: Doomsday, a Thanos return in Avengers: Secret Wars is feeling even more likely next year.",
+   "published": "2026-12-31T01:10:21.000Z",
+   "updated": "2026-12-31T01:10:21.000Z",
+   "firstSeen": "2026-12-31T03:08:08.382Z",
+   "source": "ScreenRant",
+   "link": "https://screenrant.com/thanos-avengers-secret-wars-mcu-return-inevtable/",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://screenrant.com/thanos-avengers-secret-wars-mcu-return-inevtable/"
+    }
+   ],
+   "_k": [
+    "61975d9edcf7"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://screenrant.com/thanos-avengers-secret-wars-mcu-return-inevtable/",
+     "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "6c484103e502",
+   "title": "Avengers: Doomsday Surpasses Star Wars With $700M Domestic Box Office Milestone",
+   "summary": "",
+   "published": "2026-12-30T19:22:38.000Z",
+   "updated": "2026-12-31T00:20:18.000Z",
+   "firstSeen": "2026-12-30T22:32:30.545Z",
+   "source": "Comic Book Resources",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVk91RTQ0a01CLTMwcE94dVE1R3VBejdRQjhkcDIxUWxDcmM1OTJxY1p1ZFQ0eFBWSGdQWkczWjVaVWI4MDF6dHUtdlo3YmdWZ0x6ZW9wRGMyQ3VRWlk4c3NMNlJCcFpoeEpiMk92bkhIdkM2ZW1PSUlmcHdOOEEwbQ?oc=5",
+   "label": "RUMOR",
+   "score": 39,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Comic Book Resources",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVk91RTQ0a01CLTMwcE94dVE1R3VBejdRQjhkcDIxUWxDcmM1OTJxY1p1ZFQ0eFBWSGdQWkczWjVaVWI4MDF6dHUtdlo3YmdWZ0x6ZW9wRGMyQ3VRWlk4c3NMNlJCcFpoeEpiMk92bkhIdkM2ZW1PSUlmcHdOOEEwbQ?oc=5"
+    }
+   ],
+   "_k": [
+    "6c484103e502"
+   ],
+   "_t": 55,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Comic Book Resources",
+     "domain": "cbr.com",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVk91RTQ0a01CLTMwcE94dVE1R3VBejdRQjhkcDIxUWxDcmM1OTJxY1p1ZFQ0eFBWSGdQWkczWjVaVWI4MDF6dHUtdlo3YmdWZ0x6ZW9wRGMyQ3VRWlk4c3NMNlJCcFpoeEpiMk92bkhIdkM2ZW1PSUlmcHdOOEEwbQ?oc=5",
+     "tier": 55
+    }
+   ]
+  },
+  {
+   "id": "cd651364611e",
+   "title": "Avengers: Doomsday Summary, Trailer, Cast, Where to Watch and More",
+   "summary": "",
+   "published": "2026-12-27T01:47:16.000Z",
+   "updated": "2026-12-30T23:19:31.000Z",
+   "firstSeen": "2026-12-27T11:24:05.408Z",
+   "source": "ScreenRant",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZ3hpT3pnOUp2VE5KUFlUcWZHUjBGcE5WZm9OYUVtMTA2bWJhdEk3N0NpQU45RVZHVjFGb3phWmxTNzBNdU15NDhKR2VwX3pJb2U3c0R3?oc=5",
+   "label": "RUMOR",
+   "score": 42,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZ3hpT3pnOUp2VE5KUFlUcWZHUjBGcE5WZm9OYUVtMTA2bWJhdEk3N0NpQU45RVZHVjFGb3phWmxTNzBNdU15NDhKR2VwX3pJb2U3c0R3?oc=5"
+    }
+   ],
+   "_k": [
+    "cd651364611e"
+   ],
+   "_t": 60,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ScreenRant",
+     "domain": "screenrant.com",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZ3hpT3pnOUp2VE5KUFlUcWZHUjBGcE5WZm9OYUVtMTA2bWJhdEk3N0NpQU45RVZHVjFGb3phWmxTNzBNdU15NDhKR2VwX3pJb2U3c0R3?oc=5",
+     "tier": 60
+    }
+   ]
+  },
+  {
+   "id": "509c1145779b",
+   "title": "‘Avengers: Doomsday’ Getting '4DX Doom Mode’ Special Release",
+   "summary": "",
+   "published": "2026-12-30T22:00:09.000Z",
+   "updated": "2026-12-30T22:00:09.000Z",
+   "firstSeen": "2026-12-31T03:08:08.382Z",
+   "source": "Gizmodo",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb3NpWU1JRWdEd0RudFd4Y0RqTEpjaHY2RVNELTZ6dnJxcmxFY1hsdmdlQm1ENWhnLXZGRGZwV0lKTDRjSVdZX21XNkJmVGJVT2kxN0FJLWtlcHBnYlpHbVVuUE85V1YtRTlmOG5uTXVtV2hBcUdLY3M4U2VpTGV2akx5QjBmeC1Pdk8tLUIwLS1zM3cyS1E?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Gizmodo",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb3NpWU1JRWdEd0RudFd4Y0RqTEpjaHY2RVNELTZ6dnJxcmxFY1hsdmdlQm1ENWhnLXZGRGZwV0lKTDRjSVdZX21XNkJmVGJVT2kxN0FJLWtlcHBnYlpHbVVuUE85V1YtRTlmOG5uTXVtV2hBcUdLY3M4U2VpTGV2akx5QjBmeC1Pdk8tLUIwLS1zM3cyS1E?oc=5"
+    }
+   ],
+   "_k": [
+    "509c1145779b"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Gizmodo",
+     "domain": "gizmodo.com",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb3NpWU1JRWdEd0RudFd4Y0RqTEpjaHY2RVNELTZ6dnJxcmxFY1hsdmdlQm1ENWhnLXZGRGZwV0lKTDRjSVdZX21XNkJmVGJVT2kxN0FJLWtlcHBnYlpHbVVuUE85V1YtRTlmOG5uTXVtV2hBcUdLY3M4U2VpTGV2akx5QjBmeC1Pdk8tLUIwLS1zM3cyS1E?oc=5",
+     "tier": 50
+    }
+   ]
+  },
   {
    "id": "857b348cc341",
    "title": "Avengers: Doomsday, la teoria dei fan: Doom si sbaglia su Steve Rogers?",
@@ -130,6 +325,56 @@
    ]
   },
   {
+   "id": "22f29f1bf8a9",
+   "title": "‘Avengers: Doomsday’ Directors’ Commentary Coming to Theaters (Exclusive)",
+   "summary": "Joe and Anthony Russo call the track a “thank-you” to fans.",
+   "published": "2026-12-29T19:00:00.000Z",
+   "updated": "2026-12-30T20:57:27.000Z",
+   "firstSeen": "2026-12-29T20:45:03.535Z",
+   "source": "The Hollywood Reporter",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-directors-commentary-1236786538/",
+   "label": "RUMOR",
+   "score": 56,
+   "sourcesCount": 2,
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-directors-commentary-1236786538/"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMlMzTzRCcVpoclFjbk9GRDVvLVlIaEI3Mk1OcE1sckplcWZtSlFnc09hSTJGTHlFdjhfQnBmcW1NZ3ZhSzV4SGUwZ3BRZG50LWdGY3l0U1hsZm11c1ozMWJHVWNDejJrMWRnUk9LY3BkY1VTcHZBVDZWRVdFeFJVRDVXQkR3MHJMR19qdUFfTTI2bFphYXR4ZGVfMkUyZ2NVNEJ4aQ?oc=5"
+    }
+   ],
+   "_k": [
+    "22f29f1bf8a9",
+    "99b8842fe841"
+   ],
+   "_t": 80,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "The Hollywood Reporter",
+     "domain": "hollywoodreporter.com",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-directors-commentary-1236786538/",
+     "tier": 80
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "domain": "hollywoodreporter.com",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMlMzTzRCcVpoclFjbk9GRDVvLVlIaEI3Mk1OcE1sckplcWZtSlFnc09hSTJGTHlFdjhfQnBmcW1NZ3ZhSzV4SGUwZ3BRZG50LWdGY3l0U1hsZm11c1ozMWJHVWNDejJrMWRnUk9LY3BkY1VTcHZBVDZWRVdFeFJVRDVXQkR3MHJMR19qdUFfTTI2bFphYXR4ZGVfMkUyZ2NVNEJ4aQ?oc=5",
+     "tier": 80
+    }
+   ]
+  },
+  {
    "id": "5f68bdab5184",
    "title": "Marvel Officially Confirms New Theater Release for ‘Avengers: Doomsday’",
    "summary": "Avengers: Doomsday is celebrating yet another new release with the arrival of “Doom Mode,” exclusively for 4DX theaters.",
@@ -140,15 +385,20 @@
    "link": "https://collider.com/avengers-doomsday-4dx-release-doom-mode/",
    "label": "RUMOR",
    "score": 56,
-   "sourcesCount": 1,
+   "sourcesCount": 2,
    "sources": [
     {
      "name": "Collider",
      "link": "https://collider.com/avengers-doomsday-4dx-release-doom-mode/"
+    },
+    {
+     "name": "Collider",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqN25KMDVxbHVZbWJoYlJSUTY2ZUg3QVNYQ0o5WG5zT3pKcEs5T1ljRDFXb0tDbUlJb0RKSEk2bzhUSm5xMlh5QXdXZktEdkJBa1daOVBONUJWbzQtbk10MG5FUDB5OUtuakZNc1JB?oc=5"
     }
    ],
    "_k": [
-    "5f68bdab5184"
+    "5f68bdab5184",
+    "ea59929baa22"
    ],
    "_t": 65,
    "_f": {
@@ -164,6 +414,12 @@
      "name": "Collider",
      "domain": "collider.com",
      "link": "https://collider.com/avengers-doomsday-4dx-release-doom-mode/",
+     "tier": 65
+    },
+    {
+     "name": "Collider",
+     "domain": "collider.com",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqN25KMDVxbHVZbWJoYlJSUTY2ZUg3QVNYQ0o5WG5zT3pKcEs5T1ljRDFXb0tDbUlJb0RKSEk2bzhUSm5xMlh5QXdXZktEdkJBa1daOVBONUJWbzQtbk10MG5FUDB5OUtuakZNc1JB?oc=5",
      "tier": 65
     }
    ]
@@ -364,6 +620,45 @@
    ]
   },
   {
+   "id": "cb68b79a9d6c",
+   "title": "Marvel's X-Men Reboot To Introduce New Versions Of Two Avengers: Doomsday Characters",
+   "summary": "",
+   "published": "2026-12-30T19:57:05.000Z",
+   "updated": "2026-12-30T19:57:05.000Z",
+   "firstSeen": "2026-12-31T03:08:08.382Z",
+   "source": "SlashFilm",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeV9iNEVKa19GSTNLbHBQbUxzaWF1aXlDS3JNSWpxaVl2V3VxbktkYURHeG1jS2o0SEpWaTZMZ2hYaWwwY2h3WEZ2Nm9BTk9vNzYtaVNLSVVuWUdYeU1raUNlaFU1N2lZMW1nODZXS0NtaUN4RkVsZjl2R3BBemtHaW5BWVNkb3dPc2ZiV1A1NlRpRmpwQm43WXAxQVNOQV9fb1dFbmdoYXhMNUtYdlE?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "SlashFilm",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeV9iNEVKa19GSTNLbHBQbUxzaWF1aXlDS3JNSWpxaVl2V3VxbktkYURHeG1jS2o0SEpWaTZMZ2hYaWwwY2h3WEZ2Nm9BTk9vNzYtaVNLSVVuWUdYeU1raUNlaFU1N2lZMW1nODZXS0NtaUN4RkVsZjl2R3BBemtHaW5BWVNkb3dPc2ZiV1A1NlRpRmpwQm43WXAxQVNOQV9fb1dFbmdoYXhMNUtYdlE?oc=5"
+    }
+   ],
+   "_k": [
+    "cb68b79a9d6c"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "SlashFilm",
+     "domain": "slashfilm.com",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeV9iNEVKa19GSTNLbHBQbUxzaWF1aXlDS3JNSWpxaVl2V3VxbktkYURHeG1jS2o0SEpWaTZMZ2hYaWwwY2h3WEZ2Nm9BTk9vNzYtaVNLSVVuWUdYeU1raUNlaFU1N2lZMW1nODZXS0NtaUN4RkVsZjl2R3BBemtHaW5BWVNkb3dPc2ZiV1A1NlRpRmpwQm43WXAxQVNOQV9fb1dFbmdoYXhMNUtYdlE?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "585a89d330dc",
    "title": "Avengers: Secret Wars Leak Reveals A Cut Doomsday Idea Will Be Used In The Sequel — Are Rewrites Underway?",
    "summary": "",
@@ -413,45 +708,6 @@
    ]
   },
   {
-   "id": "6c484103e502",
-   "title": "Avengers: Doomsday Surpasses Star Wars With $700M Domestic Box Office Milestone",
-   "summary": "",
-   "published": "2026-12-30T19:22:38.000Z",
-   "updated": "2026-12-30T19:22:38.000Z",
-   "firstSeen": "2026-12-30T22:32:30.545Z",
-   "source": "Comic Book Resources",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVk91RTQ0a01CLTMwcE94dVE1R3VBejdRQjhkcDIxUWxDcmM1OTJxY1p1ZFQ0eFBWSGdQWkczWjVaVWI4MDF6dHUtdlo3YmdWZ0x6ZW9wRGMyQ3VRWlk4c3NMNlJCcFpoeEpiMk92bkhIdkM2ZW1PSUlmcHdOOEEwbQ?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Comic Book Resources",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVk91RTQ0a01CLTMwcE94dVE1R3VBejdRQjhkcDIxUWxDcmM1OTJxY1p1ZFQ0eFBWSGdQWkczWjVaVWI4MDF6dHUtdlo3YmdWZ0x6ZW9wRGMyQ3VRWlk4c3NMNlJCcFpoeEpiMk92bkhIdkM2ZW1PSUlmcHdOOEEwbQ?oc=5"
-    }
-   ],
-   "_k": [
-    "6c484103e502"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Comic Book Resources",
-     "domain": "cbr.com",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVk91RTQ0a01CLTMwcE94dVE1R3VBejdRQjhkcDIxUWxDcmM1OTJxY1p1ZFQ0eFBWSGdQWkczWjVaVWI4MDF6dHUtdlo3YmdWZ0x6ZW9wRGMyQ3VRWlk4c3NMNlJCcFpoeEpiMk92bkhIdkM2ZW1PSUlmcHdOOEEwbQ?oc=5",
-     "tier": 55
-    }
-   ]
-  },
-  {
    "id": "0dad9c1b030c",
    "title": "‘Avengers: Doomsday’ and ‘Secret Wars’ | December 2026 Q&A #1",
    "summary": "",
@@ -487,56 +743,6 @@
      "domain": "thecosmiccircus.com",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMHdZbXdWRlBuWGx6bEluWWhiQ1hScE5VNGxvdkRKQVFRZld3ejQ5YnpiZktWNVAwclh1MWl6LWQtck53VEh2Z2NVYXJvQXFyaXVkUGkwa2ktaFc2WFozWWhKak56djJDaUFlM2x3Ylc0SEg5Um8yRm5zSERMN0RtUWhsMTROSzVQ?oc=5",
      "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "22f29f1bf8a9",
-   "title": "‘Avengers: Doomsday’ Directors’ Commentary Coming to Theaters (Exclusive)",
-   "summary": "Joe and Anthony Russo call the track a “thank-you” to fans.",
-   "published": "2026-12-29T19:00:00.000Z",
-   "updated": "2026-12-30T17:20:21.000Z",
-   "firstSeen": "2026-12-29T20:45:03.535Z",
-   "source": "The Hollywood Reporter",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-directors-commentary-1236786538/",
-   "label": "RUMOR",
-   "score": 56,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-directors-commentary-1236786538/"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMlMzTzRCcVpoclFjbk9GRDVvLVlIaEI3Mk1OcE1sckplcWZtSlFnc09hSTJGTHlFdjhfQnBmcW1NZ3ZhSzV4SGUwZ3BRZG50LWdGY3l0U1hsZm11c1ozMWJHVWNDejJrMWRnUk9LY3BkY1VTcHZBVDZWRVdFeFJVRDVXQkR3MHJMR19qdUFfTTI2bFphYXR4ZGVfMkUyZ2NVNEJ4aQ?oc=5"
-    }
-   ],
-   "_k": [
-    "22f29f1bf8a9",
-    "99b8842fe841"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "The Hollywood Reporter",
-     "domain": "hollywoodreporter.com",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-directors-commentary-1236786538/",
-     "tier": 80
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "domain": "hollywoodreporter.com",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMlMzTzRCcVpoclFjbk9GRDVvLVlIaEI3Mk1OcE1sckplcWZtSlFnc09hSTJGTHlFdjhfQnBmcW1NZ3ZhSzV4SGUwZ3BRZG50LWdGY3l0U1hsZm11c1ozMWJHVWNDejJrMWRnUk9LY3BkY1VTcHZBVDZWRVdFeFJVRDVXQkR3MHJMR19qdUFfTTI2bFphYXR4ZGVfMkUyZ2NVNEJ4aQ?oc=5",
-     "tier": 80
     }
    ]
   },
@@ -580,11 +786,50 @@
    ]
   },
   {
+   "id": "b36203ee1b4d",
+   "title": "‘Avengers: Doomsday’ Sparks Madvillain’s ‘All Caps’ Debut on Hot R&B/Hip-Hop Songs Chart",
+   "summary": "",
+   "published": "2026-12-30T17:06:29.000Z",
+   "updated": "2026-12-30T17:06:29.000Z",
+   "firstSeen": "2026-12-31T03:08:08.382Z",
+   "source": "Billboard",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORU94cjVWdlhmOXdncURWNnJHT0phVGRYQTd5SktlUnRDUVEzdTV2LXpNNlk5WFdBREFxZFFpWEVVZDZXdFdVRF9mWDNCSmFoWHgyNjliSTkyQmo3UXA1SWwtanloTmRjWGxUWHpFdjMweFQ5eEo0VGtDUnBzTTdJVDdkeXNHVGJleFNrTTlQcVBPOHQzeUJvTk9Vb3F2YjZ0cmZiakk3LVBrdXMzd0NaUVlB?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Billboard",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORU94cjVWdlhmOXdncURWNnJHT0phVGRYQTd5SktlUnRDUVEzdTV2LXpNNlk5WFdBREFxZFFpWEVVZDZXdFdVRF9mWDNCSmFoWHgyNjliSTkyQmo3UXA1SWwtanloTmRjWGxUWHpFdjMweFQ5eEo0VGtDUnBzTTdJVDdkeXNHVGJleFNrTTlQcVBPOHQzeUJvTk9Vb3F2YjZ0cmZiakk3LVBrdXMzd0NaUVlB?oc=5"
+    }
+   ],
+   "_k": [
+    "b36203ee1b4d"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Billboard",
+     "domain": "billboard.com",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORU94cjVWdlhmOXdncURWNnJHT0phVGRYQTd5SktlUnRDUVEzdTV2LXpNNlk5WFdBREFxZFFpWEVVZDZXdFdVRF9mWDNCSmFoWHgyNjliSTkyQmo3UXA1SWwtanloTmRjWGxUWHpFdjMweFQ5eEo0VGtDUnBzTTdJVDdkeXNHVGJleFNrTTlQcVBPOHQzeUJvTk9Vb3F2YjZ0cmZiakk3LVBrdXMzd0NaUVlB?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "77d4a7cead72",
    "title": "Avengers: Doomsday, Doom aveva uno scudo? Svelato un dettaglio tagliato",
    "summary": "",
    "published": "2026-12-30T16:14:13.000Z",
-   "updated": "2026-12-30T16:14:13.000Z",
+   "updated": "2026-12-30T16:44:23.000Z",
    "firstSeen": "2026-12-30T22:32:30.545Z",
    "source": "Orgoglionerd",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BSF9hT3pqSlU0OElBdFBabWFrTUN2YW56VkIxS0ludnVTb1pyVzFSNEp6YkhGdmctRDh0YWNZUVEyZklkZ0pxSnNablpNcXRVQTMxU200bFBUSHo3QkJ3ZHh1NjNOTXozWUdkekcxSTZLNF9iSGfSAXtBVV95cUxONFJOMThHQmpXeUVVUG1BMHhORkRfRWdMQnRaU2hSTnJOcGtCd1lhT3FZajFORk1Hb0pXT2NuSjloeDNoUWpXVkR4b05VWklRWjBpOGppVjRsTnpWY0hRUk5WOXJSUGhCcVdyNWg0RmEtZ05YbHNTRG5IQTQ?oc=5",
@@ -614,6 +859,45 @@
      "name": "Orgoglionerd",
      "domain": "orgoglionerd.it",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BSF9hT3pqSlU0OElBdFBabWFrTUN2YW56VkIxS0ludnVTb1pyVzFSNEp6YkhGdmctRDh0YWNZUVEyZklkZ0pxSnNablpNcXRVQTMxU200bFBUSHo3QkJ3ZHh1NjNOTXozWUdkekcxSTZLNF9iSGfSAXtBVV95cUxONFJOMThHQmpXeUVVUG1BMHhORkRfRWdMQnRaU2hSTnJOcGtCd1lhT3FZajFORk1Hb0pXT2NuSjloeDNoUWpXVkR4b05VWklRWjBpOGppVjRsTnpWY0hRUk5WOXJSUGhCcVdyNWg0RmEtZ05YbHNTRG5IQTQ?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "7660ef10c1c6",
+   "title": "Marvel Officially Gives Fans a Reason to Revisit Avengers: Doomsday in Theaters",
+   "summary": "",
+   "published": "2026-12-30T16:00:42.000Z",
+   "updated": "2026-12-30T16:00:42.000Z",
+   "firstSeen": "2026-12-31T03:08:08.382Z",
+   "source": "Polygon.com",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNjB0WXZjNGR6V3Q2bG9OOFlQYVJsNTl3ZXdQMEF5SElUUnd5alNvWTJ6a3ByNlFIVlYxcDJpVmUxenRUeEdKQURYWnotZFNzcFpTS3QyWHFHaFJGc0lmYU92Rkc2Y0VKWTRRcWpfbjVLZlNTWGpQNElkTG56VmdKblJRX1BOR0g0?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Polygon.com",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNjB0WXZjNGR6V3Q2bG9OOFlQYVJsNTl3ZXdQMEF5SElUUnd5alNvWTJ6a3ByNlFIVlYxcDJpVmUxenRUeEdKQURYWnotZFNzcFpTS3QyWHFHaFJGc0lmYU92Rkc2Y0VKWTRRcWpfbjVLZlNTWGpQNElkTG56VmdKblJRX1BOR0g0?oc=5"
+    }
+   ],
+   "_k": [
+    "7660ef10c1c6"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Polygon.com",
+     "domain": "polygon.com",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNjB0WXZjNGR6V3Q2bG9OOFlQYVJsNTl3ZXdQMEF5SElUUnd5alNvWTJ6a3ByNlFIVlYxcDJpVmUxenRUeEdKQURYWnotZFNzcFpTS3QyWHFHaFJGc0lmYU92Rkc2Y0VKWTRRcWpfbjVLZlNTWGpQNElkTG56VmdKblJRX1BOR0g0?oc=5",
      "tier": 50
     }
    ]
@@ -1094,6 +1378,45 @@
      "domain": "cinema.everyeye.it",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWDZQQkdSWHBfWHl2TVQ2M1J2YzdSRFBpeDN1OWh2RTVqWW5Ka1hNb1AwbDhCZnNXWlVZT1c1TTBNZU5DQmJCbDJuQXZPX3V6RlI1ckRVdlpoQ1ZBSWI1TVJuZ2FnVzExdVp5VzBMel82UjBGX1hBaHR1clNhUTg2UVdpLXYtNjRnc3lILUlCcHh5cjhSLXBEa0FWQk0tTERLTEZsNnFkQ0IyWWd2?oc=5",
      "tier": 55
+    }
+   ]
+  },
+  {
+   "id": "bd3a29377921",
+   "title": "Avengers Doomsday, Doom ha sconfitto Kang? L'elmo distrutto del villain svela un possibile retroscena Marvel",
+   "summary": "",
+   "published": "2026-12-30T10:02:56.000Z",
+   "updated": "2026-12-30T10:02:56.000Z",
+   "firstSeen": "2026-12-31T03:08:08.382Z",
+   "source": "BadTaste",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZkdETWwwYndUMVRNczZYMXdzQ040bWtiSGxVdXkzWjJvbkZyOVpXNDVDdmtlM3gyV0xweXoyaFNDVV9oTjByd0FJbHNiTWc1a0pmb0RHT28wdjRXUG94LWYzVmNXQWdEbVNYdi1FUUxLSE5Dei1zVzRzVE1idXgzdGtTUGlXUW9XLU5LYl9PRDhNVWhLMVIyTWw1c1NjZTRSaW9IU0NCTTQ3MEpoUU55T05jeXF1TTNTN015WURKM1MxcTNYa1NaS1hZTlZjUzFFc2ZTVw?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "BadTaste",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZkdETWwwYndUMVRNczZYMXdzQ040bWtiSGxVdXkzWjJvbkZyOVpXNDVDdmtlM3gyV0xweXoyaFNDVV9oTjByd0FJbHNiTWc1a0pmb0RHT28wdjRXUG94LWYzVmNXQWdEbVNYdi1FUUxLSE5Dei1zVzRzVE1idXgzdGtTUGlXUW9XLU5LYl9PRDhNVWhLMVIyTWw1c1NjZTRSaW9IU0NCTTQ3MEpoUU55T05jeXF1TTNTN015WURKM1MxcTNYa1NaS1hZTlZjUzFFc2ZTVw?oc=5"
+    }
+   ],
+   "_k": [
+    "bd3a29377921"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "BadTaste",
+     "domain": "badtaste.it",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZkdETWwwYndUMVRNczZYMXdzQ040bWtiSGxVdXkzWjJvbkZyOVpXNDVDdmtlM3gyV0xweXoyaFNDVV9oTjByd0FJbHNiTWc1a0pmb0RHT28wdjRXUG94LWYzVmNXQWdEbVNYdi1FUUxLSE5Dei1zVzRzVE1idXgzdGtTUGlXUW9XLU5LYl9PRDhNVWhLMVIyTWw1c1NjZTRSaW9IU0NCTTQ3MEpoUU55T05jeXF1TTNTN015WURKM1MxcTNYa1NaS1hZTlZjUzFFc2ZTVw?oc=5",
+     "tier": 50
     }
    ]
   },
@@ -1946,45 +2269,6 @@
      "domain": "collider.com",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS1JhQlp4c0Z1aWdtc1VXam9hd1hHenF0eVNxaWVVSzJaS25pSWhQSDJkb2dKTUxGdVdiQ2VhTkw5MkVaUlhVYlA0RG1JM3RjZy1IUkhWVEJrejE3UDNmLTZvTTNiQlBCME52S1F6cFlKY094REl5dy1yVU42WFJpUVp0QWJHd2IwSFBCc0UzRjc?oc=5",
      "tier": 65
-    }
-   ]
-  },
-  {
-   "id": "cd651364611e",
-   "title": "Avengers: Doomsday Summary, Trailer, Cast, Where to Watch and More",
-   "summary": "",
-   "published": "2026-12-27T01:47:16.000Z",
-   "updated": "2026-12-29T19:24:42.000Z",
-   "firstSeen": "2026-12-27T11:24:05.408Z",
-   "source": "ScreenRant",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZ3hpT3pnOUp2VE5KUFlUcWZHUjBGcE5WZm9OYUVtMTA2bWJhdEk3N0NpQU45RVZHVjFGb3phWmxTNzBNdU15NDhKR2VwX3pJb2U3c0R3?oc=5",
-   "label": "RUMOR",
-   "score": 42,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZ3hpT3pnOUp2VE5KUFlUcWZHUjBGcE5WZm9OYUVtMTA2bWJhdEk3N0NpQU45RVZHVjFGb3phWmxTNzBNdU15NDhKR2VwX3pJb2U3c0R3?oc=5"
-    }
-   ],
-   "_k": [
-    "cd651364611e"
-   ],
-   "_t": 60,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "ScreenRant",
-     "domain": "screenrant.com",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZ3hpT3pnOUp2VE5KUFlUcWZHUjBGcE5WZm9OYUVtMTA2bWJhdEk3N0NpQU45RVZHVjFGb3phWmxTNzBNdU15NDhKR2VwX3pJb2U3c0R3?oc=5",
-     "tier": 60
     }
    ]
   },
@@ -3308,6 +3592,45 @@
    ]
   },
   {
+   "id": "f9e8c2aa4688",
+   "title": "'Avengers: Doomsday' is here: Everything to know about the film - ABC News",
+   "summary": "",
+   "published": "2026-12-29T00:47:36.000Z",
+   "updated": "2026-12-29T00:47:36.000Z",
+   "firstSeen": "2026-12-31T03:08:08.382Z",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT0JuWWI0VDBvTkhNSzJaUlh3aXNvZWlFTmRzTVlhVVlscEtPRkotYWhvMHM1REJpNmM2LUpJZWxVSk1wZV94ZE1GYWQtSnlacjdRMTUtaTljWTJ4ZktQVnpPSHJ5dTVyQ2xyOTFfOEEtQllSTzI0U1F3QUxuNnNDVTJFTEFNd2hxTWwwalJad9IBlAFBVV95cUxNWGZodTk3ODBoMlNLTjd3X3lVNmNySWU2X2h6U2N5UUY2WElNdVFldlFUU0htSlFRdE0yYjRRLWd5QXJoUlRwZkhISkl2NlFFT3FoX0tWcW1XZjV2WlNwdHR4eWJYMW1DWXMtVXktTHlBcTRaaW1ScHZWRXVmSUFacnV2SUlDMGRnVEtIamhHZjRRVl9I?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "ABC News - Breaking News, Latest News and Videos",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT0JuWWI0VDBvTkhNSzJaUlh3aXNvZWlFTmRzTVlhVVlscEtPRkotYWhvMHM1REJpNmM2LUpJZWxVSk1wZV94ZE1GYWQtSnlacjdRMTUtaTljWTJ4ZktQVnpPSHJ5dTVyQ2xyOTFfOEEtQllSTzI0U1F3QUxuNnNDVTJFTEFNd2hxTWwwalJad9IBlAFBVV95cUxNWGZodTk3ODBoMlNLTjd3X3lVNmNySWU2X2h6U2N5UUY2WElNdVFldlFUU0htSlFRdE0yYjRRLWd5QXJoUlRwZkhISkl2NlFFT3FoX0tWcW1XZjV2WlNwdHR4eWJYMW1DWXMtVXktTHlBcTRaaW1ScHZWRXVmSUFacnV2SUlDMGRnVEtIamhHZjRRVl9I?oc=5"
+    }
+   ],
+   "_k": [
+    "f9e8c2aa4688"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "ABC News - Breaking News, Latest News and Videos",
+     "domain": "abcnews.com",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT0JuWWI0VDBvTkhNSzJaUlh3aXNvZWlFTmRzTVlhVVlscEtPRkotYWhvMHM1REJpNmM2LUpJZWxVSk1wZV94ZE1GYWQtSnlacjdRMTUtaTljWTJ4ZktQVnpPSHJ5dTVyQ2xyOTFfOEEtQllSTzI0U1F3QUxuNnNDVTJFTEFNd2hxTWwwalJad9IBlAFBVV95cUxNWGZodTk3ODBoMlNLTjd3X3lVNmNySWU2X2h6U2N5UUY2WElNdVFldlFUU0htSlFRdE0yYjRRLWd5QXJoUlRwZkhISkl2NlFFT3FoX0tWcW1XZjV2WlNwdHR4eWJYMW1DWXMtVXktTHlBcTRaaW1ScHZWRXVmSUFacnV2SUlDMGRnVEtIamhHZjRRVl9I?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
    "id": "f112207ef887",
    "title": "Avengers: Doomsday, il finale spiegato bene: ecco come si conclude lo scontro con Doom",
    "summary": "",
@@ -3921,6 +4244,45 @@
      "name": "CronacaPop",
      "domain": "cpop.it",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUm5lNzBoNTZSd0ZiQkc2ajFtZERoVDA4bHo0UWVOVnc4Q2FtVkdLN0tMUURQcmZuSV9LLVdyaVBIV3Q5LVJsUktPclZjTWJfeENNR2t3bmk0WUJWdU1RN2x5cWJhNzhnenptX1ViSmUxMnFlZW9VcnVDRTl0SER5VzdDM3hQR1Z6Qzd5QXlYM1BUTEZQSFdEeWloVk1ocWl2YTRlUmZfMFNfcUh4NGc?oc=5",
+     "tier": 50
+    }
+   ]
+  },
+  {
+   "id": "d13cd7b92981",
+   "title": "Avengers: Doomsday release date & everything we know after Steve Rogers reveal",
+   "summary": "",
+   "published": "2026-12-28T19:00:00.000Z",
+   "updated": "2026-12-28T19:00:00.000Z",
+   "firstSeen": "2026-12-31T03:08:08.382Z",
+   "source": "Dexerto",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa2R5NUJhd2RzUXFkczg3Yno0VWFVVUtuM0x6NlZ0Sjh5QldkeFV1UHlXbUh0bEpkX3ZSZlRFclhOUm1CYl9Nc3g0ZDY2Z2tPYUR1NlQyWUFLN3h6N1cwLTR2c05fcXpkaEhzcDI2Y0lmaDZtLWxlRUlHQjByYlp5VGoySHpsMGpoTDl5bXAtWVFydw?oc=5",
+   "label": "RUMOR",
+   "score": 35,
+   "sourcesCount": 1,
+   "sources": [
+    {
+     "name": "Dexerto",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa2R5NUJhd2RzUXFkczg3Yno0VWFVVUtuM0x6NlZ0Sjh5QldkeFV1UHlXbUh0bEpkX3ZSZlRFclhOUm1CYl9Nc3g0ZDY2Z2tPYUR1NlQyWUFLN3h6N1cwLTR2c05fcXpkaEhzcDI2Y0lmaDZtLWxlRUlHQjByYlp5VGoySHpsMGpoTDl5bXAtWVFydw?oc=5"
+    }
+   ],
+   "_k": [
+    "d13cd7b92981"
+   ],
+   "_t": 50,
+   "_f": {
+    "confirm": false,
+    "officialConfirm": false,
+    "leak": false,
+    "rumor": false,
+    "fake": false
+   },
+   "_i": null,
+   "_s": [
+    {
+     "name": "Dexerto",
+     "domain": "dexerto.com",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa2R5NUJhd2RzUXFkczg3Yno0VWFVVUtuM0x6NlZ0Sjh5QldkeFV1UHlXbUh0bEpkX3ZSZlRFclhOUm1CYl9Nc3g0ZDY2Z2tPYUR1NlQyWUFLN3h6N1cwLTR2c05fcXpkaEhzcDI2Y0lmaDZtLWxlRUlHQjByYlp5VGoySHpsMGpoTDl5bXAtWVFydw?oc=5",
      "tier": 50
     }
    ]
@@ -5752,368 +6114,6 @@
      "tier": 50
     }
    ]
-  },
-  {
-   "id": "fe1339d458de",
-   "title": "Avengers: Doomsday ha incassato oltre 1,5 miliardi di dollari",
-   "summary": "",
-   "published": "2026-12-27T22:33:50.000Z",
-   "updated": "2026-12-27T22:33:50.000Z",
-   "firstSeen": "2026-12-27T22:40:18.974Z",
-   "source": "Multiplayer.it",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObHpyVGlqd0pPMEw1YVBMSDJlUVRhOEd1ZmNrRi1Ja1ZJY0RhcmhUcWhCQlVQZG44dTlBQUd3N1FvZUxYaFlHZXBYbDNQaEREVmxvZ25UdjQ0ZjRhaEZCaEJkX2NxVlNBTEU3MHUyZVg5LWhsNGh3R0N2YVkycFZkN2YzZnpQN0hneFBpc3dBakdDTk5DZWQzQk1IMA?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Multiplayer.it",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObHpyVGlqd0pPMEw1YVBMSDJlUVRhOEd1ZmNrRi1Ja1ZJY0RhcmhUcWhCQlVQZG44dTlBQUd3N1FvZUxYaFlHZXBYbDNQaEREVmxvZ25UdjQ0ZjRhaEZCaEJkX2NxVlNBTEU3MHUyZVg5LWhsNGh3R0N2YVkycFZkN2YzZnpQN0hneFBpc3dBakdDTk5DZWQzQk1IMA?oc=5"
-    }
-   ],
-   "_k": [
-    "fe1339d458de"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Multiplayer.it",
-     "domain": "multiplayer.it",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObHpyVGlqd0pPMEw1YVBMSDJlUVRhOEd1ZmNrRi1Ja1ZJY0RhcmhUcWhCQlVQZG44dTlBQUd3N1FvZUxYaFlHZXBYbDNQaEREVmxvZ25UdjQ0ZjRhaEZCaEJkX2NxVlNBTEU3MHUyZVg5LWhsNGh3R0N2YVkycFZkN2YzZnpQN0hneFBpc3dBakdDTk5DZWQzQk1IMA?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "62f82da8b26b",
-   "title": "‘Avengers: Doomsday’ gifts the 2026 box office with major milestone as it crosses $1 billion mark",
-   "summary": "",
-   "published": "2026-12-27T22:31:49.000Z",
-   "updated": "2026-12-27T22:31:49.000Z",
-   "firstSeen": "2026-12-28T02:21:14.402Z",
-   "source": "Entertainment Weekly",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRDQ3MU5fU0NPQnlNZDd3M0otdDU3N1Q2WnJEX2hoM01WdUk1S25HWm53NmdFOVlCa3RtUW9ocFFmSlAyU1I3N2NrMGNvR3QtNERfTXB1bVptbnR3YVIwcDdFRUJGQ29wOUtFNWw1U0dFNHpxYm40MGxqaTNLZURlUlpoQ2tsZnMwRDY4bmZFbC1zQW5P?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Entertainment Weekly",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRDQ3MU5fU0NPQnlNZDd3M0otdDU3N1Q2WnJEX2hoM01WdUk1S25HWm53NmdFOVlCa3RtUW9ocFFmSlAyU1I3N2NrMGNvR3QtNERfTXB1bVptbnR3YVIwcDdFRUJGQ29wOUtFNWw1U0dFNHpxYm40MGxqaTNLZURlUlpoQ2tsZnMwRDY4bmZFbC1zQW5P?oc=5"
-    }
-   ],
-   "_k": [
-    "62f82da8b26b"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Entertainment Weekly",
-     "domain": "ew.com",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRDQ3MU5fU0NPQnlNZDd3M0otdDU3N1Q2WnJEX2hoM01WdUk1S25HWm53NmdFOVlCa3RtUW9ocFFmSlAyU1I3N2NrMGNvR3QtNERfTXB1bVptbnR3YVIwcDdFRUJGQ29wOUtFNWw1U0dFNHpxYm40MGxqaTNLZURlUlpoQ2tsZnMwRDY4bmZFbC1zQW5P?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "d02b96894158",
-   "title": "‘Avengers: Doomsday’ Is Marvel’s Most Devastating Movie if You’re a Parent",
-   "summary": "",
-   "published": "2026-12-27T22:00:17.000Z",
-   "updated": "2026-12-27T22:00:17.000Z",
-   "firstSeen": "2026-12-28T11:32:00.028Z",
-   "source": "Polygon.com",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zZkdnTG1vX1JBZk9vSk1IR2lpVnNTX1VaSzRvSlJOMzFQWXVNU2NNdzdqTDhBYkdETVBYMjB4QmJmZlpBSzVzMGRySkw0MnNneE5xSWxpTV9iZEQ5SGh0aHBDQWJZaXhs?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Polygon.com",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zZkdnTG1vX1JBZk9vSk1IR2lpVnNTX1VaSzRvSlJOMzFQWXVNU2NNdzdqTDhBYkdETVBYMjB4QmJmZlpBSzVzMGRySkw0MnNneE5xSWxpTV9iZEQ5SGh0aHBDQWJZaXhs?oc=5"
-    }
-   ],
-   "_k": [
-    "d02b96894158"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Polygon.com",
-     "domain": "polygon.com",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zZkdnTG1vX1JBZk9vSk1IR2lpVnNTX1VaSzRvSlJOMzFQWXVNU2NNdzdqTDhBYkdETVBYMjB4QmJmZlpBSzVzMGRySkw0MnNneE5xSWxpTV9iZEQ5SGh0aHBDQWJZaXhs?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "c80a2c37ac1f",
-   "title": "Avengers Doomsday, chi viene ucciso da Destino? Ecco la lista completa",
-   "summary": "",
-   "published": "2026-12-27T21:42:00.000Z",
-   "updated": "2026-12-27T21:42:00.000Z",
-   "firstSeen": "2026-12-27T23:15:41.167Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMjg2RWRDUldtQkZKWDBvYkIzS0ZSaHh1NnBSRjV2a1BQU3BFQTVaMWFWclZ6dHl0NnFCTHhYV3NibXJOcndUMjFyMEF5c3czV0d0X1JLTkR4Y04wREd2X1VEX3BTYXhMZlBHaUYweFZXZTViTlRCMUpwOGFVMURjX0FaNG5lQ19XRHo3aUtqaWM1SVdsLWxNYlN6YjBxdl9rVDcxVVd5Yw?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMjg2RWRDUldtQkZKWDBvYkIzS0ZSaHh1NnBSRjV2a1BQU3BFQTVaMWFWclZ6dHl0NnFCTHhYV3NibXJOcndUMjFyMEF5c3czV0d0X1JLTkR4Y04wREd2X1VEX3BTYXhMZlBHaUYweFZXZTViTlRCMUpwOGFVMURjX0FaNG5lQ19XRHo3aUtqaWM1SVdsLWxNYlN6YjBxdl9rVDcxVVd5Yw?oc=5"
-    }
-   ],
-   "_k": [
-    "c80a2c37ac1f"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMjg2RWRDUldtQkZKWDBvYkIzS0ZSaHh1NnBSRjV2a1BQU3BFQTVaMWFWclZ6dHl0NnFCTHhYV3NibXJOcndUMjFyMEF5c3czV0d0X1JLTkR4Y04wREd2X1VEX3BTYXhMZlBHaUYweFZXZTViTlRCMUpwOGFVMURjX0FaNG5lQ19XRHo3aUtqaWM1SVdsLWxNYlN6YjBxdl9rVDcxVVd5Yw?oc=5",
-     "tier": 55
-    }
-   ]
-  },
-  {
-   "id": "d20ccd123901",
-   "title": "Avengers: Doomsday, Deadpool e Wolverine sono protagonisti?",
-   "summary": "",
-   "published": "2026-12-27T21:12:00.000Z",
-   "updated": "2026-12-27T21:12:00.000Z",
-   "firstSeen": "2026-12-29T04:19:39.295Z",
-   "source": "Everyeye Cinema",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbjQzbzRWMVJqc1ZvUHd2NFd6LUFwaW1QMU9mM0h2RnA0eHJBTml5S1JfREd3WFVRR2FtdTFHM2tHNFNNMVFWanVpeVY4N3Q2cGFfSlNlcGZOM1p0bHlkenhQdDE0T2xnTTFKY2VGZVdEVTBDREFuQV9IMkY1NXVhcW9hQjZTNjNzU2hpR2lXVEhxY1FzSWxMRmZqMHU?oc=5",
-   "label": "RUMOR",
-   "score": 39,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Everyeye Cinema",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbjQzbzRWMVJqc1ZvUHd2NFd6LUFwaW1QMU9mM0h2RnA0eHJBTml5S1JfREd3WFVRR2FtdTFHM2tHNFNNMVFWanVpeVY4N3Q2cGFfSlNlcGZOM1p0bHlkenhQdDE0T2xnTTFKY2VGZVdEVTBDREFuQV9IMkY1NXVhcW9hQjZTNjNzU2hpR2lXVEhxY1FzSWxMRmZqMHU?oc=5"
-    }
-   ],
-   "_k": [
-    "d20ccd123901"
-   ],
-   "_t": 55,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Everyeye Cinema",
-     "domain": "cinema.everyeye.it",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbjQzbzRWMVJqc1ZvUHd2NFd6LUFwaW1QMU9mM0h2RnA0eHJBTml5S1JfREd3WFVRR2FtdTFHM2tHNFNNMVFWanVpeVY4N3Q2cGFfSlNlcGZOM1p0bHlkenhQdDE0T2xnTTFKY2VGZVdEVTBDREFuQV9IMkY1NXVhcW9hQjZTNjNzU2hpR2lXVEhxY1FzSWxMRmZqMHU?oc=5",
-     "tier": 55
-    }
-   ]
-  },
-  {
-   "id": "10535a87c8bc",
-   "title": "Avengers: Doomsday Hits $1.5 Billion Milestone As Dune: Part Three And Jumanji Light Up Box Office",
-   "summary": "",
-   "published": "2026-12-27T20:34:49.000Z",
-   "updated": "2026-12-27T20:34:49.000Z",
-   "firstSeen": "2026-12-28T09:33:41.629Z",
-   "source": "Empire",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc2szYTdCVTJOdUQybTA0TnhZNWZTTnBJbndZekFMUWFIQTJlTk9pNHhZcWJJMXpaRjc2bXl6Sl80dUlCUjVBYzVVZjVQSVV5eWlWTGNnRTBHcTBnV1RieTREYWxLNjJrb3lpNDFqdjZ2bUlfN3Z3YmNpSUdJdXJWMHoyRFVfdlQ5VGRtTHlCWVl3cnVoUzFiakN6bU1QM0hNdTJMY0huczJUREtPSFc4dGh1X25fT1BfSDNzQ2tGeHRwUXhmRjhEVzM5TlpQQVJ5WlYw?oc=5",
-   "label": "RUMOR",
-   "score": 49,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Empire",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc2szYTdCVTJOdUQybTA0TnhZNWZTTnBJbndZekFMUWFIQTJlTk9pNHhZcWJJMXpaRjc2bXl6Sl80dUlCUjVBYzVVZjVQSVV5eWlWTGNnRTBHcTBnV1RieTREYWxLNjJrb3lpNDFqdjZ2bUlfN3Z3YmNpSUdJdXJWMHoyRFVfdlQ5VGRtTHlCWVl3cnVoUzFiakN6bU1QM0hNdTJMY0huczJUREtPSFc4dGh1X25fT1BfSDNzQ2tGeHRwUXhmRjhEVzM5TlpQQVJ5WlYw?oc=5"
-    }
-   ],
-   "_k": [
-    "10535a87c8bc"
-   ],
-   "_t": 70,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Empire",
-     "domain": "empireonline.com",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc2szYTdCVTJOdUQybTA0TnhZNWZTTnBJbndZekFMUWFIQTJlTk9pNHhZcWJJMXpaRjc2bXl6Sl80dUlCUjVBYzVVZjVQSVV5eWlWTGNnRTBHcTBnV1RieTREYWxLNjJrb3lpNDFqdjZ2bUlfN3Z3YmNpSUdJdXJWMHoyRFVfdlQ5VGRtTHlCWVl3cnVoUzFiakN6bU1QM0hNdTJMY0huczJUREtPSFc4dGh1X25fT1BfSDNzQ2tGeHRwUXhmRjhEVzM5TlpQQVJ5WlYw?oc=5",
-     "tier": 70
-    }
-   ]
-  },
-  {
-   "id": "d7bbdbd92d7e",
-   "title": "Disney Becomes First Studio In 2026 To Cross $6 Billion At Global Box Office",
-   "summary": "Marvel’s Avengers: Doomsday has just propelled the Walt Disney Studios past the $6 billion mark at the annual global box office. Walt Disney is the first studio to pull off this milestone this year, and it’s the sixth time they’ve crossed that threshold in their history. Disney p",
-   "published": "2026-12-27T15:36:18.000Z",
-   "updated": "2026-12-27T20:27:50.000Z",
-   "firstSeen": "2026-12-27T15:58:39.761Z",
-   "source": "Deadline",
-   "link": "https://deadline.com/2026/12/box-office-2026-walt-disney-1237258971/",
-   "label": "RUMOR",
-   "score": 66,
-   "sourcesCount": 2,
-   "sources": [
-    {
-     "name": "Deadline",
-     "link": "https://deadline.com/2026/12/box-office-2026-walt-disney-1237258971/"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/disney-grosses-6-billion-2026-global-box-office-doomsday-1236786123/"
-    }
-   ],
-   "_k": [
-    "d7bbdbd92d7e",
-    "9b8a43c43923"
-   ],
-   "_t": 80,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Deadline",
-     "domain": "deadline.com",
-     "link": "https://deadline.com/2026/12/box-office-2026-walt-disney-1237258971/",
-     "tier": 80
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "domain": "hollywoodreporter.com",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/disney-grosses-6-billion-2026-global-box-office-doomsday-1236786123/",
-     "tier": 80
-    }
-   ]
-  },
-  {
-   "id": "62bddefe3fc8",
-   "title": "Box office USA: «Avengers: Doomsday» ancora in vetta nonostante il crollo del pubblico – Notizie",
-   "summary": "",
-   "published": "2026-12-27T20:03:00.000Z",
-   "updated": "2026-12-27T20:03:00.000Z",
-   "firstSeen": "2026-12-27T22:40:18.974Z",
-   "source": "OutNow",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeGxTUUtmTWw0a1BMcHB4cmlxQTNEeDdvWEg2YW1TajBHMlUxNHc1R1F0Zk42d3E1VExoY2s1VFlidjlvZ0tmVDZIRnFEaVVtSFRKdm1BMXVRYW1nd1dBbGRQR0tjZU13STF2NzhteEtTNmVLQlR0bzBsazRjTXFNaUxKRFRidHRfdGVjMGxxQ1RPcWg3TjcxWHRlc3NOekJWcnhDbU1hVkFac2M2U21qZ09zOWJadGU5WndhNldhcw?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "OutNow",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeGxTUUtmTWw0a1BMcHB4cmlxQTNEeDdvWEg2YW1TajBHMlUxNHc1R1F0Zk42d3E1VExoY2s1VFlidjlvZ0tmVDZIRnFEaVVtSFRKdm1BMXVRYW1nd1dBbGRQR0tjZU13STF2NzhteEtTNmVLQlR0bzBsazRjTXFNaUxKRFRidHRfdGVjMGxxQ1RPcWg3TjcxWHRlc3NOekJWcnhDbU1hVkFac2M2U21qZ09zOWJadGU5WndhNldhcw?oc=5"
-    }
-   ],
-   "_k": [
-    "62bddefe3fc8"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "OutNow",
-     "domain": "outnow.ch",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeGxTUUtmTWw0a1BMcHB4cmlxQTNEeDdvWEg2YW1TajBHMlUxNHc1R1F0Zk42d3E1VExoY2s1VFlidjlvZ0tmVDZIRnFEaVVtSFRKdm1BMXVRYW1nd1dBbGRQR0tjZU13STF2NzhteEtTNmVLQlR0bzBsazRjTXFNaUxKRFRidHRfdGVjMGxxQ1RPcWg3TjcxWHRlc3NOekJWcnhDbU1hVkFac2M2U21qZ09zOWJadGU5WndhNldhcw?oc=5",
-     "tier": 50
-    }
-   ]
-  },
-  {
-   "id": "0a394690fcf2",
-   "title": "Weekend Box Office: Avengers: Doomsday Continues Its Reign Over Christmas Weekend",
-   "summary": "",
-   "published": "2026-12-27T20:00:00.000Z",
-   "updated": "2026-12-27T20:00:00.000Z",
-   "firstSeen": "2026-12-28T14:56:36.442Z",
-   "source": "Rotten Tomatoes",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSl9mU2s2T0RJVDRLYVlINGN2QzJETlZnbnBISVE1QlFFd2FNT0hnR0tMRS12MUNMNjkxVjdNTXBKektwNDU4SGtCZURJUkZxYlZnc2J4UVpEUy1fcFBfbjZ3NjB3aUplRFVmcjFiSTctQXp1MzBQWjdwRFg3OXdiMVh6d2tjMHBFUlpTZmhJY09ma2M?oc=5",
-   "label": "RUMOR",
-   "score": 35,
-   "sourcesCount": 1,
-   "sources": [
-    {
-     "name": "Rotten Tomatoes",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSl9mU2s2T0RJVDRLYVlINGN2QzJETlZnbnBISVE1QlFFd2FNT0hnR0tMRS12MUNMNjkxVjdNTXBKektwNDU4SGtCZURJUkZxYlZnc2J4UVpEUy1fcFBfbjZ3NjB3aUplRFVmcjFiSTctQXp1MzBQWjdwRFg3OXdiMVh6d2tjMHBFUlpTZmhJY09ma2M?oc=5"
-    }
-   ],
-   "_k": [
-    "0a394690fcf2"
-   ],
-   "_t": 50,
-   "_f": {
-    "confirm": false,
-    "officialConfirm": false,
-    "leak": false,
-    "rumor": false,
-    "fake": false
-   },
-   "_i": null,
-   "_s": [
-    {
-     "name": "Rotten Tomatoes",
-     "domain": "editorial.rottentomatoes.com",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSl9mU2s2T0RJVDRLYVlINGN2QzJETlZnbnBISVE1QlFFd2FNT0hnR0tMRS12MUNMNjkxVjdNTXBKektwNDU4SGtCZURJUkZxYlZnc2J4UVpEUy1fcFBfbjZ3NjB3aUplRFVmcjFiSTctQXp1MzBQWjdwRFg3OXdiMVh6d2tjMHBFUlpTZmhJY09ma2M?oc=5",
-     "tier": 50
-    }
-   ]
   }
  ],
  "status": [
@@ -6126,25 +6126,25 @@
    "name": "Collider",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 0
   },
   {
    "name": "Deadline",
    "ok": true,
    "read": 12,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Google News EN",
    "ok": true,
    "read": 100,
-   "kept": 96
+   "kept": 95
   },
   {
    "name": "Google News EN leak",
    "ok": true,
    "read": 49,
-   "kept": 23
+   "kept": 24
   },
   {
    "name": "Google News IT",
@@ -6155,30 +6155,30 @@
   {
    "name": "r/marvelstudios",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "r/MarvelStudiosSpoilers",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "ScreenRant",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "The Hollywood Reporter",
    "ok": true,
    "read": 10,
-   "kept": 2
+   "kept": 0
   },
   {
    "name": "Variety",
    "ok": true,
    "read": 10,
-   "kept": 0
+   "kept": 1
   }
  ]
 }
